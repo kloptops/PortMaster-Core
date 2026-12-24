@@ -1,4 +1,4 @@
-"""Makes the zip of a port, or the squashfs of a runtime: fetches what contents.toml pins, compiles if there's a build.sh, puts it together."""
+"""Makes the zip of a port, or the squashfs of a runtime: fetches what build.toml pins, compiles if there's a build.sh, puts it together."""
 import gzip
 import json
 import os
@@ -12,7 +12,7 @@ import tempfile
 import urllib.request
 import zipfile
 
-from .unit import KINDS, LISTING, NAME, ROOT, Port, Problem, file_hash, sha256
+from .unit import KINDS, LISTING, NAME, ROOT, Port, Problem, awkward, file_hash, sha256
 
 RECORDS = "https://github.com/kloptops/PortMaster-Core/releases/latest/download/records.json"
 
@@ -39,7 +39,11 @@ def run(*args, cwd=None, quiet=False, env=None):
 
 def git_env():
     """Only https, no questions, and nothing from the person's own git settings that could run a program on checkout."""
-    return {"GIT_ALLOW_PROTOCOL": os.environ.get("CORE_GIT_PROTOCOLS", "https"), "GIT_TERMINAL_PROMPT": "0", "GIT_LFS_SKIP_SMUDGE": "1"}
+    # lots of repos name their submodules in ways that only work with an account, or don't work any more
+    old, n = {}, int(os.environ.get("GIT_CONFIG_COUNT", 0))
+    for i, way in enumerate(("git@github.com:", "ssh://git@github.com/", "git://github.com/", "http://github.com/"), n):
+        old.update({f"GIT_CONFIG_KEY_{i}": "url.https://github.com/.insteadOf", f"GIT_CONFIG_VALUE_{i}": way, "GIT_CONFIG_COUNT": str(i + 1)})
+    return {**old, "GIT_ALLOW_PROTOCOL": os.environ.get("CORE_GIT_PROTOCOLS", "https"), "GIT_TERMINAL_PROMPT": "0", "GIT_LFS_SKIP_SMUDGE": "1"}
 
 
 def fresh(path):
@@ -64,8 +68,12 @@ def checkout(url, rev, dest, only=None):
         git("fetch", "-q", "--depth", "1", *(["--filter=blob:none"] if only else []), "origin", rev)
     except Problem as e:
         say(str(e))
-        raise Unreadable(f"can't get {url} at {rev[:10]}. Is that repo public, and is that version pushed?")
-    git("checkout", "-q", "FETCH_HEAD")
+        try:  # some servers only give whole branches
+            git("fetch", "-q", "--tags", "origin", "+refs/heads/*:refs/remotes/origin/*")
+            git("cat-file", "-e", f"{rev}^{{commit}}")
+        except Problem:
+            raise Unreadable(f"can't get {url} at {rev[:10]}. Is that repo public, and is that version pushed?")
+    git("checkout", "-q", rev)
     if not only and (dest / ".gitmodules").is_file():
         git("submodule", "update", "-q", "--init", "--recursive", "--depth", "1")
 
@@ -90,7 +98,7 @@ def download(url, digest, cache):
     got = file_hash(part)
     if got != digest:
         part.unlink()
-        raise Problem(f"{url} isn't the file that was pinned.\n  expected {digest}\n  got      {got}\nIf you meant to change it, put the new checksum in contents.toml.")
+        raise Problem(f"{url} isn't the file that was pinned.\n  expected {digest}\n  got      {got}\nIf you meant to change it, put the new checksum in build.toml.")
     part.rename(f)
     return f
 
@@ -245,6 +253,8 @@ def compile_arch(u, project, cache, arch):
     glibc = str(pins.get("glibc", "2.35"))
     if not (project / "src").is_dir():
         fetch_sources(u, pins, project, cache)
+        theirs = ready_made(project)  # before build.sh runs: it could delete them, and it makes programs in there itself
+        sources_list(project).write_text(json.dumps(sorted(theirs)))
         shutil.copyfile(u.path / "build.sh", project / "build.sh")
     fresh(project / "made" / arch)
     say(f"building {u.name} for {arch}")
@@ -258,7 +268,7 @@ def compile_arch(u, project, cache, arch):
         lines = [f"glibc {glibc}"] + [f"tool {p}" for p in pins.get("tools", [])] + (["arch armhf"] if "armhf" in u.arches() else []) + (["compiler clang"] if pins.get("compiler") == "clang" else []) + list(pins.get("packages", []))
         (project / "boatyard.packages").write_text("\n".join(lines) + "\n")
         run(boatyard(), YARD[arch], "bash", "run.sh", cwd=here, env={"BOATYARD_NETWORK": "none"} if offline else {})
-    theirs = ready_made(project)
+    theirs = set(json.loads(sources_list(project).read_text()))
     made = {p.relative_to(project / "made" / arch).as_posix(): p for p in sorted((project / "made" / arch).rglob("*")) if p.is_file() and not p.is_symlink()}
     if not made:
         raise Problem(f"build.sh put nothing in $PORT for {arch}")
@@ -297,7 +307,10 @@ def compile_for(u, arch, out):
     if arch not in u.arches():
         raise Problem(f"{u.id} isn't for {arch}")
     ready = compile_arch(u, work, place / "cache", arch)
-    (work / "made" / arch / ".ready-made.json").write_text(json.dumps(ready))
+    note = work / "made" / arch / ".ready-made.json"
+    if note.is_symlink() or note.exists():
+        raise Problem(f"build.sh made a {note.name}, and that name is ours")
+    note.write_text(json.dumps(ready))
     pathlib.Path(out).mkdir(parents=True, exist_ok=True)
     run("tar", "cf", (pathlib.Path(out) / f"{u.kind}-{u.name}-{arch}.tar").resolve(), "-C", work / "made" / arch, ".", quiet=True)
 
@@ -477,6 +490,11 @@ def port_files(u, info, stage):
             files[f"{main}/README.md"] = p
         elif LISTING.match(p.name) and p.name.lower() != "port.json":
             files[f"{main}/{p.name}"] = p
+    for n in files:
+        if n.split("/")[0] not in [i.rstrip("/") for i in info["items"]]:
+            raise Problem(f"{n} isn't in port.json's items, so it can't be in the zip")
+    for n, why in awkward(files):
+        raise Problem(f"{n} {why}")
     return files
 
 
@@ -519,6 +537,10 @@ def check_programs(yard, work, folder):
     found = [p.relative_to(work).as_posix() for p in sorted((work / folder).rglob("*")) if p.is_file() and is_elf(p) and not re.search(r"/(arm64-v8a|armeabi[^/]*|x86|x86_64)/lib[^/]*\.so$", p.as_posix())]
     if found:
         run(yard, "check", *found, cwd=os.path.abspath(work))
+
+
+def sources_list(project):
+    return project.parent / f".{project.name}.ready-made.json"  # not in the folder build.sh can write to
 
 
 def ready_made(project):

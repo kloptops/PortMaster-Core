@@ -30,9 +30,11 @@ def pages(path):
     return [x for page in json.loads(out) for x in page]
 
 
-def plain(text):
-    """Other people's text inside our comments: no pings, no hidden html"""
-    return re.sub(r"<(?=[!/a-zA-Z])", "&lt;", str(text).replace("@", "@​"))
+def plain(text, lines=False):
+    """Other people's text inside our comments: no pings, no hidden html. Unless `lines`, also nothing that could pass for our own words:
+    no headings, no links with another name on them."""
+    text = re.sub(r"<(?=[!/a-zA-Z])", "&lt;", str(text).replace("@", "@\u200b"))
+    return text if lines else re.sub(r"\](?=[(\[:])", "]\u200b", re.sub(r"[\s\u2028\u2029\u202a-\u202e\u2066-\u2069]+", " ", text))
 
 
 def hidden(text, key="core"):
@@ -51,6 +53,8 @@ def hide(facts, key="core"):
 def output(**values):
     with open(os.environ.get("GITHUB_OUTPUT", "/dev/stdout"), "a") as f:
         for k, v in values.items():
+            if isinstance(v, str) and re.search(r"[\r\n]", v):
+                raise Problem(f"{k} has a line break in it")
             f.write(f"{k}={v if isinstance(v, str) else json.dumps(v)}\n")
 
 

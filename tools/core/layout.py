@@ -20,7 +20,7 @@ import tempfile
 import zipfile
 import zlib
 
-from .unit import RECIPE, Problem
+from .unit import GITS, RECIPE, Problem
 
 FILES = "files.txt"
 OURS = (FILES, "source.toml")
@@ -61,6 +61,9 @@ def split(u):
     for n, ps in parts(u.path).items():
         first = n.split("/")[0]
         if n in OURS or n.startswith("."):
+            continue
+        if n.split("/")[-1].lower() in GITS:  # these tell git what to hide or skip, and here they'd do that to our reviews
+            rest[n] = ps
             continue
         beside = "/" not in n or first in RECIPE
         (here if beside or (len(ps) == 1 and can_read(ps[0])) else rest)[n] = ps
@@ -243,13 +246,20 @@ def files_text(rest):
                 rows += describe(n, ps, work)
             except CantOpen as e:
                 raise Problem(f"{n}: {e}")
-    clean = lambda s: re.sub(r"[\x00-\x1f|]", "?", s)
-    return HEADER + "".join("  |  ".join(clean(c) for c in r) + "\n" for r in rows)
+    clean = lambda s: re.sub(r"[\x00-\x1f|\x7f-\x9f\u200b-\u200f\u2028-\u202e\u2066-\u2069]", "?", s)
+    out, seen = [HEADER], {}
+    for name, *more in rows:
+        name = clean(name)
+        seen[name] = seen.get(name, 0) + 1
+        if seen[name] > 1:  # an archive can have two files with one name: both count
+            name += f" (number {seen[name]} with this name)"
+        out.append("  |  ".join([name, *map(clean, more)]) + "\n")
+    return "".join(out)
 
 def read_list(folder):
     """files.txt as {name: (size, kind, fingerprint)}"""
     f = pathlib.Path(folder) / FILES
-    rows = [l.split("  |  ") for l in f.read_text("utf-8").splitlines() if l and not l.startswith("#")] if f.is_file() else []
+    rows = [l.split("  |  ") for l in f.read_text("utf-8").split("\n")] if f.is_file() else []
     return {r[0]: tuple(r[1:]) for r in rows if len(r) == 4}
 
 def fetched(u, cache):
@@ -312,6 +322,9 @@ PYTHON = _rules(
 LUA = _rules((r"\bio\.popen\b|\bos\.execute\b", "runs programs"), (r"require\s*\(?\s*[\"'](socket|https?|ssl)", "goes online"))
 
 
+HIDDEN = re.compile("[\u200b\u200e\u200f\u202a-\u202e\u2066-\u2069]")  # these can make a line look like another one
+
+
 def language(name, first):
     base = name.split("/")[-1].lower()
     if base.endswith((".sh", ".bash")) or base in ("patchscript", "build.sh") or re.match(r"#!.*\b(ba|da|z|a)?sh\b", first):
@@ -324,10 +337,10 @@ def language(name, first):
 def worth_a_look(old, new):
     """Lines added since `old` that a person should read: [(file, line number, line, why)]"""
     out = []
-    here = {p.relative_to(new).as_posix(): p for p in sorted(new.rglob("*")) if p.is_file() and p.name not in OURS}
+    here = {p.relative_to(new).as_posix(): p for p in sorted(new.rglob("*")) if p.is_file() and p.relative_to(new).as_posix() not in OURS}
     for n, p in here.items():
         patch = n.endswith(".patch")
-        if p.stat().st_size > 2 * 1024 * 1024 or "/licenses/" in n:
+        if p.stat().st_size > 2 * 1024 * 1024:
             continue
         try:
             lines = p.read_text("utf-8").splitlines()
@@ -338,6 +351,9 @@ def worth_a_look(old, new):
         except UnicodeDecodeError:
             continue
         for i, l in enumerate(lines, 1):
+            if l not in before and HIDDEN.search(l):
+                out.append((n, i, HIDDEN.sub("?", l).strip()[:120], "has characters you can't see"))
+                continue
             if l in before or re.match(r"\s*(#|--)", l) or (patch and not l.startswith("+")):
                 continue
             why = next((w for r, w in rules if r.search(l[1:] if patch else l)), None)

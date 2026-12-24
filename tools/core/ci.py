@@ -17,7 +17,7 @@ from urllib.parse import quote
 
 from . import build as builder, check as checker, layout, listing, send
 from .gh import REPO, SERVER, api, gh, hidden, hide, output, pages, plain, summary
-from .unit import KINDS, Problem, every, file_hash, unit
+from .unit import KINDS, SHA1, Problem, every, file_hash, unit
 
 HERE = pathlib.Path(__file__).resolve().parents[2]
 BUILD, TESTED, LISTING, NEW, RUNTIME, FIXES = "build", "tested", "listing only", "new port", "runtime", "needs fixes"
@@ -88,6 +88,10 @@ def cmd_check(a):
         if not u.exists:
             units.append({"id": i, "removed": True, "findings": [], "zip": None})
             continue
+        links = [p for p in (u.path.parent, u.path, *u.path.rglob("*")) if p.is_symlink()]
+        if links:  # nothing below may follow those
+            units.append({"id": i, "findings": [{"level": "ERROR", "file": links[0].name, "line": 0, "message": "is a link, and links don't survive SD cards", "fix": "Put the real file there.", "rule": "layout"}], "zip": None})
+            continue
         found, full = checker.check(u, a.pr_dir, entry=True)
         info = {"id": i, "findings": found, "new": not old.exists, "zip": None, "compiled": bool(full and full.compiled)}
         try:
@@ -124,7 +128,7 @@ def review(old, u, root):
                 if "program" in kind:
                     known.setdefault(mark, set()).add(f.parent.name)
     rows = {k: [[n, kind, len(known.get(mark, ())), size] for n, kind, mark, size in v if layout.matters(kind) or "NOT LOOKED" in kind or k == "removed" and "program" in kind][:40] for k, v in diff.items()}
-    readable = lambda e: {p.relative_to(e.path).as_posix(): file_hash(p) for p in e.files() if p.name not in layout.OURS} if e.exists else {}
+    readable = lambda e: {p.relative_to(e.path).as_posix(): file_hash(p) for p in e.files() if e.rel(p) not in layout.OURS} if e.exists else {}
     a, b = readable(old), readable(u)
     engines = []
     was, now = (old.recipe() if old.exists else {}), u.recipe()
@@ -476,8 +480,9 @@ def porters_build(u, about, head):
         if not re.match(r"^[\w.-]+/[\w.-]+$", repo or "") or repo == REPO:
             continue
         for r in (api(f"repos/{repo}/releases?per_page=60", ok404=True) or []):
-            facts = hidden(r["body"], "build")
-            if facts.get("unit") == u.id and facts.get("files_hash") == about["files_hash"]:
+            # what their page says about itself proves nothing: GitHub's own checksum of the file does
+            theirs = {x["name"]: x.get("digest") for x in r["assets"]}
+            if all(theirs.get(n) == f"sha256:{f['sha256']}" for n, f in about["files"].items()):
                 return r["html_url"]
     return None
 
@@ -605,7 +610,7 @@ def cmd_publish_ports(a):
 def resolve(link):
     """What someone pasted: a test build's page or file, a folder in a ports repo, or any zip on a GitHub release"""
     link = link.strip().strip("<>").split("?")[0].rstrip("/")
-    m = re.match(r"^https://github\.com/([\w.-]+/[\w.-]+)(?:/(.*))?$", link)
+    m = re.match(r"^https://github\.com/([\w.-]+/[\w.-]+)(?:/(.*))?\Z", link, re.A)
     if not m:
         raise Problem("that isn't a github.com link")
     repo, rest = m[1].removesuffix(".git"), m[2] or ""
@@ -667,7 +672,9 @@ def cmd_send(a):
     if "zip" in want:
         u, clash, notes = send.bring_in(base, {"zip": want["zip"], "sha256": want["sha256"]}, owners=[a.by])
     else:
-        kind, name = want["unit"].split("/")
+        if not SHA1.match(str(want["commit"])):
+            raise Problem("that test build doesn't say which commit it's of")
+        kind, name = unit(str(want["unit"]), base).id.split("/")
         u, clash, notes = send.bring_in(base, {"repo": want["repo"], "commit": want["commit"]}, kind, name, owners=[a.by])
     out = pathlib.Path(a.out)
     shutil.rmtree(out, ignore_errors=True)
@@ -711,7 +718,7 @@ def cmd_open(a):
     if u.exists:
         shutil.rmtree(u.path)
     shutil.copytree(new, u.path)
-    git("add", "-A", "--", u.id)
+    git("add", "-A", "-f", "--", u.id)
     if not git("status", "--porcelain", "--", u.id).strip():
         raise Problem("that's exactly what PortMaster has already, so there's nothing to send")
     message = f"{'Add' if sent['new'] else 'Update'} {sent['title']}"
@@ -722,7 +729,7 @@ def cmd_open(a):
         number = open_pr[0]["number"]
     else:
         said = re.search(r"### What's new, and what did you test it on\?\s+(.*?)(?=\n### |\Z)", os.environ.get("BODY", "").replace("\r", ""), re.S)
-        said = plain(said[1].strip())[:8000] if said and said[1].strip() != "_No response_" else ""
+        said = plain(said[1].strip(), lines=True)[:8000] if said and said[1].strip() != "_No response_" else ""
         body = (f"Sent by @{by}" + (f" in #{a.issue}" if a.issue else "") + ".\n\n" + (said + "\n\n" if said else "") + hide({"by": by, "repo": sent["repo"], "unit": u.id}, "sent"))
         number = api(f"repos/{REPO}/pulls", "POST", title=message, head=branch, base="main", body=body, maintainer_can_modify=True)["number"]
         if not sent["repo"]:
@@ -741,7 +748,7 @@ def cmd_open(a):
 
 def cmd_sorry(a):
     """Tells somebody why their port wasn't taken in"""
-    api(f"repos/{REPO}/issues/{a.issue}/comments", "POST", body=f"That didn't work: {plain(pathlib.Path(a.file).read_text().strip()[-1500:]) or 'something broke on our side. The crew can see the log.'}\n\nFix it and " +
+    api(f"repos/{REPO}/issues/{a.issue}/comments", "POST", body=f"That didn't work: {plain(pathlib.Path(a.file).read_text().strip()[-1500:], lines=True) or 'something broke on our side. The crew can see the log.'}\n\nFix it and " +
         ("comment `/update` again." if a.update else "edit your message above: it's tried again by itself."))
 
 
@@ -758,7 +765,7 @@ def cmd_release(a):
     for r in pages(f"repos/{REPO}/releases"):
         facts = hidden(r["body"], "build")
         u = waiting.get(facts.get("unit"))
-        if not (r["prerelease"] and u and u.id not in built and facts.get("pr") and facts.get("build_hash") == u.build_hash()):
+        if not (r["prerelease"] and r["author"]["login"] == "github-actions[bot]" and u and u.id not in built and facts.get("pr") and facts.get("build_hash") == u.build_hash()):
             continue
         pr = api(f"repos/{REPO}/pulls/{facts['pr']}")
         if not pr["merged"] or TESTED not in [l["name"] for l in pr["labels"]]:

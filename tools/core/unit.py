@@ -14,9 +14,13 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 ARCHES = ("aarch64", "x86_64", "armhf")
 IMAGES = re.compile(r"^(screenshot|cover)(\.[a-z0-9]+)?\.(png|jpg)$", re.I)
 LISTING = re.compile(r"^(readme\.md|gameinfo\.xml|port\.json|(screenshot|cover)(\.[a-z0-9]+)?\.(png|jpg))$", re.I)
-NAME = re.compile(r"^[a-z0-9][a-z0-9._+-]*$")
-GITHUB = re.compile(r"^https://github\.com/[\w.-]+/[\w.-]+?(\.git)?$")
-SHA1, SHA256 = re.compile(r"^[0-9a-f]{40}$"), re.compile(r"^[0-9a-f]{64}$")
+NAME = re.compile(r"^[a-z0-9][a-z0-9._+-]*\Z")
+# our own files on a release, and what PortMaster and the devices have beside the ports
+TAKEN = re.compile(r"^(images(\.\d+)?|gameinfo|portmaster|ports|records|.*\.(include|squashfs))\Z")
+BESIDE = {"portmaster", "images", "videos", "manuals", "autoinstall", "downloads", "gamelist.xml"}
+GITS = (".gitattributes", ".gitignore", ".gitmodules")
+GITHUB = re.compile(r"^https://github\.com/[\w.-]+/[\w.-]+?(\.git)?\Z", re.A)
+SHA1, SHA256 = re.compile(r"^[0-9a-f]{40}\Z"), re.compile(r"^[0-9a-f]{64}\Z")
 RECIPE = ("build.sh", "build.toml", "patches")
 
 
@@ -34,6 +38,20 @@ def file_hash(path, kind="sha256"):
         for block in iter(lambda: f.read(1 << 20), b""):
             h.update(block)
     return h.hexdigest()
+
+
+def awkward(names):
+    """Names that go wrong on an SD card, which is what Windows would make of them: [(name, what's wrong)]"""
+    out, seen = [], {}
+    for n in sorted(names):
+        if re.search(r'[<>:"|?*\\\x00-\x1f\x7f-\x9f\u200b-\u200f\u2028-\u202e\u2066-\u2069]|[. ](/|\Z)', n):
+            out.append((n, "has a name SD cards can't have"))
+        for i in range(1, n.count("/") + 2):  # folders too: Data/ and data/ become one
+            part = "/".join(n.split("/")[:i])
+            if seen.setdefault(part.lower(), part) != part:
+                out.append((n, f"and {seen[part.lower()]} are the same file or folder on an SD card"))
+                break
+    return out
 
 
 class Unit:
@@ -159,7 +177,10 @@ class Runtime(Unit):
     def info(self):
         try:
             info = json.loads((self.path / "runtime.json").read_text("utf-8"))
-            return {"name": str(info["name"]), "default": info["default"], "arch": list(info["arch"]), "files": dict(info.get("files", {}))}
+            info = {"name": str(info["name"]), "default": info["default"], "arch": list(info["arch"]), "files": dict(info.get("files", {}))}
+            if not set(info["arch"]) <= set(ARCHES) or not all(re.match(r"^\w[\w.+-]*\.squashfs\Z", str(f), re.A) for f in info["files"].values()):
+                raise ValueError(f"the machines are {', '.join(ARCHES)}, and files end in .squashfs")
+            return info
         except (OSError, ValueError, KeyError, TypeError) as e:
             raise Problem(f"{self.id}/runtime.json needs a name, a default and an arch list ({e})")
 
@@ -192,6 +213,8 @@ class Include(Runtime):
     def info(self):
         try:
             info = json.loads((self.path / "include.json").read_text("utf-8"))
+            if not info["arch"] or not set(info["arch"]) <= set(ARCHES):
+                raise ValueError(f"the machines are {', '.join(ARCHES)}")
             return {"name": str(info["name"]), "arch": list(info["arch"])}
         except (OSError, ValueError, KeyError, TypeError) as e:
             raise Problem(f"{self.id}/include.json needs a name and an arch list ({e})")
@@ -230,6 +253,11 @@ def every(root=ROOT):
 
 def recipe_problems(u, bad):
     try:
+        folders = tuple(f"{d}/" for d in u.dirs()) if u.kind == "ports" else ()
+    except Problem:
+        folders = None  # port.json is wrong, and that's said elsewhere
+    outside = lambda to: folders is not None and (not str(to).startswith(folders) or ".." in str(to).split("/"))
+    try:
         r = u.recipe()
     except Problem as e:
         return bad("build.toml", str(e), "Check the quotes and brackets on that line.")
@@ -242,12 +270,12 @@ def recipe_problems(u, bad):
     for name, f in r.get("files", {}).items():
         if not isinstance(f, dict) or not str(f.get("url")).startswith("https://") or not SHA256.match(str(f.get("sha256"))):
             bad("build.toml", f'[files] "{name}" needs a url and a sha256', "Copy the checksum from the release page.")
-        if ".." in name.split("/") or name.startswith("/"):
+        if outside(name):
             bad("build.toml", f'[files] "{name}" points outside the port', "Start it with the port's folder.")
     for name, g in r.get("get", {}).items():
         if not (isinstance(g, dict) and str(g.get("git")).startswith("https://") and SHA1.match(str(g.get("rev"))) and g.get("to")) or set(g) - {"git", "rev", "folder", "to"}:
             bad("build.toml", f"[get.{name}] needs git, rev (the full 40 letters and digits) and to", 'And folder = "...", if you only want part of it.')
-        elif any(".." in str(g.get(k, "")).split("/") or str(g.get(k, "")).startswith("/") for k in ("to", "folder")):
+        elif outside(g["to"].rstrip("/") + "/x") or ".." in str(g.get("folder", "")).split("/") or str(g.get("folder", "")).startswith("/"):
             bad("build.toml", f"[get.{name}] points outside", "Start `to` with the port's folder.")
     for name, s in r.get("source", {}).items():
         if not NAME.match(name.lower()):
@@ -257,7 +285,7 @@ def recipe_problems(u, bad):
         if not git and not url:
             bad("build.toml", f"[source.{name}] isn't pinned", "It needs git and rev (the full 40 letters and digits, not a branch), or url and sha256.")
     for p in [*r.get("packages", []), *r.get("tools", [])]:
-        if not re.match(r"^[a-z0-9][a-z0-9.+-]+$", str(p)):
+        if not re.match(r"^[a-z0-9][a-z0-9.+-]+\Z", str(p)):
             bad("build.toml", f"{p!r} isn't a package name", "Names are like libfreetype-dev.")
     if "online" in r and not (isinstance(r["online"], str) and len(r["online"]) > 5):
         bad("build.toml", "`online` has to say why", 'Like online = "cargo gets the crates in Cargo.lock". Leave it out if you can: then nothing can be downloaded while it compiles.')
@@ -303,6 +331,8 @@ def problems(u, core=None, entry=False):
             bad(u.rel(p), "is stored with Git LFS, so only a note about it is in the repo", "Attach the file to a release and list it under [files] in build.toml.")
         elif not entry and p.stat().st_size > 95 * 1024 * 1024 and not re.search(r"\.part\.\d{3}$", p.name):
             bad(u.rel(p), f"is {p.stat().st_size / 1048576:.0f} MB, and GitHub refuses files over 100 MB", "Attach it to a release and list it under [files] in build.toml.")
+    for n, why in awkward(u.rel(p) for p in files):
+        bad(n, why, "Rename it.")
     if entry:
         source_problems(u, bad)
         for p in files:
@@ -314,6 +344,15 @@ def problems(u, core=None, entry=False):
             i = u.info()
             if i["default"] not in i["arch"]:
                 bad("runtime.json", "the default isn't in the arch list", "Add it.")
+            for theirs in every(core or u.root):
+                if theirs.kind != "runtimes" or theirs.name == u.name:
+                    continue
+                try:
+                    taken = set(theirs.outputs())
+                except Problem:
+                    continue
+                if taken & set(u.outputs()):
+                    bad("runtime.json", f"makes a file that belongs to {theirs.name}", "Leave `files` out: then they're named after this runtime.")
         except Problem as e:
             bad("runtime.json", str(e), "See another runtime.")
         if not entry and not u.compiled:
@@ -343,6 +382,12 @@ def problems(u, core=None, entry=False):
     raw = json.loads((u.path / "port.json").read_text("utf-8"))
     if raw.get("name") != f"{u.name}.zip":
         bad("port.json", f"its name is {raw.get('name')!r}, but the folder is {u.name}", f'"name": "{u.name}.zip"')
+    if TAKEN.match(u.name):
+        bad("port.json", f"{u.name} is a name PortMaster uses itself", "Use another one.")
+    for i in [*info["items"], *(info["items_opt"] or [])]:
+        n = i.rstrip("/")
+        if "/" in n or n.startswith(".") or n.lower() in BESIDE:
+            bad("port.json", f"items has {i!r}, which isn't the port's own", "Only the port's script and its folder go there.")
     names = {p.name for p in u.path.iterdir()}
     dirs, scripts = u.dirs(info), [i for i in info["items"] if i.lower().endswith(".sh")]
     for s in scripts:
@@ -357,6 +402,9 @@ def problems(u, core=None, entry=False):
             bad(need, "is missing", fix)
     if not info["attr"]["image"]["screenshot"]:
         bad("screenshot.jpg", "is missing", "Add a 640x480 picture of the game being played.")
+    for n in sorted(names):
+        if IMAGES.match(n) and (u.path / n).is_file() and not (u.path / n).read_bytes()[:8].startswith((b"\x89PNG\r\n\x1a\n", b"\xff\xd8\xff")):
+            bad(n, "isn't a PNG or JPEG picture, whatever its name says", "Save it again as one.")
     for n in sorted(names):
         p = u.path / n
         if p.is_file() and not (LISTING.match(n) or n in scripts or n in RECIPE or n in ("source.toml", "files.txt") or n.startswith(".")):
