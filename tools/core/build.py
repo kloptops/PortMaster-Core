@@ -236,7 +236,7 @@ def native_image(glibc, arch, packages):
     if not engine:
         raise Problem("This port is compiled, and that takes Docker or Podman here. You don't need either: `./port share` has GitHub compile it.")
     text = f"""FROM {PLAIN[glibc]}
-RUN {ARCHIVE if glibc == "2.31" else SNAPSHOT}apt-get -o Acquire::Check-Valid-Until=false update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \\
+RUN echo 'Acquire::Retries "6";' > /etc/apt/apt.conf.d/80patient && {ARCHIVE if glibc == "2.31" else SNAPSHOT}apt-get -o Acquire::Check-Valid-Until=false update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \\
   build-essential pkg-config git ca-certificates file python3 cmake ninja-build xz-utils unzip patch {" ".join(sorted(packages))}
 """
     tag = f"portmaster-native:{sha256((arch + text).encode())[:12]}"
