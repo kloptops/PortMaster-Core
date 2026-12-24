@@ -32,7 +32,7 @@ jobs:
         with: {path: mine, persist-credentials: false}
       - run: core/.github/pmcheck.sh
       - id: build
-        env: {UNIT: "${{ matrix.unit }}"}
+        env: {UNIT: "${{ matrix.unit }}", CORE_WORK: /tmp/portmaster}
         run: |
           python3 -m core.ci build "$UNIT" --dir mine --out built --commit "$GITHUB_SHA"
           echo "name=${UNIT//\//-}" >> "$GITHUB_OUTPUT"

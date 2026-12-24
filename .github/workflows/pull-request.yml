@@ -73,7 +73,7 @@ jobs:
         with: {ref: "${{ needs.check.outputs.sha }}", path: pr, persist-credentials: false}
       - run: .github/pmcheck.sh
       - id: build
-        env: {UNIT: "${{ matrix.unit }}"}
+        env: {UNIT: "${{ matrix.unit }}", CORE_WORK: /tmp/portmaster}
         run: |
           python3 -m core.ci build "$UNIT" --dir pr --out built
           echo "name=${UNIT//\//-}" >> "$GITHUB_OUTPUT"

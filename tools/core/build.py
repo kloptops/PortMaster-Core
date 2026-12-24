@@ -355,11 +355,13 @@ def build_runtime(u, out, work, cache):
 
 def build(u, out, **about):
     """Builds it into `out`, with a <name>.build.json that says what it is. Returns that."""
-    out, work, cache = pathlib.Path(out), u.root / ".work" / u.id, u.root / ".work/cache"
+    # Some programs remember the folder they were built in. On GitHub that's the same one in every repo, so a porter's build and ours match.
+    place = pathlib.Path(os.environ.get("CORE_WORK") or u.root / ".work")
+    out, work, cache = pathlib.Path(out), place / u.id, place / "cache"
     if work.exists():
         shutil.rmtree(work)
     work.mkdir(parents=True)
-    all_of_it = whole(u, u.root / ".work/whole", cache)
+    all_of_it = whole(u, place / "whole", cache)
     dest, made = (build_port if u.kind == "ports" else build_runtime)(all_of_it, out, work, cache)
     about = {"version": 1, "kind": u.kind, "name": u.name, "build_hash": u.build_hash(), "compiled": all_of_it.compiled, **about, **made}
     about["files"] = {n: {"size": (out / n).stat().st_size, "md5": file_hash(out / n, "md5"), "sha256": file_hash(out / n)} for n in made["files"]}
