@@ -1,2 +1,4 @@
 # Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
-fallout1/fallout-ce  |  2.0 MB  |  program, aarch64  |  ae107cf7a501450f
+fallout1/fonts/font6.aaf  |  26 KB  |  aaf  |  78b8fe7d1d5a68e0
+fallout1/fonts/font7.aaf  |  24 KB  |  aaf  |  95fbde889ad340b4
+fallout1/keyboard.ttf  |  42 KB  |  ttf  |  9ceab1f87414829a

@@ -1,28 +1,41 @@
 {
-    "version": 2,
-    "name": "fallout1.zip",
-    "items": [
-        "Fallout 1.sh",
-        "fallout1/"
+  "version": 4,
+  "name": "fallout1.zip",
+  "items": [
+    "Fallout 1.sh",
+    "fallout1"
+  ],
+  "items_opt": [],
+  "attr": {
+    "title": "Fallout 1",
+    "porter": [
+      "kloptops"
     ],
-    "items_opt": null,
-    "attr": {
-        "title": "Fallout 1",
-        "desc": "Fallout is a post nuclear RPG.",
-        "inst": "You need to copy critter.dat, master.dat and data from the original game to ports/fallout1 folder.",
-        "genres": [
-            "rpg",
-            "strategy"
-        ],
-        "porter": [
-            "kloptops"
-        ],
-        "image": {},
-        "rtr": false,
-        "runtime": null,
-        "reqs": [],
-        "arch": [
-            "aarch64"
-        ]
-    }
+    "desc": "Vault 13's water chip has failed, and you're the one sent out into the wasteland of Southern California to find another. You have 150 days.\n\nRuns on Fallout Community Edition.",
+    "desc_md": "Vault 13's water chip has failed, and you're the one sent out into the wasteland of Southern California to find another. You have 150 days.\n\nRuns on [Fallout Community Edition](https://github.com/alexbatalov/fallout1-ce).",
+    "inst": "Buy Fallout on GOG, download the offline installer for Windows (setup_fallout_...exe) and copy it to ports/fallout1. It's unpacked on the first start. Or copy master.dat, critter.dat and data there from an installed game.",
+    "inst_md": "Buy Fallout on GOG, download the offline installer for Windows (setup_fallout_...exe) and copy it to `ports/fallout1`. It's unpacked on the first start. Or copy `master.dat`, `critter.dat` and `data` there from an installed game.",
+    "genres": [
+      "rpg",
+      "strategy"
+    ],
+    "image": null,
+    "rtr": false,
+    "exp": false,
+    "runtime": [],
+    "store": [
+      {
+        "name": "GOG",
+        "gameurl": "https://www.gog.com/en/game/fallout",
+        "developerurl": ""
+      }
+    ],
+    "availability": "paid",
+    "reqs": [],
+    "arch": [
+      "aarch64",
+      "x86_64"
+    ],
+    "min_glibc": "2.29"
+  }
 }

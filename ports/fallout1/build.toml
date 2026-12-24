@@ -1,0 +1,18 @@
+glibc = "2.31"  # so it runs on older firmware too
+
+[source.fallout1-ce]
+git = "https://github.com/alexbatalov/fallout1-ce.git"
+rev = "0609bcfd0ec40ff0571d0f57fab2821eb461dc8b"  # 2025-01-15
+
+# Two small libraries by the same author, which the game's CMake would download by itself
+[source.adecode]
+git = "https://github.com/alexbatalov/adecode.git"
+rev = "e4a8b0f3b66826e0b7779a25d79df8497f8f8087"  # v1.0.0
+
+[source.fpattern]
+git = "https://github.com/alexbatalov/fpattern.git"
+rev = "8523173ec252c3b796fcdfca0fcc6329642fbbe3"  # v1.9
+
+[source.omniosk]
+git = "https://github.com/binarycounter/OmniOSK.git"
+rev = "969a5726454fd6a5055d35a6cc5bc5b8536e2413"  # 2026-08-08

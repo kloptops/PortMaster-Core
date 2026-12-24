@@ -1,0 +1,1159 @@
+diff --git a/src/config.c b/src/config.c
+index bc61128..6f66907 100644
+--- a/src/config.c
++++ b/src/config.c
+@@ -258,6 +258,12 @@ void omni_config_defaults(OmniConfig *config)
+     config->buffer_limit = OMNI_DEFAULT_BUFFER_LIMIT;
+     config->open_backspace_count = 0;
+     config->emit_return = 1;
++    config->auto_open = 0;
++    config->pointer = 0;
++    config->page_key = 0;
++    config->layout = OMNI_LAYOUT_PAGES;
++    config->shift_key = SDLK_UNKNOWN;
++    config->dismiss_key = SDLK_UNKNOWN;
+     strcpy(config->charset_specs[0], "lower");
+     strcpy(config->charset_specs[1], "upper");
+     strcpy(config->charset_specs[2], "number");
+@@ -290,6 +296,7 @@ int omni_config_load(OmniConfig *config)
+ {
+     static const char *const backends[] = {"sdl", "evdev", "auto"};
+     static const char *const modes[] = {"buffered", "instant"};
++    static const char *const layouts[] = {"pages", "phone"};
+     static const char *const events[] = {"auto", "text", "key"};
+     static const char *const dismiss[] = {"stay", "submit", "cancel"};
+     static const char *const anchors[] = {"top-left", "top-center", "top-right", "center-left", "center", "center-right", "bottom-left", "bottom-center", "bottom-right"};
+@@ -322,6 +329,13 @@ int omni_config_load(OmniConfig *config)
+     config->open_backspace_count = parse_count(env_value("OMNI_OPEN_BACKSPACE_COUNT"), config->open_backspace_count,
+                                                OMNI_MAX_OPEN_BACKSPACE_COUNT, "OMNI_OPEN_BACKSPACE_COUNT");
+     config->emit_return = parse_bool(env_value("OMNI_EMIT_RETURN"), config->emit_return, "OMNI_EMIT_RETURN");
++    config->auto_open = parse_bool(env_value("OMNI_AUTO_OPEN"), config->auto_open, "OMNI_AUTO_OPEN");
++    config->pointer = parse_bool(env_value("OMNI_POINTER"), config->pointer, "OMNI_POINTER");
++    parse_choice(env_value("OMNI_LAYOUT"), "OMNI_LAYOUT", layouts, 2, OMNI_LAYOUT_PAGES, &choice);
++    config->layout = (OmniLayout)choice;
++    config->shift_key = parse_key(env_value("OMNI_SHIFT_KEY"), config->shift_key, "OMNI_SHIFT_KEY");
++    config->dismiss_key = parse_key(env_value("OMNI_DISMISS_KEY"), config->dismiss_key, "OMNI_DISMISS_KEY");
++    config->page_key = parse_bool(env_value("OMNI_PAGE_KEY"), config->page_key, "OMNI_PAGE_KEY");
+     parse_charsets(config, env_value("OMNI_CHARSETS"));
+     parse_choice(env_value("OMNI_STYLE"), "OMNI_STYLE", styles, 3, 0, &choice);
+     config->style = (OmniStyle)choice;
+@@ -338,6 +352,8 @@ int omni_config_load(OmniConfig *config)
+     config->focus_color = parse_color(env_value("OMNI_FOCUS_COLOR"), config->focus_color, "OMNI_FOCUS_COLOR");
+     config->border_color = parse_color(env_value("OMNI_BORDER_COLOR"), config->border_color, "OMNI_BORDER_COLOR");
+     config->text_color = parse_color(env_value("OMNI_TEXT_COLOR"), config->text_color, "OMNI_TEXT_COLOR");
++    config->focus_text_color = parse_color(env_value("OMNI_FOCUS_TEXT_COLOR"), config->text_color, "OMNI_FOCUS_TEXT_COLOR");
++    config->bevel = parse_float(env_value("OMNI_BEVEL"), 0.0f, 0.0f, 1.0f, "OMNI_BEVEL");
+     config->cancel_color = parse_color(env_value("OMNI_CANCEL_COLOR"), config->cancel_color, "OMNI_CANCEL_COLOR");
+     config->submit_color = parse_color(env_value("OMNI_SUBMIT_COLOR"), config->submit_color, "OMNI_SUBMIT_COLOR");
+     config->close_color = parse_color(env_value("OMNI_CLOSE_COLOR"), config->close_color, "OMNI_CLOSE_COLOR");
+diff --git a/src/config.h b/src/config.h
+index d414b4a..87a953e 100644
+--- a/src/config.h
++++ b/src/config.h
+@@ -62,6 +62,11 @@ typedef enum OmniStyle {
+     OMNI_STYLE_HIGH_CONTRAST
+ } OmniStyle;
+ 
++typedef enum OmniLayout {
++    OMNI_LAYOUT_PAGES,
++    OMNI_LAYOUT_PHONE
++} OmniLayout;
++
+ typedef struct OmniColor {
+     float r;
+     float g;
+@@ -87,6 +92,12 @@ typedef struct OmniConfig {
+     size_t buffer_limit;
+     size_t open_backspace_count;
+     int emit_return;
++    int auto_open;
++    int pointer;
++    int page_key;
++    OmniLayout layout;
++    SDL_Keycode shift_key;
++    SDL_Keycode dismiss_key;
+     char charset_specs[OMNI_MAX_PAGES][OMNI_MAX_PAGE_SPEC];
+     size_t charset_count;
+     OmniAnchor anchor;
+@@ -101,11 +112,13 @@ typedef struct OmniConfig {
+     OmniColor focus_color;
+     OmniColor border_color;
+     OmniColor text_color;
++    OmniColor focus_text_color;
+     OmniColor cancel_color;
+     OmniColor submit_color;
+     OmniColor close_color;
+     float window_rounding;
+     float key_rounding;
++    float bevel;
+     float key_gap;
+     float row_gap;
+     float window_padding;
+diff --git a/src/input_sdl.c b/src/input_sdl.c
+index ca9fd3a..1b5cb2d 100644
+--- a/src/input_sdl.c
++++ b/src/input_sdl.c
+@@ -105,6 +105,147 @@ static int is_direction_key(const OmniConfig *config, SDL_Keycode key)
+            key_matches(key, config->left_key) || key_matches(key, config->right_key);
+ }
+ 
++static void keys_lead(OmniSdlInput *input)
++{
++    input->own_pointer = 0;
++    input->touch_last = 0;
++    input->pointer_leads = 0;
++    input->anchor_x = input->pointer_x;
++    input->anchor_y = input->pointer_y;
++}
++
++void omni_sdl_input_open(OmniSdlInput *input, const OmniConfig *config,
++                         OmniOskModel *model, OmniGeneratedQueue *generated,
++                         Uint32 window_id)
++{
++    memcpy(input->pass_release, input->held, sizeof(input->held));
++    const int touch_last = input->touch_last;
++    keys_lead(input);
++    input->touch_last = touch_last;
++    input->item_rect_count = 0;
++    omni_osk_model_activate(model);
++    for (size_t count = 0; count < config->open_backspace_count; ++count) {
++        if (!omni_generated_backspace(generated, window_id)) {
++            omni_diag_once(24, OMNI_LOG_ERROR, "open backspace event could not be queued");
++            break;
++        }
++    }
++}
++
++static int rect_contains(const SDL_FRect *rect, float x, float y)
++{
++    return x >= rect->x && x < rect->x + rect->w && y >= rect->y && y < rect->y + rect->h;
++}
++
++static void focus_item_at(const OmniSdlInput *input, OmniOskModel *model, float x, float y)
++{
++    size_t index;
++    if (input->item_rect_count != model->item_count) {
++        return;
++    }
++    for (index = 0; index < input->item_rect_count; ++index) {
++        if (rect_contains(&input->item_rects[index], x, y)) {
++            model->focus = index;
++            return;
++        }
++    }
++}
++
++void omni_sdl_input_own_pointer(OmniSdlInput *input, const OmniOskModel *model, int xrel, int yrel, float *x, float *y)
++{
++    const SDL_FRect *panel = &input->panel_rect;
++    if (!input->own_pointer && input->item_rect_count == model->item_count && model->focus < model->item_count) {
++        const SDL_FRect *key = &input->item_rects[model->focus];
++        input->own_pointer = 1;
++        input->pointer_known = 1;
++        input->pointer_x = input->anchor_x = key->x + key->w * 0.5f;
++        input->pointer_y = input->anchor_y = key->y + key->h * 0.5f;
++    }
++    *x = SDL_clamp(input->pointer_x + (float)xrel, panel->x, panel->x + SDL_max(panel->w - 1.0f, 0.0f));
++    *y = SDL_clamp(input->pointer_y + (float)yrel, panel->y, panel->y + SDL_max(panel->h - 1.0f, 0.0f));
++}
++
++int omni_sdl_input_handle_pointer(OmniSdlInput *input, const OmniConfig *config,
++                                  OmniOskModel *model, OmniGeneratedQueue *generated,
++                                  const SDL_Event *event, float x, float y,
++                                  int text_input_enabled)
++{
++    const float travel = 6.0f;
++    int over_panel;
++    /* SDL sends a finger twice, as a mouse and then as a finger. The keyboard uses the mouse events and keeps
++       the matching finger events from the application, up to when the finger lifts. The mouse isn't always
++       marked as SDL_TOUCH_MOUSEID (seen with KMSDRM and evdev), so they're matched by time and place. */
++    if (event->type == SDL_FINGERDOWN || event->type == SDL_FINGERMOTION || event->type == SDL_FINGERUP) {
++        int suppressed;
++        input->touch_last = 1;
++        if (event->type == SDL_FINGERDOWN &&
++            ((input->press_taken && event->tfinger.timestamp - input->press_time <= 50) ||
++             (model->active && rect_contains(&input->panel_rect, x, y)))) {
++            input->touch_suppressed = 1;
++        }
++        suppressed = input->touch_suppressed;
++        if (event->type == SDL_FINGERUP) {
++            input->touch_suppressed = 0;
++        }
++        return suppressed;
++    }
++    if (event->type == SDL_MOUSEMOTION) {
++        input->pointer_x = x;
++        input->pointer_y = y;
++        if (!input->pointer_known) {
++            input->pointer_known = 1;
++            input->anchor_x = x;
++            input->anchor_y = y;
++        }
++        if (!model->active) {
++            return 0;
++        }
++        over_panel = rect_contains(&input->panel_rect, x, y);
++        if (!input->pointer_leads) {
++            /* The pointer takes over from the direction keys once it really moves,
++               so a drifting stick doesn't steal the focus. */
++            if (SDL_fabsf(x - input->anchor_x) + SDL_fabsf(y - input->anchor_y) >= travel) {
++                input->pointer_leads = 1;
++            }
++        }
++        if (input->pointer_leads && over_panel) {
++            focus_item_at(input, model, x, y);
++        }
++        return over_panel;
++    }
++    if (event->type == SDL_MOUSEBUTTONUP) {
++        const Uint32 mask = SDL_BUTTON(event->button.button);
++        if ((input->suppressed_buttons & mask) == 0) {
++            return 0;
++        }
++        input->suppressed_buttons &= ~mask;
++        return 1;
++    }
++    if (event->type != SDL_MOUSEBUTTONDOWN || !model->active) {
++        return 0;
++    }
++    over_panel = rect_contains(&input->panel_rect, x, y);
++    if (event->button.which == SDL_TOUCH_MOUSEID || input->touch_last) {
++        input->pointer_leads = 1; /* a finger means the key it's on */
++    }
++    if (input->pointer_leads && !over_panel) {
++        return 0;
++    }
++    if (event->button.button == SDL_BUTTON_LEFT || event->button.button == SDL_BUTTON_RIGHT) {
++        OmniModelResult model_result;
++        if (input->pointer_leads && event->button.button == SDL_BUTTON_LEFT) {
++            focus_item_at(input, model, x, y);
++        }
++        model_result = omni_osk_model_apply(model, event->button.button == SDL_BUTTON_LEFT
++                                                       ? OMNI_ACTION_CONFIRM : OMNI_ACTION_BACKSPACE);
++        emit_model_result(config, model, generated, &model_result, event->button.windowID, text_input_enabled);
++    }
++    input->suppressed_buttons |= SDL_BUTTON(event->button.button);
++    input->press_taken = 1;
++    input->press_time = event->button.timestamp;
++    return 1;
++}
++
+ int omni_sdl_input_handle(OmniSdlInput *input, const OmniConfig *config,
+                           OmniOskModel *model, OmniGeneratedQueue *generated,
+                           SDL_Event *event, int text_input_enabled)
+@@ -127,15 +268,8 @@ int omni_sdl_input_handle(OmniSdlInput *input, const OmniConfig *config,
+             }
+             input->toggle_down = 1;
+             if (!model->active) {
+-                memcpy(input->pass_release, input->held, sizeof(input->held));
++                omni_sdl_input_open(input, config, model, generated, event->key.windowID);
+                 input->pass_release[scancode] = 0;
+-                omni_osk_model_activate(model);
+-                for (size_t count = 0; count < config->open_backspace_count; ++count) {
+-                    if (!omni_generated_backspace(generated, event->key.windowID)) {
+-                        omni_diag_once(24, OMNI_LOG_ERROR, "open backspace event could not be queued");
+-                        break;
+-                    }
+-                }
+             } else if (config->mode == OMNI_MODE_INSTANT) {
+                 model_result = omni_osk_model_dismiss(model, OMNI_DISMISS_CANCEL);
+                 emit_model_result(config, model, generated, &model_result, event->key.windowID, text_input_enabled);
+@@ -177,6 +311,9 @@ int omni_sdl_input_handle(OmniSdlInput *input, const OmniConfig *config,
+     if (key_matches(key, config->up_key) || key_matches(key, config->down_key) ||
+         key_matches(key, config->left_key) || key_matches(key, config->right_key) ||
+         key_matches(key, config->confirm_key) || key_matches(key, config->backspace_key)) {
++        if (is_direction_key(config, key)) {
++            keys_lead(input);
++        }
+         if (event->key.repeat == 0 || is_direction_key(config, key)) {
+             model_result = omni_osk_model_apply(model, action_for_key(config, key));
+             emit_model_result(config, model, generated, &model_result, event->key.windowID, text_input_enabled);
+@@ -184,6 +321,18 @@ int omni_sdl_input_handle(OmniSdlInput *input, const OmniConfig *config,
+         input->suppressed[scancode] = 1;
+         return 1;
+     }
++    if (config->dismiss_key != SDLK_UNKNOWN && key_matches(key, config->dismiss_key)) {
++        /* the application gets the key too, so it can cancel whatever wanted the text */
++        omni_osk_model_deactivate(model, 1);
++        return 0;
++    }
++    if (config->shift_key != SDLK_UNKNOWN && key_matches(key, config->shift_key)) {
++        if (event->key.repeat == 0) {
++            (void)omni_osk_model_apply(model, OMNI_ACTION_SHIFT);
++        }
++        input->suppressed[scancode] = 1;
++        return 1;
++    }
+     if (key_matches(key, config->charset_key)) {
+         if (event->key.repeat == 0) {
+             (void)omni_osk_model_apply(model, OMNI_ACTION_CHARSET);
+diff --git a/src/input_sdl.h b/src/input_sdl.h
+index 63caf03..0c6e8e6 100644
+--- a/src/input_sdl.h
++++ b/src/input_sdl.h
+@@ -13,12 +13,38 @@ typedef struct OmniSdlInput {
+     Uint8 held[SDL_NUM_SCANCODES];
+     Uint8 pass_release[SDL_NUM_SCANCODES];
+     Uint8 suppressed[SDL_NUM_SCANCODES];
++    /* Pointer input: where the view last drew things, in window coordinates. */
++    SDL_FRect panel_rect;
++    SDL_FRect item_rects[OMNI_MAX_ITEMS];
++    size_t item_rect_count;
++    float pointer_x; /* latest position */
++    float pointer_y;
++    int pointer_known;
++    float anchor_x; /* where it was when the direction keys last led */
++    float anchor_y;
++    int own_pointer; /* pointer_x/y follow relative motion, for applications that grab the mouse */
++    int pointer_leads;
++    Uint32 suppressed_buttons;
++    int touch_suppressed; /* the finger that's down belongs to the keyboard */
++    int touch_last; /* the latest pointer input was a finger */
++    int press_taken; /* the keyboard took a press at press_time */
++    Uint32 press_time;
+ } OmniSdlInput;
+ 
+ void omni_sdl_input_init(OmniSdlInput *input);
++void omni_sdl_input_open(OmniSdlInput *input, const OmniConfig *config,
++                         OmniOskModel *model, OmniGeneratedQueue *generated,
++                         Uint32 window_id);
+ int omni_sdl_input_handle(OmniSdlInput *input, const OmniConfig *config,
+                           OmniOskModel *model, OmniGeneratedQueue *generated,
+                           SDL_Event *event, int text_input_enabled);
++/* Moves the keyboard's own pointer by relative motion, from the focused key and within the panel. */
++void omni_sdl_input_own_pointer(OmniSdlInput *input, const OmniOskModel *model, int xrel, int yrel, float *x, float *y);
++/* x and y are the event's position in window coordinates, the same as item_rects. */
++int omni_sdl_input_handle_pointer(OmniSdlInput *input, const OmniConfig *config,
++                                  OmniOskModel *model, OmniGeneratedQueue *generated,
++                                  const SDL_Event *event, float x, float y,
++                                  int text_input_enabled);
+ 
+ #ifdef __cplusplus
+ }
+diff --git a/src/osk_model.c b/src/osk_model.c
+index 8600c4e..952bee8 100644
+--- a/src/osk_model.c
++++ b/src/osk_model.c
+@@ -26,6 +26,7 @@ static void add_item(OmniOskModel *model, OmniItemKind kind, char character,
+     item->y = y;
+     item->width = width;
+     item->height = 0.88f;
++    item->target = 0;
+ }
+ 
+ static int compare_items(const void *left_pointer, const void *right_pointer)
+@@ -84,6 +85,11 @@ static int is_number_page(const OmniCharsetPage *page)
+     return 1;
+ }
+ 
++static int has_page_key(const OmniOskModel *model)
++{
++    return model->config.page_key && model->page_count > 1;
++}
++
+ static void add_qwerty_page(OmniOskModel *model, const OmniCharsetPage *page)
+ {
+     size_t index;
+@@ -100,10 +106,16 @@ static void add_qwerty_page(OmniOskModel *model, const OmniCharsetPage *page)
+     add_item(model, OMNI_ITEM_BACKSPACE, 0, 2, 7, 8.8f, 2.0f, 1.6f);
+     add_item(model, model->config.mode == OMNI_MODE_BUFFERED ? OMNI_ITEM_CANCEL : OMNI_ITEM_CLOSE,
+              0, 3, 0, 0.0f, 3.0f, 1.7f);
+-    add_item(model, OMNI_ITEM_SPACE, ' ', 3, 1, 1.8f, 3.0f,
+-             model->config.mode == OMNI_MODE_BUFFERED ? 6.8f : 8.6f);
++    if (has_page_key(model)) {
++        add_item(model, OMNI_ITEM_PAGE, 0, 3, 1, 1.8f, 3.0f, 1.7f);
++        add_item(model, OMNI_ITEM_SPACE, ' ', 3, 2, 3.6f, 3.0f,
++                 model->config.mode == OMNI_MODE_BUFFERED ? 5.0f : 6.8f);
++    } else {
++        add_item(model, OMNI_ITEM_SPACE, ' ', 3, 1, 1.8f, 3.0f,
++                 model->config.mode == OMNI_MODE_BUFFERED ? 6.8f : 8.6f);
++    }
+     if (model->config.mode == OMNI_MODE_BUFFERED) {
+-        add_item(model, OMNI_ITEM_SUBMIT, 0, 3, 2, 8.7f, 3.0f, 1.7f);
++        add_item(model, OMNI_ITEM_SUBMIT, 0, 3, 3, 8.7f, 3.0f, 1.7f);
+     }
+     model->layout_width = 10.4f;
+     model->panel_width_scale = 1.0f;
+@@ -116,6 +128,30 @@ static void add_number_page(OmniOskModel *model, const OmniCharsetPage *page)
+     const float grid_start = 0.585f;
+     const float key_pitch = 1.81f;
+     const float key_width = 1.71f;
++    const int buffered = model->config.mode == OMNI_MODE_BUFFERED;
++    if (has_page_key(model)) {
++        /* bottom row: close, page, 0, backspace and submit, all the same width */
++        const float pitch = 3.0f * key_pitch / (buffered ? 5.0f : 4.0f);
++        const float width = pitch - 0.1f;
++        for (index = 0; index < page->length; ++index) {
++            int digit = page->chars[index] - '0';
++            int row = digit == 0 ? 3 : (digit - 1) / 3;
++            int column = digit == 0 ? 2 : (digit - 1) % 3;
++            add_item(model, OMNI_ITEM_CHARACTER, page->chars[index], row, column,
++                     grid_start + (float)column * (digit == 0 ? pitch : key_pitch), (float)row,
++                     digit == 0 ? width : key_width);
++        }
++        add_item(model, buffered ? OMNI_ITEM_CANCEL : OMNI_ITEM_CLOSE, 0, 3, 0, grid_start, 3.0f, width);
++        add_item(model, OMNI_ITEM_PAGE, 0, 3, 1, grid_start + pitch, 3.0f, width);
++        add_item(model, OMNI_ITEM_BACKSPACE, 0, 3, 3, grid_start + 3.0f * pitch, 3.0f, width);
++        if (buffered) {
++            add_item(model, OMNI_ITEM_SUBMIT, 0, 3, 4, grid_start + 4.0f * pitch, 3.0f, width);
++        }
++        model->layout_width = 6.5f;
++        model->panel_width_scale = 0.86f;
++        model->layout_rows = 4;
++        return;
++    }
+     for (index = 0; index < page->length; ++index) {
+         int digit = page->chars[index] - '0';
+         int row = digit == 0 ? 3 : (digit - 1) / 3;
+@@ -150,17 +186,86 @@ static void add_special_page(OmniOskModel *model, const OmniCharsetPage *page)
+     }
+     add_item(model, model->config.mode == OMNI_MODE_BUFFERED ? OMNI_ITEM_CANCEL : OMNI_ITEM_CLOSE,
+              0, footer_row, 0, 0.0f, (float)footer_row, 1.7f);
+-    add_item(model, OMNI_ITEM_SPACE, ' ', footer_row, 1, 1.8f, (float)footer_row,
+-             model->config.mode == OMNI_MODE_BUFFERED ? 4.6f : 8.2f);
+-    add_item(model, OMNI_ITEM_BACKSPACE, 0, footer_row, 2, 6.5f, (float)footer_row, 1.7f);
++    if (has_page_key(model)) {
++        const int buffered = model->config.mode == OMNI_MODE_BUFFERED;
++        add_item(model, OMNI_ITEM_PAGE, 0, footer_row, 1, 1.8f, (float)footer_row, 1.7f);
++        add_item(model, OMNI_ITEM_SPACE, ' ', footer_row, 2, 3.6f, (float)footer_row, buffered ? 2.8f : 4.6f);
++        add_item(model, OMNI_ITEM_BACKSPACE, 0, footer_row, 3, buffered ? 6.5f : 8.3f, (float)footer_row, 1.7f);
++    } else {
++        add_item(model, OMNI_ITEM_SPACE, ' ', footer_row, 1, 1.8f, (float)footer_row,
++                 model->config.mode == OMNI_MODE_BUFFERED ? 4.6f : 8.2f);
++        add_item(model, OMNI_ITEM_BACKSPACE, 0, footer_row, 2, 6.5f, (float)footer_row, 1.7f);
++    }
+     if (model->config.mode == OMNI_MODE_BUFFERED) {
+-        add_item(model, OMNI_ITEM_SUBMIT, 0, footer_row, 3, 8.3f, (float)footer_row, 1.7f);
++        add_item(model, OMNI_ITEM_SUBMIT, 0, footer_row, 4, 8.3f, (float)footer_row, 1.7f);
+     }
+     model->layout_width = 10.0f;
+     model->panel_width_scale = 1.0f;
+     model->layout_rows = footer_row + 1;
+ }
+ 
++/* Keys as on Android's keyboard: digits over the symbols, shift beside Z, the page keys in the corners. */
++static void add_phone_page(OmniOskModel *model)
++{
++    static const char *const rows[OMNI_PHONE_PAGES][3] = {
++        {"qwertyuiop", "asdfghjkl", "zxcvbnm"},
++        {"QWERTYUIOP", "ASDFGHJKL", "ZXCVBNM"},
++        {"1234567890", "@#$_&-+()/", "*\"':;!?"},
++        {"1234567890", "~`|\\^%={}", "[]<>"}
++    };
++    const int buffered = model->config.mode == OMNI_MODE_BUFFERED;
++    const int letters = model->page_index <= OMNI_PHONE_UPPER;
++    const float key = 0.92f;
++    const float wide = 1.42f;
++    int row;
++    for (row = 0; row < 3; ++row) {
++        const char *chars = rows[model->page_index][row];
++        const size_t length = strlen(chars);
++        size_t index;
++        for (index = 0; index < length; ++index) {
++            add_item(model, OMNI_ITEM_CHARACTER, chars[index], row, (int)index + 1,
++                     (10.0f - (float)length) * 0.5f + (float)index, (float)row, key);
++        }
++    }
++    add_item(model, letters ? OMNI_ITEM_SHIFT : OMNI_ITEM_PAGE, 0, 2, 0, 0.0f, 2.0f, wide);
++    model->items[model->item_count - 1].target = model->page_index == OMNI_PHONE_SYMBOLS ? OMNI_PHONE_MORE : OMNI_PHONE_SYMBOLS;
++    add_item(model, OMNI_ITEM_BACKSPACE, 0, 2, 8, 8.5f, 2.0f, wide);
++
++    add_item(model, OMNI_ITEM_PAGE, 0, 3, 0, 0.0f, 3.0f, wide);
++    model->items[model->item_count - 1].target = letters ? OMNI_PHONE_SYMBOLS : OMNI_PHONE_LOWER;
++    add_item(model, OMNI_ITEM_CHARACTER, ',', 3, 1, 1.5f, 3.0f, key);
++    add_item(model, OMNI_ITEM_SPACE, ' ', 3, 2, 2.5f, 3.0f, buffered ? 3.42f : 4.92f);
++    add_item(model, OMNI_ITEM_CHARACTER, '.', 3, 3, buffered ? 6.0f : 7.5f, 3.0f, key);
++    if (buffered) {
++        add_item(model, OMNI_ITEM_CANCEL, 0, 3, 4, 7.0f, 3.0f, wide);
++    }
++    add_item(model, buffered ? OMNI_ITEM_SUBMIT : OMNI_ITEM_CLOSE, 0, 3, 5, 8.5f, 3.0f, wide);
++    model->layout_width = 9.92f;
++    model->panel_width_scale = 1.0f;
++    model->layout_rows = 4;
++}
++
++static void phone_go(OmniOskModel *model, size_t page)
++{
++    const OmniOskItem previous = model->items[model->focus];
++    size_t index;
++    float best = 1000.0f;
++    model->page_index = page;
++    model->item_count = 0;
++    add_phone_page(model);
++    qsort(model->items, model->item_count, sizeof(model->items[0]), compare_items);
++    model->focus = 0;
++    for (index = 0; index < model->item_count; ++index) {
++        const OmniOskItem *item = &model->items[index];
++        const float distance = fabsf(item->x + item->width * 0.5f - previous.x - previous.width * 0.5f) +
++                               10.0f * fabsf(item->y - previous.y);
++        if (distance < best) {
++            best = distance;
++            model->focus = index;
++        }
++    }
++}
++
+ static void rebuild_items(OmniOskModel *model, const OmniOskItem *previous_focus)
+ {
+     const OmniCharsetPage *page = &model->pages[model->page_index];
+@@ -188,6 +293,14 @@ static void rebuild_items(OmniOskModel *model, const OmniOskItem *previous_focus
+             }
+         }
+     }
++    if (previous_focus != NULL && previous_focus->kind == OMNI_ITEM_PAGE) {
++        for (index = 0; index < model->item_count; ++index) {
++            if (model->items[index].kind == OMNI_ITEM_PAGE) {
++                found = (int)index;
++                break;
++            }
++        }
++    }
+     if (found < 0) {
+         for (index = 0; index < model->item_count; ++index) {
+             if (model->items[index].kind == OMNI_ITEM_CHARACTER &&
+@@ -204,6 +317,12 @@ int omni_osk_model_init(OmniOskModel *model, const OmniConfig *config)
+ {
+     memset(model, 0, sizeof(*model));
+     model->config = *config;
++    if (config->layout == OMNI_LAYOUT_PHONE) {
++        model->page_count = OMNI_PHONE_PAGES;
++        omni_osk_model_activate(model);
++        model->active = 0;
++        return 0;
++    }
+     if (omni_charset_build(config, model->pages, &model->page_count) != 0) {
+         return -1;
+     }
+@@ -217,6 +336,13 @@ void omni_osk_model_activate(OmniOskModel *model)
+     model->buffer_length = 0;
+     model->buffer[0] = '\0';
+     model->page_index = 0;
++    if (model->config.layout == OMNI_LAYOUT_PHONE) {
++        model->shift_once = 1;
++        phone_go(model, OMNI_PHONE_UPPER);
++        for (model->focus = 0; model->items[model->focus].character != 'G'; ++model->focus) {
++        }
++        return;
++    }
+     rebuild_items(model, NULL);
+ }
+ 
+@@ -296,6 +422,24 @@ OmniModelResult omni_osk_model_apply(OmniOskModel *model, OmniModelAction action
+         model->focus = nearest_item(model, action);
+         return output;
+     }
++    if (action == OMNI_ACTION_SHIFT) {
++        if (model->config.layout == OMNI_LAYOUT_PHONE && model->page_index <= OMNI_PHONE_UPPER) {
++            if (model->page_index == OMNI_PHONE_LOWER) {
++                model->shift_once = 1;
++                phone_go(model, OMNI_PHONE_UPPER);
++            } else if (model->shift_once) {
++                model->shift_once = 0; /* a second press locks it */
++            } else {
++                phone_go(model, OMNI_PHONE_LOWER);
++            }
++        }
++        return output;
++    }
++    if (action == OMNI_ACTION_CHARSET && model->config.layout == OMNI_LAYOUT_PHONE) {
++        phone_go(model, model->page_index <= OMNI_PHONE_UPPER ? OMNI_PHONE_SYMBOLS
++                        : model->page_index == OMNI_PHONE_SYMBOLS ? OMNI_PHONE_MORE : OMNI_PHONE_LOWER);
++        return output;
++    }
+     if (action == OMNI_ACTION_CHARSET) {
+         OmniOskItem previous_item = model->items[model->focus];
+         model->page_index = (model->page_index + 1) % model->page_count;
+@@ -313,6 +457,16 @@ OmniModelResult omni_osk_model_apply(OmniOskModel *model, OmniModelAction action
+         return output;
+     }
+     item = &model->items[model->focus];
++    if (item->kind == OMNI_ITEM_SHIFT) {
++        return omni_osk_model_apply(model, OMNI_ACTION_SHIFT);
++    }
++    if (item->kind == OMNI_ITEM_PAGE && model->config.layout == OMNI_LAYOUT_PHONE) {
++        phone_go(model, (size_t)item->target);
++        return output;
++    }
++    if (item->kind == OMNI_ITEM_PAGE) {
++        return omni_osk_model_apply(model, OMNI_ACTION_CHARSET);
++    }
+     if (item->kind == OMNI_ITEM_BACKSPACE) {
+         return omni_osk_model_apply(model, OMNI_ACTION_BACKSPACE);
+     }
+@@ -329,6 +483,10 @@ OmniModelResult omni_osk_model_apply(OmniOskModel *model, OmniModelAction action
+             output.emitted_character = 1;
+             output.character = item->character;
+         }
++        if (model->config.layout == OMNI_LAYOUT_PHONE && model->page_index == OMNI_PHONE_UPPER && model->shift_once &&
++            isalpha((unsigned char)item->character)) {
++            phone_go(model, OMNI_PHONE_LOWER);
++        }
+         return output;
+     }
+     if (item->kind == OMNI_ITEM_SUBMIT) {
+@@ -373,5 +531,33 @@ const OmniOskItem *omni_osk_model_focused(const OmniOskModel *model)
+ 
+ const char *omni_osk_model_page_name(const OmniOskModel *model)
+ {
++    if (model->config.layout == OMNI_LAYOUT_PHONE) {
++        static const char *const names[OMNI_PHONE_PAGES] = {"lower", "upper", "symbols", "more"};
++        return names[model->page_index];
++    }
+     return model->page_count == 0 ? "" : model->pages[model->page_index].name;
+ }
++
++const char *omni_osk_model_next_page_label(const OmniOskModel *model)
++{
++    const OmniCharsetPage *next;
++    if (model->page_count == 0) {
++        return "";
++    }
++    next = &model->pages[(model->page_index + 1) % model->page_count];
++    if (is_number_page(next)) {
++        return "123";
++    }
++    if (is_qwerty_page(next)) {
++        return isupper((unsigned char)next->chars[0]) ? "ABC" : "abc";
++    }
++    return "#+=";
++}
++
++const char *omni_osk_model_page_label(const OmniOskModel *model, const OmniOskItem *item)
++{
++    if (model->config.layout == OMNI_LAYOUT_PHONE) {
++        return item->target == OMNI_PHONE_SYMBOLS ? "?123" : item->target == OMNI_PHONE_MORE ? "=\\<" : "ABC";
++    }
++    return omni_osk_model_next_page_label(model);
++}
+diff --git a/src/osk_model.h b/src/osk_model.h
+index ef24a0a..811b548 100644
+--- a/src/osk_model.h
++++ b/src/osk_model.h
+@@ -15,7 +15,9 @@ typedef enum OmniItemKind {
+     OMNI_ITEM_BACKSPACE,
+     OMNI_ITEM_SUBMIT,
+     OMNI_ITEM_CANCEL,
+-    OMNI_ITEM_CLOSE
++    OMNI_ITEM_CLOSE,
++    OMNI_ITEM_PAGE,
++    OMNI_ITEM_SHIFT
+ } OmniItemKind;
+ 
+ typedef struct OmniOskItem {
+@@ -27,8 +29,12 @@ typedef struct OmniOskItem {
+     float y;
+     float width;
+     float height;
++    int target; /* phone layout: the page an OMNI_ITEM_PAGE key opens */
+ } OmniOskItem;
+ 
++/* The phone layout's pages */
++enum { OMNI_PHONE_LOWER, OMNI_PHONE_UPPER, OMNI_PHONE_SYMBOLS, OMNI_PHONE_MORE, OMNI_PHONE_PAGES };
++
+ typedef enum OmniModelAction {
+     OMNI_ACTION_UP,
+     OMNI_ACTION_DOWN,
+@@ -36,7 +42,8 @@ typedef enum OmniModelAction {
+     OMNI_ACTION_RIGHT,
+     OMNI_ACTION_CONFIRM,
+     OMNI_ACTION_BACKSPACE,
+-    OMNI_ACTION_CHARSET
++    OMNI_ACTION_CHARSET,
++    OMNI_ACTION_SHIFT
+ } OmniModelAction;
+ 
+ typedef struct OmniModelResult {
+@@ -64,6 +71,7 @@ typedef struct OmniOskModel {
+     char buffer[OMNI_MAX_BUFFER_LIMIT + 1];
+     size_t buffer_length;
+     int active;
++    int shift_once; /* phone layout: upper case for one letter */
+ } OmniOskModel;
+ 
+ int omni_osk_model_init(OmniOskModel *model, const OmniConfig *config);
+@@ -72,6 +80,9 @@ void omni_osk_model_deactivate(OmniOskModel *model, int clear_buffer);
+ OmniModelResult omni_osk_model_apply(OmniOskModel *model, OmniModelAction action);
+ OmniModelResult omni_osk_model_dismiss(OmniOskModel *model, OmniDismissMode mode);
+ const OmniOskItem *omni_osk_model_focused(const OmniOskModel *model);
++/* What a page key shows: the page it goes to. */
++const char *omni_osk_model_page_label(const OmniOskModel *model, const OmniOskItem *item);
++const char *omni_osk_model_next_page_label(const OmniOskModel *model);
+ const char *omni_osk_model_page_name(const OmniOskModel *model);
+ 
+ #ifdef __cplusplus
+diff --git a/src/osk_view.cpp b/src/osk_view.cpp
+index 2f60805..5a8fe4f 100644
+--- a/src/osk_view.cpp
++++ b/src/osk_view.cpp
+@@ -85,23 +85,86 @@ static void draw_action_icon(OmniItemKind kind, const ImVec2 &minimum, const ImV
+     }
+ }
+ 
+-static void item_label(const OmniOskItem &item, size_t index, char *buffer, size_t buffer_size)
++// An outline when off, solid for the next letter, underlined when locked
++static void draw_shift_icon(const OmniOskModel &model, const ImVec2 &minimum, const ImVec2 &maximum, ImU32 color)
++{
++    const float size = std::min(maximum.x - minimum.x, maximum.y - minimum.y) * 0.5f;
++    const float x = (minimum.x + maximum.x) * 0.5f;
++    const float y = (minimum.y + maximum.y - size) * 0.5f;
++    const float half = size * 0.5f;
++    const float stem = size * 0.22f;
++    const float neck = y + size * 0.5f;
++    const float base = y + size * 0.86f;
++    ImDrawList *draw_list = ImGui::GetWindowDrawList();
++    if (model.page_index == OMNI_PHONE_UPPER) {
++        draw_list->AddTriangleFilled(ImVec2(x, y), ImVec2(x + half, neck), ImVec2(x - half, neck), color);
++        draw_list->AddRectFilled(ImVec2(x - stem, neck), ImVec2(x + stem, base), color);
++        if (!model.shift_once) {
++            draw_list->AddRectFilled(ImVec2(x - stem, y + size * 0.96f), ImVec2(x + stem, y + size * 1.08f), color);
++        }
++        return;
++    }
++    const ImVec2 outline[] = {ImVec2(x, y), ImVec2(x + half, neck), ImVec2(x + stem, neck), ImVec2(x + stem, base),
++                              ImVec2(x - stem, base), ImVec2(x - stem, neck), ImVec2(x - half, neck)};
++    for (int i = 0; i < 7; ++i) {
++        draw_list->AddLine(outline[i], outline[(i + 1) % 7], color, 1.8f);
++    }
++}
++
++static void item_label(const OmniOskModel &model, const OmniOskItem &item, size_t index, char *buffer, size_t buffer_size)
+ {
+     if (item.kind == OMNI_ITEM_BACKSPACE) {
+         std::snprintf(buffer, buffer_size, "##osk-backspace-%zu", index);
+     } else if (item.kind == OMNI_ITEM_SPACE) {
+         std::snprintf(buffer, buffer_size, "Space##osk-%zu", index);
++    } else if (item.kind == OMNI_ITEM_SHIFT) {
++        std::snprintf(buffer, buffer_size, "##osk-shift-%zu", index);
++    } else if (item.kind == OMNI_ITEM_PAGE) {
++        std::snprintf(buffer, buffer_size, "%s###osk-page-%zu", omni_osk_model_page_label(&model, &item), index);
+     } else if (item.kind == OMNI_ITEM_SUBMIT) {
+         std::snprintf(buffer, buffer_size, "Submit##osk-%zu", index);
+     } else if (item.kind == OMNI_ITEM_CANCEL) {
+         std::snprintf(buffer, buffer_size, "Cancel##osk-%zu", index);
+     } else if (item.kind == OMNI_ITEM_CLOSE) {
+-        std::snprintf(buffer, buffer_size, "Close##osk-%zu", index);
++        std::snprintf(buffer, buffer_size, "%s##osk-%zu", model.config.layout == OMNI_LAYOUT_PHONE ? "Done" : "Close", index);
++    } else if (item.character == '#') {
++        // Dear ImGui hides a label from "##" on, so this one is drawn by hand
++        std::snprintf(buffer, buffer_size, "##osk-hash-%zu", index);
+     } else {
+         std::snprintf(buffer, buffer_size, "%c##osk-%zu", item.character, index);
+     }
+ }
+ 
++// Shades a key or the panel like a raised button: lighter at the top, darker at the bottom, with lit edges
++static void draw_bevel(const ImVec2 &minimum, const ImVec2 &maximum, const ImVec4 &fill, float rounding,
++                       float strength, float opacity, float edge)
++{
++    ImDrawList *draw_list = ImGui::GetWindowDrawList();
++    const ImU32 light = ImGui::GetColorU32(ImVec4(1.0f, 1.0f, 1.0f, 0.34f * strength * opacity));
++    const ImU32 dark = ImGui::GetColorU32(ImVec4(0.0f, 0.0f, 0.0f, 0.62f * strength * opacity));
++    const ImU32 shine = ImGui::GetColorU32(ImVec4(1.0f, 1.0f, 1.0f, 0.13f * strength * opacity));
++    const ImU32 shine_end = ImGui::GetColorU32(ImVec4(1.0f, 1.0f, 1.0f, 0.0f));
++    const ImU32 shade = ImGui::GetColorU32(ImVec4(0.0f, 0.0f, 0.0f, 0.36f * strength * opacity));
++    const ImU32 shade_end = ImGui::GetColorU32(ImVec4(0.0f, 0.0f, 0.0f, 0.0f));
++    const float inset = std::max(edge, rounding * 0.4f);
++    const ImVec2 a(minimum.x + inset, minimum.y + inset);
++    const ImVec2 b(maximum.x - inset, maximum.y - inset);
++    const float middle = (a.y + b.y) * 0.5f;
++    if (fill.w > 0.0f) {
++        draw_list->AddRectFilled(minimum, maximum, ImGui::GetColorU32(fill), rounding);
++    }
++    if (b.x > a.x && b.y > a.y) {
++        draw_list->AddRectFilledMultiColor(a, ImVec2(b.x, middle), shine, shine, shine_end, shine_end);
++        draw_list->AddRectFilledMultiColor(ImVec2(a.x, middle), b, shade_end, shade_end, shade, shade);
++    }
++    const float half = edge * 0.5f;
++    const float corner = rounding * 0.7f;
++    draw_list->AddLine(ImVec2(minimum.x + corner, minimum.y + half), ImVec2(maximum.x - corner, minimum.y + half), light, edge);
++    draw_list->AddLine(ImVec2(minimum.x + half, minimum.y + corner), ImVec2(minimum.x + half, maximum.y - corner), light, edge);
++    draw_list->AddLine(ImVec2(minimum.x + corner, maximum.y - half), ImVec2(maximum.x - corner, maximum.y - half), dark, edge);
++    draw_list->AddLine(ImVec2(maximum.x - half, minimum.y + corner), ImVec2(maximum.x - half, maximum.y - corner), dark, edge);
++}
++
+ static void output_size(OmniRuntime *runtime, int renderer_path, int *width, int *height)
+ {
+     *width = 1280;
+@@ -135,6 +198,18 @@ static void position_for_anchor(const OmniConfig &config, int output_width, int
+     *y = std::max(margin, std::min(*y, std::max(margin, output_height - (int)panel_height - margin)));
+ }
+ 
++// Moves the panel to the other half of the screen when it would cover the text being edited.
++static int clear_of_text(const SDL_Rect &text, int output_height, float panel_height, int y)
++{
++    const int height = (int)panel_height;
++    if (text.h <= 0 || text.y >= y + height || text.y + text.h <= y) {
++        return y;
++    }
++    const int mirrored = output_height - height - y;
++    const bool covers = text.y < mirrored + height && text.y + text.h > mirrored;
++    return covers ? y : mirrored;
++}
++
+ } // namespace
+ 
+ extern "C" void omni_osk_view_draw(OmniRuntime *runtime, int renderer_path)
+@@ -167,6 +242,8 @@ extern "C" void omni_osk_view_draw(OmniRuntime *runtime, int renderer_path)
+     panel_height = content_height;
+     vertical_offset = std::max(0.0f, (available_height - (float)model.layout_rows * unit) * 0.5f);
+     position_for_anchor(config, output_width, output_height, panel_width, panel_height, &window_x, &window_y);
++    window_y = clear_of_text(runtime->text_rect, output_height, panel_height, window_y);
++    runtime->sdl_input.panel_rect = {(float)window_x, (float)window_y, panel_width, panel_height};
+ 
+     ImGui::SetNextWindowPos(ImVec2((float)window_x, (float)window_y), ImGuiCond_Always);
+     ImGui::SetNextWindowSize(ImVec2(panel_width, panel_height), ImGuiCond_Always);
+@@ -189,6 +266,13 @@ extern "C" void omni_osk_view_draw(OmniRuntime *runtime, int renderer_path)
+         return;
+     }
+ 
++    const float edge = std::max(1.0f, (float)(int)(unit * 0.045f + 0.5f));
++    if (config.bevel > 0.0f) {
++        const ImVec2 corner((float)window_x, (float)window_y);
++        draw_bevel(corner, ImVec2(corner.x + panel_width, corner.y + panel_height), ImVec4(0.0f, 0.0f, 0.0f, 0.0f),
++                   config.window_rounding, config.bevel, config.opacity, edge + 1.0f);
++    }
++
+     const ImVec2 available = ImGui::GetContentRegionAvail();
+     if (config.mode == OMNI_MODE_BUFFERED) {
+         ImGui::PushStyleColor(ImGuiCol_ChildBg, ImVec4(0.04f, 0.06f, 0.07f, 0.62f * config.opacity));
+@@ -215,9 +299,10 @@ extern "C" void omni_osk_view_draw(OmniRuntime *runtime, int renderer_path)
+         ImVec4 button_color = focused ? focused_button_color(config, item.kind) : action_color(config, item.kind);
+         ImVec4 hovered_color = focused ? focused_button_color(config, item.kind) : button_color;
+         char label[64];
+-        item_label(item, index, label, sizeof(label));
++        item_label(model, item, index, label, sizeof(label));
+         const char *action_text = item.kind == OMNI_ITEM_CANCEL ? "Cancel" :
+-                                  item.kind == OMNI_ITEM_SUBMIT ? "Submit" : "Close";
++                                  item.kind == OMNI_ITEM_SUBMIT ? "Submit" :
++                                  config.layout == OMNI_LAYOUT_PHONE ? "Done" : "Close";
+         const float item_x = key_left + item.x * unit + key_gap * 0.5f;
+         const float item_y = key_top + item.y * unit + row_gap * 0.5f;
+         const float item_width = std::max(1.0f, item.width * unit - key_gap);
+@@ -230,31 +315,52 @@ extern "C" void omni_osk_view_draw(OmniRuntime *runtime, int renderer_path)
+         ImGui::SetCursorPos(ImVec2(item_x, item_y));
+         button_color.w *= config.opacity;
+         hovered_color.w *= config.opacity;
++        const OmniColor &label_color = focused ? config.focus_text_color : config.text_color;
++        const ImU32 icon_color = ImGui::GetColorU32(as_imgui(label_color, config.opacity));
++        if (config.bevel > 0.0f) {
++            const ImVec2 corner = ImGui::GetCursorScreenPos();
++            draw_bevel(corner, ImVec2(corner.x + item_width, corner.y + item_height), button_color, config.key_rounding,
++                       config.bevel, config.opacity, edge);
++            button_color.w = 0.0f;
++            hovered_color.w = 0.0f;
++        }
++        ImGui::PushStyleColor(ImGuiCol_Text, as_imgui(label_color, config.opacity));
+         ImGui::PushStyleColor(ImGuiCol_Button, button_color);
+         ImGui::PushStyleColor(ImGuiCol_ButtonHovered, hovered_color);
+-        ImGui::PushStyleColor(ImGuiCol_ButtonActive, as_imgui(config.focus_color, config.opacity));
++        ImGui::PushStyleColor(ImGuiCol_ButtonActive, config.bevel > 0.0f ? button_color : as_imgui(config.focus_color, config.opacity));
+         ImGui::PushStyleColor(ImGuiCol_Border, as_imgui(focused ? config.focus_color : config.border_color, config.opacity));
+         if (semantic_action(item.kind) && !icon_action) {
+             ImGui::PushStyleVar(ImGuiStyleVar_FramePadding, ImVec2(2.0f, 0.0f));
+         }
+         ImGui::PushStyleVar(ImGuiStyleVar_FrameRounding, config.key_rounding);
+-        ImGui::PushStyleVar(ImGuiStyleVar_FrameBorderSize, focused ? 2.0f : 1.0f);
++        ImGui::PushStyleVar(ImGuiStyleVar_FrameBorderSize, config.bevel > 0.0f ? 0.0f : focused ? 2.0f : 1.0f);
+         ImGui::Button(label, ImVec2(item_width, item_height));
+         const ImVec2 rect_min = ImGui::GetItemRectMin();
+         const ImVec2 rect_max = ImGui::GetItemRectMax();
++        runtime->sdl_input.item_rects[index] = {rect_min.x, rect_min.y, rect_max.x - rect_min.x, rect_max.y - rect_min.y};
+         ImGui::PopStyleVar();
+         ImGui::PopStyleVar();
+         if (semantic_action(item.kind) && !icon_action) {
+             ImGui::PopStyleVar();
+         }
+-        ImGui::PopStyleColor(4);
++        ImGui::PopStyleColor(5);
++        if (item.kind == OMNI_ITEM_SHIFT) {
++            draw_shift_icon(model, rect_min, rect_max, icon_color);
++        }
++        if (item.kind == OMNI_ITEM_CHARACTER && item.character == '#') {
++            const ImVec2 size = ImGui::CalcTextSize("#");
++            ImGui::GetWindowDrawList()->AddText(ImVec2((rect_min.x + rect_max.x - size.x) * 0.5f, (rect_min.y + rect_max.y - size.y) * 0.5f),
++                                                icon_color, "#");
++        }
+         if (item.kind == OMNI_ITEM_BACKSPACE) {
+-            draw_backspace_icon(rect_min, rect_max, ImGui::GetColorU32(as_imgui(config.text_color, config.opacity)));
++            draw_backspace_icon(rect_min, rect_max, icon_color);
+         } else if (icon_action) {
+-            draw_action_icon(item.kind, rect_min, rect_max, ImGui::GetColorU32(as_imgui(config.text_color, config.opacity)));
++            draw_action_icon(item.kind, rect_min, rect_max, icon_color);
+         }
+     }
+ 
++    runtime->sdl_input.item_rect_count = model.item_count;
++
+     ImGui::End();
+     ImGui::PopStyleColor(style_colors);
+     ImGui::PopStyleVar(style_vars);
+diff --git a/src/preload.c b/src/preload.c
+index 4e10428..50203c0 100644
+--- a/src/preload.c
++++ b/src/preload.c
+@@ -379,6 +379,70 @@ SDL_Keymod SDL_GetModState(void)
+     return symbols.get_mod_state == NULL ? KMOD_NONE : symbols.get_mod_state();
+ }
+ 
++void SDL_StartTextInput(void)
++{
++    ensure_initialized();
++    if (symbols.start_text_input != NULL) {
++        symbols.start_text_input();
++    }
++    omni_runtime_text_input_started(&runtime);
++}
++
++void SDL_StopTextInput(void)
++{
++    ensure_initialized();
++    omni_runtime_text_input_stopped(&runtime);
++    if (symbols.stop_text_input != NULL) {
++        symbols.stop_text_input();
++    }
++}
++
++void SDL_SetTextInputRect(const SDL_Rect *rect)
++{
++    ensure_initialized();
++    if (rect != NULL) {
++        runtime.text_rect = *rect;
++    }
++    if (symbols.set_text_input_rect != NULL) {
++        symbols.set_text_input_rect(rect);
++    }
++}
++
++/* For applications that ask for the mouse instead of reading its events. While the keyboard is open the mouse is
++   the keyboard's; a button that pressed a key stays hidden until it's released. */
++static Uint32 mouse_buttons_for_app(Uint32 buttons)
++{
++    if (!runtime.config.pointer) {
++        return buttons;
++    }
++    return omni_runtime_active(&runtime) ? 0 : buttons & ~runtime.sdl_input.suppressed_buttons;
++}
++
++Uint32 SDL_GetMouseState(int *x, int *y)
++{
++    ensure_initialized();
++    return symbols.get_mouse_state == NULL ? 0 : mouse_buttons_for_app(symbols.get_mouse_state(x, y));
++}
++
++Uint32 SDL_GetRelativeMouseState(int *x, int *y)
++{
++    Uint32 buttons;
++    ensure_initialized();
++    if (symbols.get_relative_mouse_state == NULL) {
++        return 0;
++    }
++    buttons = mouse_buttons_for_app(symbols.get_relative_mouse_state(x, y));
++    if (runtime.config.pointer && omni_runtime_active(&runtime)) {
++        if (x != NULL) {
++            *x = 0;
++        }
++        if (y != NULL) {
++            *y = 0;
++        }
++    }
++    return buttons;
++}
++
+ SDL_bool SDL_HasEvent(Uint32 type)
+ {
+     SDL_Event event;
+diff --git a/src/render_sdlrenderer.cpp b/src/render_sdlrenderer.cpp
+index 6ffea10..f51df74 100644
+--- a/src/render_sdlrenderer.cpp
++++ b/src/render_sdlrenderer.cpp
+@@ -6,6 +6,8 @@
+ extern "C" int omni_render_sdlrenderer(SDL_Renderer *renderer, OmniRuntime *runtime)
+ {
+     SDL_Texture *target;
++    int logical_width = 0;
++    int logical_height = 0;
+     if (renderer == nullptr) {
+         return 0;
+     }
+@@ -20,8 +22,17 @@ extern "C" int omni_render_sdlrenderer(SDL_Renderer *renderer, OmniRuntime *runt
+         }
+         return 0;
+     }
++    // The overlay is laid out in window coordinates. With a logical size set, SDL would
++    // scale it a second time and move it into the letterbox.
++    SDL_RenderGetLogicalSize(renderer, &logical_width, &logical_height);
++    if (logical_width > 0 && logical_height > 0) {
++        SDL_RenderSetLogicalSize(renderer, 0, 0);
++    }
+     omni_imgui_renderer_draw(runtime, renderer);
+     omni_imgui_renderer_end();
++    if (logical_width > 0 && logical_height > 0) {
++        SDL_RenderSetLogicalSize(renderer, logical_width, logical_height);
++    }
+     return 1;
+ }
+ 
+diff --git a/src/runtime.c b/src/runtime.c
+index 2633b38..2ed1dcf 100644
+--- a/src/runtime.c
++++ b/src/runtime.c
+@@ -162,6 +162,71 @@ void omni_runtime_shutdown(OmniRuntime *runtime)
+     omni_osk_model_deactivate(&runtime->model, 1);
+ }
+ 
++/* Follows the application's own calls, not SDL_IsTextInputActive(): SDL can have text input on from the start.
++   Repeated starts don't reopen a keyboard the user has closed. */
++void omni_runtime_text_input_started(OmniRuntime *runtime)
++{
++    if (runtime->text_input_requested) {
++        return;
++    }
++    runtime->text_input_requested = 1;
++    if (!omni_runtime_ensure(runtime) || runtime->state != OMNI_RUNTIME_READY ||
++        !runtime->config.auto_open || runtime->model.active || !omni_runtime_has_presentation(runtime)) {
++        return;
++    }
++#ifdef OMNI_HAVE_EVDEV
++    if (runtime->evdev_enabled) {
++        raw_activate(runtime);
++        return;
++    }
++#endif
++    omni_sdl_input_open(&runtime->sdl_input, &runtime->config, &runtime->model, &runtime->generated,
++                        runtime->window != NULL ? SDL_GetWindowID(runtime->window) : 0);
++}
++
++void omni_runtime_text_input_stopped(OmniRuntime *runtime)
++{
++    runtime->text_input_requested = 0;
++    if (runtime->state != OMNI_RUNTIME_READY || !runtime->config.auto_open || !runtime->model.active) {
++        return;
++    }
++#ifdef OMNI_HAVE_EVDEV
++    if (runtime->evdev_enabled) {
++        raw_deactivate(runtime, 1);
++        return;
++    }
++#endif
++    omni_osk_model_deactivate(&runtime->model, 1);
++}
++
++/* SDL reports the pointer in the renderer's logical coordinates; the keyboard is drawn in the window's. */
++static void pointer_to_window(const OmniRuntime *runtime, int x, int y, float *window_x, float *window_y)
++{
++    int logical_width = 0;
++    int logical_height = 0;
++    *window_x = (float)x;
++    *window_y = (float)y;
++    if (runtime->renderer == NULL) {
++        return;
++    }
++    SDL_RenderGetLogicalSize(runtime->renderer, &logical_width, &logical_height);
++    if (logical_width > 0 && logical_height > 0) {
++        int converted_x = x;
++        int converted_y = y;
++        /* SDL converts for the current target, and a texture has no window scale */
++        SDL_Texture *target = SDL_GetRenderTarget(runtime->renderer);
++        if (target != NULL) {
++            SDL_SetRenderTarget(runtime->renderer, NULL);
++        }
++        SDL_RenderLogicalToWindow(runtime->renderer, (float)x, (float)y, &converted_x, &converted_y);
++        if (target != NULL) {
++            SDL_SetRenderTarget(runtime->renderer, target);
++        }
++        *window_x = (float)converted_x;
++        *window_y = (float)converted_y;
++    }
++}
++
+ int omni_runtime_process_event(OmniRuntime *runtime, SDL_Event *event, int text_enabled)
+ {
+     if (!omni_runtime_ensure(runtime) || runtime->state != OMNI_RUNTIME_READY) {
+@@ -182,6 +247,35 @@ int omni_runtime_process_event(OmniRuntime *runtime, SDL_Event *event, int text_
+         omni_diag_once(17, OMNI_LOG_INFO, "toggle received before a presentation target; keeping OSK inactive");
+         return 1;
+     }
++    if (runtime->config.pointer && (event->type == SDL_FINGERDOWN || event->type == SDL_FINGERMOTION ||
++                                    event->type == SDL_FINGERUP)) {
++        int width = 0;
++        int height = 0;
++        if (runtime->window != NULL) {
++            SDL_GetWindowSize(runtime->window, &width, &height);
++        }
++        return omni_sdl_input_handle_pointer(&runtime->sdl_input, &runtime->config,
++                                             &runtime->model, &runtime->generated,
++                                             event, event->tfinger.x * (float)width,
++                                             event->tfinger.y * (float)height, text_enabled);
++    }
++    if (runtime->config.pointer && (event->type == SDL_MOUSEMOTION || event->type == SDL_MOUSEBUTTONDOWN ||
++                                    event->type == SDL_MOUSEBUTTONUP)) {
++        float x;
++        float y;
++        if (runtime->model.active && !runtime->sdl_input.touch_last && SDL_GetRelativeMouseMode() != SDL_FALSE) {
++            const int moved = event->type == SDL_MOUSEMOTION;
++            omni_sdl_input_own_pointer(&runtime->sdl_input, &runtime->model, moved ? event->motion.xrel : 0,
++                                       moved ? event->motion.yrel : 0, &x, &y);
++        } else if (event->type == SDL_MOUSEMOTION) {
++            pointer_to_window(runtime, event->motion.x, event->motion.y, &x, &y);
++        } else {
++            pointer_to_window(runtime, event->button.x, event->button.y, &x, &y);
++        }
++        return omni_sdl_input_handle_pointer(&runtime->sdl_input, &runtime->config,
++                                             &runtime->model, &runtime->generated,
++                                             event, x, y, text_enabled);
++    }
+     return omni_sdl_input_handle(&runtime->sdl_input, &runtime->config,
+                                  &runtime->model, &runtime->generated,
+                                  event, text_enabled);
+diff --git a/src/runtime.h b/src/runtime.h
+index 3ae0c42..3fde4b0 100644
+--- a/src/runtime.h
++++ b/src/runtime.h
+@@ -29,11 +29,15 @@ typedef struct OmniRuntime {
+     SDL_GLContext context;
+     int initialized;
+     int evdev_enabled;
++    int text_input_requested;
++    SDL_Rect text_rect; /* from SDL_SetTextInputRect; empty when unknown */
+ } OmniRuntime;
+ 
+ int omni_runtime_ensure(OmniRuntime *runtime);
+ void omni_runtime_shutdown(OmniRuntime *runtime);
+ int omni_runtime_process_event(OmniRuntime *runtime, SDL_Event *event, int text_enabled);
++void omni_runtime_text_input_started(OmniRuntime *runtime);
++void omni_runtime_text_input_stopped(OmniRuntime *runtime);
+ void omni_runtime_tick(OmniRuntime *runtime);
+ int omni_runtime_pop_generated(OmniRuntime *runtime, SDL_Event *event);
+ int omni_runtime_peek_generated(const OmniRuntime *runtime, SDL_Event *event);
+diff --git a/src/symbols.c b/src/symbols.c
+index 570c00c..8864ee8 100644
+--- a/src/symbols.c
++++ b/src/symbols.c
+@@ -57,6 +57,11 @@ int omni_symbols_resolve(OmniSymbols *symbols)
+     OMNI_RESOLVE_FIELD(symbols, get_keyboard_state, "SDL_GetKeyboardState", 0);
+     OMNI_RESOLVE_FIELD(symbols, get_mod_state, "SDL_GetModState", 0);
+     OMNI_RESOLVE_FIELD(symbols, is_text_input_active, "SDL_IsTextInputActive", 0);
++    OMNI_RESOLVE_FIELD(symbols, start_text_input, "SDL_StartTextInput", 0);
++    OMNI_RESOLVE_FIELD(symbols, stop_text_input, "SDL_StopTextInput", 0);
++    OMNI_RESOLVE_FIELD(symbols, set_text_input_rect, "SDL_SetTextInputRect", 0);
++    OMNI_RESOLVE_FIELD(symbols, get_mouse_state, "SDL_GetMouseState", 0);
++    OMNI_RESOLVE_FIELD(symbols, get_relative_mouse_state, "SDL_GetRelativeMouseState", 0);
+     OMNI_RESOLVE_FIELD(symbols, has_event, "SDL_HasEvent", 0);
+     OMNI_RESOLVE_FIELD(symbols, has_events, "SDL_HasEvents", 0);
+     OMNI_RESOLVE_FIELD(symbols, flush_event, "SDL_FlushEvent", 0);
+diff --git a/src/symbols.h b/src/symbols.h
+index 7ed3562..ca371e3 100644
+--- a/src/symbols.h
++++ b/src/symbols.h
+@@ -29,6 +29,11 @@ typedef struct OmniSymbols {
+     const Uint8 *(*get_keyboard_state)(int *);
+     SDL_Keymod (*get_mod_state)(void);
+     SDL_bool (*is_text_input_active)(void);
++    void (*start_text_input)(void);
++    void (*stop_text_input)(void);
++    void (*set_text_input_rect)(const SDL_Rect *);
++    Uint32 (*get_mouse_state)(int *, int *);
++    Uint32 (*get_relative_mouse_state)(int *, int *);
+     SDL_bool (*has_event)(Uint32);
+     SDL_bool (*has_events)(Uint32, Uint32);
+     void (*flush_event)(Uint32);
