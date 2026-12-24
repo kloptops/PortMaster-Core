@@ -1,14 +1,16 @@
 """Checks a port the way a reviewer would: our own layout rules, then PortMaster's pmcheck. Nothing from the port is run."""
+import collections
 import json
 import os
 import pathlib
+import re
 import shutil
 import subprocess
 import tempfile
 
 from .build import fresh, safe_zip, whole
 from . import layout
-from .unit import LISTING, RECIPE, ROOT, Problem, problems
+from .unit import before_the_rules, BEFORE, LISTING, RECIPE, ROOT, Problem, problems
 
 # pmcheck looks at a finished port. Before it's compiled, these only say that the programs aren't there yet
 NOT_YET = ("files.missing", "sh.missing", "port.json.arch", "port.json.min_glibc", "elf.", "files.no-binary")
@@ -77,10 +79,28 @@ def check(u, core, entry=False, zipped=None):
         if u.kind == "ports" and not any(f["level"] == "ERROR" for f in found):
             missing = [r for r in u.info()["attr"]["runtime"] or [] if not known_runtime(r, u, core)]
             found += [{"level": "ERROR", "file": "port.json", "line": 0, "message": f"needs the runtime {r}, which PortMaster doesn't have yet", "fix": "Send the runtime first. When it's in, comment /update on the port's pull request.", "rule": "runtime"} for r in missing]
-            found += pmcheck(all_of_it, zipped)
+            found += excused(pmcheck(all_of_it, zipped), u)
     except Problem as e:
         found = [{"level": "ERROR", "file": "", "line": 0, "message": str(e), "fix": "", "rule": "layout"}]
     return sorted(found, key=lambda f: ("ERROR", "WARN", "INFO").index(f["level"])), all_of_it
+
+
+def excused(found, u):
+    """What pmcheck already had to say about the version we have, if it's an old one, is only a note now: see problems()"""
+    old = before_the_rules(u)
+    if not old or not any(f["level"] != "INFO" for f in found):
+        return found
+    key = lambda f: (f["rule"], f["file"], re.sub(r"\d+", "0", f["message"]))
+    try:
+        before = collections.Counter(map(key, pmcheck(whole(old, u.root / ".work/before" / u.id, u.root / ".work/cache"))))
+    except Problem:
+        return found
+    for f in found:
+        if before[key(f)]:
+            before[key(f)] -= 1
+            if f["level"] != "INFO":
+                f.update(level="INFO", fix=f"{BEFORE} {f['fix']}".strip())
+    return found
 
 
 def known_runtime(name, u, core):

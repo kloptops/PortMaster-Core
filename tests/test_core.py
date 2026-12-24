@@ -17,9 +17,10 @@ from core import backup, build, check, ci, gh, layout, legacy, listing, send, un
 
 REPO, NEW = "https://github.com/someone/my-ports", "https://github.com/PortsMaster/PortMaster-New"
 INFO = {"version": 4, "name": "mygame.zip", "items": ["My Game.sh", "mygame"], "items_opt": [],
-        "attr": {"title": "My Game", "porter": ["me"], "desc": "A game.", "inst": "Ready to run.", "genres": ["puzzle"], "image": None, "rtr": True, "runtime": [], "reqs": [], "arch": ["aarch64"], "min_glibc": ""}}
+        "attr": {"title": "My Game", "porter": ["me"], "desc": "A game.", "inst": "Ready to run.", "genres": ["puzzle"], "image": None, "rtr": True, "runtime": [], "reqs": [], "arch": ["aarch64"], "min_glibc": "", "availability": "full"}}
 
 
+GAME = """<gameList><game><path>./My Game.sh</path><name>My Game</name><desc>A game.</desc><image>./mygame/screenshot.jpg</image></game></gameList>"""
 JPG = b"\xff\xd8\xff picture"
 
 
@@ -31,7 +32,7 @@ def write(folder, files):
 
 
 def whole_port(root, **more):
-    write(root / "ports/mygame", {"port.json": json.dumps(INFO), "README.md": "one\ntwo\nthree\nfour\nfive\nsix\n", "gameinfo.xml": "<gameList/>", "screenshot.jpg": JPG, "My Game.sh": "#!/bin/bash\na\nb\nc\nd\ne\nf\ng\n",
+    write(root / "ports/mygame", {"port.json": json.dumps(INFO), "README.md": "one\ntwo\nthree\nfour\nfive\nsix\n", "gameinfo.xml": GAME, "screenshot.jpg": JPG, "My Game.sh": "#!/bin/bash\na\nb\nc\nd\ne\nf\ng\n",
                                   "mygame/data.bin": b"\0" * 1000, "mygame/mygame.gptk": "a = enter\n", **more})
 
 
@@ -245,6 +246,97 @@ class Tricks(Case):
         with unittest.mock.patch.object(build, "fetch_sources", sources), unittest.mock.patch.object(build, "run", runs), unittest.mock.patch.object(build, "boatyard", lambda: "x"):
             project = self.t / "work/ports/mygame"; project.mkdir(parents=True)
             self.assertEqual(build.compile_arch(u, project, self.t / "cache", "aarch64"), ["game"])
+
+class Details(Tricks):
+    """The texts and gameinfo.xml"""
+
+    def say(self, **files):
+        return " | ".join(f"{level} {m}" for level, f, m, _ in unit.problems(self.port(**files)))
+
+    def attr(self, **more):
+        return {"port.json": self.info(attr={**INFO["attr"], **more})}
+
+    def test_good_ones(self):
+        self.assertEqual("", self.say(**self.attr(desc_md="A **game**. [Site](https://x.org)\n\n- one", inst_md="Run `steam +login <your name>`, or [open Steam](steam://open/console)")))
+
+    def test_what_goes_wrong_in_the_texts(self):
+        inst = "Buy the game on Steam and copy data.win from the installed folder into gamedata."
+        for more, said in (({"desc_md": 5}, "has to be text"), ({"desc": ""}, "desc is empty"), ({"inst": "", "rtr": False}, "inst is empty"), ({"inst_md": "one\\ntwo"}, "as two characters"),
+                           ({"inst_md": "log in as <YourName>"}, "WARN inst_md has <YourName>"), ({"desc_md": "<script>x</script>"}, "ERROR desc_md has code"), ({"desc_md": "<b onclick=x>"}, "ERROR desc_md has code"),
+                           ({"desc_md": "[shop](store.steampowered.com/app/1)"}, "goes nowhere"), ({"desc_md": "[x](javascript:alert(1))"}, "goes nowhere"), ({"desc_md": "**A game."}, "never closed"),
+                           ({"inst": inst, "desc_md": inst, "desc": "Jump over spikes in this charming little platformer about cats."}, "ERROR desc_md has the instructions in it")):
+            self.assertIn(said, self.say(**self.attr(**more)), more)
+
+    def test_gameinfo(self):
+        two = {"port.json": self.info(items=["My Game.sh", "Second.sh", "mygame"]), "Second.sh": "#!/bin/bash\n"}
+        game = lambda path, more="": f"<game><path>{path}</path><name>x</name>{more}</game>"
+        for xml, said in (("<gameList/>", "has no <game> in it"), ("<gameList><game></gameList>", "can't be read"), ("<gameList><game><name>A & B</name></game></gameList>", "can't be read"),
+                          (GAME, "has no <game> for 'Second.sh'"), (GAME.replace("</gameList>", game("./second.sh") + "</gameList>"), "<path> is 'second.sh'"),
+                          (GAME.replace("</gameList>", game("./Second.sh", "<image>./mygame/nope.png</image>") + "</gameList>"), "<image> is 'mygame/nope.png'"),
+                          (GAME.replace("</gameList>", game("./Second.sh", "<releasedate>1996</releasedate>") + "</gameList>"), "<releasedate> is '1996'")):
+            self.assertIn(said, self.say(**two, **{"gameinfo.xml": xml}), xml)
+
+    def test_an_old_port_may_stay_as_it_is_but_not_get_worse(self):
+        old = {"port.json": self.info(items=["My Game.sh", "MyGame"], attr={**INFO["attr"], "inst_md": "one\\ntwo"}), "MyGame/x": "1"}
+        shutil.rmtree(self.repo / "ports/mygame", ignore_errors=True)
+        whole_port(self.core, **old); shutil.rmtree(self.core / "ports/mygame/mygame")
+        whole_port(self.repo, **old, **{"README.md": "a better text", "gameinfo.xml": "<gameList/>"}); shutil.rmtree(self.repo / "ports/mygame/mygame")
+        mine = unit.Port("mygame", self.repo)
+        added = lambda day: write(self.core, {"tools/legacy-records.json": json.dumps({"mygame.zip": {"date_added": day}})})
+        levels = lambda: {m.split(",")[0]: level for level, _, m, _ in unit.problems(mine)}
+        self.assertEqual(levels(), {"its folder is MyGame": "ERROR", "inst_md has \\n in it as two characters": "ERROR", "has no <game> in it": "ERROR"})  # new: every rule
+        with unittest.mock.patch.object(unit, "ROOT", self.core):
+            added("2023-05-01")
+            self.assertEqual(levels(), {"its folder is MyGame": "INFO", "inst_md has \\n in it as two characters": "INFO", "has no <game> in it": "ERROR"})  # only what this breaks
+            added("2024-05-01")
+            self.assertEqual(set(levels().values()), {"ERROR"})  # from after the cut-off: cleaned up when somebody touches it
+
+    def test_the_same_goes_for_what_pmcheck_says(self):
+        whole_port(self.core); whole_port(self.repo)
+        row = lambda line, message: {"level": "ERROR", "file": "My Game.sh", "line": line, "message": message, "fix": "Fix it.", "rule": "sh.x"}
+        write(self.core, {"tools/legacy-records.json": json.dumps({"mygame.zip": {"date_added": "2023-05-01"}})})
+        with unittest.mock.patch.object(unit, "ROOT", self.core), unittest.mock.patch.object(check, "pmcheck", lambda u, z=None: [row(3, "line 3 is odd")]):
+            found = check.excused([row(5, "line 5 is odd"), row(9, "line 9 is odd"), row(9, "line 9 is new")], unit.Port("mygame", self.repo))
+        self.assertEqual([f["level"] for f in found], ["INFO", "ERROR", "ERROR"])
+
+class Texts(Case):
+    """Pull requests that only change what the website and the menus show"""
+
+    def check(self, changed, ids):
+        new = self.t / "pr"; shutil.copytree(self.core, new)
+        for n, text in changed.items():
+            write(new, {n: text})
+        known = {f"{unit.unit(i, self.core).name}.zip": {"build_hash": unit.unit(i, self.core).build_hash()} for i in ids}
+        with unittest.mock.patch.object(ci, "HERE", self.core), unittest.mock.patch.object(unit, "ROOT", self.core):
+            return ci.only_texts(ids, new, known, {n: "modified" for n in changed})
+
+    def ports(self, n):
+        for i in range(n):
+            info = {**INFO, "name": f"game{i}.zip", "items": [f"Game {i}.sh", f"game{i}"]}
+            write(self.core / f"ports/game{i}", {"port.json": json.dumps(info), "README.md": "x", "screenshot.jpg": JPG, f"Game {i}.sh": "x", f"game{i}/a.txt": "x", "gameinfo.xml": GAME.replace("My Game.sh", f"Game {i}.sh").replace("mygame", f"game{i}")})
+        return [f"ports/game{i}" for i in range(n)]
+
+    def better(self, i, **more):
+        info = json.loads((self.core / f"ports/game{i}/port.json").read_text())
+        return {f"ports/game{i}/port.json": json.dumps({**info, "attr": {**info["attr"], **more}})}
+
+    def test_lots_of_ports_at_once(self):
+        ids = self.ports(100)
+        changed = {k: v for i in range(100) for k, v in self.better(i, availability="free", store=[{"name": "itch.io", "gameurl": "https://x.itch.io/y", "developerurl": ""}]).items()}
+        one = self.check(changed, ids)
+        self.assertEqual((one["title"], one["zip"], one["findings"]), ("The texts of 100 ports", None, []))
+        state = {"units": [one], "errors": 0, "sha": "a" * 40, "other": []}
+        self.assertEqual(ci.next_step(state, [])[1], "Ready to approve: no new zip needed")
+        self.assertIn("100 × `port.json`", ci.comment_text({"labels": [], "author": "x", "number": 1}, state, ci.next_step(state, [])))
+
+    def test_one_bad_text_among_many(self):
+        ids = self.ports(3)
+        one = self.check({**self.better(0, desc="Better."), **self.better(1, availability="gratis"), **self.better(2, desc_md="[x](nowhere)")}, ids)
+        self.assertEqual([(f["file"], f["level"]) for f in one["findings"]], [("game1/port.json", "ERROR"), ("game2/port.json", "ERROR")])
+
+    def test_not_only_texts(self):
+        ids = self.ports(3)
+        self.assertIsNone(self.check(self.better(1, arch=["armhf"]), ids))
 
 
 class Building(Case):

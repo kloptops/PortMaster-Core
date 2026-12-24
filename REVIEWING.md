@@ -23,6 +23,9 @@ Every pull request has one comment from the robot. Its first line says where thi
 - **"Somebody else's change got in first"** means both changed the same port. `/update` puts the two together on top of what's here now.
 - **No comment from the robot?** On somebody's first pull request GitHub waits for you: press "Approve and run workflows" at the bottom. Ports sent with the form don't need it.
 - **New ports, new runtimes, new includes and a change of owner** need two of you.
+- **Old ports** were made before some of the rules. In a port added before 26 January 2024, what was wrong already is only a note. Newer ones get cleaned up by
+  whoever changes them next. (`CLEAN_SINCE` in `tools/core/unit.py` is that day.)
+- **A change of only texts and pictures** is judged on those files alone, and can be about a thousand ports at once: no new zips, so nobody is asked to update.
 
 ## What if there's something bad in it?
 

@@ -8,7 +8,7 @@ import json
 import pathlib
 import re
 
-from . import portinfo, tomli
+from . import details, portinfo, tomli
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 ARCHES = ("aarch64", "x86_64", "armhf")
@@ -21,6 +21,7 @@ BESIDE = {"portmaster", "images", "videos", "manuals", "autoinstall", "downloads
 GITS = (".gitattributes", ".gitignore", ".gitmodules")
 GITHUB = re.compile(r"^https://github\.com/[\w.-]+/[\w.-]+?(\.git)?\Z", re.A)
 SHA1, SHA256 = re.compile(r"^[0-9a-f]{40}\Z"), re.compile(r"^[0-9a-f]{64}\Z")
+CLEAN_SINCE = "2024-01-26"  # ports added after this day have to follow every rule. PortMaster-New got strict about names that day
 RECIPE = ("build.sh", "build.toml", "patches")
 
 
@@ -318,9 +319,45 @@ def source_problems(u, bad):
         bad("source.toml", "doesn't say where the port is", "Send the port again: that writes this file.")
 
 
-def problems(u, core=None, entry=False):
+def problems(u, core=None, entry=False, names=None):
     """What's wrong with a unit's files, without running or downloading anything: [(level, file, message, fix)]
-    core: this repo's root, to look for names that are taken. entry: it's an entry in this repo, not a whole port."""
+    core: this repo's root, to look for names that are taken. entry: it's an entry in this repo, not a whole port.
+
+    Rules get stricter, and old ports were made before some of them. So in a port from before CLEAN_SINCE, what was wrong already is only a
+    note. Newer ones have to follow every rule. names: names_taken(core), if you're asking about lots of ports."""
+    out, old = everything_wrong(u, core, entry, names), before_the_rules(u)
+    if out and old:
+        before = {(f, m) for _, f, m, _ in everything_wrong(old, ROOT, True, names)}
+        out = [("INFO", f, m, f"{BEFORE} {fix}") if (f, m) in before else (level, f, m, fix) for level, f, m, fix in out]
+    return out
+
+
+BEFORE = "It was like this already, so it doesn't hold anything up."
+
+
+def before_the_rules(u):
+    """The port as PortMaster has it, if it's from before CLEAN_SINCE"""
+    old = type(u)(u.name, ROOT)
+    f = ROOT / "tools/legacy-records.json"
+    if not old.exists or old.path == u.path or not f.is_file():
+        return None
+    added = json.loads(f.read_text("utf-8")).get(f"{u.name}.zip", {}).get("date_added", "9")
+    return old if added <= CLEAN_SINCE else None
+
+
+def names_taken(core):
+    """Every port's script and folder: {name in small letters: port}"""
+    out = {}
+    for u in every(core):
+        if u.kind == "ports":
+            try:
+                out.update({i.rstrip("/").lower(): u.name for i in u.info()["items"] if out.setdefault(i.rstrip("/").lower(), u.name) == u.name})
+            except Problem:
+                continue
+    return out
+
+
+def everything_wrong(u, core, entry, names=None):
     out = []
     bad = lambda file, message, fix, level="ERROR": out.append((level, file, message, fix))
     files = u.files()
@@ -380,6 +417,7 @@ def problems(u, core=None, entry=False):
         return out
     notes = [m for level in ("errors", "warnings") for m in portinfo.MESSAGES.get(u.name, {}).get(level, [])]
     raw = json.loads((u.path / "port.json").read_text("utf-8"))
+    details.port_json(raw, bad)
     if raw.get("name") != f"{u.name}.zip":
         bad("port.json", f"its name is {raw.get('name')!r}, but the folder is {u.name}", f'"name": "{u.name}.zip"')
     if TAKEN.match(u.name):
@@ -388,6 +426,7 @@ def problems(u, core=None, entry=False):
         n = i.rstrip("/")
         if "/" in n or n.startswith(".") or n.lower() in BESIDE:
             bad("port.json", f"items has {i!r}, which isn't the port's own", "Only the port's script and its folder go there.")
+    taken = names_taken(core or u.root) if names is None else names
     names = {p.name for p in u.path.iterdir()}
     dirs, scripts = u.dirs(info), [i for i in info["items"] if i.lower().endswith(".sh")]
     for s in scripts:
@@ -397,6 +436,11 @@ def problems(u, core=None, entry=False):
         bad("port.json", "lists no launch script", "Add it to items.")
     if not dirs:
         bad("port.json", "lists no folder", "Add the port's folder to items.")
+    elif dirs != [u.name]:  # since January 2024
+        bad("port.json", f"its folder is {' and '.join(dirs)}, not {u.name}", "One folder, with the same name as the port. Then the zip, the folder and the port are easy to find.")
+    if "gameinfo.xml" in names:
+        main = u.path / (dirs[0] if dirs else u.name)
+        details.gameinfo(u.path / "gameinfo.xml", sorted(n for n in names if n.lower().endswith(".sh") and n not in RECIPE), dirs, names | {p.relative_to(main).as_posix() for p in files if main in p.parents}, bad)
     for need, fix in (("README.md", "Add one: what the player needs, and the controls."), ("gameinfo.xml", "Copy one from another port and change the text.")):
         if need not in names:
             bad(need, "is missing", fix)
@@ -416,16 +460,9 @@ def problems(u, core=None, entry=False):
         if p.is_file() and not entry and p.suffix in (".json", ".md", ".xml", ".sh") and "FILL THIS IN" in p.read_text("utf-8", "replace"):
             bad(n, "still has a FILL THIS IN in it", "Fill it in, and take those words out.")
     # Names nobody else may use: two ports with one script or folder overwrite each other on the device
-    for theirs in every(core or u.root):
-        if theirs.kind != "ports" or theirs.name == u.name:
-            continue
-        try:
-            taken = {i.rstrip("/").lower() for i in theirs.info()["items"]}
-        except Problem:
-            continue
-        for i in info["items"]:
-            if i.rstrip("/").lower() in taken:
-                bad("port.json", f"{i!r} already belongs to {theirs.name}", "Use another name.")
+    for i in info["items"]:
+        if taken.get(i.rstrip("/").lower(), u.name) != u.name:
+            bad("port.json", f"{i!r} already belongs to {taken[i.rstrip('/').lower()]}", "Use another name.")
     for m in notes:
         bad("port.json", m, "Make it with https://portmaster.games/tools/json-generator/", "WARN")
     return out

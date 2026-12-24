@@ -3,6 +3,7 @@
 Jobs that can write (comments, releases) never run anything from a pull request. Jobs that do run a port's build.sh have no secrets
 and a read-only token, and what they hand over is checked again here."""
 import argparse
+import collections
 import datetime
 import json
 import os
@@ -17,7 +18,7 @@ from urllib.parse import quote
 
 from . import build as builder, check as checker, layout, listing, send
 from .gh import REPO, SERVER, api, gh, hidden, hide, output, pages, plain, summary
-from .unit import KINDS, SHA1, Problem, every, file_hash, unit
+from .unit import KINDS, LISTING, SHA1, Problem, every, file_hash, names_taken, problems, unit
 
 HERE = pathlib.Path(__file__).resolve().parents[2]
 BUILD, TESTED, LISTING, NEW, RUNTIME, FIXES = "build", "tested", "listing only", "new port", "runtime", "needs fixes"
@@ -71,11 +72,17 @@ def cmd_pr(a):
 def cmd_check(a):
     """Read-only: checks what the pull request changes and says which zips it needs"""
     pr = pr_info(a.pr)
-    names = [f["filename"] for f in pages(f"repos/{REPO}/pulls/{a.pr}/files")] 
+    changes = {f["filename"]: f for f in pages(f"repos/{REPO}/pulls/{a.pr}/files")}
+    names = list(changes)
     ids = sorted({"/".join(n.split("/")[:2]) for n in names if re.match(r"^(ports|runtimes|includes)/[^/]+/", n)})
     other = sorted(n for n in names if not re.match(r"^(ports|runtimes|includes)/[^/]+/", n))
     known, _ = records()
     units = []
+    texts = [n for n in names if n not in other]
+    if len(ids) > MANY and not other and all(n.count("/") == 2 and LISTING.match(n.split("/")[2]) for n in texts):
+        many = only_texts(ids, a.pr_dir, known, {n: f["status"] for n, f in changes.items()})
+        if many:  # nobody gets a new zip: a better description for a thousand ports is one pull request
+            units, ids = [many], []
     if len(ids) > MOST:  # GitHub has limits on how long a comment is, and so have people
         units.append({"id": ids[0], "title": "Too many at once", "findings": [{"level": "ERROR", "file": "", "line": 0, "message": f"this changes {len(ids)} ports", "fix": f"Split it into pull requests of at most {MOST}.", "rule": "layout"}], "zip": None})
         ids = []
@@ -101,6 +108,10 @@ def cmd_check(a):
             info["runtimes"] = (u.info()["attr"]["runtime"] or []) if u.kind == "ports" else []
             info.update(review(old, u, HERE))
             info["was_compiled"] = old.exists and old.compiled
+            if not info["zip"] and old.exists:  # only texts and pictures change, so only those have to be right
+                for f in found:
+                    if f["level"] != "INFO" and f"{i}/{f['file']}" not in changes:
+                        f.update(level="INFO", fix=f"This pull request doesn't touch it, so it doesn't hold anything up. {f['fix']}".strip())
         except Problem:
             pass  # already among the findings
         units.append(info)
@@ -115,6 +126,25 @@ def cmd_check(a):
     output(matrix=matrix, build="true" if go else "false", reuse=reuse, compile=to_compile(wholes.values(), reuse))
     for u in units:
         print(u["id"], "|", "zip: " + str(u["zip"]), "|", checker.words(u["findings"]))
+
+
+def only_texts(ids, root, known, status):
+    """One entry for a pull request that only changes texts and pictures of lots of ports, or None if some of them need a new zip"""
+    taken, bad, titles = names_taken(root), [], []
+    for i in ids:
+        try:
+            u = unit(i, root)
+            if not u.exists or u.kind != "ports" or not unit(i, HERE).exists or any(p.is_symlink() for p in u.path.rglob("*")) or listing.needs_zip(u, known):
+                return None
+            for level, file, message, fix in problems(u, root, True, taken):
+                if level != "INFO" and f"{i}/{file}" in status:
+                    bad.append({"level": level, "file": f"{u.name}/{file}", "line": 0, "message": message, "fix": fix, "rule": "layout"})
+            titles.append(u.info()["attr"]["title"])
+        except Problem as e:
+            bad.append({"level": "ERROR", "file": i, "line": 0, "message": str(e), "fix": "", "rule": "layout"})
+    kinds = collections.Counter(n.split("/")[2] for n in status)
+    return {"id": f"{len(ids)} ports", "title": f"The texts of {len(ids)} ports", "zip": None, "new": False, "findings": sorted(bad, key=lambda f: ("ERROR", "WARN").index(f["level"]))[:60],
+            "files": kinds.most_common(6), "whole": ""}
 
 
 def review(old, u, root):
@@ -176,6 +206,8 @@ def review_lines(u, pr, state):
         first.append(f"🌐 **Downloads things while it compiles,** so what's in it isn't all pinned. The porter says why: {plain(u['online'])}")
     if u.get("includes"):
         also.append("includes " + ", ".join(code(n) for n in u["includes"]))
+    if u.get("files"):
+        also.append("changes " + ", ".join(f"{n} × {code(f)}" for f, n in u["files"]))
     rows = u.get("rows", {})
     for kind, word in (("added", "New"), ("changed", "Changed")):
         mine = rows.get(kind, [])
