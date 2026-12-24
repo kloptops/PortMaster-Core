@@ -1,0 +1,45 @@
+#!/bin/bash
+# Unpacks the GOG installer (or finds game files in a subfolder) so that master.dat is in the port's folder.
+GAMEDIR="$(cd "$(dirname "$0")/.." && pwd)"
+UNPACK="${GAMEDIR:?}/unpack"
+INNOEXTRACT="$controlfolder/innoextract.$DEVICE_ARCH"
+
+exec > >(tee "$GAMEDIR/patchlog.txt") 2>&1
+
+# The patcher shows this message instead of its success screen
+fail() {
+  rm -rf "${GAMEDIR:?}/unpack"
+  echo "PATCH_FAIL_MSG:$1"
+  echo "Patching process failed!"
+  exit 1
+}
+
+rm -rf "${GAMEDIR:?}/unpack"
+SETUP="$(find "$GAMEDIR" -maxdepth 1 -iname 'setup*fallout*.exe' | head -n 1)"
+
+if [ -n "$SETUP" ]; then
+  NEED=$(($(du -k "$SETUP" | cut -f 1) * 16 / 10))
+  FREE=$(df -Pk "$GAMEDIR" | awk 'NR == 2 {print $4}')
+  [ "$FREE" -lt "$NEED" ] && fail "Not enough free space: $((NEED / 1024)) MB needed, $((FREE / 1024)) MB free."
+
+  echo "Unpacking $(basename "$SETUP")"
+  $ESUDO chmod a+x "$INNOEXTRACT"
+  mkdir -p "$UNPACK"
+  "$INNOEXTRACT" --gog --exclude-temp --extract --output-dir "$UNPACK" "$SETUP" || fail "The installer could not be unpacked. Check that all of it was copied."
+fi
+
+FOUND="$(find "$GAMEDIR" -iname master.dat | head -n 1)"
+[ -n "$FOUND" ] || fail "No Fallout files found. Put the GOG installer in ports/fallout1."
+
+FOUND="$(dirname "$FOUND")"
+if [ "$FOUND" != "$GAMEDIR" ]; then
+  echo "Moving the game files into place"
+  for name in master.dat critter.dat patch000.dat f2_res.dat data sound; do
+    find "$FOUND" -maxdepth 1 -iname "$name" -exec mv -f {} "$GAMEDIR/" \;
+  done
+fi
+
+echo "Cleaning up"
+rm -rf "${GAMEDIR:?}/unpack"
+[ -n "$SETUP" ] && rm -f "$SETUP"
+echo "Done"

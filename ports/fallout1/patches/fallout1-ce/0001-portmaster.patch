@@ -1,0 +1,642 @@
+diff --git a/src/game/display.cc b/src/game/display.cc
+index c5df11c..a3dc7cf 100644
+--- a/src/game/display.cc
++++ b/src/game/display.cc
+@@ -4,6 +4,7 @@
+ 
+ #include "game/art.h"
+ #include "game/combat.h"
++#include "game/fontmgr.h"
+ #include "game/gmouse.h"
+ #include "game/gsound.h"
+ #include "game/intface.h"
+@@ -32,7 +33,7 @@ namespace fallout {
+ 
+ #define DISPLAY_MONITOR_HALF_HEIGHT (DISPLAY_MONITOR_HEIGHT / 2)
+ 
+-#define DISPLAY_MONITOR_FONT 101
++#define DISPLAY_MONITOR_FONT (FMfont_medium())
+ 
+ #define DISPLAY_MONITOR_BEEP_DELAY 500U
+ 
+diff --git a/src/game/editor.cc b/src/game/editor.cc
+index 32c2058..2f52e0c 100644
+--- a/src/game/editor.cc
++++ b/src/game/editor.cc
+@@ -1472,7 +1472,7 @@ int get_input_str(int win, int cancelKeyCode, char* text, int maxLength, int x,
+ 
+     win_draw(win);
+ 
+-    beginTextInput();
++    beginTextInput(win, x, y, 100, text_height());
+ 
+     int blinkingCounter = 3;
+     bool blink = false;
+diff --git a/src/game/fontmgr.cc b/src/game/fontmgr.cc
+index abd22d2..428cc78 100644
+--- a/src/game/fontmgr.cc
++++ b/src/game/fontmgr.cc
+@@ -91,6 +91,16 @@ void FMExit()
+     }
+ }
+ 
++int FMfont_large()
++{
++    return gFMInit && gFontCache[6].data != NULL ? 106 : 101;
++}
++
++int FMfont_medium()
++{
++    return gFMInit && gFontCache[7].data != NULL ? 107 : 101;
++}
++
+ // 0x43A820
+ static int FMLoadFont(int font_index)
+ {
+diff --git a/src/game/fontmgr.h b/src/game/fontmgr.h
+index 748bb5e..c4686e6 100644
+--- a/src/game/fontmgr.h
++++ b/src/game/fontmgr.h
+@@ -5,6 +5,10 @@ namespace fallout {
+ 
+ int FMInit();
+ void FMExit();
++// Larger fonts for text that can take any size: conversations and floating text (font6.aaf), and the message box
++// (font7.aaf). Without those files it's the usual font, 101.
++int FMfont_large();
++int FMfont_medium();
+ void FMtext_font(int font);
+ int FMtext_height();
+ int FMtext_width(const char* string);
+diff --git a/src/game/gdialog.cc b/src/game/gdialog.cc
+index 9d94f05..11af49c 100644
+--- a/src/game/gdialog.cc
++++ b/src/game/gdialog.cc
+@@ -10,6 +10,7 @@
+ #include "game/critter.h"
+ #include "game/cycle.h"
+ #include "game/display.h"
++#include "game/fontmgr.h"
+ #include "game/game.h"
+ #include "game/gmouse.h"
+ #include "game/gsound.h"
+@@ -27,6 +28,7 @@
+ #include "game/stat.h"
+ #include "game/textobj.h"
+ #include "game/tile.h"
++#include "game/wordwrap.h"
+ #include "int/dialog.h"
+ #include "int/window.h"
+ #include "platform_compat.h"
+@@ -153,6 +155,7 @@ static void demo_copy_title(int win);
+ static void demo_copy_options(int win);
+ static void gDialogRefreshOptionsRect(int win, Rect* drawRect);
+ static void head_bk();
++static void talk_to_fade_backdrop();
+ static void talk_to_scroll_subwin(int win, int a2, unsigned char* a3, unsigned char* a4, unsigned char* a5, int a6, int a7);
+ static int gdialog_review();
+ static int gdialog_review_init(int* win);
+@@ -253,6 +256,14 @@ static int gdBarterMod = 0;
+ // 0x50502C
+ static int dialogueBackWindow = -1;
+ 
++// The darkened map behind the conversation screen
++static int dialogueBackdropWindow = -1;
++
++// What the backdrop is a copy of, until it has faded.
++static unsigned char* dialogueBackdropScene = NULL;
++static int dialogueBackdropStep = 0;
++static unsigned int dialogueBackdropTime = 0;
++
+ // 0x505030
+ static int dialogueWindow = -1;
+ 
+@@ -973,6 +984,9 @@ void gdialog_display_msg(char* msg)
+ 
+     demo_copy_title(gReplyWin);
+ 
++    int oldFont = text_curr();
++    text_font(FMfont_large());
++
+     int a4 = 0;
+ 
+     // NOTE: Uninline.
+@@ -984,6 +998,8 @@ void gdialog_display_msg(char* msg)
+         379,
+         colorTable[992] | 0x2000000);
+ 
++    text_font(oldFont);
++
+     win_show(gd_replyWin);
+     win_draw(gReplyWin);
+ }
+@@ -1723,6 +1739,9 @@ static void gDialogProcessReply()
+ 
+     demo_copy_title(gReplyWin);
+ 
++    int oldFont = text_curr();
++    text_font(FMfont_large());
++
+     // NOTE: Uninline.
+     text_to_rect_wrapped(win_get_buf(gReplyWin),
+         &replyRect,
+@@ -1731,6 +1750,9 @@ static void gDialogProcessReply()
+         text_height(),
+         379,
+         colorTable[992] | 0x2000000);
++
++    text_font(oldFont);
++
+     win_draw(gReplyWin);
+ }
+ 
+@@ -1768,6 +1790,9 @@ static void gDialogProcessUpdate()
+ 
+     int v21 = 0;
+ 
++    // The options stay in this font until the next update: hovering redraws them.
++    text_font(FMfont_large());
++
+     for (int index = 0; index < gdNumOptions; index++) {
+         GameDialogOptionEntry* dialogOptionEntry = &(dialogBlock.options[index]);
+ 
+@@ -1818,6 +1843,21 @@ static void gDialogProcessUpdate()
+             }
+         }
+ 
++        if (text_curr() != 101) {
++            // An option that doesn't fit can't be picked: start over in the usual font.
++            short beginnings[WORD_WRAP_MAX_COUNT];
++            short count;
++            if (word_wrap(dialogOptionEntry->text, optionRect.lrx - optionRect.ulx - 10, beginnings, &count) != 0
++                || optionRect.uly + (count - 1) * text_height() > optionRect.lry) {
++                gDialogProcessCleanup();
++                demo_copy_options(gOptionWin);
++                optionRect.uly = 5;
++                text_font(101);
++                index = -1;
++                continue;
++            }
++        }
++
+         if (optionRect.uly < optionRect.lry) {
+             int y = optionRect.uly;
+ 
+@@ -2026,6 +2066,8 @@ static void head_bk()
+     // 0x5051B0
+     static unsigned int tocksWaiting = 10000;
+ 
++    talk_to_fade_backdrop();
++
+     switch (dialogue_switch_mode) {
+     case 2:
+         loop_cnt = -1;
+@@ -2410,7 +2452,7 @@ static int gdialog_review_init(int* win)
+ 
+     win_register_button_sound_func(doneBtn, gsound_red_butt_press, gsound_red_butt_release);
+ 
+-    text_font(101);
++    text_font(FMfont_large());
+ 
+     win_draw(*win);
+ 
+@@ -3140,11 +3182,69 @@ static void talk_to_destroy_dialogue_win()
+     }
+ }
+ 
++// Puts a copy of the map and the interface bar behind the conversation screen.
++static void talk_to_create_backdrop()
++{
++    int width = screenGetWidth();
++    int height = screenGetHeight();
++    dialogueBackdropScene = (unsigned char*)mem_malloc(width * height);
++    if (dialogueBackdropScene == NULL) {
++        return;
++    }
++    win_copy_screen(dialogueBackdropScene);
++
++    dialogueBackdropWindow = win_add(0, 0, width, height, colorTable[0], WINDOW_DONT_MOVE_TOP);
++    if (dialogueBackdropWindow == -1) {
++        mem_free(dialogueBackdropScene);
++        dialogueBackdropScene = NULL;
++        return;
++    }
++
++    memcpy(win_get_buf(dialogueBackdropWindow), dialogueBackdropScene, width * height);
++    dialogueBackdropStep = 0;
++}
++
++// Darkens that copy a little further when it's time to, while the conversation is already open.
++static void talk_to_fade_backdrop()
++{
++    const int steps = 8;
++    const int darken = 65; // percent
++
++    if (dialogueBackdropScene == NULL) {
++        return;
++    }
++
++    if (dialogueBackdropStep != 0 && elapsed_time(dialogueBackdropTime) < 33) {
++        return;
++    }
++
++    dialogueBackdropTime = get_time();
++    dialogueBackdropStep++;
++
++    int intensity = 128 - 128 * darken * dialogueBackdropStep / (100 * steps);
++    int size = screenGetWidth() * screenGetHeight();
++    unsigned char* buffer = win_get_buf(dialogueBackdropWindow);
++    for (int index = 0; index < size; index++) {
++        buffer[index] = intensityColorTable[dialogueBackdropScene[index]][intensity];
++    }
++    win_draw(dialogueBackdropWindow);
++
++    if (dialogueBackdropStep == steps) {
++        mem_free(dialogueBackdropScene);
++        dialogueBackdropScene = NULL;
++    }
++}
++
+ // 0x441524
+ static int talk_to_create_background_window()
+ {
+     int backgroundWindowX = (screenGetWidth() - GAME_DIALOG_WINDOW_WIDTH) / 2;
+     int backgroundWindowY = (screenGetHeight() - GAME_DIALOG_WINDOW_HEIGHT) / 2;
++    // The conversation screen is 640x480: darken the map around it on larger ones.
++    if (screenGetWidth() > GAME_DIALOG_WINDOW_WIDTH || screenGetHeight() > GAME_DIALOG_WINDOW_HEIGHT) {
++        talk_to_create_backdrop();
++    }
++
+     dialogueBackWindow = win_add(backgroundWindowX,
+         backgroundWindowY,
+         GAME_DIALOG_WINDOW_WIDTH,
+@@ -3242,6 +3342,15 @@ static void talk_to_destroy_head_window()
+         dialogueBackWindow = -1;
+     }
+ 
++    if (dialogueBackdropWindow != -1) {
++        win_delete(dialogueBackdropWindow);
++        dialogueBackdropWindow = -1;
++        if (dialogueBackdropScene != NULL) {
++            mem_free(dialogueBackdropScene);
++            dialogueBackdropScene = NULL;
++        }
++    }
++
+     for (int index = 0; index < 8; index++) {
+         mem_free(backgrndBufs[index]);
+     }
+@@ -3816,7 +3925,7 @@ static void about_loop()
+         return;
+     }
+ 
+-    beginTextInput();
++    beginTextInput(about_win, 22, 32, 244, 14);
+ 
+     while (1) {
+         sharedFpsLimiter.mark();
+@@ -3867,7 +3976,7 @@ static int about_process_input(int input)
+         return -1;
+     default:
+         if (input >= 0 && about_input_index < 126) {
+-            text_font(101);
++            text_font(FMfont_medium());
+             about_input_string[about_input_index] = '_';
+ 
+             if (text_width(about_input_string) + text_char_width(input) < 244) {
+@@ -3906,14 +4015,15 @@ static void about_update_display(unsigned char should_redraw)
+ 
+     old_font = text_curr();
+     about_clear_display(0);
+-    text_font(101);
++    text_font(FMfont_medium());
+ 
+     width = text_width(about_input_string) - 244;
+     while (width > 0) {
+         width -= text_char_width(about_input_string[skip++]);
+     }
+ 
+-    text_to_buf(about_win_buf + about_win_width * 32 + 22,
++    // The box is 14 rows high; the first row of the larger font is empty.
++    text_to_buf(about_win_buf + about_win_width * (text_height() > 14 ? 31 : 32) + 22,
+         about_input_string + skip,
+         244,
+         about_win_width,
+diff --git a/src/game/intface.cc b/src/game/intface.cc
+index 9a726db..56af8ba 100644
+--- a/src/game/intface.cc
++++ b/src/game/intface.cc
+@@ -386,6 +386,89 @@ static unsigned char* inventoryButtonDown;
+ // 0x59B994
+ static unsigned char movePointBackground[90 * 5];
+ 
++// Metal plates that fill the space beside the interface bar on wide screens.
++static int sideWindows[2] = { -1, -1 };
++
++// Maps a pixel of a stretched plate to the original: the edges as they are, the middle mirrored back and forth.
++static int side_plate_pixel(int pos, int size, int plateSize)
++{
++    const int edge = 16;
++    int middle = plateSize - 2 * edge;
++
++    if (pos >= size - edge) {
++        return plateSize - (size - pos);
++    }
++
++    if (pos >= edge) {
++        pos = (pos - edge) % (2 * middle);
++        return edge + (pos < middle ? pos : 2 * middle - 1 - pos);
++    }
++
++    return pos;
++}
++
++static void side_windows_init()
++{
++    int width = (screenGetWidth() - INTERFACE_BAR_WIDTH) / 2;
++    if (width <= 0) {
++        return;
++    }
++
++    // One of the plates on the preferences screen (prefscrn.frm)
++    const int plateX = 8;
++    const int plateY = 119;
++    const int plateWidth = 187;
++    const int plateHeight = 74;
++
++    CacheEntry* handle;
++    int fid = art_id(OBJ_TYPE_INTERFACE, 240, 0, 0, 0);
++    unsigned char* data = art_ptr_lock_data(fid, 0, 0, &handle);
++    if (data == NULL) {
++        return;
++    }
++
++    for (int index = 0; index < 2; index++) {
++        int x = index == 0 ? 0 : screenGetWidth() - width;
++        sideWindows[index] = win_add(x, screenGetHeight() - INTERFACE_BAR_HEIGHT, width, INTERFACE_BAR_HEIGHT, colorTable[0], WINDOW_HIDDEN);
++        unsigned char* dest = win_get_buf(sideWindows[index]);
++        if (dest == NULL || width < 32) {
++            continue;
++        }
++
++        for (int destY = 0; destY < INTERFACE_BAR_HEIGHT; destY++) {
++            unsigned char* src = data + 640 * (plateY + side_plate_pixel(destY, INTERFACE_BAR_HEIGHT, plateHeight)) + plateX;
++            for (int destX = 0; destX < width; destX++) {
++                *dest++ = src[side_plate_pixel(destX, width, plateWidth)];
++            }
++        }
++    }
++
++    art_ptr_unlock(handle);
++}
++
++static void side_windows_exit()
++{
++    for (int index = 0; index < 2; index++) {
++        if (sideWindows[index] != -1) {
++            win_delete(sideWindows[index]);
++            sideWindows[index] = -1;
++        }
++    }
++}
++
++static void side_windows_show(bool visible)
++{
++    for (int index = 0; index < 2; index++) {
++        if (sideWindows[index] != -1) {
++            if (visible) {
++                win_show(sideWindows[index]);
++            } else {
++                win_hide(sideWindows[index]);
++            }
++        }
++    }
++}
++
+ // 0x4531F0
+ int intface_init()
+ {
+@@ -414,6 +497,8 @@ int intface_init()
+         return intface_fatal_error(-1);
+     }
+ 
++    side_windows_init();
++
+     fid = art_id(OBJ_TYPE_INTERFACE, 16, 0, 0, 0);
+     backgroundFrmData = art_ptr_lock_data(fid, 0, 0, &backgroundFrmHandle);
+     if (backgroundFrmData == NULL) {
+@@ -891,6 +976,7 @@ void intface_exit()
+ 
+         if (interfaceWindow != -1) {
+             win_delete(interfaceWindow);
++            side_windows_exit();
+             interfaceWindow = -1;
+         }
+     }
+@@ -977,6 +1063,7 @@ void intface_hide()
+     if (interfaceWindow != -1) {
+         if (!intfaceHidden) {
+             win_hide(interfaceWindow);
++            side_windows_show(false);
+             intfaceHidden = 1;
+         }
+     }
+@@ -992,6 +1079,7 @@ void intface_show()
+             intface_update_hit_points(false);
+             intface_update_ac(false);
+             win_show(interfaceWindow);
++            side_windows_show(true);
+             intfaceHidden = false;
+         }
+     }
+diff --git a/src/game/inventry.cc b/src/game/inventry.cc
+index b3c6be7..b04ffae 100644
+--- a/src/game/inventry.cc
++++ b/src/game/inventry.cc
+@@ -15,6 +15,7 @@
+ #include "game/combatai.h"
+ #include "game/critter.h"
+ #include "game/display.h"
++#include "game/fontmgr.h"
+ #include "game/game.h"
+ #include "game/gdialog.h"
+ #include "game/gmouse.h"
+@@ -1619,7 +1620,7 @@ void display_target_inventory(int first_item_index, int selected_index, Inventor
+ static void display_inventory_info(Object* item, int quantity, unsigned char* dest, int pitch, bool a5)
+ {
+     int oldFont = text_curr();
+-    text_font(101);
++    text_font(FMfont_medium());
+ 
+     char formattedText[12];
+ 
+diff --git a/src/game/loadsave.cc b/src/game/loadsave.cc
+index 62b03b2..7145e5a 100644
+--- a/src/game/loadsave.cc
++++ b/src/game/loadsave.cc
+@@ -2202,7 +2202,7 @@ static int get_input_str2(int win, int doneKeyCode, int cancelKeyCode, char* des
+     win_draw(win);
+     renderPresent();
+ 
+-    beginTextInput();
++    beginTextInput(win, x, y, windowWidth - 2 * x, lineHeight);
+ 
+     int blinkCounter = 3;
+     bool blink = false;
+diff --git a/src/game/textobj.cc b/src/game/textobj.cc
+index 87ccc4b..841a4fc 100644
+--- a/src/game/textobj.cc
++++ b/src/game/textobj.cc
+@@ -2,6 +2,7 @@
+ 
+ #include <string.h>
+ 
++#include "game/fontmgr.h"
+ #include "game/gconfig.h"
+ #include "game/object.h"
+ #include "game/tile.h"
+@@ -210,7 +211,7 @@ int text_object_create(Object* object, char* string, int font, int color, int a5
+     memset(textObject, 0, sizeof(*textObject));
+ 
+     int oldFont = text_curr();
+-    text_font(font);
++    text_font(font == 101 ? FMfont_large() : font);
+ 
+     short beginnings[WORD_WRAP_MAX_COUNT];
+     short count;
+diff --git a/src/int/movie.cc b/src/int/movie.cc
+index 6f7abf0..7e8fea5 100644
+--- a/src/int/movie.cc
++++ b/src/int/movie.cc
+@@ -314,7 +314,32 @@ static void movie_MVE_ShowFrame(SDL_Surface* surface, int srcWidth, int srcHeigh
+     }
+ 
+     SDL_SetSurfacePalette(surface, gSdlSurface->format->palette);
+-    SDL_BlitSurface(surface, &srcRect, gSdlSurface, &destRect);
++    if ((movieFlags & MOVIE_EXTENDED_FLAG_0x10) == 0 && !movieScaleFlag && srcWidth > 0 && srcHeight > 0) {
++        // Fill the window. With subtitles the movie keeps its size: they go below it.
++        int windowWidth = winRect.lrx - winRect.ulx + 1;
++        int windowHeight = winRect.lry - winRect.uly + 1;
++        destRect.w = windowWidth;
++        destRect.h = srcHeight * windowWidth / srcWidth;
++        if (destRect.h > windowHeight) {
++            destRect.w = srcWidth * windowHeight / srcHeight;
++            destRect.h = windowHeight;
++        }
++        destRect.x = winRect.ulx + (windowWidth - destRect.w) / 2;
++        destRect.y = winRect.uly + (windowHeight - destRect.h) / 2;
++        // SDL doesn't scale 8-bit surfaces
++        if (SDL_LockSurface(surface) == 0) {
++            for (int y = 0; y < destRect.h; y++) {
++                unsigned char* dest = static_cast<unsigned char*>(gSdlSurface->pixels) + gSdlSurface->pitch * (destRect.y + y) + destRect.x;
++                unsigned char* src = static_cast<unsigned char*>(surface->pixels) + surface->pitch * (srcRect.y + y * srcHeight / destRect.h) + srcRect.x;
++                for (int x = 0; x < destRect.w; x++) {
++                    dest[x] = src[x * srcWidth / destRect.w];
++                }
++            }
++            SDL_UnlockSurface(surface);
++        }
++    } else {
++        SDL_BlitSurface(surface, &srcRect, gSdlSurface, &destRect);
++    }
+     SDL_BlitSurface(gSdlSurface, NULL, gSdlTextureSurface, NULL);
+     renderPresent();
+ }
+diff --git a/src/movie_lib.cc b/src/movie_lib.cc
+index fd2f158..02e8934 100644
+--- a/src/movie_lib.cc
++++ b/src/movie_lib.cc
+@@ -99,7 +99,7 @@ static void _nfPkDecomp(unsigned char* buf, unsigned char* a2, int a3, int a4, i
+ 
+ static constexpr uint16_t loadUInt16LE(const uint8_t* b);
+ static constexpr uint32_t loadUInt32LE(const uint8_t* b);
+-static uint8_t getOffset(uint16_t v);
++static int getOffset(uint16_t v);
+ 
+ // 0x51EBD8
+ static int dword_51EBD8 = 0;
+@@ -2802,7 +2802,7 @@ constexpr uint32_t loadUInt32LE(const uint8_t* b)
+     return (b[3] << 24) | (b[2] << 16) | (b[1] << 8) | b[0];
+ }
+ 
+-uint8_t getOffset(uint16_t v)
++int getOffset(uint16_t v)
+ {
+     return static_cast<int8_t>(v & 0xFF) + dword_51F018[v >> 8];
+ }
+diff --git a/src/plib/gnw/gnw.cc b/src/plib/gnw/gnw.cc
+index ff7cdb9..c7f0de9 100644
+--- a/src/plib/gnw/gnw.cc
++++ b/src/plib/gnw/gnw.cc
+@@ -1063,6 +1063,12 @@ void win_get_mouse_buf(unsigned char* a1)
+     refresh_all(&rect, a1);
+ }
+ 
++// Copies what's on the screen, without the mouse cursor.
++void win_copy_screen(unsigned char* dest)
++{
++    refresh_all(&scr_size, dest);
++}
++
+ // 0x4C38CC
+ static void refresh_all(Rect* rect, unsigned char* a2)
+ {
+diff --git a/src/plib/gnw/gnw.h b/src/plib/gnw/gnw.h
+index 86166b0..85fecc4 100644
+--- a/src/plib/gnw/gnw.h
++++ b/src/plib/gnw/gnw.h
+@@ -59,6 +59,7 @@ void GNW_win_refresh(Window* window, Rect* rect, unsigned char* a3);
+ void win_refresh_all(Rect* rect);
+ void win_drag(int win);
+ void win_get_mouse_buf(unsigned char* a1);
++void win_copy_screen(unsigned char* dest);
+ Window* GNW_find(int win);
+ unsigned char* win_get_buf(int win);
+ int win_get_top_win(int x, int y);
+diff --git a/src/plib/gnw/input.cc b/src/plib/gnw/input.cc
+index 5ad4d95..7a4cc45 100644
+--- a/src/plib/gnw/input.cc
++++ b/src/plib/gnw/input.cc
+@@ -1232,8 +1232,30 @@ void beginTextInput()
+     SDL_StartTextInput();
+ }
+ 
++// Also tells SDL where the text is, so on-screen keyboards and input methods don't cover it.
++void beginTextInput(int win, int x, int y, int width, int height)
++{
++    Rect rect;
++    if (win_get_rect(win, &rect) == 0) {
++        SDL_Rect textRect = { rect.ulx + x, rect.uly + y, width, height };
++#if SDL_VERSION_ATLEAST(2, 0, 18)
++        // SDL wants window coordinates.
++        int right = textRect.x + width;
++        int bottom = textRect.y + height;
++        SDL_RenderLogicalToWindow(gSdlRenderer, textRect.x, textRect.y, &textRect.x, &textRect.y);
++        SDL_RenderLogicalToWindow(gSdlRenderer, right, bottom, &right, &bottom);
++        textRect.w = right - textRect.x;
++        textRect.h = bottom - textRect.y;
++#endif
++        SDL_SetTextInputRect(&textRect);
++    }
++    beginTextInput();
++}
++
+ void endTextInput()
+ {
++    SDL_Rect none = { 0, 0, 0, 0 };
++    SDL_SetTextInputRect(&none);
+     SDL_StopTextInput();
+ }
+ 
+diff --git a/src/plib/gnw/input.h b/src/plib/gnw/input.h
+index 82e68ae..96d9561 100644
+--- a/src/plib/gnw/input.h
++++ b/src/plib/gnw/input.h
+@@ -51,6 +51,7 @@ void GNW95_clear_time_stamps();
+ void GNW95_lost_focus();
+ 
+ void beginTextInput();
++void beginTextInput(int win, int x, int y, int width, int height);
+ void endTextInput();
+ 
+ } // namespace fallout
