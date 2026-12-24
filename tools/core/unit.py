@@ -1,0 +1,295 @@
+"""A port or a runtime: where its files are, what's wrong with them, and whether a change needs a new zip.
+
+In a porter's ports repo, ports/<name>/ is the whole port: the script, the listing, the port's folder, and a recipe if it's compiled.
+In this repo it's an entry: only the files beside the port's folder, and source.toml, which says where the whole port is and at
+which commit. `send` makes the entries, so nobody has to know that."""
+import hashlib
+import json
+import pathlib
+import re
+
+from . import portinfo, tomli
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+ARCHES = ("aarch64", "x86_64")
+IMAGES = re.compile(r"^(screenshot|cover)(\.[a-z0-9]+)?\.(png|jpg)$", re.I)
+LISTING = re.compile(r"^(readme\.md|gameinfo\.xml|port\.json|(screenshot|cover)(\.[a-z0-9]+)?\.(png|jpg))$", re.I)
+NAME = re.compile(r"^[a-z0-9][a-z0-9._+-]*$")
+GITHUB = re.compile(r"^https://github\.com/[\w.-]+/[\w.-]+?(\.git)?$")
+SHA1, SHA256 = re.compile(r"^[0-9a-f]{40}$"), re.compile(r"^[0-9a-f]{64}$")
+RECIPE = ("build.sh", "build.toml", "patches")
+
+
+class Problem(Exception):
+    """Something to tell the person, in words they can act on."""
+
+
+def sha256(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def file_hash(path, kind="sha256"):
+    h = hashlib.new(kind)
+    with open(path, "rb") as f:
+        for block in iter(lambda: f.read(1 << 20), b""):
+            h.update(block)
+    return h.hexdigest()
+
+
+class Unit:
+    def __init__(self, kind, name, root=ROOT):
+        self.kind, self.name, self.root = kind, name, pathlib.Path(root).resolve()
+        self.path = self.root / kind / name
+        self.id = f"{kind}/{name}"
+
+    def __repr__(self):
+        return self.id
+
+    @property
+    def exists(self):
+        return self.path.is_dir()
+
+    def files(self):
+        return sorted(p for p in self.path.rglob("*") if (p.is_file() or p.is_symlink()) and p.name not in (".DS_Store", ".gitkeep", ".gitignore") and not p.name.startswith("._"))
+
+    def toml(self, name):
+        f = self.path / name
+        if not f.is_file():
+            return {}
+        try:
+            return tomli.loads(f.read_text("utf-8"))
+        except (tomli.TOMLDecodeError, UnicodeDecodeError) as e:
+            raise Problem(f"{self.id}/{name} can't be read: {e}")
+
+    def source(self):
+        """Where the whole port is: {repo, commit} or {zip, sha256}, and its owners. Empty in a ports repo."""
+        return self.toml("source.toml")
+
+    def pin(self):
+        return {k: v for k, v in self.source().items() if k != "owners"}
+
+    def recipe(self):
+        return self.toml("build.toml")
+
+    @property
+    def compiled(self):
+        return (self.path / "build.sh").is_file()
+
+    def rel(self, p):
+        return p.relative_to(self.path).as_posix()
+
+
+class Port(Unit):
+    def __init__(self, name, root=ROOT):
+        super().__init__("ports", name, root)
+
+    def info(self):
+        f = self.path / "port.json"
+        if not f.is_file():
+            raise Problem(f"{self.id} has no port.json")
+        try:
+            raw = json.loads(f.read_text("utf-8"))
+        except (ValueError, UnicodeDecodeError) as e:
+            raise Problem(f"{self.id}/port.json isn't valid JSON: {e}")
+        portinfo.MESSAGES.clear()
+        info = portinfo.port_info_load(raw, self.name)
+        if not info or not isinstance(info.get("items"), list) or not isinstance(info["attr"].get("title"), str):
+            raise Problem(f"{self.id}/port.json is missing its name, items or title")
+        images = {"screenshot": None, "covers": [], "thumbnail": None, "video": None}
+        for p in sorted(self.path.iterdir()):
+            m = IMAGES.match(p.name)
+            if m and m[1].lower() == "screenshot":
+                images["screenshot"] = p.name
+            elif m:
+                images["covers"].append(p.name)
+        info["attr"]["image"] = images
+        info["name"] = f"{self.name}.zip"
+        return info
+
+    def dirs(self, info=None):
+        return [i.rstrip("/") for i in (info or self.info())["items"] if not i.lower().endswith(".sh")]
+
+    def arches(self):
+        a = [x for x in ARCHES if x in (self.info()["attr"].get("arch") or [])]
+        return a or ["aarch64"]
+
+    def build_inputs(self):
+        """Everything that changes how the port installs or runs: {name: hash}. The rest is only the listing."""
+        info = self.info()
+        keep = {k: info[k] for k in ("name", "items", "items_opt")}
+        keep["items"] = sorted(i.rstrip("/") for i in keep["items"])
+        keep["items_opt"] = sorted(keep["items_opt"] or [])
+        keep.update({k: info["attr"].get(k) or [] for k in ("runtime", "arch", "reqs")})
+        inputs = {"port.json": sha256(json.dumps(keep, sort_keys=True).encode()), "source": self.pin(), "build.toml": self.recipe()}
+        for p in self.files():
+            r = self.rel(p)
+            if r not in ("source.toml", "build.toml") and not LISTING.match(r):
+                inputs[r] = file_hash(p)
+        return inputs
+
+    def build_hash(self):
+        return sha256(json.dumps(self.build_inputs(), sort_keys=True).encode())
+
+
+class Runtime(Unit):
+    """runtimes/<name>/: runtime.json, and a recipe (or source.toml here). With neither it's legacy: its file stays where it was released. Makes <name>.squashfs for its default architecture and <name>.<arch>.squashfs for others."""
+
+    def __init__(self, name, root=ROOT):
+        super().__init__("runtimes", name, root)
+
+    def info(self):
+        try:
+            info = json.loads((self.path / "runtime.json").read_text("utf-8"))
+            return {"name": str(info["name"]), "default": info["default"], "arch": list(info["arch"]), "files": dict(info.get("files", {}))}
+        except (OSError, ValueError, KeyError, TypeError) as e:
+            raise Problem(f"{self.id}/runtime.json needs a name, a default and an arch list ({e})")
+
+    def arches(self):
+        return self.info()["arch"]
+
+    def file_name(self, arch):
+        """files in runtime.json: only for old runtimes that were named differently"""
+        i = self.info()
+        return i["files"].get(arch) or (f"{self.name}.squashfs" if arch == i["default"] else f"{self.name}.{arch}.squashfs")
+
+    def build_hash(self):
+        i = self.info()
+        inputs = {"runtime.json": [i["default"], i["arch"]], "source": self.pin(), "build.toml": self.recipe()}
+        inputs.update({self.rel(p): file_hash(p) for p in self.files() if self.rel(p) not in ("runtime.json", "source.toml", "build.toml", "README.md")})
+        return sha256(json.dumps(inputs, sort_keys=True).encode())
+
+
+def unit(text, root=ROOT):
+    """'fallout1', 'ports/fallout1' or 'runtimes/gemrb_0.9.5'"""
+    kind, _, name = text.strip("/").rpartition("/")
+    if not NAME.match(name):
+        raise Problem(f"'{name}' can't be a port's name: small letters, digits, dots, dashes and underscores only")
+    if kind == "runtimes" or (not kind and not (pathlib.Path(root) / "ports" / name).is_dir() and (pathlib.Path(root) / "runtimes" / name).is_dir()):
+        return Runtime(name, root)
+    return Port(name, root)
+
+
+def every(root=ROOT):
+    for kind, cls in (("ports", Port), ("runtimes", Runtime)):
+        d = pathlib.Path(root) / kind
+        for p in sorted(d.iterdir() if d.is_dir() else []):
+            if p.is_dir() and NAME.match(p.name):
+                yield cls(p.name, root)
+
+
+def recipe_problems(u, bad):
+    try:
+        r = u.recipe()
+    except Problem as e:
+        return bad("build.toml", str(e), "Check the quotes and brackets on that line.")
+    known = {"glibc", "packages", "tools", "files", "source"}
+    for k in set(r) - known:
+        bad("build.toml", f"has '{k}', which means nothing here", f"Use only: {', '.join(sorted(known))}.")
+    for name, f in r.get("files", {}).items():
+        if not isinstance(f, dict) or not str(f.get("url")).startswith("https://") or not SHA256.match(str(f.get("sha256"))):
+            bad("build.toml", f'[files] "{name}" needs a url and a sha256', "Copy the checksum from the release page.")
+        if ".." in name.split("/") or name.startswith("/"):
+            bad("build.toml", f'[files] "{name}" points outside the port', "Start it with the port's folder.")
+    for name, s in r.get("source", {}).items():
+        if not NAME.match(name.lower()):
+            bad("build.toml", f"[source.{name}] isn't a simple name", "Use letters, digits and dashes.")
+        git = isinstance(s, dict) and str(s.get("git")).startswith("https://") and SHA1.match(str(s.get("rev")))
+        url = isinstance(s, dict) and str(s.get("url")).startswith("https://") and SHA256.match(str(s.get("sha256")))
+        if not git and not url:
+            bad("build.toml", f"[source.{name}] isn't pinned", "It needs git and rev (the full 40 letters and digits, not a branch), or url and sha256.")
+    for p in [*r.get("packages", []), *r.get("tools", [])]:
+        if not re.match(r"^[a-z0-9][a-z0-9.+-]+$", str(p)):
+            bad("build.toml", f"{p!r} isn't a package name", "Names are like libfreetype-dev.")
+    if u.compiled and not r.get("source"):
+        bad("build.toml", "there's a build.sh but no [source.*] to build", "Add what it compiles.")
+    if str(r.get("glibc", "2.35")) not in ("2.31", "2.35"):
+        bad("build.toml", f"glibc {r['glibc']} isn't one we can build for", 'Use "2.35", or "2.31" for older firmware too.')
+
+
+def source_problems(u, bad):
+    try:
+        s = u.pin()
+    except Problem as e:
+        return bad("source.toml", str(e), "Send the port again: that writes this file.")
+    repo = GITHUB.match(str(s.get("repo"))) and SHA1.match(str(s.get("commit"))) and set(s) == {"repo", "commit"}
+    zipped = str(s.get("zip")).startswith("https://github.com/") and SHA256.match(str(s.get("sha256"))) and set(s) == {"zip", "sha256"}
+    if not repo and not zipped:
+        bad("source.toml", "doesn't say where the port is", "Send the port again: that writes this file.")
+
+
+def problems(u, core=None, entry=False):
+    """What's wrong with a unit's files, without running or downloading anything: [(level, file, message, fix)]
+    core: this repo's root, to look for names that are taken. entry: it's an entry in this repo, not a whole port."""
+    out = []
+    bad = lambda file, message, fix, level="ERROR": out.append((level, file, message, fix))
+    files = u.files()
+    for p in files:
+        if p.is_symlink():
+            bad(u.rel(p), "is a link, and links don't survive SD cards", "Put the real file there.")
+        elif not entry and p.stat().st_size > 95 * 1024 * 1024 and not re.search(r"\.part\.\d{3}$", p.name):
+            bad(u.rel(p), f"is {p.stat().st_size / 1048576:.0f} MB, and GitHub refuses files over 100 MB", "Attach it to a release and list it under [files] in build.toml.")
+    if entry:
+        source_problems(u, bad)
+        for p in sorted(u.path.iterdir()):
+            if p.is_dir() or p.name in RECIPE:
+                bad(p.name + ("/" if p.is_dir() else ""), "belongs in a ports repo, not here", "Put the whole port in your own ports repo and send it. That fills in this folder for you.")
+    else:
+        recipe_problems(u, bad)
+    if u.kind == "runtimes":
+        try:
+            i = u.info()
+            if i["default"] not in i["arch"]:
+                bad("runtime.json", "the default isn't in the arch list", "Add it.")
+        except Problem as e:
+            bad("runtime.json", str(e), "See another runtime.")
+        if not entry and not u.compiled:
+            bad("build.sh", "is missing", "A runtime needs a recipe: build.toml and build.sh.")
+        return out
+
+    try:
+        info = u.info()
+    except Problem as e:
+        bad("port.json", str(e), "Make it with https://portmaster.games/tools/json-generator/")
+        return out
+    notes = [m for level in ("errors", "warnings") for m in portinfo.MESSAGES.get(u.name, {}).get(level, [])]
+    raw = json.loads((u.path / "port.json").read_text("utf-8"))
+    if raw.get("name") != f"{u.name}.zip":
+        bad("port.json", f"its name is {raw.get('name')!r}, but the folder is {u.name}", f'"name": "{u.name}.zip"')
+    names = {p.name for p in u.path.iterdir()}
+    dirs, scripts = u.dirs(info), [i for i in info["items"] if i.lower().endswith(".sh")]
+    for s in scripts:
+        if s not in names:
+            bad("port.json", f"lists {s!r}, which isn't here", "Fix the name in items, or add the script.")
+    if not scripts:
+        bad("port.json", "lists no launch script", "Add it to items.")
+    if not dirs:
+        bad("port.json", "lists no folder", "Add the port's folder to items.")
+    for need, fix in (("README.md", "Add one: what the player needs, and the controls."), ("gameinfo.xml", "Copy one from another port and change the text.")):
+        if need not in names:
+            bad(need, "is missing", fix)
+    if not info["attr"]["image"]["screenshot"]:
+        bad("screenshot.jpg", "is missing", "Add a 640x480 picture of the game being played.")
+    for n in sorted(names):
+        p = u.path / n
+        if p.is_file() and not (LISTING.match(n) or n in scripts or n in RECIPE or n == "source.toml" or n.startswith(".")):
+            bad(n, "doesn't belong beside the port's folder", f"Move it into {dirs[0] if dirs else u.name}/, or delete it.")
+        if p.is_dir() and not entry and n not in dirs and n not in RECIPE:
+            bad(n + "/", "isn't in port.json's items, so it would never be installed", "Add it to items, or move it into the port's folder.")
+    for n in sorted(names):
+        p = u.path / n
+        if p.is_file() and not entry and p.suffix in (".json", ".md", ".xml", ".sh") and re.search(r"TODO:|\| TODO \||>TODO<", p.read_text("utf-8", "replace")):
+            bad(n, "still has a TODO in it", "Fill it in, and take the word TODO out.")
+    # Names nobody else may use: two ports with one script or folder overwrite each other on the device
+    for theirs in every(core or u.root):
+        if theirs.kind != "ports" or theirs.name == u.name:
+            continue
+        try:
+            taken = {i.rstrip("/").lower() for i in theirs.info()["items"]}
+        except Problem:
+            continue
+        for i in info["items"]:
+            if i.rstrip("/").lower() in taken:
+                bad("port.json", f"{i!r} already belongs to {theirs.name}", "Use another name.")
+    for m in notes:
+        bad("port.json", m, "Make it with https://portmaster.games/tools/json-generator/", "WARN")
+    return out

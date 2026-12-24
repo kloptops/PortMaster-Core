@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./@SCRIPT@</path>
+    <name>@TITLE@</name>
+    <desc>TODO: the same sentence as in port.json</desc>
+    <releasedate>TODO: 20260101T000000</releasedate>
+    <developer>TODO</developer>
+    <publisher>TODO</publisher>
+    <genre>TODO</genre>
+    <image>./@NAME@/cover.jpg</image>
+  </game>
+</gameList>

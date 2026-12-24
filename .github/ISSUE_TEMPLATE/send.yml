@@ -1,0 +1,24 @@
+name: Send a port to PortMaster
+description: A new port, or a new version of one. You need a link, not git.
+title: "Send: "
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link to your port
+      description: |
+        The page of a test build in your ports repo is best. A PortMaster zip attached to any GitHub release works too.
+      placeholder: https://github.com/you/your-ports/releases/tag/mygame-build-7
+    validations: {required: true}
+  - type: textarea
+    id: notes
+    attributes:
+      label: What's new, and what did you test it on?
+      placeholder: "First version. Played for an hour on an RG35XX (muOS) and an RG353V (dArkOS)."
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Before you send it
+      options:
+        - {label: "There's no paid game data, leaked code or console keys in it", required: true}
+        - {label: "I'm allowed to share everything that's in it", required: true}

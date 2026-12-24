@@ -1,0 +1,590 @@
+"""What the workflows in .github/workflows run: python3 -m core.ci COMMAND
+
+Jobs that can write (comments, releases) never run anything from a pull request. Jobs that do run a port's build.sh have no secrets
+and a read-only token, and what they hand over is checked again here."""
+import argparse
+import datetime
+import json
+import os
+import pathlib
+import re
+import shutil
+import sys
+
+from urllib.parse import quote
+
+from . import build as builder, check as checker, listing, send
+from .gh import REPO, SERVER, api, gh, hidden, hide, output, pages, plain, summary
+from .unit import Problem, every, file_hash, unit
+
+HERE = pathlib.Path(__file__).resolve().parents[2]
+BUILD, TESTED, LISTING, NEW, RUNTIME, FIXES = "build", "tested", "listing only", "new port", "runtime", "needs fixes"
+MARK = "core"
+COLOR = {"ERROR": "❌", "WARN": "⚠️", "INFO": "ℹ️"}
+
+
+def now():
+    return datetime.datetime.now(datetime.timezone.utc)
+
+
+# --- records: what's released now -------------------------------------------------------------------------------------
+
+def records():
+    """records.json of the latest release, plus legacy entries added since: those have the zip PortMaster-New released"""
+    legacy = json.loads((HERE / "tools/legacy-records.json").read_text())
+    d = pathlib.Path(os.environ.get("RUNNER_TEMP", "/tmp")) / "latest"
+    d.mkdir(exist_ok=True)
+    latest = api(f"repos/{REPO}/releases/latest", ok404=True)
+    if not latest:
+        return legacy, None
+    gh("release", "download", latest["tag_name"], "-R", REPO, "-p", "records.json", "-p", "ports.json", "-D", d, "--clobber")
+    return {**legacy, **json.loads((d / "records.json").read_text())}, json.loads((d / "ports.json").read_text())
+
+
+# --- a pull request ---------------------------------------------------------------------------------------------------
+
+def pr_info(number):
+    pr = api(f"repos/{REPO}/pulls/{number}")
+    return {"number": pr["number"], "sha": pr["head"]["sha"], "open": pr["state"] == "open", "author": pr["user"]["login"], "body": pr["body"] or "",
+            "head_repo": (pr["head"]["repo"] or {}).get("full_name", ""), "branch": pr["head"]["ref"], "labels": [l["name"] for l in pr["labels"]], "title": pr["title"]}
+
+
+def cmd_pr(a):
+    """Which pull request, and which commit of it"""
+    pr = pr_info(a.pr)
+    output(number=pr["number"], sha=pr["sha"], open="true" if pr["open"] else "false")
+
+
+def cmd_check(a):
+    """Read-only: checks what the pull request changes and says which zips it needs"""
+    pr = pr_info(a.pr)
+    names = [f["filename"] for f in pages(f"repos/{REPO}/pulls/{a.pr}/files")] 
+    ids = sorted({"/".join(n.split("/")[:2]) for n in names if re.match(r"^(ports|runtimes)/[^/]+/", n)})
+    other = sorted(n for n in names if not re.match(r"^(ports|runtimes)/[^/]+/", n))
+    known, _ = records()
+    units = []
+    for i in ids:
+        try:
+            u, old = unit(i, a.pr_dir), unit(i, HERE)
+        except Problem as e:
+            units.append({"id": i, "findings": [{"level": "ERROR", "file": "", "line": 0, "message": str(e), "fix": "", "rule": "layout"}], "zip": None})
+            continue
+        if not u.exists:
+            units.append({"id": i, "removed": True, "findings": [], "zip": None})
+            continue
+        found, full = checker.check(u, a.pr_dir, entry=True)
+        info = {"id": i, "findings": found, "new": not old.exists, "zip": None, "compiled": bool(full and full.compiled)}
+        try:
+            info["build_hash"] = u.build_hash()
+            info["zip"] = listing.needs_zip(u, known)
+            info["title"] = u.info()["attr"]["title"] if u.kind == "ports" else u.info()["name"]
+            info["runtimes"] = (u.info()["attr"]["runtime"] or []) if u.kind == "ports" else []
+            before, after = (old.source() if old.exists else {}), u.source()
+            info["owners"], info["owners_now"] = before.get("owners", []), after.get("owners", [])
+            info["was_compiled"] = old.exists and bool(known.get(f"{u.name}.zip", {}).get("compiled"))
+            if after.get("repo"):
+                info["whole"] = f"{after['repo'].removesuffix('.git')}/tree/{after['commit']}/{u.id}"
+                info["at"] = f"{after['repo'].removesuffix('.git')}/blob/{after['commit']}/{u.id}"
+                if before.get("repo") == after["repo"] and before["commit"] != after["commit"]:
+                    info["diff"] = f"{after['repo'].removesuffix('.git')}/compare/{before['commit']}...{after['commit']}"
+            else:
+                info["whole"] = after.get("zip", "")
+        except Problem:
+            pass  # already among the findings
+        units.append(info)
+    pathlib.Path(a.out).write_text(json.dumps({"sha": pr["sha"], "units": units, "other": other}))
+    matrix = [u["id"] for u in units if u["zip"]]
+    output(matrix=matrix, any="true" if matrix else "false", errors=sum(f["level"] == "ERROR" for u in units for f in u["findings"]))
+    for u in units:
+        print(u["id"], "|", "zip: " + str(u["zip"]), "|", checker.words(u["findings"]))
+
+
+def sticky(number):
+    """Our one comment on a pull request, kept up to date"""
+    for c in pages(f"repos/{REPO}/issues/{number}/comments"):
+        if c["user"]["login"] == "github-actions[bot]" and hidden(c["body"], MARK):
+            return c["id"], hidden(c["body"], MARK)
+    return None, {}
+
+
+def finding_lines(found, where, base=""):
+    """base: where the whole port can be read, so what's said about a file inside it links to the line"""
+    out = []
+    for f in found:
+        at = f"`{plain(f['file'])}`" + (f" line {f['line']}" if f.get("line") else "") if f["file"] else where
+        if base and "/" in f["file"]:
+            at = f"[{at}]({base}/{quote(f['file'])}{'#L' + str(f['line']) if f.get('line') else ''})"
+        out.append(f"- {COLOR[f['level']]} **{at}**: {plain(f['message'])}" + (f"<br>**Fix:** {plain(f['fix'])}" if f["fix"] else ""))
+    return out
+
+
+def next_step(state, labels):
+    """(state of the check, one line for it, what to do next)"""
+    need = [u for u in state["units"] if u.get("zip")]
+    have = [u for u in need if state.get("builds", {}).get(u["id"], {}).get("build_hash") == u["build_hash"]]
+    if state["errors"]:
+        n = state["errors"]
+        return "failure", f"{n} thing{'' if n == 1 else 's'} to fix", "**Porter:** fix what's marked ❌ below, then update this pull request (see the end of this comment)."
+    if not need:
+        return "success", "Ready to approve: no new zip needed", "**Crew:** only the listing changes, so nobody gets an update prompt. If it reads well, approve and merge."
+    if len(have) < len(need):
+        return "pending", "Waiting for a crew member to add the build label", "**Crew:** read the changes. If nothing looks hostile, add the `build` label and GitHub makes the zip."
+    if TESTED not in labels:
+        return "pending", "Waiting for testing", "**Testers:** install the build below and say here what you tried it on. **Crew:** add the `tested` label when it's good."
+    return "success", "Ready to approve", "**Crew:** approve and merge. The zip below is the one that ships."
+
+
+def comment_text(pr, state, status):
+    line, todo = status[1], status[2]
+    out = [f"### {'✅' if status[0] == 'success' else '❌' if status[0] == 'failure' else '⏳'} {line}", "", todo, ""]
+    for u in state["units"]:
+        title = plain(u.get("title") or u["id"])
+        if u.get("removed"):
+            out += [f"#### {title}", "Removed from PortMaster by this pull request.", ""]
+            continue
+        facts = []
+        if u.get("new"):
+            facts.append("🆕 New " + ("runtime" if u["id"].startswith("runtimes/") else "port") + ": two crew members should agree")
+        facts.append({None: "Listing only: the zip people have stays the same", "new": "Needs a zip", "changed": "Needs a new zip: something that's installed has changed"}[u.get("zip")])
+        if u.get("compiled"):
+            facts.append("🔨 Compiled from source by PortMaster" + ("" if u.get("was_compiled") or u.get("new") else ", which it wasn't before"))
+        elif u.get("was_compiled"):
+            facts.append("⚠️ Was compiled from source, and this takes that away")
+        if u.get("owners") and u["owners"] != u.get("owners_now"):
+            facts.append(f"⚠️ Changes who looks after it, from {plain(', '.join(u['owners']))} to {plain(', '.join(u.get('owners_now', [])) or 'nobody')}")
+        elif u.get("owners") and pr["author"] not in u["owners"] and state.get("sender") not in u["owners"]:
+            facts.append(f"Not from its owner ({plain(', '.join(u['owners']))}): ask them to look")
+        if u.get("whole"):
+            facts.append(f"📂 [The whole port]({u['whole']})" + (f", and [what changed in it]({u['diff']})" if u.get("diff") else "") + (": please read its build.sh too" if u.get("compiled") and u.get("zip") else ""))
+        out += [f"#### {title}", *[f"- {f}" for f in facts], ""]
+        b = state.get("builds", {}).get(u["id"])
+        if b and u.get("zip"):
+            old = b["build_hash"] != u.get("build_hash")
+            files = " and ".join(f"[{n}]({SERVER}/{REPO}/releases/download/{b['tag']}/{n})" for n in b["files"])
+            out.append(("~~Old build~~ (the files have changed since): " if old else "📦 **Install this:** ") + files)
+            if not old:
+                for r in b.get("needs", []):
+                    out.append(f"  - needs the runtime [{r['name']}]({r['url']}): put both in PortMaster's `autoinstall` folder")
+                if b.get("supplied"):
+                    out.append(f"  - ⚠️ not built by us: {', '.join(f'`{plain(n)}`' for n in b['supplied'][:6])}{' and more' if len(b['supplied']) > 6 else ''}")
+                if b.get("same_as"):
+                    out.append(f"  - 🟰 the same files as the porter's own [test build]({b['same_as']}), so tests of that one count")
+            out.append("")
+        worst = [f for f in u["findings"] if f["level"] != "INFO"]
+        notes = [f for f in u["findings"] if f["level"] == "INFO"]
+        if worst:
+            out += [*finding_lines(worst[:25], "the port", u.get("at")), *([f"- and {len(worst) - 25} more"] if len(worst) > 25 else []), ""]
+        else:
+            out += ["The checks found nothing to fix.", ""]
+        if notes:
+            out += [f"<details><summary>{len(notes)} note{'' if len(notes) == 1 else 's'}</summary>", "", *finding_lines(notes, "the port", u.get("at")), "", "</details>", ""]
+    if state.get("other"):
+        out += ["⚠️ Also changes files outside `ports/` and `runtimes/`: " + ", ".join(f"`{plain(n)}`" for n in state["other"][:10]), ""]
+    how = "Push to your ports repo, then comment `/update` here." if state.get("sender") else "Push to this pull request's branch, or edit the files here on GitHub."
+    out += [f"<sub>**To change something:** {how} This comment updates itself. Checked commit {state['sha'][:10]}.</sub>", "", hide(state, MARK)]
+    return "\n".join(out)
+
+
+def put_comment(pr, cid, state):
+    status = next_step(state, pr["labels"])
+    body = comment_text(pr, state, status)
+    if len(body) > 65000:  # GitHub's limit: the notes go first
+        for u in state["units"]:
+            u["findings"] = [f for f in u["findings"] if f["level"] != "INFO"][:15]
+        body = comment_text(pr, state, status)
+    if cid:
+        api(f"repos/{REPO}/issues/comments/{cid}", "PATCH", body=body)
+    else:
+        api(f"repos/{REPO}/issues/{pr['number']}/comments", "POST", body=body)
+    api(f"repos/{REPO}/statuses/{state['sha']}", "POST", state=status[0], context="PortMaster", description=status[1][:139])
+    print(status[0], status[1])
+
+
+def set_labels(pr, on, off):
+    for l in on:
+        if l not in pr["labels"]:
+            api(f"repos/{REPO}/issues/{pr['number']}/labels", "POST", labels=[l])
+            pr["labels"].append(l)
+    for l in off:
+        if l in pr["labels"]:
+            api(f"repos/{REPO}/issues/{pr['number']}/labels/{l.replace(' ', '%20')}", "DELETE", ok404=True)
+            pr["labels"].remove(l)
+
+
+def inline(pr, units):
+    """Puts errors and warnings on their lines, once each, where the line is part of the change"""
+    seen = {(c["path"], c["body"]) for c in pages(f"repos/{REPO}/pulls/{pr['number']}/comments")}
+    changed = {}
+    for f in pages(f"repos/{REPO}/pulls/{pr['number']}/files"):
+        lines, n = set(), 0
+        for row in (f.get("patch") or "").splitlines():
+            m = re.match(r"^@@ -\d+(?:,\d+)? \+(\d+)", row)
+            if m:
+                n = int(m[1])
+            elif not row.startswith("-"):
+                lines.add(n)
+                n += 1
+        changed[f["filename"]] = lines
+    todo = []
+    for u in units:
+        for f in u["findings"]:
+            path = f"{u['id']}/{f['file']}"
+            body = f"{COLOR[f['level']]} {plain(f['message'])}" + (f"\n\n**Fix:** {plain(f['fix'])}" if f["fix"] else "")
+            if f["level"] != "INFO" and f.get("line") in changed.get(path, ()) and (path, body) not in seen:
+                todo.append({"path": path, "line": f["line"], "side": "RIGHT", "body": body})
+    if todo:
+        api(f"repos/{REPO}/pulls/{pr['number']}/reviews", "POST", commit_id=pr["sha"], event="COMMENT", comments=todo[:20])
+
+
+def cmd_report(a):
+    """Writes what cmd_check found on the pull request"""
+    pr = pr_info(a.pr)
+    report = json.loads(pathlib.Path(a.report).read_text())
+    if report["sha"] != pr["sha"]:
+        print("a newer commit is there, its own check will report"); return
+    cid, before = sticky(a.pr)
+    state = {"sha": report["sha"], "units": report["units"], "other": report["other"], "builds": before.get("builds", {}), "sender": before.get("sender") or hidden(pr["body"], "sent").get("by"),
+             "errors": sum(f["level"] == "ERROR" for u in report["units"] for f in u["findings"])}
+    inline(pr, report["units"])
+    for u in state["units"]:
+        for f in u["findings"]:
+            f.pop("listing", None)
+    need = [u for u in state["units"] if u.get("zip")]
+    stale = [u for u in need if state["builds"].get(u["id"], {}).get("build_hash") != u.get("build_hash")]
+    on = [LISTING] if state["units"] and not need else []
+    on += [NEW] if any(u.get("new") and u["id"].startswith("ports/") for u in state["units"]) else []
+    on += [RUNTIME] if any(u["id"].startswith("runtimes/") for u in state["units"]) else []
+    on += [FIXES] if state["errors"] else []
+    # a new version of something that ships is unread and untested; a README fix isn't
+    set_labels(pr, on, [l for l in (LISTING, FIXES) if l not in on] + ([BUILD, TESTED] if stale else []))
+    put_comment(pr, cid, state)
+
+
+def cmd_status(a):
+    """A label changed: says what's next"""
+    pr = pr_info(a.pr)
+    cid, state = sticky(a.pr)
+    if cid and state["sha"] == pr["sha"]:
+        put_comment(pr, cid, state)
+
+
+# --- builds -----------------------------------------------------------------------------------------------------------
+
+def cmd_build(a):
+    """Builds one port or runtime. This runs its build.sh, so: no secrets here."""
+    u = unit(a.unit, a.dir)
+    about = builder.build(u, a.out, commit=a.commit or "")
+    if u.kind == "ports":
+        found, _ = checker.check(u, HERE, entry=bool(u.pin()), zipped=pathlib.Path(a.out) / f"{u.name}.zip")
+        about["checks"] = {x: sum(f["level"] == x for f in found) for x in ("ERROR", "WARN")}
+        about["findings"] = [{k: f[k] for k in ("level", "file", "line", "message", "fix")} for f in found if f["level"] != "INFO"][:30]
+        (pathlib.Path(a.out) / f"{u.name}.build.json").write_text(json.dumps(about, indent=2) + "\n")
+        summary(f"### {u.id}\n" + ("\n".join(finding_lines([f for f in found if f["level"] != "INFO"], "the port")) or "The checks found nothing to fix."))
+    print(json.dumps(about, indent=2))
+
+
+def take_build(folder, u):
+    """A build another job made, checked: the files are what its build.json says, and it's of what's in `u` now"""
+    folder = pathlib.Path(folder)
+    about = json.loads((folder / f"{u.name}.build.json").read_text())
+    want = {f"{u.name}.zip"} if u.kind == "ports" else {u.file_name(x) for x in u.arches()}
+    if set(about["files"]) != want:
+        raise Problem(f"the build of {u.id} has {sorted(about['files'])}, not {sorted(want)}")
+    for n in want:
+        about["files"][n] = {"size": (folder / n).stat().st_size, "md5": file_hash(folder / n, "md5"), "sha256": file_hash(folder / n)}
+    about.update(kind=u.kind, name=u.name, build_hash=u.build_hash())
+    (folder / f"{u.name}.build.json").write_text(json.dumps(about, indent=2) + "\n")
+    return about
+
+
+def porters_build(u, about, head):
+    """The same files, built in the porter's own repo? Then what testers said about that one counts here."""
+    for repo in head:
+        if not re.match(r"^[\w.-]+/[\w.-]+$", repo or "") or repo == REPO:
+            continue
+        for r in (api(f"repos/{repo}/releases?per_page=60", ok404=True) or []):
+            facts = hidden(r["body"], "build")
+            if facts.get("unit") == u.id and facts.get("files_hash") == about["files_hash"]:
+                return r["html_url"]
+    return None
+
+
+def cmd_publish_pr(a):
+    """Puts the zips built for a pull request where testers can get them"""
+    pr = pr_info(a.pr)
+    cid, state = sticky(a.pr)
+    if not cid or pr["sha"] != a.sha or state["sha"] != a.sha:
+        print("the pull request has moved on"); return
+    todo = []
+    for info in state["units"]:
+        folder = pathlib.Path(a.builds) / info["id"].replace("/", "-")
+        if info.get("zip") and folder.is_dir():
+            u = unit(info["id"], a.pr_dir)
+            todo.append((u, take_build(folder, u), folder))
+    known, _ = records()
+    todo.sort(key=lambda t: t[0].kind, reverse=True)  # runtimes first, so ports can link to them
+    for u, about, folder in todo:
+        tag = f"pr-{pr['number']}-{u.name}-{a.run}"
+        same = porters_build(u, about, {u.pin().get("repo", "").replace("https://github.com/", "").removesuffix(".git"), hidden(pr["body"], "sent").get("repo", ""), pr["head_repo"]})
+        needs = []
+        for r in about.get("runtimes") or []:
+            r = r if r.endswith(".squashfs") else r + ".squashfs"
+            b = state["builds"].get(f"runtimes/{r[:-9]}") or runtime_builds().get(r[:-9])
+            if b:
+                needs.append({"name": r, "url": f"{SERVER}/{REPO}/releases/download/{b['tag']}/{r}"})
+            elif f"/{REPO}/" in known.get(r, {}).get("url", ""):  # released here, so PortMaster itself doesn't know it yet
+                needs.append({"name": r, "url": known[r]["url"]})
+        facts = {"unit": u.id, "pr": pr["number"], "build_hash": about["build_hash"], "files_hash": about["files_hash"], "files": sorted(about["files"])}
+        notes = f"Test build for #{pr['number']}. Not released yet.\n\n{hide(facts, 'build')}"
+        gh("release", "create", tag, "-R", REPO, "--prerelease", "--title", f"Test: {u.name} (#{pr['number']})", "--notes", notes, "--latest=false", *[folder / n for n in about["files"]], folder / f"{u.name}.build.json")
+        state["builds"][u.id] = {"tag": tag, "build_hash": about["build_hash"], "files": sorted(about["files"]), "supplied": about.get("supplied", []), "same_as": same, "needs": needs}
+        for f in about.get("findings", []):  # what only shows in the finished zip
+            for info in state["units"]:
+                if info["id"] == u.id and not any(x["message"] == f["message"] for x in info["findings"]):
+                    info["findings"].insert(0, {**f, "rule": "built"})
+    state["errors"] = sum(f["level"] == "ERROR" for i in state["units"] for f in i["findings"])
+    put_comment(pr, cid, state)
+
+
+def runtime_builds():
+    """Runtimes that are only test builds so far, so a port that needs one can be tried: {name: {tag}}"""
+    out = {}
+    for r in api(f"repos/{REPO}/releases?per_page=100") or []:
+        facts = hidden(r["body"], "build")
+        if r["prerelease"] and facts.get("unit", "").startswith("runtimes/"):
+            out.setdefault(facts["unit"].split("/")[1], {"tag": r["tag_name"]})
+    return out
+
+
+# --- a porter's own ports repo ----------------------------------------------------------------------------------------
+
+def cmd_plan_ports(a):
+    """Which ports in a ports repo have changed since their last test build"""
+    last = {}
+    for r in api(f"repos/{REPO}/releases?per_page=100") or []:
+        facts = hidden(r["body"], "build")
+        if facts.get("unit"):
+            last.setdefault(facts["unit"], facts)
+    todo, bad = [], []
+    for u in every(a.dir):
+        found = checker.problems(u, HERE)
+        errors = [f for f in found if f[0] == "ERROR"]
+        for level, file, message, fix in found:
+            print(f"::{'error' if level == 'ERROR' else 'warning'} file={u.id}/{file}::{message}. {fix}")
+        if errors:
+            bad.append(u.id)
+            summary(f"### ❌ {u.id}\n" + "\n".join(f"- **{f}** {m}. {x}" for _, f, m, x in errors))
+        elif last.get(u.id, {}).get("build_hash") != u.build_hash():
+            todo.append(u.id)
+    output(matrix=todo, any="true" if todo else "false")
+    print("to build:", todo or "nothing has changed")
+    if bad:
+        summary("\nFix these, push again, and the build carries on. The other ports aren't held up.")
+
+
+def cmd_publish_ports(a):
+    """Each build gets its own release and link in the porter's repo. There's never a ports.json here: only PortMaster-Core makes one."""
+    for folder in sorted(pathlib.Path(a.builds).iterdir() if pathlib.Path(a.builds).is_dir() else []):
+        kind, _, name = folder.name.partition("-")
+        u = unit(f"{kind}/{name}", a.dir)
+        about = take_build(folder, u)
+        tag = f"{u.name}-build-{a.run}"
+        facts = {"unit": u.id, "commit": a.sha, "build_hash": about["build_hash"], "files_hash": about["files_hash"], "files": sorted(about["files"])}
+        base = f"{SERVER}/{REPO}/releases/download/{tag}"
+        checks = about.get("checks", {})
+        lines = [f"**Test build of {u.name}.** Share this page, or the link to the file:", "", *[f"    {base}/{n}" for n in sorted(about["files"])], "",
+                 "To install it, put the file in PortMaster's `autoinstall` folder and open PortMaster."]
+        for r in about.get("runtimes") or []:
+            r = r[:-9] if r.endswith(".squashfs") else r
+            if (pathlib.Path(a.dir) / "runtimes" / r).is_dir():
+                lines += ["", f"It needs the runtime **{r}**, also on this repo's releases page: put that in `autoinstall` too."]
+        if checks:
+            lines += ["", f"**Checks:** {checker.words([{'level': 'ERROR'}] * checks['ERROR'] + [{'level': 'WARN'}] * checks['WARN'])}", *finding_lines(about.get("findings", []), "the port")]
+        send_link = f"{SERVER}/{a.core}/issues/new?template=send.yml&title=Send+{u.name}&link={SERVER}/{REPO}/releases/tag/{tag}"
+        lines += ["", f"**Tested and happy with it?** [Send it to PortMaster]({send_link})", "", hide(facts, "build")]
+        gh("release", "create", tag, "-R", REPO, "--prerelease", "--latest=false", "--target", a.sha, "--title", f"{u.name}, build {a.run}", "--notes", "\n".join(lines), *[folder / n for n in about["files"]], folder / f"{u.name}.build.json")
+        summary(f"### 📦 {u.name}\n[Test build {a.run}]({SERVER}/{REPO}/releases/tag/{tag})")
+
+
+# --- sending ----------------------------------------------------------------------------------------------------------
+
+def resolve(link):
+    """What someone pasted: a test build's page or file, a folder in a ports repo, or any zip on a GitHub release"""
+    link = link.strip().strip("<>").split("?")[0].rstrip("/")
+    m = re.match(r"^https://github\.com/([\w.-]+/[\w.-]+)(?:/(.*))?$", link)
+    if not m:
+        raise Problem("that isn't a github.com link")
+    repo, rest = m[1].removesuffix(".git"), m[2] or ""
+    r = re.match(r"^releases/(?:tag|download)/([^/]+)(?:/([^/]+))?$", rest)
+    if r:
+        rel = api(f"repos/{repo}/releases/tags/{r[1]}", ok404=True)
+        if not rel:
+            raise Problem(f"there's no release {r[1]} in {repo}, or it isn't public")
+        facts = hidden(rel["body"], "build")
+        if facts.get("commit") and facts.get("unit"):
+            return {"repo": f"https://github.com/{repo}", "commit": facts["commit"], "unit": facts["unit"]}
+        zips = [x for x in rel["assets"] if x["name"].endswith(".zip") and (not r[2] or x["name"] == r[2])]
+        if len(zips) != 1:
+            raise Problem(f"link to the zip itself: that release has {len(zips)} zips")
+        return {"zip": zips[0]["browser_download_url"], "sha256": (zips[0].get("digest") or "").removeprefix("sha256:")}
+    f = re.match(r"^(?:tree|blob)/([^/]+)/((?:ports|runtimes)/[^/]+)", rest)
+    if f:
+        head = api(f"repos/{repo}/commits/{f[1]}", ok404=True)
+        if not head:
+            raise Problem(f"can't see {f[1]} in {repo}")
+        return {"repo": f"https://github.com/{repo}", "commit": head["sha"], "unit": f[2]}
+    raise Problem("link to a test build, or to the port's folder in your ports repo")
+
+
+def cmd_what(a):
+    """What the form or an /update comment asks for"""
+    body, by, crew = os.environ["BODY"].replace("\r", ""), os.environ["BY"], os.environ.get("ROLE") in ("OWNER", "MEMBER", "COLLABORATOR")
+    if not os.environ.get("IS_PR"):
+        m = re.search(r"### Link to your port\s+(\S+)", body)
+        if not m:
+            raise Problem("there's no link in the form")
+        output(link=m[1], by=by, branch="", crew=""); return
+    pr = pr_info(os.environ["ISSUE"])
+    sent = hidden(pr["body"], "sent")
+    if not sent or pr["author"] != "github-actions[bot]":
+        raise Problem("this pull request wasn't opened by the form: push to its branch instead")
+    if sent["by"] != by and not crew:
+        raise Problem(f"only {sent['by']} or the crew can update this one")
+    m = re.match(r"^/update\s+(https://\S+)", body)
+    if m:
+        link = m[1]
+    elif sent.get("repo"):
+        head = api(f"repos/{sent['repo']}")["default_branch"]
+        link = f"https://github.com/{sent['repo']}/tree/{head}/{sent['unit']}"
+    else:
+        raise Problem("add the link to the new zip: `/update https://github.com/...`")
+    output(link=link, by=sent["by"], branch=pr["branch"], crew="yes" if crew else "")
+
+
+def cmd_send(a):
+    """Read-only: gets the port and merges it into a checkout of this repo. Writes sent.json for cmd_open."""
+    want = resolve(a.link)
+    base = pathlib.Path(a.dir)
+    if "zip" in want and not want["sha256"]:
+        import urllib.request
+        import hashlib
+        with urllib.request.urlopen(want["zip"], timeout=120) as r:
+            want["sha256"] = hashlib.sha256(r.read(builder.BIG)).hexdigest()
+    if "zip" in want:
+        u, clash = send.bring_in(base, {"zip": want["zip"], "sha256": want["sha256"]}, owners=[a.by])
+    else:
+        kind, name = want["unit"].split("/")
+        u, clash = send.bring_in(base, {"repo": want["repo"], "commit": want["commit"]}, kind, name, owners=[a.by])
+    out = pathlib.Path(a.out)
+    shutil.rmtree(out, ignore_errors=True)
+    shutil.copytree(u.path, out / "unit")
+    title = u.info()["attr"]["title"] if u.kind == "ports" else u.info()["name"]
+    (out / "sent.json").write_text(json.dumps({"unit": u.id, "title": title, "clash": clash, "by": a.by, "repo": want.get("repo", "").replace("https://github.com/", ""), "new": not unit(u.id, HERE).exists}))
+    print("brought in", u.id, "clashes:", clash)
+
+
+def cmd_open(a):
+    """Commits what cmd_send made to send/<name> and opens or updates its pull request"""
+    sent = json.loads((pathlib.Path(a.sent) / "sent.json").read_text())
+    u = unit(sent["unit"], HERE)
+    by = sent["by"]
+    user = api(f"users/{by}")
+    branch = f"send/{u.name}"
+    git = lambda *x: builder.run("git", "-C", HERE, *x, quiet=True)
+    if a.branch and a.branch != branch:
+        raise Problem("that pull request wasn't opened by the form")
+    there = bool(git("ls-remote", "--heads", "origin", branch).strip())
+    open_pr = [p for p in api(f"repos/{REPO}/pulls?state=open&head={REPO.split('/')[0]}:{branch}") or []]
+    if open_pr and hidden(open_pr[0]["body"], "sent").get("by") != by and not a.crew:
+        raise Problem(f"{u.name} already has a pull request from somebody else: #{open_pr[0]['number']}. Talk to them there.")
+    git("fetch", "-q", "origin", "main", *([branch] if there and open_pr else []))
+    git("checkout", "-q", "-B", branch, f"origin/{branch}" if there and open_pr else "origin/main")
+    if u.exists:
+        shutil.rmtree(u.path)
+    shutil.copytree(pathlib.Path(a.sent) / "unit", u.path)
+    git("add", "-A", "--", u.id)
+    if not git("status", "--porcelain", "--", u.id).strip():
+        raise Problem("that's exactly what's already here, so there's nothing to send")
+    message = f"{'Add' if sent['new'] else 'Update'} {sent['title']}"
+    who = f"{user['id']}+{user['login']}@users.noreply.github.com"
+    builder.run("git", "-C", HERE, "-c", "user.name=github-actions[bot]", "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com", "commit", "-qm", message, f"--author={user['login']} <{who}>", quiet=True)
+    git("push", "-q", *([] if open_pr else ["--force"]), "origin", f"HEAD:refs/heads/{branch}")
+    if open_pr:
+        number = open_pr[0]["number"]
+    else:
+        body = (f"Sent by @{by}" + (f" in #{a.issue}" if a.issue else "") + ".\n\n" + hide({"by": by, "repo": sent["repo"], "unit": u.id}, "sent"))
+        number = api(f"repos/{REPO}/pulls", "POST", title=message, head=branch, base="main", body=body, maintainer_can_modify=True)["number"]
+        if not sent["repo"]:
+            api(f"repos/{REPO}/issues/{number}/labels", "POST", labels=["from a zip"])
+    note = f"Your port is in #{number}. Everything else happens there: the checks, testing and the crew's questions."
+    if sent["clash"]:
+        api(f"repos/{REPO}/issues/{number}/comments", "POST", body="Both you and somebody here changed the same lines, and yours were used. Please check: " + ", ".join(f"`{n}`" for n in sent["clash"]))
+    if a.issue:
+        api(f"repos/{REPO}/issues/{a.issue}/comments", "POST", body=note)
+        api(f"repos/{REPO}/issues/{a.issue}", "PATCH", state="closed")
+    output(pr=str(number))
+
+
+def cmd_sorry(a):
+    """Tells somebody why their port wasn't taken in"""
+    api(f"repos/{REPO}/issues/{a.issue}/comments", "POST", body=f"That didn't work: {plain(pathlib.Path(a.file).read_text().strip()[-1500:]) or 'something broke on our side. The crew can see the log.'}\n\nFix it and " +
+        ("comment `/update` again." if a.update else "edit your message above: it's tried again by itself."))
+
+
+# --- releasing --------------------------------------------------------------------------------------------------------
+
+def cmd_release(a):
+    """After a merge: ships the tested zips and publishes ports.json. The only place that makes one."""
+    known, before = records()
+    waiting = {u.id: u for u in every(HERE) if listing.needs_zip(u, known)}
+    temp = pathlib.Path(os.environ.get("RUNNER_TEMP", "/tmp")) / "release"
+    shutil.rmtree(temp, ignore_errors=True)
+    built, used = {}, []
+    for r in api(f"repos/{REPO}/releases?per_page=100") or []:
+        facts = hidden(r["body"], "build")
+        u = waiting.get(facts.get("unit"))
+        if not (r["prerelease"] and u and u.id not in built and facts.get("pr") and facts.get("build_hash") == u.build_hash()):
+            continue
+        pr = api(f"repos/{REPO}/pulls/{facts['pr']}")
+        if not pr["merged"] or TESTED not in [l["name"] for l in pr["labels"]]:
+            continue
+        folder = temp / r["tag_name"]
+        gh("release", "download", r["tag_name"], "-R", REPO, "-D", folder)
+        built[u.id] = (folder, take_build(folder, u))
+        used.append((r["tag_name"], facts["pr"], u.name))
+    when = now()
+    tag = when.strftime("%Y-%m-%d_%H%M%S")
+    done = listing.make(HERE, known, built, tag, f"{SERVER}/{REPO}/releases/download", when.strftime("%Y-%m-%d"), temp / "out")
+    for i in done["waiting"]:
+        print(f"::warning::{i} has no tested zip, so people keep the version they have")
+    if before == json.loads((temp / "out/ports.json").read_text()):
+        summary("Nothing for players has changed, so there's no release."); return
+    lines = ([f"**New zips:** {', '.join(done['zips'])}"] if done["zips"] else ["**No new zips.** Only text or pictures changed, so nobody is asked to update."])
+    if done["waiting"]:
+        lines.append(f"**Not released, no tested zip:** {', '.join(done['waiting'])}")
+    gh("release", "create", tag, "-R", REPO, "--latest", "--title", tag, "--notes", "\n\n".join(lines), *sorted((temp / "out").iterdir()))
+    summary("\n\n".join([f"### [Released {tag}]({SERVER}/{REPO}/releases/tag/{tag})", *lines]))
+    for old, number, name in used:
+        api(f"repos/{REPO}/issues/{number}/comments", "POST", body=f"🚀 {name} is [released]({SERVER}/{REPO}/releases/tag/{tag}). Players get it the next time PortMaster refreshes its list.")
+        gh("release", "delete", old, "-R", REPO, "--cleanup-tag", "--yes")
+
+
+def main():
+    p = argparse.ArgumentParser()
+    s = p.add_subparsers(dest="cmd", required=True)
+    for name, *args in (("pr", "--pr"), ("check", "--pr", "--pr-dir", "--out"), ("report", "--pr", "--report"), ("status", "--pr"), ("build", "unit", "--dir", "--out", "--commit"),
+                        ("publish-pr", "--pr", "--pr-dir", "--builds", "--sha", "--run"), ("plan-ports", "--dir"), ("publish-ports", "--dir", "--builds", "--sha", "--run", "--core"),
+                        ("what",), ("send", "--link", "--by", "--dir", "--out"), ("open", "--sent", "--issue", "--link", "--branch", "--crew"), ("sorry", "--issue", "--file", "--update"), ("release",)):
+        q = s.add_parser(name)
+        for x in args:
+            q.add_argument(x, default=None) if x.startswith("-") else q.add_argument(x)
+    a = p.parse_args()
+    try:
+        globals()["cmd_" + a.cmd.replace("-", "_")](a)
+    except Problem as e:
+        print(f"::error::{str(e).splitlines()[0]}")
+        sys.exit(str(e))
+
+
+if __name__ == "__main__":
+    main()

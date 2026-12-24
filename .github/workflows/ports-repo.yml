@@ -1,0 +1,58 @@
+# For porters' own repos: theirs calls this one, so improvements here reach everybody and nobody has to update anything.
+# It makes test zips, each with its own link. It never makes a ports.json: that's only for PortMaster-Core.
+name: Build a ports repo
+on:
+  workflow_call:
+permissions: {contents: read}
+env: {PYTHONPATH: core/tools, PYTHONUNBUFFERED: "1"}
+jobs:
+  plan:
+    name: What changed
+    runs-on: ubuntu-24.04
+    outputs: {matrix: "${{ steps.plan.outputs.matrix }}", any: "${{ steps.plan.outputs.any }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {repository: kloptops/PortMaster-Core, ref: main, path: core, persist-credentials: false}
+      - uses: actions/checkout@v4
+        with: {path: mine, persist-credentials: false}
+      - id: plan
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: python3 -m core.ci plan-ports --dir mine
+  build:
+    name: Build ${{ matrix.unit }}
+    needs: plan
+    if: needs.plan.outputs.any == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    strategy: {fail-fast: false, matrix: {unit: "${{ fromJSON(needs.plan.outputs.matrix) }}"}}
+    steps:
+      - uses: actions/checkout@v4
+        with: {repository: kloptops/PortMaster-Core, ref: main, path: core, persist-credentials: false}
+      - uses: actions/checkout@v4
+        with: {path: mine, persist-credentials: false}
+      - run: core/.github/pmcheck.sh
+      - id: build
+        env: {UNIT: "${{ matrix.unit }}"}
+        run: |
+          python3 -m core.ci build "$UNIT" --dir mine --out built --commit "$GITHUB_SHA"
+          echo "name=${UNIT//\//-}" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with: {name: "built-${{ steps.build.outputs.name }}", path: built, retention-days: 3, compression-level: 0}
+  publish:
+    name: Make the test links
+    needs: build
+    if: always() && needs.build.result != 'skipped'
+    runs-on: ubuntu-24.04
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+        with: {repository: kloptops/PortMaster-Core, ref: main, path: core, persist-credentials: false}
+      - uses: actions/checkout@v4
+        with: {path: mine, persist-credentials: false}
+      - uses: actions/download-artifact@v4
+        with: {pattern: built-*, path: downloaded}
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          mkdir -p builds
+          for d in downloaded/built-*; do [ -d "$d" ] && mv "$d" "builds/${d#downloaded/built-}"; done
+          python3 -m core.ci publish-ports --dir mine --builds builds --sha "$GITHUB_SHA" --run "$GITHUB_RUN_NUMBER" --core kloptops/PortMaster-Core

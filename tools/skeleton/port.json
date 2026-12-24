@@ -1,0 +1,24 @@
+{
+  "version": 4,
+  "name": "@NAME@.zip",
+  "items": [],
+  "items_opt": [],
+  "attr": {
+    "title": "",
+    "porter": ["TODO: your name"],
+    "desc": "TODO: what is the game about? One or two sentences.",
+    "desc_md": null,
+    "inst": "TODO: what does the player have to do? Write \"Ready to run.\" if nothing.",
+    "inst_md": null,
+    "genres": ["other"],
+    "image": null,
+    "rtr": false,
+    "exp": false,
+    "runtime": [],
+    "store": [],
+    "availability": "free",
+    "reqs": [],
+    "arch": ["aarch64"],
+    "min_glibc": ""
+  }
+}

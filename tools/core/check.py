@@ -1,0 +1,85 @@
+"""Checks a port the way a reviewer would: our own layout rules, then PortMaster's pmcheck. Nothing from the port is run."""
+import json
+import os
+import pathlib
+import shutil
+import subprocess
+import tempfile
+
+from .build import fresh, safe_zip, whole
+from .unit import LISTING, RECIPE, Problem, problems
+
+# pmcheck looks at a finished port. Before it's compiled, these only say that the programs aren't there yet
+NOT_YET = ("files.missing", "sh.missing", "port.json.arch", "port.json.min_glibc", "elf.", "files.no-binary")
+
+
+def pmcheck_command():
+    return os.environ.get("PMCHECK") or shutil.which("pmcheck")
+
+
+def pmcheck(u, core, zipped=None):
+    """pmcheck's findings on a whole port, or on its finished zip"""
+    cmd = pmcheck_command()
+    if not cmd:
+        return []
+    with tempfile.TemporaryDirectory(prefix="core-check-") as t:
+        folder = fresh(pathlib.Path(t) / u.name)
+        dirs = u.dirs()
+        if zipped:
+            z, files = safe_zip(zipped)
+            for n, i in files.items():
+                (folder / n).parent.mkdir(parents=True, exist_ok=True)
+                (folder / n).write_bytes(z.read(i))
+            for p in (folder / dirs[0]).iterdir():  # the listing is beside the script here; a second copy would be reported
+                if p.is_file() and (LISTING.match(p.name) or p.name == f"{u.name}.md"):
+                    p.unlink()
+        for p in u.path.iterdir():
+            if p.is_file() and p.name not in (*RECIPE, "source.toml") and not p.name.startswith("."):
+                shutil.copyfile(p, folder / p.name)
+            elif p.is_dir() and p.name in dirs and not zipped:
+                shutil.copytree(p, folder / p.name)
+        done = subprocess.run([cmd, str(folder), "--pr", "--format", "json"], capture_output=True, text=True, env={k: v for k, v in os.environ.items() if "TOKEN" not in k})
+        try:
+            found = json.loads(done.stdout)["findings"]
+        except (ValueError, KeyError):
+            return [{"level": "WARN", "file": "", "line": 0, "message": "pmcheck didn't finish: " + (done.stderr or done.stdout)[-300:], "fix": "", "rule": "pmcheck"}]
+    ours = {f"{p.name}.squashfs" for root in {u.root, core} for p in (pathlib.Path(root) / "runtimes").glob("*") if p.is_dir()}
+    out = []
+    for f in found:
+        rule = f.get("rule", "")
+        if rule == "port.json.runtime" and any(r in f["message"] for r in ours):
+            continue  # it's in this repo, but not in the list pmcheck came with
+        if not zipped and u.compiled and rule.startswith(NOT_YET):
+            continue
+        out.append({"level": f["severity"], "file": f.get("file", ""), "line": f.get("line", 0), "message": f["message"], "fix": f.get("fix", ""), "rule": rule, "listing": f.get("listing", [])})
+    return out
+
+
+def check(u, core, entry=False, zipped=None):
+    """(all findings on a unit, worst first; the whole port, if it could be fetched)
+    core: this repo's root. entry: u is an entry in this repo; otherwise it's a whole port in a ports repo."""
+    all_of_it = None if entry else u
+    row = lambda p: {"level": p[0], "file": p[1], "line": 0, "message": p[2], "fix": p[3], "rule": "layout"}
+    try:
+        found = [row(p) for p in problems(u, core, entry)]
+        if entry and not any(f["level"] == "ERROR" for f in found) and u.pin():
+            all_of_it = whole(u, u.root / ".work/whole" / u.id)
+            found += [f for f in map(row, problems(all_of_it, core)) if f not in found]
+        if u.kind == "ports" and not any(f["level"] == "ERROR" for f in found):
+            missing = [r for r in u.info()["attr"]["runtime"] or [] if not known_runtime(r, u, core)]
+            found += [{"level": "WARN", "file": "port.json", "line": 0, "message": f"needs the runtime {r}, which isn't here yet", "fix": "Send the runtime first.", "rule": "runtime"} for r in missing]
+            found += pmcheck(all_of_it, core, zipped)
+    except Problem as e:
+        found = [{"level": "ERROR", "file": "", "line": 0, "message": str(e), "fix": "", "rule": "layout"}]
+    return sorted(found, key=lambda f: ("ERROR", "WARN", "INFO").index(f["level"])), all_of_it
+
+
+def known_runtime(name, u, core):
+    name = name[:-9] if name.endswith(".squashfs") else name
+    return any((pathlib.Path(root) / "runtimes" / name).is_dir() for root in (u.root, core)) or name in (pathlib.Path(__file__).parents[1] / "portmaster-runtimes.txt").read_text().split()
+
+
+def words(found):
+    e, w = (sum(f["level"] == x for f in found) for x in ("ERROR", "WARN"))
+    s = lambda n, what: f"{n} {what}{'' if n == 1 else 's'}"
+    return "nothing to fix" if not e and not w else s(e, "error") + (f" and {s(w, 'warning')}" if w else "") if e else s(w, "warning")

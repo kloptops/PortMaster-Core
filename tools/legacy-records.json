@@ -1,0 +1,22 @@
+{
+ "fallout1.zip": {
+  "build_hash": "bf1905bbf22e270ee69a1cae755d80bb34259f3299269b6b41210aa7c5a8d9a5",
+  "compiled": false,
+  "date_added": "2023-02-16",
+  "date_updated": "2025-10-04",
+  "md5": "9d0441009aa5e8e92b6b5f17aaa1b110",
+  "release_id": "2025-10-04_1030",
+  "size": 719837,
+  "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-10-04_1030/fallout1.zip"
+ },
+ "fallout2.zip": {
+  "build_hash": "d6a45e4d0130f7158d5a1f75d929dfcd2d02d1f5fc13c218e9a52d1545353418",
+  "compiled": false,
+  "date_added": "2023-01-26",
+  "date_updated": "2025-10-04",
+  "md5": "0fb3ff6f9c750db4ee4d4f42c938ebac",
+  "release_id": "2025-10-04_1030",
+  "size": 717648,
+  "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-10-04_1030/fallout2.zip"
+ }
+}

@@ -1,0 +1,369 @@
+"""Makes the zip of a port, or the squashfs of a runtime: fetches what contents.toml pins, compiles if there's a build.sh, puts it together."""
+import json
+import os
+import pathlib
+import re
+import shutil
+import subprocess
+import sys
+import urllib.request
+import zipfile
+
+from .unit import LISTING, NAME, RECIPE, ROOT, Port, Problem, file_hash, sha256
+
+DATE = (2024, 1, 1, 0, 0, 0)  # every file in every zip: the same files always make the same zip
+BIG = 2 * 1024 ** 3
+YARD = {"aarch64": "arm64", "x86_64": "x86"}
+
+
+def say(text):
+    print(text, file=sys.stderr, flush=True)
+
+
+def run(*args, cwd=None, quiet=False, env=None):
+    args = [str(a) for a in args]
+    done = subprocess.run(args, cwd=cwd, env={**os.environ, **({'PWD': str(cwd)} if cwd else {}), **(env or {})}, stdout=subprocess.PIPE if quiet else sys.stderr, stderr=subprocess.STDOUT if quiet else None, text=True)
+    if done.returncode:
+        raise Problem(f"this didn't work: {' '.join(args)}\n{(done.stdout or '')[-3000:]}".rstrip())
+    return done.stdout or ""
+
+
+def git_env():
+    """Only https, no questions, and nothing from the person's own git settings that could run a program on checkout."""
+    return {"GIT_ALLOW_PROTOCOL": os.environ.get("CORE_GIT_PROTOCOLS", "https"), "GIT_TERMINAL_PROMPT": "0", "GIT_LFS_SKIP_SMUDGE": "1"}
+
+
+def fresh(path):
+    if path.exists():
+        shutil.rmtree(path)
+    path.mkdir(parents=True)
+    return path
+
+
+def checkout(url, rev, dest, only=None):
+    """One commit of a repo, and of only some of its folders if asked: Core's own 40 GB predecessor takes seconds this way."""
+    fresh(dest)
+    env = git_env()
+    run("git", "init", "-q", dest, quiet=True)
+    git = lambda *a: run("git", "-C", dest, *a, quiet=True, env=env)
+    git("remote", "add", "origin", url)
+    if only:
+        git("config", "remote.origin.promisor", "true")
+        git("config", "remote.origin.partialclonefilter", "blob:none")
+        git("sparse-checkout", "set", "--no-cone", *[f"/{o}/" for o in only])
+        git("fetch", "-q", "--depth", "1", "--filter=blob:none", "origin", rev)
+    else:
+        git("fetch", "-q", "--depth", "1", "origin", rev)
+    git("checkout", "-q", "FETCH_HEAD")
+    if not only and (dest / ".gitmodules").is_file():
+        git("submodule", "update", "-q", "--init", "--recursive", "--depth", "1")
+
+
+def download(url, digest, cache):
+    f = cache / digest
+    if f.is_file() and file_hash(f) == digest:
+        return f
+    say(f"getting {url}")
+    cache.mkdir(parents=True, exist_ok=True)
+    part = cache / (digest + ".part")
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "portmaster-core"}), timeout=60) as r, open(part, "wb") as w:
+            size = 0
+            for block in iter(lambda: r.read(1 << 20), b""):
+                size += len(block)
+                if size > BIG:
+                    raise Problem(f"{url} is over 2 GB")
+                w.write(block)
+    except OSError as e:
+        raise Problem(f"couldn't download {url}: {e}")
+    got = file_hash(part)
+    if got != digest:
+        part.unlink()
+        raise Problem(f"{url} isn't the file that was pinned.\n  expected {digest}\n  got      {got}\nIf you meant to change it, put the new checksum in contents.toml.")
+    part.rename(f)
+    return f
+
+
+def safe_zip(path):
+    """The files in a zip: {name: ZipInfo}. Refuses names that would land outside the folder, links, and bombs."""
+    try:
+        z = zipfile.ZipFile(path)
+    except zipfile.BadZipFile:
+        raise Problem("that isn't a zip file")
+    files = {}
+    for i in z.infolist():
+        name = i.filename.replace("\\", "/")
+        if i.is_dir() or "__MACOSX" in name or name.endswith(".DS_Store"):
+            continue
+        if name.startswith("/") or ".." in name.split("/") or re.match(r"^[A-Za-z]:", name) or any(ord(c) < 32 for c in name):
+            raise Problem(f"the zip has a file with an unsafe name: {name!r}")
+        if (i.external_attr >> 16) & 0o170000 == 0o120000:
+            raise Problem(f"{name} in the zip is a link, and links don't survive SD cards")
+        files[name] = i
+    if sum(i.file_size for i in files.values()) > 2 * BIG:
+        raise Problem("the zip unpacks to more than 4 GB")
+    return z, files
+
+
+def copy_tree(src, dest):
+    for p in sorted(src.rglob("*")):
+        if ".git" in p.relative_to(src).parts:
+            continue
+        if p.is_symlink():
+            raise Problem(f"{p.relative_to(src)} is a link, and links don't survive SD cards")
+        if p.is_file() and p.name != ".DS_Store" and not p.name.startswith("._"):
+            to = dest / p.relative_to(src)
+            to.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(p, to)
+
+
+def join_parts(folder):
+    """PortMaster-New keeps files over 90 MB as name.part.001, .002..."""
+    for first in sorted(folder.rglob("*.part.001")):
+        whole = first.with_name(first.name[:-9])
+        with open(whole, "wb") as w:
+            for part in sorted(first.parent.glob(first.name[:-3].replace("[", "[[]") + "???")):
+                with open(part, "rb") as r:
+                    shutil.copyfileobj(r, w)
+                part.unlink()
+
+
+def is_elf(p):
+    with open(p, "rb") as f:
+        return f.read(4) == b"\x7fELF"
+
+
+def boatyard():
+    """The pinned Boatyard: it only holds the script, and downloads the build image itself."""
+    if os.environ.get("BOATYARD"):
+        return os.environ["BOATYARD"]
+    if os.name == "nt":
+        raise Problem("Compiling doesn't work from Windows itself. Use WSL, or push: GitHub compiles it for you.")
+    url, rev = (ROOT / "tools/boatyard.version").read_text().split()
+    d = ROOT / ".work/tools" / f"boatyard-{rev[:12]}"
+    if not (d / "boatyard").is_file():
+        checkout(url, rev, d)
+    if not (os.environ.get("BOATYARD_ENGINE") or shutil.which("docker") or shutil.which("podman")):
+        raise Problem("This port is compiled, and that takes Docker or Podman here. You don't need either: `./port share` has GitHub compile it.")
+    return str(d / "boatyard")
+
+
+RUN_SH = """#!/bin/bash
+# Written by tools/core/build.py: what every build.sh starts with
+set -euo pipefail
+export ARCH={arch} SRC={project}/src BUILD={project}/build/{arch} PORT={project}/{out}
+export SOURCE_DATE_EPOCH=1704067200 TZ=UTC LC_ALL=C.UTF-8 PYTHONHASHSEED=0
+# folders on this computer stay out of the programs, so a build is the same wherever it's made
+export CFLAGS="-O2 -ffile-prefix-map={project}=. ${{CFLAGS:-}}" CXXFLAGS="-O2 -ffile-prefix-map={project}=. ${{CXXFLAGS:-}}"
+mkdir -p "$BUILD" "$PORT"
+# try_it PROGRAM...: runs something you just built, for either architecture
+try_it() {{ /opt/boatyard/bin/boatyard-emulate "$BOATYARD_ARCH" "$@"; }}
+cd {project}
+source {project}/build.sh
+"""
+
+
+def fetch_sources(u, pins, project, cache):
+    src = fresh(project / "src")
+    for name, s in pins.get("source", {}).items():
+        say(f"source {name}: {s.get('git') or s['url']}")
+        if "git" in s:
+            checkout(s["git"], s["rev"], src / name)
+        else:
+            f = download(s["url"], s["sha256"], cache)
+            (src / name).mkdir()
+            if zipfile.is_zipfile(f):
+                z, files = safe_zip(f)
+                top = {n.split("/")[0] for n in files}
+                strip = 1 if len(top) == 1 else 0
+                for n, i in files.items():
+                    to = src / name / "/".join(n.split("/")[strip:])
+                    to.parent.mkdir(parents=True, exist_ok=True)
+                    to.write_bytes(z.read(i))
+            else:
+                run("tar", "xf", f, "-C", src / name, "--strip-components=1", quiet=True)
+        for patch in sorted((u.path / "patches" / name).glob("*.patch")):
+            say(f"  patch {patch.name}")
+            run("git", "apply", "--whitespace=nowarn", patch, cwd=src / name, quiet=True, env={"GIT_CEILING_DIRECTORIES": str(src)} if "git" in s else {"GIT_DIR": "/nonexistent"})
+
+
+def compile_unit(u, pins, project, cache, outs):
+    """Runs build.sh once per architecture in Boatyard's container, which sees only `project`."""
+    yard = boatyard()
+    lines = [f"glibc {pins.get('glibc', '2.35')}"] + [f"tool {p}" for p in pins.get("tools", [])] + list(pins.get("packages", []))
+    (project / "boatyard.packages").write_text("\n".join(lines) + "\n")
+    fetch_sources(u, pins, project, cache)
+    shutil.copyfile(u.path / "build.sh", project / "build.sh")
+    if (project / "build").exists():
+        shutil.rmtree(project / "build")
+    here = pathlib.Path(os.path.abspath(project))
+    for arch in u.arches():
+        say(f"building {u.name} for {arch}")
+        (project / "run.sh").write_text(RUN_SH.format(arch=arch, project=here, out=outs[arch]))
+        run(yard, YARD[arch], "bash", "run.sh", cwd=here)
+    return yard
+
+
+def files_hash(files):
+    """One hash for what's inside, whatever the zip itself looks like: {name: path}"""
+    return sha256("\n".join(f"{file_hash(p)}  {n}" for n, p in sorted(files.items())).encode())
+
+
+def write_zip(files, dest):
+    """{name in the zip: path}. Same files, same zip: fixed dates, order and permissions."""
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    with zipfile.ZipFile(dest, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
+        for name, p in sorted(files.items(), key=lambda f: f[0].lower()):
+            i = zipfile.ZipInfo(name, DATE)
+            with open(p, "rb") as f:
+                runs = f.read(4) == b"\x7fELF" or name.endswith(".sh")
+                f.seek(0)
+                i.external_attr = (0o100755 if runs else 0o100644) << 16
+                i.compress_type, i.create_system = zipfile.ZIP_DEFLATED, 3
+                i.file_size = p.stat().st_size
+                with z.open(i, "w") as w:
+                    shutil.copyfileobj(f, w, 1 << 20)
+
+
+def unpack_port(url, digest, dest, cache):
+    """A finished zip, laid out as ports/<name>/ in a ports repo would be. Returns the port."""
+    z, files = safe_zip(download(url, digest, cache))
+    jsons = [n for n in files if n.count("/") == 1 and n.endswith("/port.json")]
+    if len(jsons) != 1:
+        raise Problem("the zip needs one <port folder>/port.json. Is it a PortMaster port, with the .sh and the port's folder at the top?")
+    main = jsons[0].split("/")[0]
+    try:
+        raw = json.loads(z.read(files[jsons[0]]).decode("utf-8"))
+        name = re.sub(r"\.zip$", "", str(raw["name"]).lower())
+        items = [str(i).rstrip("/") for i in raw["items"]]
+        if isinstance(raw.get("attr"), dict):
+            raw["attr"]["image"] = None  # filled in when the zip is made
+    except (ValueError, KeyError, TypeError):
+        raise Problem("the zip's port.json can't be read, or has no name and items")
+    if not NAME.match(name):
+        raise Problem(f"the port.json's name {name!r} can't be a port's name")
+    u = Port(name, dest)
+    fresh(u.path)
+    for n, i in files.items():
+        first, _, inner = n.partition("/")
+        if first not in items:
+            continue
+        to = u.path / n
+        if first == main and inner == "port.json":
+            (u.path / "port.json").write_text(json.dumps(raw, indent=2, ensure_ascii=False) + "\n", "utf-8")
+            continue
+        if first == main and inner.lower() == f"{name}.md":
+            to = u.path / "README.md"
+        elif first == main and "/" not in inner and LISTING.match(inner) and inner.lower() != "readme.md":
+            to = u.path / inner
+        to.parent.mkdir(parents=True, exist_ok=True)
+        with z.open(i) as r, open(to, "wb") as w:
+            shutil.copyfileobj(r, w, 1 << 20)
+    return u
+
+
+def whole(u, work, cache=None):
+    """The whole port behind an entry: what source.toml points at, with this repo's copy of the files beside the folder.
+    In a ports repo that's simply the port itself."""
+    pin = u.pin()
+    if not pin:
+        return u
+    cache = cache or u.root / ".work/cache"
+    if "zip" in pin:
+        got = unpack_port(pin["zip"], pin["sha256"], work, cache)
+        if got.name != u.name:
+            raise Problem(f"{pin['zip']} is {got.name}, not {u.name}")
+    else:
+        say(f"{u.id}: from {pin['repo']} at {pin['commit'][:10]}")
+        checkout(pin["repo"], pin["commit"], work, only=[u.id])
+        got = type(u)(u.name, work)
+        if not got.exists:
+            raise Problem(f"{pin['repo']} has no {u.id}/ at that commit")
+    for p in got.path.iterdir():  # the entry decides about these, also when it no longer has one
+        if p.is_file() and p.name not in RECIPE:
+            p.unlink()
+    for p in u.path.iterdir():
+        if p.is_file() and p.name != "source.toml" and p.name not in RECIPE:
+            shutil.copyfile(p, got.path / p.name)
+    return got
+
+
+def port_files(u, info, stage):
+    """What goes in the zip, in PortMaster's layout: {name: path}"""
+    main = u.dirs(info)[0]
+    files = {p.relative_to(stage).as_posix(): p for p in stage.rglob("*") if p.is_file()}
+    made = stage.parent / "port.json"
+    # without the picture names, so a new cover is only a change to the listing
+    made.write_text(json.dumps({**info, "attr": {**info["attr"], "image": {}}}, indent=4), "utf-8")
+    files[f"{main}/port.json"] = made
+    for p in sorted(u.path.iterdir()):
+        if p.name in info["items"] and p.is_file():
+            files[p.name] = p
+        elif p.name.lower() == "readme.md":
+            files[f"{main}/{u.name}.md"] = p
+        elif LISTING.match(p.name) and p.name.lower() != "port.json":
+            files[f"{main}/{p.name}"] = p
+    return files
+
+
+def build_port(u, out, work, cache):
+    info, recipe = u.info(), u.recipe()
+    stage = fresh(work / "zip")
+    for d in u.dirs(info):
+        if (u.path / d).is_dir():
+            copy_tree(u.path / d, stage / d)
+    for name, f in recipe.get("files", {}).items():
+        to = stage / name
+        to.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(download(f["url"], f["sha256"], cache), to)
+    join_parts(stage)
+    programs = lambda: {p.relative_to(stage).as_posix(): file_hash(p) for p in stage.rglob("*") if p.is_file() and is_elf(p)}
+    supplied = programs()
+    main = u.dirs(info)[0]
+    (stage / main).mkdir(exist_ok=True)
+    if u.compiled:
+        compile_unit(u, recipe, work, cache, {a: f"zip/{main}" for a in u.arches()})
+        run(boatyard(), "check", f"zip/{main}", cwd=os.path.abspath(work))
+    files = port_files(u, info, stage)
+    dest = pathlib.Path(out) / f"{u.name}.zip"
+    write_zip(files, dest)
+    now = programs()
+    built = sorted(n for n, h in now.items() if supplied.get(n) != h)
+    played = {n: p for n, p in files.items() if not (n.count("/") == 1 and LISTING.match(n.split("/")[1])) and n != f"{main}/{u.name}.md"}
+    made = {"files": [dest.name], "built": built, "supplied": sorted(set(now) - set(built)), "files_hash": files_hash(played)}
+    return dest, made
+
+
+def build_runtime(u, out, work, cache):
+    if not u.compiled:
+        raise Problem(f"{u.id} is a legacy runtime from PortMaster-New: it can only be changed by giving it a recipe")
+    pins = u.recipe()
+    pins["tools"] = sorted({*pins.get("tools", []), "squashfs-tools"})
+    outs = {a: f"root/{a}" for a in u.arches()}
+    yard = compile_unit(u, pins, work, cache, outs)
+    names, hashes = [], {}
+    for a, folder in outs.items():
+        run(yard, "check", folder, cwd=os.path.abspath(work))
+        name = u.file_name(a)
+        run(yard, "x86", "mksquashfs", folder, name, "-all-root", "-noappend", "-comp", "gzip", "-quiet", "-no-progress", "-mkfs-time", "0", "-all-time", "0", cwd=os.path.abspath(work))
+        pathlib.Path(out).mkdir(parents=True, exist_ok=True)
+        shutil.move(str(work / name), str(pathlib.Path(out) / name))
+        names.append(name)
+        hashes.update({f"{a}/{p.relative_to(work / folder).as_posix()}": p for p in (work / folder).rglob("*") if p.is_file()})
+    return pathlib.Path(out) / names[0], {"files": names, "built": sorted(n for n, p in hashes.items() if is_elf(p)), "supplied": [], "files_hash": files_hash(hashes)}
+
+
+def build(u, out, **about):
+    """Builds it into `out`, with a <name>.build.json that says what it is. Returns that."""
+    out, work, cache = pathlib.Path(out), u.root / ".work" / u.id, u.root / ".work/cache"
+    if work.exists():
+        shutil.rmtree(work)
+    work.mkdir(parents=True)
+    all_of_it = whole(u, u.root / ".work/whole", cache)
+    dest, made = (build_port if u.kind == "ports" else build_runtime)(all_of_it, out, work, cache)
+    about = {"version": 1, "kind": u.kind, "name": u.name, "build_hash": u.build_hash(), "compiled": all_of_it.compiled, **about, **made}
+    about["files"] = {n: {"size": (out / n).stat().st_size, "md5": file_hash(out / n, "md5"), "sha256": file_hash(out / n)} for n in made["files"]}
+    if u.kind == "ports":
+        about["runtimes"] = u.info()["attr"]["runtime"]
+    (out / f"{u.name}.build.json").write_text(json.dumps(about, indent=2) + "\n")
+    return about

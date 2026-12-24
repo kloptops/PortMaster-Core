@@ -1,0 +1,21 @@
+# After a merge: ships the zips that were tested in the pull request, and publishes ports.json. Nothing is built here.
+# Only this repo does this. In anybody's fork it's switched off, so there's never a second ports.json.
+name: Release
+on:
+  push:
+    branches: [main]
+    paths: ["ports/**", "runtimes/**"]
+  workflow_dispatch:
+permissions: {}
+concurrency: {group: release}
+jobs:
+  release:
+    if: ${{ !github.event.repository.fork }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions: {contents: write, pull-requests: write, issues: write}
+    env: {GH_TOKEN: "${{ github.token }}", PYTHONPATH: tools}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - run: python3 -m core.ci release

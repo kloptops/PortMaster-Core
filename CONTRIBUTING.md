@@ -1,0 +1,104 @@
+# Your first port
+
+You need a GitHub account and a port that runs on your device. You don't need to know git.
+
+## 1. Get your own ports repo (once)
+
+1. Open [PortMaster-Ports](https://github.com/kloptops/PortMaster-Ports) and press **Use this template**, then **Create a new repository**. Make it public.
+2. In your new repo, delete the example ports in `ports/` and `runtimes/` if you don't want them.
+
+One repo holds all your ports, however many you make.
+
+## 2. Put your port in it
+
+Your port is one folder:
+
+```
+ports/
+  mygame/
+    My Game.sh           starts the game
+    port.json            what PortMaster shows
+    README.md            thanks, and the controls
+    gameinfo.xml         the same for the device's own menu
+    screenshot.jpg       640x480
+    cover.jpg            640x480
+    mygame/              the game itself, with its licenses in mygame/licenses/
+```
+
+**In the browser:** open your repo, press **Add file**, then **Upload files**, and drag the `ports` folder in. Press **Commit changes**.
+(Files over 25 MB don't go this way: use the next one.)
+
+**On your computer:** this makes those files for you and checks them.
+
+```shell
+./port new mygame "My Game"     # makes the folder, with everything to fill in
+./port check                    # what's missing?
+./port share                    # puts it on GitHub
+```
+
+It needs [git](https://git-scm.com) and [Python](https://python.org), and once, so GitHub knows you: install
+[GitHub's own tool](https://cli.github.com) and run `gh auth login`. On Windows, type `python port` instead of `./port`.
+
+## 3. Get the test zip
+
+A few minutes later there's a zip on your repo's **Releases** page. It has its own link: post it on Discord and let people try it. Every change you
+make gets a new zip with a new link, so everybody knows which one they tested.
+
+No zip? Look at the **Actions** tab: a red cross says what to fix.
+
+## 4. Send it
+
+On the test zip's page, press **Send it to PortMaster**. Say what you tested it on and press **Create**.
+
+That's all. A pull request appears by itself. One comment there always says what happens next, and for whom.
+
+## If they ask for changes
+
+Change it in your repo, wait for the new test zip, then write `/update` as a comment on the pull request.
+
+If somebody from the crew fixed something themselves, that stays. To get it into your repo as well: `./port pull mygame`.
+
+## A new version, later
+
+The same: change it, test the new zip, send it.
+
+---
+
+## More
+
+**I have a finished zip and no repo.** Attach it to a release in any GitHub repo of yours, and send the link to that.
+
+**I only want to fix a text or a picture.** Edit it right here on GitHub: open the file, press the pencil, then "Propose changes".
+
+**Compiling it from source.** Put a recipe beside the port's folder and GitHub compiles it, for free, with nothing to install:
+
+```toml
+# ports/mygame/build.toml
+glibc = "2.31"                      # 2.31 also runs on older firmware; leave it out for 2.35
+packages = ["libfreetype-dev"]      # what it needs, by its Ubuntu name
+
+[source.mygame]
+git = "https://github.com/them/mygame.git"
+rev = "04a6b5e7bf0dcaf6c3dc431f7a0bc3b5783c79cb"    # always a full commit, never "latest"
+```
+
+```bash
+# ports/mygame/build.sh: runs once for each architecture in port.json
+cmake -S "$SRC/mygame" -B "$BUILD/mygame"       # $SRC has the sources from build.toml
+cmake --build "$BUILD/mygame"
+$STRIP -o "$PORT/mygame.$ARCH" "$BUILD/mygame/mygame"    # what goes in $PORT ships
+```
+
+Your own changes to the source go in `patches/mygame/*.patch`. PortMaster then compiles it too, so players don't have to trust anybody's binary.
+See `ports/fallout2` for a real one.
+
+**A runtime,** shared by several ports, is the same recipe in `runtimes/NAME/`, plus a `runtime.json`. See `runtimes/gemrb_0.9.5`. Send it before the ports that need it.
+
+**Really big files.** GitHub refuses files over 100 MB. Attach them to a release and list them in `build.toml`:
+
+```toml
+[files]
+"mygame/data.pak" = { url = "https://github.com/you/your-ports/releases/download/data-1/data.pak", sha256 = "..." }
+```
+
+**What may be ported** hasn't changed: no paid game data, no leaked code, and a license for everything.
