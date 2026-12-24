@@ -512,7 +512,9 @@ def cmd_open(a):
     if open_pr:
         number = open_pr[0]["number"]
     else:
-        body = (f"Sent by @{by}" + (f" in #{a.issue}" if a.issue else "") + ".\n\n" + hide({"by": by, "repo": sent["repo"], "unit": u.id}, "sent"))
+        said = re.search(r"### What's new, and what did you test it on\?\s+(.*?)(?=\n### |\Z)", os.environ.get("BODY", "").replace("\r", ""), re.S)
+        said = plain(said[1].strip())[:8000] if said and said[1].strip() != "_No response_" else ""
+        body = (f"Sent by @{by}" + (f" in #{a.issue}" if a.issue else "") + ".\n\n" + (said + "\n\n" if said else "") + hide({"by": by, "repo": sent["repo"], "unit": u.id}, "sent"))
         number = api(f"repos/{REPO}/pulls", "POST", title=message, head=branch, base="main", body=body, maintainer_can_modify=True)["number"]
         if not sent["repo"]:
             api(f"repos/{REPO}/issues/{number}/labels", "POST", labels=["from a zip"])
