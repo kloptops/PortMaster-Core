@@ -43,6 +43,7 @@ Python 3.8 or newer, nothing to install. `PYTHONPATH=tools python3 -m unittest d
 | | |
 |---|---|
 | `tools/core/unit.py` | what a port is, what's wrong with it, and its build hash (does a change need a new zip?) |
+| `tools/core/details.py` | the texts in `port.json`, and `gameinfo.xml` |
 | `tools/core/build.py` | fetching, compiling with [Boatyard](https://github.com/kloptops/boatyard), and the zip |
 | `tools/core/layout.py` | how a port looks here, `files.txt`, and what a reviewer should look at first |
 | `tools/core/send.py` | bringing a port in, keeping what reviewers changed |

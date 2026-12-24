@@ -51,6 +51,15 @@ On the test zip's page, press **Send it to PortMaster**. Say what you tested it 
 
 That's all. A pull request appears by itself. One comment there always says what happens next, and for whom.
 
+## The texts
+
+- **`desc` and `inst`** are what devices show: plain text. **`desc_md` and `inst_md`** are what the website shows, with **bold**, lists and links. Leave those out if
+  they'd say the same.
+- **`gameinfo.xml`** fills in the device's own menu. It needs one `<game>` for each script, with the script's exact name.
+- **`availability`:** `full` everything is in the port, `demo` a demo is, `free` the player adds files that are free, `paid` files they bought.
+
+`./port check` tells you what's wrong, before anybody else sees it.
+
 ## If they ask for changes
 
 Change it in your repo, wait for the new test zip, then write `/update` as a comment on the pull request.
@@ -98,6 +107,8 @@ While it compiles there's no network: everything it needs is in `build.toml`. If
 
 **Go, Rust, Pascal, .NET, or anything that won't cross-compile:** add `native = true`. It's then compiled in a plain Debian 11 (`glibc = "2.31"`) or Ubuntu 22.04 on a real ARM
 machine, so the commands from your own notes usually work as they are. `packages` are installed with apt. Newer compilers go in `[source.*]`, like Go's own tar.gz.
+
+**It only compiles with Clang:** add `compiler = "clang"`. **It's only 32-bit:** put `"armhf"` in port.json's `arch`. `$CC`, CMake and the rest are set up for both.
 
 Helpers in `build.sh`: `ship_libs PROGRAM` puts the libraries it needs, and firmware doesn't have, in the port's `libs.$ARCH/`. `try_it PROGRAM` runs something you just built.
 

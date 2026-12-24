@@ -15,7 +15,7 @@ def port_json(raw, bad):
     attr = raw.get("attr") if isinstance(raw.get("attr"), dict) else {}
     kinds = ("free", "full", "demo", "paid")
     if not attr.get("availability"):
-        bad("port.json", "availability isn't filled in", "free: a free game. full: the whole game is in the port. demo: only a demo is. paid: the player buys it.", "WARN")
+        bad("port.json", "availability isn't filled in", "full: everything is in the port. demo: a demo is. free: the player adds files that are free. paid: the player adds files they bought.", "WARN")
     elif attr["availability"] not in kinds:
         bad("port.json", f"availability is {attr['availability']!r}", f"It's one of {', '.join(kinds)}.")
     text = {k: attr.get(k) for k in ("desc", "inst", "desc_md", "inst_md")}
