@@ -71,7 +71,9 @@ def check(u, core, entry=False, zipped=None):
             with tempfile.TemporaryDirectory(prefix="core-list-") as t:
                 theirs = whole(u, pathlib.Path(t) / "theirs", u.root / ".work/cache", ours=False)
                 layout.lay_out(theirs, pathlib.Path(t) / "laid", u.root / ".work/cache")
-                if layout.read_list(u.path) != layout.read_list(pathlib.Path(t) / "laid"):
+                old = type(u)(u.name, ROOT)  # a list from before we learned to look deeper isn't this pull request's doing
+                same = old.exists and old.path != u.path and old.pin() == u.pin() and layout.read_list(old.path) == layout.read_list(u.path)
+                if not same and layout.read_list(u.path) != layout.read_list(pathlib.Path(t) / "laid"):
                     found.append({"level": "ERROR", "file": layout.FILES, "line": 0, "message": "isn't what's really in the port", "fix": "Send the port again: the bot writes this list.", "rule": "layout"})
             for n, (_, kind, _) in layout.read_list(u.path).items():
                 if "NOT LOOKED INTO" in kind:

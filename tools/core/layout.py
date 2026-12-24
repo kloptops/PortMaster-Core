@@ -7,6 +7,7 @@ from whichever repo:
 
 The bot writes these when a port is sent. The checks make them again and compare, so the list can't say something else than the port."""
 import bz2
+import contextlib
 import io
 import lzma
 import hashlib
@@ -88,15 +89,46 @@ def what(name, head):
         return "script"
     if archive(head):
         return "archive"
-    return pathlib.PurePosixPath(name).suffix.lstrip(".").lower() or "data"
+    return pathlib.PurePosixPath(name.rsplit(" > ", 1)[-1]).suffix.lstrip(".").lower() or "data"
 
 def archive(head):
     return ("zip" if head[:4] in (b"PK\3\4", b"PK\5\6") else "7z" if head[:6] == b"7z\xbc\xaf\x27\x1c" else "squashfs" if head[:4] == b"hsqs" else
             "gz" if head[:2] == b"\x1f\x8b" else "bz2" if head[:3] == b"BZh" else "xz" if head[:6] == b"\xfd7zXZ\0" else "rar" if head[:4] == b"Rar!" else
-            "tar" if head[257:262] == b"ustar" else None)
+            "tar" if head[257:262] == b"ustar" else "zst" if head[:4] == b"\x28\xb5\x2f\xfd" else "lz4" if head[:4] == b"\x04\x22\x4d\x18" else "cab" if head[:4] == b"MSCF" else
+            "cpio" if head[:5] == b"07070" else "deb" if head[:21] == b"!<arch>\ndebian-binary" else "iso" if head[32769:32774] == b"CD001" else
+            "erofs" if head[1024:1028] == b"\xe2\xe1\xf5\xe0" else "ext" if head[0x438:0x43a] == b"\x53\xef" and head[:1024].count(0) == 1024 else None)
+
+
+HEAD = 40000  # how much of a file it takes to know all of those
+ELF = re.compile(rb"\x7fELF[\x01\x02][\x01\x02]\x01")
+
+
+def hiding(before, block):
+    """A program somewhere inside a file that isn't one"""
+    data = before + block
+    return any(int.from_bytes(data[m.start() + 18:m.start() + 20], "little") in MACHINES for m in ELF.finditer(data) if len(data) > m.start() + 20)
+
+
+def zip_at_the_end(tail):
+    """unzip reads a zip from its end, so a picture with one stuck to it is a zip as well"""
+    i = tail.rfind(b"PK\5\6")
+    return i >= 0 and len(tail) >= i + 22 and int.from_bytes(tail[i + 10:i + 12], "little") > 0 and int.from_bytes(tail[i + 20:i + 22], "little") == len(tail) - i - 22
+
+
+def climbs(name, link=None):
+    """Would unpacking this write outside the folder?"""
+    bad = lambda t: t.startswith("/") or ".." in t.split("/") or re.match(r"^[A-Za-z]:", t)
+    if link is None:
+        return bad(name.replace("\\", "/"))
+    depth = name.count("/")
+    for part in link.split("/"):
+        depth += -1 if part == ".." else part not in ("", ".")
+        if depth < 0:
+            return True
+    return link.startswith("/")
 
 def matters(kind):
-    return "program" in kind or kind in ("script", "archive")
+    return "program" in kind or "a zip in it" in kind or "outside" in kind or kind in ("script", "archive")
 
 class Gunzip(io.RawIOBase):
     """Like gunzip: every part of a .gz, and whatever follows the last one is ignored rather than an error"""
@@ -130,6 +162,17 @@ class Gunzip(io.RawIOBase):
 class CantOpen(Exception):
     pass
 
+
+@contextlib.contextmanager
+def unzstd(path, _):
+    if not shutil.which("zstd"):
+        raise CantOpen("there's no program here to open it")
+    with subprocess.Popen(["zstd", "-dcq", str(path)], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL) as p:
+        yield p.stdout
+        p.stdout.read()
+    if p.returncode:
+        raise CantOpen("it's damaged")
+
 def inside(path, kind, work):
     """Yields (name, size, file) of what's in an archive"""
     if kind == "zip":
@@ -139,12 +182,17 @@ def inside(path, kind, work):
                     if not i.is_dir():
                         if i.flag_bits & 1:
                             raise CantOpen("it has a password")
+                        if (i.external_attr >> 16) & 0o170000 == 0o120000:
+                            to = z.read(i).decode("utf-8", "replace")
+                            if climbs(i.filename, to):
+                                yield i.filename, 0, f"link to {to}, outside the folder"
+                            continue
                         with z.open(i) as f:
                             yield i.filename, i.file_size, f
         except (zipfile.BadZipFile, NotImplementedError, EOFError, OSError, ValueError, RuntimeError, zlib.error) as e:
             raise CantOpen(str(e) or "it's damaged")
-    elif kind in ("gz", "bz2", "xz", "tar"):
-        opener = {"gz": lambda p, m: io.BufferedReader(Gunzip(open(p, m)), 1 << 16), "bz2": bz2.open, "xz": lzma.open, "tar": open}[kind]
+    elif kind in ("gz", "bz2", "xz", "tar", "zst"):
+        opener = {"zst": unzstd, "gz": lambda p, m: io.BufferedReader(Gunzip(open(p, m)), 1 << 16), "bz2": bz2.open, "xz": lzma.open, "tar": open}[kind]
         try:
             with opener(path, "rb") as f:
                 head = f.peek(512)[:512] if hasattr(f, "peek") else f.read(512)
@@ -153,20 +201,22 @@ def inside(path, kind, work):
                         for m in t:
                             if m.isfile():
                                 yield m.name, m.size, t.extractfile(m)
+                            elif m.issym() and climbs(m.name, m.linkname) or m.islnk() and climbs(m.linkname):
+                                yield m.name, 0, f"link to {m.linkname}, outside the folder"
                 else:
-                    yield re.sub(r"\.(gz|bz2|xz)$", "", pathlib.Path(path).name), None, f
+                    yield re.sub(r"\.(gz|bz2|xz|zst)$", "", pathlib.Path(path).name), None, f
         except (OSError, EOFError, tarfile.TarError, lzma.LZMAError, zlib.error, ValueError) as e:
             raise CantOpen(str(e) or "it's damaged")
-    elif kind in ("7z", "squashfs"):
-        tool = shutil.which("7zz") or shutil.which("7z") if kind == "7z" else shutil.which("unsquashfs")
+    elif kind in ("7z", "squashfs", "cab", "cpio", "deb", "iso", "ext"):
+        tool = shutil.which("7zz") or shutil.which("7z") if kind != "squashfs" else shutil.which("unsquashfs")
         if not tool:
             raise CantOpen("there's no program here to open it")
         out = pathlib.Path(tempfile.mkdtemp(dir=work))
         try:
-            args = [tool, "x", "-y", "-p", f"-o{out}", str(path)] if kind == "7z" else [tool, "-q", "-n", "-no-xattrs", "-f", "-d", str(out / "x"), str(path)]
+            args = [tool, "x", "-y", "-p", f"-o{out}", str(path)] if kind != "squashfs" else [tool, "-q", "-n", "-no-xattrs", "-f", "-d", str(out / "x"), str(path)]
             if subprocess.run(args, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=900).returncode:
                 raise CantOpen("it's damaged, or has a password")
-            root = out if kind == "7z" else out / "x"
+            root = out if kind != "squashfs" else out / "x"
             for p in sorted(root.rglob("*")):
                 if p.is_file() and not p.is_symlink():
                     with open(p, "rb") as f:
@@ -178,15 +228,17 @@ def inside(path, kind, work):
 
 def describe(name, sources, work, depth=0):
     """The lines about one file: [(name, size, kind, fingerprint)]"""
-    h, total, head, whole = hashlib.sha256(), 0, b"", None
+    h, total, head, whole, tail, program = hashlib.sha256(), 0, b"", None, b"", False
     try:
         for s in sources:
             f = open(s, "rb") if isinstance(s, pathlib.Path) else s
             for block in iter(lambda: f.read(1 << 20), b""):
                 if not total:
-                    head = block[:512]
+                    head = block[:HEAD]
                     if archive(head) and (len(sources) > 1 or f is s):
                         whole = tempfile.TemporaryFile(dir=work)  # to be opened below, it has to be a file
+                if head[:4] != b"\x7fELF" and not archive(head):
+                    program, tail = program or hiding(tail[-32:], block), (tail + block)[-66000:]
                 total += len(block)
                 if total > OPENED:
                     raise CantOpen("it unpacks to more than 4 GB")
@@ -195,7 +247,13 @@ def describe(name, sources, work, depth=0):
                     whole.write(block)
             if f is not s:
                 f.close()
-        return lines_about(name, sources, work, depth, size(total), h.hexdigest()[:16], head, whole)
+        rows = lines_about(name, sources, work, depth, size(total), h.hexdigest()[:16], head, whole)
+        more = [what for what, there in (("a program in it", program), ("a zip in it", zip_at_the_end(tail))) if there]
+        if more:
+            rows[0] = (*rows[0][:2], f"{rows[0][2]} with {' and '.join(more)}", rows[0][3])
+        if depth and climbs(name.rsplit(" > ", 1)[1]):
+            rows[0] = (*rows[0][:2], f"{rows[0][2]}, unpacks outside the folder", rows[0][3])
+        return rows
     except (zlib.error, lzma.LZMAError, EOFError, OSError, zipfile.BadZipFile, tarfile.TarError, RuntimeError) as e:
         if depth:  # inside an archive: that one is damaged
             raise CantOpen(str(e) or "it's damaged")
@@ -222,8 +280,8 @@ def lines_about(name, sources, work, depth, how_big, mark, head, whole):
             opened = 0
             for n, _, f in inside(real.name, fmt, work):
                 count += 1
-                n = re.sub(r"^[\w]{8}-", "", n) if depth == 0 and fmt in ("gz", "bz2", "xz") and count == 1 and "/" not in n else n
-                sub = describe(f"{name} > {n}", [f], work, depth + 1)
+                n = re.sub(r"^[\w]{8}-", "", n) if depth == 0 and fmt in ("gz", "bz2", "xz", "zst") and count == 1 and "/" not in n else n
+                sub = [(f"{name} > {n}", size(0), f, "-")] if isinstance(f, str) else describe(f"{name} > {n}", [f], work, depth + 1)
                 opened += 1
                 found.append(sub)
                 if opened > 200000:

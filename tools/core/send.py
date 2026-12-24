@@ -90,7 +90,7 @@ def bring_in(root, pin, kind="ports", name=None, owners=()):
         (t / "ours").mkdir(exist_ok=True)
         listed = (t / "theirs" / layout.FILES)
         listed = listed.read_text("utf-8") if listed.is_file() else ""
-        if u.exists and old_pin and "repo" in pin and old_pin.get("repo") == pin["repo"] and layout.read_list(u.path) == layout.read_list(t / "theirs"):
+        if u.exists and old_pin and "repo" in pin and old_pin.get("repo") == pin["repo"] and layout.read_list(t / "base") == layout.read_list(t / "theirs"):
             # Only readable files changed, and those are here: the port stays pinned where it is, so a new text doesn't make a new zip
             sent = pin["commit"] if pin["commit"] != old_pin["commit"] else None
             pin = old_pin
