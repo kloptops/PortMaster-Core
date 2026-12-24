@@ -87,7 +87,7 @@ class Unit:
         """What's compiled and how. The same recipe makes the same programs, so they needn't be compiled again for a fix in the script."""
         if not self.compiled:
             return None
-        r = {k: v for k, v in self.recipe().items() if k in ("glibc", "packages", "tools", "source", "online", "native")}
+        r = {k: v for k, v in self.recipe().items() if k in ("glibc", "packages", "tools", "source", "online", "native", "compiler")}
         files = {self.rel(p): file_hash(p) for p in self.files() if self.rel(p).split("/")[0] in ("build.sh", "patches")}
         return sha256(json.dumps([r, self.arches(), files], sort_keys=True).encode())
 
@@ -233,7 +233,7 @@ def recipe_problems(u, bad):
         r = u.recipe()
     except Problem as e:
         return bad("build.toml", str(e), "Check the quotes and brackets on that line.")
-    known = {"glibc", "packages", "tools", "files", "get", "source", "include", "online", "native"}
+    known = {"glibc", "packages", "tools", "files", "get", "source", "include", "online", "native", "compiler"}
     for k in set(r) - known:
         bad("build.toml", f"has '{k}', which means nothing here", f"Use only: {', '.join(sorted(known))}.")
     for i in r.get("include", []):
@@ -261,6 +261,8 @@ def recipe_problems(u, bad):
             bad("build.toml", f"{p!r} isn't a package name", "Names are like libfreetype-dev.")
     if "online" in r and not (isinstance(r["online"], str) and len(r["online"]) > 5):
         bad("build.toml", "`online` has to say why", 'Like online = "cargo gets the crates in Cargo.lock". Leave it out if you can: then nothing can be downloaded while it compiles.')
+    if r.get("compiler", "gcc") not in ("gcc", "clang"):
+        bad("build.toml", f"compiler {r['compiler']!r} isn't one we have", '"clang", or leave it out for GCC 13.')
     if r.get("native") not in (None, True, False):
         bad("build.toml", "`native` is true or left out", "native = true")
     if u.compiled and u.kind == "ports":

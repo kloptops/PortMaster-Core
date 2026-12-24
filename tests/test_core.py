@@ -225,22 +225,23 @@ class Building(Case):
         self.addCleanup(os.environ.pop, "CORE_RECORDS")
 
     def test_an_include_adds_its_files(self):
-        self.include({"loader.aarch64": b"\x7fELF loader", "lib/x.so": "x"})
+        self.include({"aarch64/loader.aarch64": b"\x7fELF loader", "aarch64/lib/x.so": "x", "aarch64/licenses/L": "l", "armhf/licenses/L": "l", "armhf/loader.armhf": "not for this port"})
         self.push(**{"build.toml": 'include = ["loader-1.0"]\n'})
         a = build.build(unit.Port("mygame", self.repo), self.t / "a")
         z = zipfile.ZipFile(self.t / "a/mygame.zip")
         self.assertEqual(z.read("mygame/loader.aarch64"), b"\x7fELF loader")
         self.assertIn("mygame/lib/x.so", z.namelist())
+        self.assertNotIn("mygame/loader.armhf", z.namelist())
         self.assertEqual((a["includes"], a["supplied"], a["built"]), (["loader-1.0"], [], []))
 
     def test_an_include_and_a_copy_of_your_own(self):
-        self.include({"loader.aarch64": "x"})
+        self.include({"aarch64/loader.aarch64": "x"})
         self.push(**{"build.toml": 'include = ["loader-1.0"]\n', "mygame/loader.aarch64": "mine"})
         with self.assertRaisesRegex(unit.Problem, "delete mygame/loader.aarch64"):
             build.build(unit.Port("mygame", self.repo), self.t / "a")
 
     def test_an_include_nobody_has(self):
-        self.include({"x": "x"})
+        self.include({"aarch64/x": "x"})
         self.push(**{"build.toml": 'include = ["loader-2.0"]\n'})
         with self.assertRaisesRegex(unit.Problem, "no include called loader-2.0"):
             build.build(unit.Port("mygame", self.repo), self.t / "a")

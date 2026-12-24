@@ -255,7 +255,7 @@ def compile_arch(u, project, cache, arch):
         engine, tag = native_image(glibc, arch, [*pins.get("packages", []), *pins.get("tools", [])])
         run(engine, "run", "--rm", "--platform", PLATFORM[arch], *(["--network", "none"] if offline else []), "-v", f"{here}:{here}", "-w", here, "-u", f"{os.getuid()}:{os.getgid()}", tag, "bash", "run.sh")
     else:
-        lines = [f"glibc {glibc}"] + [f"tool {p}" for p in pins.get("tools", [])] + (["arch armhf"] if "armhf" in u.arches() else []) + list(pins.get("packages", []))
+        lines = [f"glibc {glibc}"] + [f"tool {p}" for p in pins.get("tools", [])] + (["arch armhf"] if "armhf" in u.arches() else []) + (["compiler clang"] if pins.get("compiler") == "clang" else []) + list(pins.get("packages", []))
         (project / "boatyard.packages").write_text("\n".join(lines) + "\n")
         run(boatyard(), YARD[arch], "bash", "run.sh", cwd=here, env={"BOATYARD_NETWORK": "none"} if offline else {})
     theirs = ready_made(project)
@@ -493,12 +493,17 @@ def released_include(name, cache):
 
 
 def add_includes(u, recipe, stage, cache):
-    """Puts the files of each include in the port's folder. Returns {name in the zip: include}"""
+    """Puts the files of each include in the port's folder, for the machines the port is for. Returns {name in the zip: include}"""
     came, main = {}, u.dirs()[0]
     for name in recipe.get("include", []):
         z, files = safe_zip(released_include(name, cache))
+        has = {n.split("/")[0] for n in files}
+        want = [a for a in u.arches() if a in has] or sorted(has)
         for n, i in files.items():
+            arch, n = n.split("/", 1)
             to = f"{main}/{n}"
+            if arch not in want or came.get(to) == name and (stage / to).read_bytes() == z.read(i):
+                continue
             if to in came:
                 raise Problem(f"{n} is in both {came[to]} and {name}")
             if (u.path / to).exists():
@@ -524,11 +529,11 @@ def ready_made(project):
 def build_include(u, out, work, cache):
     if not u.compiled:
         raise Problem(f"{u.id} has no recipe")
-    _, theirs = bring_together(u, work, fresh(work / "zip"))
-    files = {p.relative_to(work / "zip").as_posix(): p for p in sorted((work / "zip").rglob("*")) if p.is_file()}
+    _, theirs = bring_together(u, work, fresh(work / "zip"))  # also says if a file is different for each
+    files = {p.relative_to(work / "made").as_posix(): p for a in u.arches() for p in sorted((work / "made" / a).rglob("*")) if p.is_file()}
     dest = pathlib.Path(out) / u.outputs()[0]
     write_zip(files, dest)
-    programs = {n: n in theirs for n, p in files.items() if is_elf(p)}
+    programs = {n: n.split("/", 1)[1] in theirs for n, p in files.items() if is_elf(p)}
     return dest, {"files": [dest.name], "built": sorted(n for n, t in programs.items() if not t), "supplied": sorted(n for n, t in programs.items() if t), "files_hash": files_hash(files)}
 
 
