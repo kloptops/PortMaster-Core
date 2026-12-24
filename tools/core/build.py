@@ -247,6 +247,16 @@ RUN echo 'Acquire::Retries "6";' > /etc/apt/apt.conf.d/80patient && {ARCHIVE if 
     return engine, tag
 
 
+def run_build(u, project, pins, here, glibc, arch, offline):
+    if pins.get("native"):
+        engine, tag = native_image(glibc, arch, [*pins.get("packages", []), *pins.get("tools", [])])
+        run(engine, "run", "--rm", "--platform", PLATFORM[arch], *(["--network", "none"] if offline else []), "-v", f"{here}:{here}", "-w", here, "-u", f"{os.getuid()}:{os.getgid()}", tag, "bash", "run.sh")
+    else:
+        lines = [f"glibc {glibc}"] + [f"tool {p}" for p in pins.get("tools", [])] + (["arch armhf"] if "armhf" in u.arches() else []) + (["compiler clang"] if pins.get("compiler") == "clang" else []) + list(pins.get("packages", []))
+        (project / "boatyard.packages").write_text("\n".join(lines) + "\n")
+        run(boatyard(), YARD[arch], "bash", "run.sh", cwd=here, env={"BOATYARD_NETWORK": "none"} if offline else {})
+
+
 def compile_arch(u, project, cache, arch):
     """Runs build.sh for one architecture. What it leaves in $PORT is in project/made/<arch>. Returns what of that was ready-made in the sources."""
     pins, here = u.recipe(), pathlib.Path(os.path.abspath(project))
@@ -261,13 +271,12 @@ def compile_arch(u, project, cache, arch):
     (project / "run.sh").write_text(RUN_SH.format(arch=arch, project=here, where=IN_NATIVE if pins.get("native") else IN_BOATYARD))
     # Everything a build uses is pinned and already here, so it doesn't get a network: what isn't in build.toml can't sneak in
     offline = not pins.get("online")
-    if pins.get("native"):
-        engine, tag = native_image(glibc, arch, [*pins.get("packages", []), *pins.get("tools", [])])
-        run(engine, "run", "--rm", "--platform", PLATFORM[arch], *(["--network", "none"] if offline else []), "-v", f"{here}:{here}", "-w", here, "-u", f"{os.getuid()}:{os.getgid()}", tag, "bash", "run.sh")
-    else:
-        lines = [f"glibc {glibc}"] + [f"tool {p}" for p in pins.get("tools", [])] + (["arch armhf"] if "armhf" in u.arches() else []) + (["compiler clang"] if pins.get("compiler") == "clang" else []) + list(pins.get("packages", []))
-        (project / "boatyard.packages").write_text("\n".join(lines) + "\n")
-        run(boatyard(), YARD[arch], "bash", "run.sh", cwd=here, env={"BOATYARD_NETWORK": "none"} if offline else {})
+    hint = ("\nDoes it say \"Could not resolve host\" above? Then it wanted to download something, and there's no network while it compiles. Add that as a [source.NAME] in build.toml "
+            "and tell the build where it is. For CMake's FetchContent that's -DFETCHCONTENT_SOURCE_DIR_NAME=\"$SRC/name\": see ports/fallout1 in PortMaster-Ports.") if offline else ""
+    try:
+        run_build(u, project, pins, here, glibc, arch, offline)
+    except Problem as e:
+        raise Problem(f"{e}{hint}")
     theirs = set(json.loads(sources_list(project).read_text()))
     made = {p.relative_to(project / "made" / arch).as_posix(): p for p in sorted((project / "made" / arch).rglob("*")) if p.is_file() and not p.is_symlink()}
     if not made:

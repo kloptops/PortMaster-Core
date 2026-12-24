@@ -102,7 +102,8 @@ cmake --build "$BUILD/mygame"
 $STRIP -o "$PORT/mygame.$ARCH" "$BUILD/mygame/mygame"    # what goes in $PORT ships
 ```
 
-While it compiles there's no network: everything it needs is in `build.toml`. If the language's own tool has to download things that a lock file pins, say so:
+While it compiles there's no network: everything it needs is in `build.toml`. Some CMake projects download libraries by themselves: pin those as a `[source.NAME]`
+too, and add `-DFETCHCONTENT_SOURCE_DIR_NAME="$SRC/name"`, like [Fallout 1](https://github.com/kloptops/PortMaster-Ports/tree/main/ports/fallout1). If the language's own tool has to download things that a lock file pins, say so:
 `online = "cargo gets the crates in Cargo.lock"`.
 
 **Go, Rust, Pascal, .NET, or anything that won't cross-compile:** add `native = true`. It's then compiled in a plain Debian 11 (`glibc = "2.31"`) or Ubuntu 22.04 on a real ARM
