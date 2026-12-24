@@ -50,9 +50,12 @@ def pr_info(number):
 
 
 def cmd_pr(a):
-    """Which pull request, and which commit of it"""
-    pr = pr_info(a.pr)
-    output(number=pr["number"], sha=pr["sha"], open="true" if pr["open"] else "false")
+    """Which pull request, and which commit of it. After a change we're only told the commit; if a newer one is there, that one's turn comes."""
+    number = a.pr or next((p["number"] for p in pages(f"repos/{REPO}/pulls?state=open") if p["head"]["sha"] == a.sha), None)
+    pr = pr_info(number) if number else None
+    if not pr or not pr["open"]:
+        print("no open pull request is at that commit"); return
+    output(number=pr["number"], sha=pr["sha"])
 
 
 def cmd_check(a):
@@ -93,10 +96,19 @@ def cmd_check(a):
             pass  # already among the findings
         units.append(info)
     pathlib.Path(a.out).write_text(json.dumps({"sha": pr["sha"], "units": units, "other": other}))
-    matrix = [u["id"] for u in units if u["zip"]]
-    output(matrix=matrix, any="true" if matrix else "false", errors=sum(f["level"] == "ERROR" for u in units for f in u["findings"]))
+    # The build label counts for the commit people could read when it was added: the one our comment is already about. After a push the label
+    # goes (see cmd_report), so new code never gets built on an old label.
+    _, state = sticky(a.pr)
+    matrix = unbuilt(units, state)
+    go = matrix and BUILD in pr["labels"] and state.get("sha") == pr["sha"]
+    output(matrix=matrix, build="true" if go else "false")
     for u in units:
         print(u["id"], "|", "zip: " + str(u["zip"]), "|", checker.words(u["findings"]))
+
+
+def unbuilt(units, state):
+    """The units that need a zip and have none yet for what's in the pull request now"""
+    return [u["id"] for u in units if u.get("zip") and state.get("builds", {}).get(u["id"], {}).get("build_hash") != u.get("build_hash")]
 
 
 def sticky(number):
@@ -121,13 +133,16 @@ def finding_lines(found, where, base=""):
 def next_step(state, labels):
     """(state of the check, one line for it, what to do next)"""
     need = [u for u in state["units"] if u.get("zip")]
-    have = [u for u in need if state.get("builds", {}).get(u["id"], {}).get("build_hash") == u["build_hash"]]
     if state["errors"]:
         n = state["errors"]
         return "failure", f"{n} thing{'' if n == 1 else 's'} to fix", "**Porter:** fix what's marked ❌ below, then update this pull request (see the end of this comment)."
     if not need:
         return "success", "Ready to approve: no new zip needed", "**Crew:** only the listing changes, so nobody gets an update prompt. If it reads well, approve and merge."
-    if len(have) < len(need):
+    if unbuilt(need, state) and BUILD in labels:
+        return "pending", "Building the zip", f"GitHub is making it now. The link appears here when it's done: about a minute, or longer if it's compiled. [Watch it]({SERVER}/{REPO}/actions/workflows/pull-request.yml)"
+    if unbuilt(need, state):
+        if state.get("failed"):
+            return "failure", "The build failed", f"**Porter:** [the log]({state['failed']}) says why. Fix it and update this pull request. **Crew:** if it was only GitHub having a bad moment, add the `build` label again."
         return "pending", "Waiting for a crew member to add the build label", "**Crew:** read the changes. If nothing looks hostile, add the `build` label and GitHub makes the zip."
     if TESTED not in labels:
         return "pending", "Waiting for testing", "**Testers:** install the build below and say here what you tried it on. **Crew:** add the `tested` label when it's good."
@@ -250,7 +265,10 @@ def cmd_report(a):
         for f in u["findings"]:
             f.pop("listing", None)
     need = [u for u in state["units"] if u.get("zip")]
-    stale = [u for u in need if state["builds"].get(u["id"], {}).get("build_hash") != u.get("build_hash")]
+    # A label from before this commit says nothing about it, unless everything that ships is still the same
+    stale = before.get("sha") != report["sha"] and unbuilt(need, state)
+    if before.get("sha") == report["sha"] and BUILD not in pr["labels"]:
+        state["failed"] = before.get("failed")
     on = [LISTING] if state["units"] and not need else []
     on += [NEW] if any(u.get("new") and u["id"].startswith("ports/") for u in state["units"]) else []
     on += [RUNTIME] if any(u["id"].startswith("runtimes/") for u in state["units"]) else []
@@ -260,11 +278,12 @@ def cmd_report(a):
     put_comment(pr, cid, state)
 
 
-def cmd_status(a):
-    """A label changed: says what's next"""
+def cmd_build_failed(a):
     pr = pr_info(a.pr)
     cid, state = sticky(a.pr)
-    if cid and state["sha"] == pr["sha"]:
+    if cid and pr["sha"] == a.sha == state["sha"]:
+        state["failed"] = f"{SERVER}/{REPO}/actions/runs/{os.environ['GITHUB_RUN_ID']}"
+        set_labels(pr, [], [BUILD])
         put_comment(pr, cid, state)
 
 
@@ -322,6 +341,7 @@ def cmd_publish_pr(a):
             u = unit(info["id"], a.pr_dir)
             todo.append((u, take_build(folder, u), folder))
     known, _ = records()
+    state.pop("failed", None)
     todo.sort(key=lambda t: t[0].kind, reverse=True)  # runtimes first, so ports can link to them
     for u, about, folder in todo:
         tag = f"pr-{pr['number']}-{u.name}-{a.run}"
@@ -576,7 +596,7 @@ def cmd_release(a):
 def main():
     p = argparse.ArgumentParser()
     s = p.add_subparsers(dest="cmd", required=True)
-    for name, *args in (("pr", "--pr"), ("check", "--pr", "--pr-dir", "--out"), ("report", "--pr", "--report"), ("status", "--pr"), ("build", "unit", "--dir", "--out", "--commit"),
+    for name, *args in (("pr", "--pr", "--sha"), ("check", "--pr", "--pr-dir", "--out"), ("report", "--pr", "--report"), ("build-failed", "--pr", "--sha"), ("build", "unit", "--dir", "--out", "--commit"),
                         ("publish-pr", "--pr", "--pr-dir", "--builds", "--sha", "--run"), ("plan-ports", "--dir"), ("publish-ports", "--dir", "--builds", "--sha", "--run", "--core"),
                         ("what",), ("send", "--link", "--by", "--dir", "--out"), ("open", "--sent", "--issue", "--link", "--branch", "--crew"), ("sorry", "--issue", "--file", "--update"), ("release",)):
         q = s.add_parser(name)

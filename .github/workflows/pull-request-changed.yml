@@ -1,0 +1,12 @@
+# Only notices that a pull request changed. It has no permissions and does nothing: when it's done, pull-request.yml starts, from main.
+# (GitHub blocks pull_request_target in public repos, for good reasons. This way nothing from a pull request runs with any rights.)
+name: Pull request changed
+on:
+  pull_request:
+    types: [opened, reopened, synchronize, labeled, unlabeled]
+permissions: {}
+jobs:
+  noticed:
+    runs-on: ubuntu-24.04
+    steps:
+      - run: echo "The robot's comment on the pull request says what's next."

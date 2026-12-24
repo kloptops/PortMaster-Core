@@ -1,51 +1,56 @@
-# Checks every pull request, builds it when the crew says so, and keeps one comment up to date with what's next.
+# Checks pull requests, builds them when the crew says so, and keeps one comment up to date with what's next.
 #
-# This is the copy on main, whatever the pull request contains, so a pull request can't change how it's checked. Jobs that can write
-# never run anything from it. The build job does run its build.sh: it has no secrets and can only read.
+# This always runs main's copy, so a pull request can't change how it's checked. Jobs that can write never run anything from it.
+# The build job does run a port's build.sh, in a container: it has no secrets, can only read, and what it makes is checked afterwards.
+# It looks at how the pull request is now, not at what just happened, so running it once too often does no harm.
 name: Pull request
+run-name: "Pull request ${{ inputs.pr && format('#{0}', inputs.pr) || github.event.workflow_run.head_branch }}"
 on:
-  pull_request_target:
-    types: [opened, reopened, synchronize, labeled, unlabeled]
+  workflow_run:
+    workflows: [Pull request changed]
+    types: [completed]
   workflow_dispatch:   # the "send a port" form opens pull requests as github-actions, and those don't start workflows themselves
     inputs:
       pr: {description: Pull request number, required: true}
 permissions: {}
 concurrency:
-  group: pr-${{ inputs.pr || github.event.number }}-${{ (github.event.action == 'labeled' || github.event.action == 'unlabeled') && github.event.label.name || 'check' }}
-  cancel-in-progress: true
+  group: pr-${{ inputs.pr || github.event.workflow_run.head_sha }}
 env:
-  PR: ${{ inputs.pr || github.event.number }}
   GH_TOKEN: ${{ github.token }}
   PYTHONPATH: tools
   PYTHONUNBUFFERED: "1"
 
 jobs:
   check:
-    if: github.event.action != 'labeled' && github.event.action != 'unlabeled' || github.event.label.name == 'build' && github.event.action == 'labeled'
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     permissions: {contents: read, pull-requests: read, issues: read}
     outputs:
+      pr: ${{ steps.pr.outputs.number }}
       sha: ${{ steps.pr.outputs.sha }}
       matrix: ${{ steps.check.outputs.matrix }}
-      any: ${{ steps.check.outputs.any }}
-      errors: ${{ steps.check.outputs.errors }}
+      build: ${{ steps.check.outputs.build }}
     steps:
       - uses: actions/checkout@v4
         with: {ref: main, persist-credentials: false}
       - id: pr
-        run: python3 -m core.ci pr --pr "$PR"
-      - uses: actions/checkout@v4
-        with: {ref: "${{ steps.pr.outputs.sha }}", path: pr, persist-credentials: false}
-      - run: .github/pmcheck.sh
-      - id: check
-        run: python3 -m core.ci check --pr "$PR" --pr-dir pr --out report.json
-      - uses: actions/upload-artifact@v4
+        env: {PR: "${{ inputs.pr }}", HEAD: "${{ github.event.workflow_run.head_sha }}"}
+        run: python3 -m core.ci pr --pr "$PR" --sha "$HEAD"
+      - if: steps.pr.outputs.number
+        uses: actions/checkout@v4
+        with: {ref: "${{ steps.pr.outputs.sha }}", path: pr, persist-credentials: false, allow-unsafe-pr-checkout: true}
+      - if: steps.pr.outputs.number
+        run: .github/pmcheck.sh
+      - if: steps.pr.outputs.number
+        id: check
+        run: python3 -m core.ci check --pr "${{ steps.pr.outputs.number }}" --pr-dir pr --out report.json
+      - if: steps.pr.outputs.number
+        uses: actions/upload-artifact@v4
         with: {name: report, path: report.json, retention-days: 3}
 
   report:
     needs: check
-    if: github.event.action != 'labeled'
+    if: needs.check.outputs.pr
     runs-on: ubuntu-24.04
     permissions: {contents: read, pull-requests: write, issues: write, statuses: write}
     steps:
@@ -53,24 +58,24 @@ jobs:
         with: {ref: main, persist-credentials: false}
       - uses: actions/download-artifact@v4
         with: {name: report}
-      - run: python3 -m core.ci report --pr "$PR" --report report.json
+      - run: python3 -m core.ci report --pr "${{ needs.check.outputs.pr }}" --report report.json
 
   build:
-    needs: check
-    if: github.event.action == 'labeled' && github.event.label.name == 'build' && needs.check.outputs.any == 'true'
+    needs: [check, report]
+    if: needs.check.outputs.build == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 180
     permissions: {contents: read}
     strategy:
       fail-fast: false
       matrix:
-        unit: ${{ fromJSON(needs.check.outputs.matrix) }}
+        unit: ${{ fromJSON(needs.check.outputs.matrix || '[]') }}
     env: {GH_TOKEN: ""}
     steps:
       - uses: actions/checkout@v4
         with: {ref: main, persist-credentials: false}
-      - uses: actions/checkout@v4
-        with: {ref: "${{ needs.check.outputs.sha }}", path: pr, persist-credentials: false}
+      - uses: actions/checkout@v4   # somebody from the crew has read it: that's what the build label means
+        with: {ref: "${{ needs.check.outputs.sha }}", path: pr, persist-credentials: false, allow-unsafe-pr-checkout: true}
       - run: .github/pmcheck.sh
       - id: build
         env: {UNIT: "${{ matrix.unit }}", CORE_WORK: /tmp/portmaster}
@@ -82,26 +87,22 @@ jobs:
 
   publish:
     needs: [check, build]
-    if: needs.build.result == 'success'
+    if: always() && (needs.build.result == 'success' || needs.build.result == 'failure')
     runs-on: ubuntu-24.04
     permissions: {contents: write, pull-requests: write, issues: write, statuses: write}
     steps:
       - uses: actions/checkout@v4
         with: {ref: main, persist-credentials: false}
-      - uses: actions/checkout@v4
-        with: {ref: "${{ needs.check.outputs.sha }}", path: pr, persist-credentials: false}
-      - uses: actions/download-artifact@v4
+      - if: needs.build.result == 'failure'
+        run: python3 -m core.ci build-failed --pr "${{ needs.check.outputs.pr }}" --sha "${{ needs.check.outputs.sha }}"
+      - if: needs.build.result == 'success'
+        uses: actions/checkout@v4
+        with: {ref: "${{ needs.check.outputs.sha }}", path: pr, persist-credentials: false, allow-unsafe-pr-checkout: true}
+      - if: needs.build.result == 'success'
+        uses: actions/download-artifact@v4
         with: {pattern: built-*, path: downloaded}
-      - run: |
+      - if: needs.build.result == 'success'
+        run: |
           mkdir -p builds
           for d in downloaded/built-*; do mv "$d" "builds/${d#downloaded/built-}"; done
-          python3 -m core.ci publish-pr --pr "$PR" --pr-dir pr --builds builds --sha "${{ needs.check.outputs.sha }}" --run "${{ github.run_number }}"
-
-  label:
-    if: (github.event.action == 'labeled' || github.event.action == 'unlabeled') && github.event.label.name == 'tested'
-    runs-on: ubuntu-24.04
-    permissions: {contents: read, pull-requests: write, issues: write, statuses: write}
-    steps:
-      - uses: actions/checkout@v4
-        with: {ref: main, persist-credentials: false}
-      - run: python3 -m core.ci status --pr "$PR"
+          python3 -m core.ci publish-pr --pr "${{ needs.check.outputs.pr }}" --pr-dir pr --builds builds --sha "${{ needs.check.outputs.sha }}" --run "${{ github.run_number }}"
