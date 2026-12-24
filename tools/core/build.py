@@ -194,7 +194,8 @@ PLAIN = {"2.31": "debian:11-slim@sha256:e5b6442dd2e9684cf5e87d8338b5968f3b348636
 PLATFORM = {"aarch64": "linux/arm64", "x86_64": "linux/amd64"}
 # The same recipe gets the same packages for good: Debian 11 is finished and in the archive, and Ubuntu keeps every day
 UBUNTU_DAY = "20261201T000000Z"
-SNAPSHOT = "".join(f"echo 'deb http://snapshot.ubuntu.com/ubuntu/{UBUNTU_DAY} {s} main universe' >> /etc/apt/new; " for s in ("jammy", "jammy-updates", "jammy-security")) + "mv /etc/apt/new /etc/apt/sources.list && "
+SNAPSHOT = "apt-get update && apt-get install -y --no-install-recommends ca-certificates && rm -f /etc/apt/sources.list && for s in jammy jammy-updates jammy-security; do " \
+           f"echo \"deb https://snapshot.ubuntu.com/ubuntu/{UBUNTU_DAY} $s main universe\" >> /etc/apt/sources.list; done && "
 ARCHIVE = "printf 'deb http://archive.debian.org/debian bullseye main\\ndeb http://archive.debian.org/debian-security bullseye-security main\\n' > /etc/apt/sources.list && "
 
 
