@@ -14,7 +14,7 @@ Every pull request has one comment from the robot. Its first line says where thi
 - **Before adding `build`,** read `build.sh` and the patches if there are any. They run on GitHub's computers with no access to anything of ours,
   but testers will install what they make.
 - **`tested` means that exact zip.** If the script or the game changes, both labels come off by themselves. A new description or picture doesn't touch them.
-- **Want the zip made again?** Take the `build` label off, wait for the comment to change, and put it back.
+- **Want the zip made again?** Take the `build` label off and put it back.
 - **`listing only`** needs no zip and no testing: read it and merge.
 - **New ports, new runtimes and a change of owner** need two of you.
 

@@ -259,6 +259,11 @@ class Robot(unittest.TestCase):
         s["units"] = [{**self.unit, "zip": None}]
         self.assertEqual(step(), ("success", "Ready to approve: no new zip needed"))
 
+    def test_putting_the_label_back_makes_a_new_zip(self):
+        built = {"ports/mygame": {"build_hash": "h", "asked": "10:00"}}
+        self.assertEqual(ci.unbuilt([self.unit], {"asked": "10:00", "builds": built}), [])
+        self.assertEqual(ci.unbuilt([self.unit], {"asked": "10:05", "builds": built}), ["ports/mygame"])
+
     def test_an_old_label_never_builds_new_code(self):
         said = lambda h: {"sha": "x", "units": [{**self.unit, "build_hash": h}]}
         self.assertEqual(ci.unread([self.unit], said("h")), [])

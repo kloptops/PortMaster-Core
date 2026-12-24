@@ -45,7 +45,10 @@ def records():
 
 def pr_info(number):
     pr = api(f"repos/{REPO}/pulls/{number}")
-    return {"number": pr["number"], "sha": pr["head"]["sha"], "open": pr["state"] == "open", "author": pr["user"]["login"], "body": pr["body"] or "",
+    asked = None  # when the build label was last put on: doing that again means "make it again"
+    if BUILD in [l["name"] for l in pr["labels"]]:
+        asked = max((e["created_at"] for e in pages(f"repos/{REPO}/issues/{number}/events") if e["event"] == "labeled" and e["label"]["name"] == BUILD), default=None)
+    return {"asked": asked, "number": pr["number"], "sha": pr["head"]["sha"], "open": pr["state"] == "open", "author": pr["user"]["login"], "body": pr["body"] or "",
             "head_repo": (pr["head"]["repo"] or {}).get("full_name", ""), "branch": pr["head"]["ref"], "labels": [l["name"] for l in pr["labels"]], "title": pr["title"]}
 
 
@@ -99,7 +102,7 @@ def cmd_check(a):
     # The build label counts for what people could read when it was added: what our comment is already about. If anything that would be
     # built has changed since, the label goes (see cmd_report), so new code never gets built on an old label.
     _, state = sticky(a.pr)
-    matrix = unbuilt(units, state)
+    matrix = unbuilt(units, {**state, "asked": pr["asked"]})
     go = matrix and BUILD in pr["labels"] and not unread(units, state)
     output(matrix=matrix, build="true" if go else "false")
     for u in units:
@@ -107,8 +110,9 @@ def cmd_check(a):
 
 
 def unbuilt(units, state):
-    """The units that need a zip and have none yet for what's in the pull request now"""
-    return [u["id"] for u in units if u.get("zip") and state.get("builds", {}).get(u["id"], {}).get("build_hash") != u.get("build_hash")]
+    """The units that need a zip and have none yet: for what's in the pull request now, made since the label was last put on"""
+    have = lambda u: state.get("builds", {}).get(u["id"], {})
+    return [u["id"] for u in units if u.get("zip") and (have(u).get("build_hash") != u.get("build_hash") or have(u).get("asked") != state.get("asked"))]
 
 
 def unread(units, state):
@@ -264,7 +268,7 @@ def cmd_report(a):
     if report["sha"] != pr["sha"]:
         print("a newer commit is there, its own check will report"); return
     cid, before = sticky(a.pr)
-    state = {"sha": report["sha"], "units": report["units"], "other": report["other"], "builds": before.get("builds", {}), "sender": before.get("sender") or hidden(pr["body"], "sent").get("by"),
+    state = {"sha": report["sha"], "units": report["units"], "other": report["other"], "asked": pr["asked"], "builds": before.get("builds", {}), "sender": before.get("sender") or hidden(pr["body"], "sent").get("by"),
              "errors": sum(f["level"] == "ERROR" for u in report["units"] for f in u["findings"])}
     inline(pr, report["units"])
     for u in state["units"]:
@@ -273,8 +277,9 @@ def cmd_report(a):
     need = [u for u in state["units"] if u.get("zip")]
     # A label from before says nothing about new code. A README fix, or main merged in, isn't that.
     stale = bool(unread(need, before))
-    if BUILD not in pr["labels"] and state["builds"]:  # taking the label off throws the zip away; putting it back makes a new one
-        state["builds"], stale = {}, True
+    if BUILD not in pr["labels"]:  # taking the label off throws the zip away
+        state["builds"] = {}
+    retest = stale or bool(before.get("builds") and unbuilt(need, state))
     if not stale and BUILD not in pr["labels"]:
         state["failed"] = before.get("failed")
     on = [LISTING] if state["units"] and not need else []
@@ -282,7 +287,7 @@ def cmd_report(a):
     on += [RUNTIME] if any(u["id"].startswith("runtimes/") for u in state["units"]) else []
     on += [FIXES] if state["errors"] else []
     # a new version of something that ships is unread and untested; a README fix isn't
-    set_labels(pr, on, [l for l in (LISTING, FIXES) if l not in on] + ([BUILD, TESTED] if stale else []))
+    set_labels(pr, on, [l for l in (LISTING, FIXES) if l not in on] + ([BUILD] if stale else []) + ([TESTED] if retest else []))
     put_comment(pr, cid, state)
 
 
@@ -365,7 +370,7 @@ def cmd_publish_pr(a):
         facts = {"unit": u.id, "pr": pr["number"], "build_hash": about["build_hash"], "files_hash": about["files_hash"], "files": sorted(about["files"])}
         notes = f"Test build for #{pr['number']}. Not released yet.\n\n{hide(facts, 'build')}"
         gh("release", "create", tag, "-R", REPO, "--prerelease", "--title", f"Test: {u.name} (#{pr['number']})", "--notes", notes, "--latest=false", *[folder / n for n in about["files"]], folder / f"{u.name}.build.json")
-        state["builds"][u.id] = {"tag": tag, "build_hash": about["build_hash"], "files": sorted(about["files"]), "supplied": about.get("supplied", []), "same_as": same, "needs": needs}
+        state["builds"][u.id] = {"tag": tag, "asked": state.get("asked"), "build_hash": about["build_hash"], "files": sorted(about["files"]), "supplied": about.get("supplied", []), "same_as": same, "needs": needs}
         for f in about.get("findings", []):  # what only shows in the finished zip
             for info in state["units"]:
                 if info["id"] == u.id and not any(x["message"] == f["message"] for x in info["findings"]):
