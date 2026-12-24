@@ -93,6 +93,14 @@ cmake --build "$BUILD/mygame"
 $STRIP -o "$PORT/mygame.$ARCH" "$BUILD/mygame/mygame"    # what goes in $PORT ships
 ```
 
+While it compiles there's no network: everything it needs is in `build.toml`. If the language's own tool has to download things that a lock file pins, say so:
+`online = "cargo gets the crates in Cargo.lock"`.
+
+**Go, Rust, Pascal, .NET, or anything that won't cross-compile:** add `native = true`. It's then compiled in a plain Debian 11 (`glibc = "2.31"`) or Ubuntu 22.04 on a real ARM
+machine, so the commands from your own notes usually work as they are. `packages` are installed with apt. Newer compilers go in `[source.*]`, like Go's own tar.gz.
+
+Helpers in `build.sh`: `ship_libs PROGRAM` puts the libraries it needs, and firmware doesn't have, in the port's `libs.$ARCH/`. `try_it PROGRAM` runs something you just built.
+
 Your own changes to the source go in `patches/mygame/*.patch`. PortMaster then compiles it too, so players don't have to trust anybody's binary.
 See `ports/fallout2` for a real one.
 

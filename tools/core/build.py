@@ -192,7 +192,9 @@ ship_libs() {
 # native = true: a plain Debian 11 or Ubuntu 22.04 on the real kind of machine, for what doesn't cross-compile. Exactly these images
 PLAIN = {"2.31": "debian:11-slim@sha256:e5b6442dd2e9684cf5e87d8338b5968f3b348636fc0be6d7850a381e3731a2bd", "2.35": "ubuntu:22.04@sha256:f8094bc50f643efc04935a4bc01e4050c7e117cfaefc6653c8215aa876f7762f"}
 PLATFORM = {"aarch64": "linux/arm64", "x86_64": "linux/amd64"}
-# Debian 11's packages are complete and never change in the archive, so the same recipe gets the same ones for good
+# The same recipe gets the same packages for good: Debian 11 is finished and in the archive, and Ubuntu keeps every day
+UBUNTU_DAY = "20261201T000000Z"
+SNAPSHOT = "".join(f"echo 'deb http://snapshot.ubuntu.com/ubuntu/{UBUNTU_DAY} {s} main universe' >> /etc/apt/new; " for s in ("jammy", "jammy-updates", "jammy-security")) + "mv /etc/apt/new /etc/apt/sources.list && "
 ARCHIVE = "printf 'deb http://archive.debian.org/debian bullseye main\\ndeb http://archive.debian.org/debian-security bullseye-security main\\n' > /etc/apt/sources.list && "
 
 
@@ -225,7 +227,7 @@ def native_image(glibc, arch, packages):
     if not engine:
         raise Problem("This port is compiled, and that takes Docker or Podman here. You don't need either: `./port share` has GitHub compile it.")
     text = f"""FROM {PLAIN[glibc]}
-RUN {ARCHIVE if glibc == "2.31" else ""}apt-get -o Acquire::Check-Valid-Until=false update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \\
+RUN {ARCHIVE if glibc == "2.31" else SNAPSHOT}apt-get -o Acquire::Check-Valid-Until=false update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \\
   build-essential pkg-config git ca-certificates file python3 cmake ninja-build xz-utils unzip patch {" ".join(sorted(packages))}
 """
     tag = f"portmaster-native:{sha256((arch + text).encode())[:12]}"

@@ -19,6 +19,6 @@ jobs:
     permissions: {contents: write, pull-requests: write, issues: write}
     env: {GH_TOKEN: "${{ github.token }}", PYTHONPATH: tools}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with: {persist-credentials: false}
       - run: python3 -m core.ci release ${{ inputs.really && '--really' || '' }}

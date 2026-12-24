@@ -27,19 +27,19 @@ jobs:
       branch: ${{ steps.what.outputs.branch }}
       crew: ${{ steps.what.outputs.crew }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with: {ref: main, persist-credentials: false}
       - id: what
         env: {ISSUE: "${{ github.event.issue.number }}", IS_PR: "${{ github.event.issue.pull_request && 'yes' || '' }}", ROLE: "${{ github.event.comment.author_association }}"}
         run: python3 -m core.ci what 2> why.txt || { cat why.txt; exit 1; }
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with: {ref: "${{ steps.what.outputs.branch || 'main' }}", path: base, persist-credentials: false}
       - env: {LINK: "${{ steps.what.outputs.link }}", SENDER: "${{ steps.what.outputs.by }}"}
         run: python3 -m core.ci send --link "$LINK" --by "$SENDER" --dir base --out sent 2> why.txt || { cat why.txt; exit 1; }
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with: {name: sent, path: sent, retention-days: 1, include-hidden-files: true}
       - if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with: {name: why, path: why.txt, retention-days: 1, if-no-files-found: ignore}
 
   open:
@@ -47,9 +47,9 @@ jobs:
     runs-on: ubuntu-24.04
     permissions: {contents: write, issues: write, pull-requests: write, actions: write}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with: {ref: main, fetch-depth: 0}
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with: {name: sent, path: sent}
       - id: open
         env: {LINK: "${{ needs.get.outputs.link }}", BRANCH: "${{ needs.get.outputs.branch }}", CREW: "${{ needs.get.outputs.crew }}", ISSUE: "${{ !github.event.issue.pull_request && github.event.issue.number || '' }}"}
@@ -64,9 +64,9 @@ jobs:
     runs-on: ubuntu-24.04
     permissions: {contents: read, issues: write, pull-requests: write}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with: {ref: main, persist-credentials: false}
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         continue-on-error: true
         with: {name: why}
       - run: touch why.txt; python3 -m core.ci sorry --issue "${{ github.event.issue.number }}" --file why.txt --update "${{ github.event.issue.pull_request && 'yes' || '' }}"

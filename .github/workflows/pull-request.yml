@@ -33,13 +33,13 @@ jobs:
       reuse: ${{ steps.check.outputs.reuse }}
       compile: ${{ steps.check.outputs.compile }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with: {ref: main, persist-credentials: false}
       - id: pr
         env: {PR: "${{ inputs.pr }}", HEAD: "${{ github.event.workflow_run.head_sha }}"}
         run: python3 -m core.ci pr --pr "$PR" --sha "$HEAD"
       - if: steps.pr.outputs.number
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with: {ref: "${{ steps.pr.outputs.sha }}", path: pr, persist-credentials: false, allow-unsafe-pr-checkout: true}
       - if: steps.pr.outputs.number
         run: .github/pmcheck.sh
@@ -47,7 +47,7 @@ jobs:
         id: check
         run: python3 -m core.ci check --pr "${{ steps.pr.outputs.number }}" --pr-dir pr --out report.json
       - if: steps.pr.outputs.number
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with: {name: report, path: report.json, retention-days: 1}
 
   report:
@@ -56,9 +56,9 @@ jobs:
     runs-on: ubuntu-24.04
     permissions: {contents: read, pull-requests: write, issues: write, statuses: write}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with: {ref: main, persist-credentials: false}
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with: {name: report}
       - run: python3 -m core.ci report --pr "${{ needs.check.outputs.pr }}" --report report.json
 
@@ -75,13 +75,13 @@ jobs:
         include: ${{ fromJSON(needs.check.outputs.compile || '[{"unit":""}]') }}
     env: {GH_TOKEN: ""}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with: {ref: main, persist-credentials: false}
-      - uses: actions/checkout@v4   # somebody from the crew has read it: that's what the build label means
+      - uses: actions/checkout@v7   # somebody from the crew has read it: that's what the build label means
         with: {ref: "${{ needs.check.outputs.sha }}", path: pr, persist-credentials: false, allow-unsafe-pr-checkout: true}
       - env: {UNIT: "${{ matrix.unit }}", ARCH: "${{ matrix.arch }}", CORE_WORK: /tmp/portmaster}
         run: python3 -m core.ci compile "$UNIT" "$ARCH" --dir pr --out made
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with: {name: "made-${{ matrix.name }}", path: made, retention-days: 1, compression-level: 1}
 
   build:
@@ -97,19 +97,19 @@ jobs:
         unit: ${{ fromJSON(needs.check.outputs.matrix || '[]') }}
     env: {GH_TOKEN: ""}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with: {ref: main, persist-credentials: false}
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with: {ref: "${{ needs.check.outputs.sha }}", path: pr, persist-credentials: false, allow-unsafe-pr-checkout: true}
       - run: .github/pmcheck.sh
       - id: name
         env: {UNIT: "${{ matrix.unit }}"}
         run: echo "name=${UNIT//\//-}" >> "$GITHUB_OUTPUT"
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with: {pattern: "made-${{ steps.name.outputs.name }}-*", path: made, merge-multiple: true}
       - env: {UNIT: "${{ matrix.unit }}", CORE_WORK: /tmp/portmaster, CORE_MADE: "${{ github.workspace }}/made", CORE_REUSE: "${{ needs.check.outputs.reuse }}"}
         run: python3 -m core.ci build "$UNIT" --dir pr --out built
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with: {name: "built-${{ steps.name.outputs.name }}", path: built, retention-days: 1, compression-level: 0}
 
   publish:
@@ -118,15 +118,15 @@ jobs:
     runs-on: ubuntu-24.04
     permissions: {contents: write, pull-requests: write, issues: write, statuses: write}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with: {ref: main, persist-credentials: false}
       - if: needs.build.result == 'failure'
         run: python3 -m core.ci build-failed --pr "${{ needs.check.outputs.pr }}" --sha "${{ needs.check.outputs.sha }}"
       - if: needs.build.result == 'success'
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with: {ref: "${{ needs.check.outputs.sha }}", path: pr, persist-credentials: false, allow-unsafe-pr-checkout: true}
       - if: needs.build.result == 'success'
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with: {pattern: built-*, path: downloaded}
       - if: needs.build.result == 'success'
         run: |
