@@ -824,6 +824,7 @@ def cmd_release(a):
         used.append((r["tag_name"], facts["pr"], u.name))
     when = now()
     tag = when.strftime("%Y-%m-%d_%H%M%S")
+    had = set(known)
     done = listing.make(HERE, known, built, tag, f"{SERVER}/{REPO}/releases/download", when.strftime("%Y-%m-%d"), temp / "out")
     for i in done["waiting"]:
         print(f"::warning::{i} has no tested zip, so people keep the version they have")
@@ -842,8 +843,11 @@ def cmd_release(a):
             pr = api(f"repos/{REPO}/pulls/{facts['pr']}")
             if pr["state"] == "closed" and not pr["merged"]:
                 gh("release", "delete", r["tag_name"], "-R", REPO, "--cleanup-tag", "--yes")
+    units = {u.name: u for u in waiting.values()}
+    titles = {n: plain(u.info()["attr"]["title"] if u.kind == "ports" else u.info()["name"]) for n, u in units.items()}
+    was = {n for n, u in units.items() if u.outputs()[0] in had}
     for _, number, name in used:
-        api(f"repos/{REPO}/issues/{number}/comments", "POST", body=f"🚀 {name} is [released]({SERVER}/{REPO}/releases/tag/{tag}). Players get it the next time PortMaster refreshes its list.")
+        api(f"repos/{REPO}/issues/{number}/comments", "POST", body=f"🚀 {titles[name]} is [{'updated' if name in was else 'released'}]({SERVER}/{REPO}/releases/tag/{tag}) and available on PortMaster.")
         for r in pages(f"repos/{REPO}/releases"):  # and any earlier tries
             facts = hidden(r["body"], "build")
             if r["prerelease"] and facts.get("pr") == number and facts.get("unit", "").endswith("/" + name):

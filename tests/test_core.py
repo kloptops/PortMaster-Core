@@ -3,6 +3,7 @@ import io
 import json
 import os
 import pathlib
+import re
 import shutil
 import subprocess
 import sys
@@ -339,6 +340,35 @@ class Handing(Case):
         write(self.t / "two/built-ports-a", made("a")); write(self.t / "two/built-ports-b-c", made("b-c"))
         self.assertEqual(ci.gather(self.t / "two"), {"ports/a": self.t / "two/built-ports-a", "ports/b-c": self.t / "two/built-ports-b-c"})
         self.assertEqual(ci.gather(self.t / "nothing"), {})
+
+class Releasing(Case):
+    def test_what_the_pull_requests_are_told(self):
+        """A port PortMaster had already is updated, a new one released. GitHub is made up here: nothing may really be released"""
+        whole_port(self.core)
+        info = {**INFO, "name": "other.zip", "items": ["Other.sh", "other"], "attr": {**INFO["attr"], "title": "The @Other"}}
+        write(self.core / "ports/other", {"port.json": json.dumps(info), "README.md": "x", "gameinfo.xml": GAME, "screenshot.jpg": JPG, "Other.sh": "x", "other/a.txt": "x"})
+        releases, said, made = [], [], []
+        for number, name in ((1, "mygame"), (2, "other")):
+            u = unit.Port(name, self.core)
+            about = build.build(u, self.t / f"pr-{number}")
+            facts = {"unit": u.id, "pr": number, "build_hash": about["build_hash"], "sha256": {n: f["sha256"] for n, f in about["files"].items()}}
+            releases.append({"tag_name": f"pr-{number}", "prerelease": True, "author": {"login": "github-actions[bot]"}, "body": gh.hide(facts, "build")})
+
+        def api(path, method="GET", **fields):
+            if path.endswith("/comments"):
+                said.append(fields["body"])
+            return {"merged": True, "state": "closed", "labels": [{"name": "tested"}]}
+
+        def run(*a, **k):
+            made.append(a[:2])
+            if a[:2] == ("release", "download"):
+                shutil.copytree(self.t / a[2], a[a.index("-D") + 1])
+        old = {"mygame.zip": {"build_hash": "older", "date_added": "2023-01-01", "url": "x"}}
+        with unittest.mock.patch.multiple(ci, HERE=self.core, api=api, gh=run, pages=lambda path: releases, records=lambda: (json.loads(json.dumps(old)), None), summary=lambda t: None), unittest.mock.patch.dict(os.environ, {"RUNNER_TEMP": str(self.t)}):
+            ci.cmd_release(unittest.mock.Mock(really=False))
+            self.assertEqual((said, [m for m in made if m[1] != "download"]), ([], []))  # a dry run touches nothing
+            ci.cmd_release(unittest.mock.Mock(really=True))
+        self.assertEqual([re.sub(r"\(.*?\)", "", t) for t in said], ["🚀 My Game is [updated] and available on PortMaster.", "🚀 The @\u200bOther is [released] and available on PortMaster."])
 
 
 class Texts(Case):
