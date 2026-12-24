@@ -71,7 +71,4 @@ jobs:
       - uses: actions/download-artifact@v8
         with: {pattern: built-*, path: downloaded}
       - env: {GH_TOKEN: "${{ github.token }}"}
-        run: |
-          mkdir -p builds
-          for d in downloaded/built-*; do [ -d "$d" ] && mv "$d" "builds/${d#downloaded/built-}"; done
-          python3 -m core.ci publish-ports --dir mine --builds builds --sha "$GITHUB_SHA" --run "$GITHUB_RUN_NUMBER" --core kloptops/PortMaster-Core
+        run: python3 -m core.ci publish-ports --dir mine --builds downloaded --sha "$GITHUB_SHA" --run "$GITHUB_RUN_NUMBER" --core kloptops/PortMaster-Core

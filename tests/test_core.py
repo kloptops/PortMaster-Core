@@ -330,6 +330,16 @@ class Details(Tricks):
         with unittest.mock.patch.object(unit, "ROOT", self.core), unittest.mock.patch.object(check, "pmcheck", lambda u, z=None: [row(3, "line 3 is odd")]):
             found = check.excused([row(5, "line 5 is odd"), row(9, "line 9 is odd"), row(9, "line 9 is new")], unit.Port("mygame", self.repo))
         self.assertEqual([f["level"] for f in found], ["INFO", "ERROR", "ERROR"])
+class Handing(Case):
+    def test_one_build_or_several(self):
+        """GitHub leaves the folder out when there's only one"""
+        made = lambda name: {f"{name}.build.json": json.dumps({"kind": "ports", "name": name}), f"{name}.zip": "x"}
+        write(self.t / "one", made("mygame"))
+        self.assertEqual(ci.gather(self.t / "one"), {"ports/mygame": self.t / "one"})
+        write(self.t / "two/built-ports-a", made("a")); write(self.t / "two/built-ports-b-c", made("b-c"))
+        self.assertEqual(ci.gather(self.t / "two"), {"ports/a": self.t / "two/built-ports-a", "ports/b-c": self.t / "two/built-ports-b-c"})
+        self.assertEqual(ci.gather(self.t / "nothing"), {})
+
 
 class Texts(Case):
     """Pull requests that only change what the website and the menus show"""

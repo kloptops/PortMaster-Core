@@ -506,6 +506,17 @@ def take_build(folder, u):
     return about
 
 
+def gather(folder):
+    """What the build jobs made, as {unit id: folder}. GitHub gives each job's files a folder of their own, but not when there was only one job."""
+    folder = pathlib.Path(folder)
+    out = {}
+    for f in sorted([*folder.glob("*.build.json"), *folder.glob("*/*.build.json")]):
+        about = json.loads(f.read_text())
+        if about.get("kind") in KINDS and f.name == f"{about.get('name')}.build.json":
+            out[f"{about['kind']}/{about['name']}"] = f.parent
+    return out
+
+
 def porters_build(u, about, head):
     """The same files, built in the porter's own repo? Then what testers said about that one counts here."""
     for repo in head:
@@ -525,12 +536,14 @@ def cmd_publish_pr(a):
     cid, state = sticky(a.pr)
     if not cid or pr["sha"] != a.sha or state["sha"] != a.sha:
         print("the pull request has moved on"); return
-    todo = []
+    todo, made = [], gather(a.builds)
     for info in state["units"]:
-        folder = pathlib.Path(a.builds) / info["id"].replace("/", "-")
-        if info.get("zip") and folder.is_dir():
+        folder = made.get(info["id"])
+        if info.get("zip") and folder:
             u = unit(info["id"], a.pr_dir)
             todo.append((u, take_build(folder, u), folder))
+    if not todo:
+        raise Problem("the build jobs finished, but what they made isn't here")
     known, _ = records()
     state.pop("failed", None)
     todo.sort(key=lambda t: t[0].kind, reverse=True)  # runtimes first, so ports can link to them
@@ -614,8 +627,8 @@ def cmd_plan_ports(a):
 def cmd_publish_ports(a):
     """Each build gets its own release and link in the porter's repo. There's never a ports.json here: only PortMaster-Core makes one."""
     mine = builder.run("git", "-C", a.dir, "ls-tree", "--name-only", "HEAD", "runtimes/", quiet=True).split()
-    for folder in sorted(pathlib.Path(a.builds).iterdir() if pathlib.Path(a.builds).is_dir() else []):
-        kind, _, name = folder.name.partition("-")
+    for i, folder in gather(a.builds).items():
+        kind, name = i.split("/")
         u, about = KINDS[kind](name, a.dir), json.loads((folder / f"{name}.build.json").read_text())
         tag = f"{u.name}-build-{a.run}"
         tree = builder.run("git", "-C", a.dir, "rev-parse", f"HEAD:{u.id}", quiet=True).strip()

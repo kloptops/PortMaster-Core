@@ -129,7 +129,6 @@ jobs:
         uses: actions/download-artifact@v8
         with: {pattern: built-*, path: downloaded}
       - if: needs.build.result == 'success'
-        run: |
-          mkdir -p builds
-          for d in downloaded/built-*; do mv "$d" "builds/${d#downloaded/built-}"; done
-          python3 -m core.ci publish-pr --pr "${{ needs.check.outputs.pr }}" --pr-dir pr --builds builds --sha "${{ needs.check.outputs.sha }}" --run "${{ github.run_number }}"
+        run: python3 -m core.ci publish-pr --pr "${{ needs.check.outputs.pr }}" --pr-dir pr --builds downloaded --sha "${{ needs.check.outputs.sha }}" --run "${{ github.run_number }}"
+      - if: failure()   # else the comment would say "Building the zip" for ever
+        run: python3 -m core.ci build-failed --pr "${{ needs.check.outputs.pr }}" --sha "${{ needs.check.outputs.sha }}"
