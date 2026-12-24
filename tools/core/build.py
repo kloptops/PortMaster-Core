@@ -8,6 +8,7 @@ import shutil
 import subprocess
 import sys
 import tarfile
+import tempfile
 import urllib.request
 import zipfile
 
@@ -158,25 +159,41 @@ def boatyard():
     return str(d / "boatyard")
 
 
+# What a build.sh starts with. The same names mean the same in both places it can run
 RUN_SH = """#!/bin/bash
 # Written by tools/core/build.py: what every build.sh starts with
 set -euo pipefail
-export ARCH={arch} SRC={project}/src BUILD={project}/build/{arch} PORT={project}/{out}
+export ARCH={arch} SRC={project}/src BUILD={project}/build/{arch} PORT={project}/made/{arch}
 export SOURCE_DATE_EPOCH=1704067200 TZ=UTC LC_ALL=C.UTF-8 PYTHONHASHSEED=0
 # folders on this computer stay out of the programs, so a build is the same wherever it's made
 export CFLAGS="-O2 -ffile-prefix-map={project}=. ${{CFLAGS:-}}" CXXFLAGS="-O2 -ffile-prefix-map={project}=. ${{CXXFLAGS:-}}"
-mkdir -p "$BUILD" "$PORT"
-# try_it PROGRAM...: runs something you just built, for either architecture
-try_it() {{ /opt/boatyard/bin/boatyard-emulate "$BOATYARD_ARCH" "$@"; }}
-# ship_libs PROGRAM...: puts the libraries it needs, and firmware doesn't have, in the port's libs.$ARCH
-ship_libs() {{ /opt/boatyard/bin/boatyard-check collect "$PORT/libs.$ARCH" "$@"; }}
+mkdir -p "$BUILD/.bin" "$PORT"
+{where}
 # lots of older makefiles look for this
-mkdir -p "$BUILD/.bin"
 printf '#!/bin/sh\nexec pkg-config $(echo "$@" | sed "s/--version/--modversion/;s/--static-libs/--libs/") sdl2\n' > "$BUILD/.bin/sdl2-config"
 chmod +x "$BUILD/.bin/sdl2-config"; export PATH="$BUILD/.bin:$PATH"
 cd {project}
 source {project}/build.sh
 """
+IN_BOATYARD = """export PREFIX=$BOATYARD_PREFIX
+# try_it PROGRAM...: runs something you just built, for any architecture
+try_it() { /opt/boatyard/bin/boatyard-emulate "$BOATYARD_ARCH" "$@"; }
+# ship_libs PROGRAM...: puts the libraries it needs, and firmware doesn't have, in the port's libs.$ARCH
+ship_libs() { /opt/boatyard/bin/boatyard-check collect "$PORT/libs.$ARCH" "$@"; }"""
+FIRMWARE = "ld-linux.*|lib(c|m|dl|rt|pthread|util|resolv|gcc_s|z|SDL2-2[.]0|GL|OpenGL|EGL|GLESv1_CM|GLESv2|GLdispatch|GLX|drm|gbm|asound|udev|pulse|pulse-simple|SDL2_image-2[.]0|SDL2_mixer-2[.]0|png16|freetype|expat|bz2)"
+IN_NATIVE = """export HOME=$BUILD PREFIX=$BUILD/prefix CC=gcc CXX=g++ STRIP=strip MAKEFLAGS=-j$(nproc) CMAKE_BUILD_PARALLEL_LEVEL=$(nproc)
+export PKG_CONFIG_PATH=$PREFIX/lib/pkgconfig CPATH=$PREFIX/include LDFLAGS="-L$PREFIX/lib" PATH=$PREFIX/bin:$PATH; mkdir -p "$PREFIX"/{bin,lib,include}
+try_it() { "$@"; }
+ship_libs() {
+  mkdir -p "$PORT/libs.$ARCH"
+  { ldd "$@" || true; } | awk '/=> [/]/ {print $3}' | sort -u | grep -vE '/(FIRMWARE)[.]so' | while read -r l; do cp -L "$l" "$PORT/libs.$ARCH/"; echo "$l"; done
+}""".replace("FIRMWARE", FIRMWARE)
+
+# native = true: a plain Debian 11 or Ubuntu 22.04 on the real kind of machine, for what doesn't cross-compile. Exactly these images
+PLAIN = {"2.31": "debian:11-slim@sha256:e5b6442dd2e9684cf5e87d8338b5968f3b348636fc0be6d7850a381e3731a2bd", "2.35": "ubuntu:22.04@sha256:f8094bc50f643efc04935a4bc01e4050c7e117cfaefc6653c8215aa876f7762f"}
+PLATFORM = {"aarch64": "linux/arm64", "x86_64": "linux/amd64"}
+# Debian 11's packages are complete and never change in the archive, so the same recipe gets the same ones for good
+ARCHIVE = "printf 'deb http://archive.debian.org/debian bullseye main\\ndeb http://archive.debian.org/debian-security bullseye-security main\\n' > /etc/apt/sources.list && "
 
 
 def fetch_sources(u, pins, project, cache):
@@ -203,22 +220,102 @@ def fetch_sources(u, pins, project, cache):
             run("git", "apply", "--whitespace=nowarn", patch, cwd=src / name, quiet=True, env={"GIT_CEILING_DIRECTORIES": str(src)} if "git" in s else {"GIT_DIR": "/nonexistent"})
 
 
-def compile_unit(u, pins, project, cache, outs):
-    """Runs build.sh once per architecture in Boatyard's container, which sees only `project`."""
-    yard = boatyard()
-    lines = [f"glibc {pins.get('glibc', '2.35')}"] + [f"tool {p}" for p in pins.get("tools", [])] + (["arch armhf"] if "armhf" in u.arches() else []) + list(pins.get("packages", []))
-    (project / "boatyard.packages").write_text("\n".join(lines) + "\n")
-    fetch_sources(u, pins, project, cache)
-    shutil.copyfile(u.path / "build.sh", project / "build.sh")
-    if (project / "build").exists():
-        shutil.rmtree(project / "build")
-    here = pathlib.Path(os.path.abspath(project))
+def native_image(glibc, arch, packages):
+    engine = os.environ.get("BOATYARD_ENGINE") or shutil.which("docker") or shutil.which("podman")
+    if not engine:
+        raise Problem("This port is compiled, and that takes Docker or Podman here. You don't need either: `./port share` has GitHub compile it.")
+    text = f"""FROM {PLAIN[glibc]}
+RUN {ARCHIVE if glibc == "2.31" else ""}apt-get -o Acquire::Check-Valid-Until=false update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \\
+  build-essential pkg-config git ca-certificates file python3 cmake ninja-build xz-utils unzip patch {" ".join(sorted(packages))}
+"""
+    tag = f"portmaster-native:{sha256((arch + text).encode())[:12]}"
+    if subprocess.run([engine, "image", "inspect", tag], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL).returncode:
+        with tempfile.TemporaryDirectory() as d:
+            (pathlib.Path(d) / "Dockerfile").write_text(text)
+            run(engine, "build", "--platform", PLATFORM[arch], "-t", tag, d)
+    return engine, tag
+
+
+def compile_arch(u, project, cache, arch):
+    """Runs build.sh for one architecture. What it leaves in $PORT is in project/made/<arch>. Returns what of that was ready-made in the sources."""
+    pins, here = u.recipe(), pathlib.Path(os.path.abspath(project))
+    glibc = str(pins.get("glibc", "2.35"))
+    if not (project / "src").is_dir():
+        fetch_sources(u, pins, project, cache)
+        shutil.copyfile(u.path / "build.sh", project / "build.sh")
+    fresh(project / "made" / arch)
+    say(f"building {u.name} for {arch}")
+    (project / "run.sh").write_text(RUN_SH.format(arch=arch, project=here, where=IN_NATIVE if pins.get("native") else IN_BOATYARD))
+    # Everything a build uses is pinned and already here, so it doesn't get a network: what isn't in build.toml can't sneak in
+    offline = not pins.get("online")
+    if pins.get("native"):
+        engine, tag = native_image(glibc, arch, [*pins.get("packages", []), *pins.get("tools", [])])
+        run(engine, "run", "--rm", "--platform", PLATFORM[arch], *(["--network", "none"] if offline else []), "-v", f"{here}:{here}", "-w", here, "-u", f"{os.getuid()}:{os.getgid()}", tag, "bash", "run.sh")
+    else:
+        lines = [f"glibc {glibc}"] + [f"tool {p}" for p in pins.get("tools", [])] + (["arch armhf"] if "armhf" in u.arches() else []) + list(pins.get("packages", []))
+        (project / "boatyard.packages").write_text("\n".join(lines) + "\n")
+        run(boatyard(), YARD[arch], "bash", "run.sh", cwd=here, env={"BOATYARD_NETWORK": "none"} if offline else {})
+    theirs = ready_made(project)
+    made = {p.relative_to(project / "made" / arch).as_posix(): p for p in sorted((project / "made" / arch).rglob("*")) if p.is_file() and not p.is_symlink()}
+    if not made:
+        raise Problem(f"build.sh put nothing in $PORT for {arch}")
+    if not pins.get("native"):
+        check_programs(boatyard(), project, f"made/{arch}")
+    return sorted(n for n, p in made.items() if is_elf(p) and file_hash(p) in theirs)
+
+
+def compile_unit(u, project, cache):
+    """Compiles it for every architecture, or takes what other machines compiled (CORE_MADE: a folder with <kind>-<name>-<arch>.tar).
+    Returns {architecture: names of the files that were ready-made in the sources}"""
+    ready, elsewhere = {}, os.environ.get("CORE_MADE")
     for arch in u.arches():
-        say(f"building {u.name} for {arch}")
-        (project / "run.sh").write_text(RUN_SH.format(arch=arch, project=here, out=outs[arch]))
-        # Everything a build uses is pinned and already here, so it doesn't get a network: what isn't in build.toml can't sneak in
-        run(yard, YARD[arch], "bash", "run.sh", cwd=here, env={} if pins.get("online") else {"BOATYARD_NETWORK": "none"})
-    return yard
+        if elsewhere:
+            tar = pathlib.Path(elsewhere) / f"{u.kind}-{u.name}-{arch}.tar"
+            if not tar.is_file():
+                raise Problem(f"compiling it for {arch} didn't work: that job's log says why")
+            fresh(project / "made" / arch)
+            run("tar", "xf", tar.resolve(), "-C", project / "made" / arch, quiet=True)
+            note = project / "made" / arch / ".ready-made.json"
+            ready[arch] = json.loads(note.read_text())
+            note.unlink()
+        else:
+            ready[arch] = compile_arch(u, project, cache, arch)
+    return ready
+
+
+def compile_for(u, arch, out):
+    """One architecture of one unit, packed for the job that puts it together"""
+    place = pathlib.Path(os.environ.get("CORE_WORK") or u.root / ".work")
+    work = place / u.id
+    if work.exists():
+        shutil.rmtree(work)
+    work.mkdir(parents=True)
+    u = whole(u, place / "whole", place / "cache")
+    if arch not in u.arches():
+        raise Problem(f"{u.id} isn't for {arch}")
+    ready = compile_arch(u, work, place / "cache", arch)
+    (work / "made" / arch / ".ready-made.json").write_text(json.dumps(ready))
+    pathlib.Path(out).mkdir(parents=True, exist_ok=True)
+    run("tar", "cf", (pathlib.Path(out) / f"{u.kind}-{u.name}-{arch}.tar").resolve(), "-C", work / "made" / arch, ".", quiet=True)
+
+
+def bring_together(u, project, dest):
+    """Puts what was compiled for each architecture in one folder. Returns (every file, the ready-made ones)"""
+    made, theirs = {}, set()
+    for arch, ready in compile_unit(u, project, project.parents[1] / "cache").items():
+        folder = project / "made" / arch
+        for p in sorted(folder.rglob("*")):
+            if p.is_symlink():
+                raise Problem(f"build.sh made a link, {p.relative_to(folder)}, and links don't survive SD cards")
+            if p.is_file():
+                n = p.relative_to(folder).as_posix()
+                if n in made and file_hash(made[n]) != file_hash(p):
+                    raise Problem(f"build.sh makes a different {n} for each architecture. Put $ARCH in its name, or in its folder's.")
+                made[n] = p
+                (dest / n).parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(p, dest / n)
+        theirs |= set(ready)
+    return sorted(made), theirs
 
 
 def files_hash(files):
@@ -424,13 +521,11 @@ def ready_made(project):
 def build_include(u, out, work, cache):
     if not u.compiled:
         raise Problem(f"{u.id} has no recipe")
-    yard = compile_unit(u, u.recipe(), work, cache, {a: "zip" for a in u.arches()})
-    check_programs(yard, work, "zip")
+    _, theirs = bring_together(u, work, fresh(work / "zip"))
     files = {p.relative_to(work / "zip").as_posix(): p for p in sorted((work / "zip").rglob("*")) if p.is_file()}
     dest = pathlib.Path(out) / u.outputs()[0]
     write_zip(files, dest)
-    theirs = ready_made(work)
-    programs = {n: file_hash(p) in theirs for n, p in files.items() if is_elf(p)}
+    programs = {n: n in theirs for n, p in files.items() if is_elf(p)}
     return dest, {"files": [dest.name], "built": sorted(n for n, t in programs.items() if not t), "supplied": sorted(n for n, t in programs.items() if t), "files_hash": files_hash(files)}
 
 
@@ -468,21 +563,17 @@ def build_port(u, out, work, cache):
     supplied = programs()
     main = u.dirs(info)[0]
     (stage / main).mkdir(exist_ok=True)
-    everything = lambda: {p.relative_to(stage).as_posix(): (p.stat().st_mtime_ns, p.stat().st_size) for p in stage.rglob("*") if p.is_file()}
     made, theirs = [], set()
     if u.compiled:
         made = compiled_before(u, stage, cache)
         if made is None:
-            before = everything()
-            compile_unit(u, recipe, work, cache, {a: f"zip/{main}" for a in u.arches()})
-            check_programs(boatyard(), work, f"zip/{main}")
-            made = sorted(n for n, s in everything().items() if before.get(n) != s)
-            theirs = ready_made(work)
+            made, theirs = bring_together(u, work, stage / main)
+            made, theirs = [f"{main}/{n}" for n in made], {f"{main}/{n}" for n in theirs}
     files = port_files(u, info, stage)
     dest = pathlib.Path(out) / f"{u.name}.zip"
     write_zip(files, dest)
     now = programs()
-    built = sorted(n for n, h in now.items() if supplied.get(n) != h and h not in theirs)
+    built = sorted(n for n, h in now.items() if supplied.get(n) != h and n not in theirs)
     now = {n: h for n, h in now.items() if n not in came}
     played = {n: p for n, p in files.items() if not (n.count("/") == 1 and LISTING.match(n.split("/")[1]))}
     made = {"files": [dest.name], "built": built, "supplied": sorted(set(now) - set(built)), "includes": sorted(set(came.values())), "files_hash": files_hash(played), "recipe": u.recipe_hash(), "made": made}
@@ -492,14 +583,11 @@ def build_port(u, out, work, cache):
 def build_runtime(u, out, work, cache):
     if not u.compiled:
         raise Problem(f"{u.id} is a legacy runtime from PortMaster-New: it can only be changed by giving it a recipe")
-    pins = u.recipe()
-    pins["tools"] = sorted({*pins.get("tools", []), "squashfs-tools"})
-    outs = {a: f"root/{a}" for a in u.arches()}
-    yard = compile_unit(u, pins, work, cache, outs)
-    names, hashes = [], {}
-    for a, folder in outs.items():
-        run(yard, "check", folder, cwd=os.path.abspath(work))
-        name = u.file_name(a)
+    compile_unit(u, work, cache)
+    names, hashes, yard = [], {}, boatyard()
+    (work / "boatyard.packages").write_text("tool squashfs-tools\n")
+    for a in u.arches():
+        folder, name = f"made/{a}", u.file_name(a)
         run(yard, "x86", "mksquashfs", folder, name, "-all-root", "-noappend", "-comp", "gzip", "-quiet", "-no-progress", "-mkfs-time", "0", "-all-time", "0", cwd=os.path.abspath(work))
         pathlib.Path(out).mkdir(parents=True, exist_ok=True)
         shutil.move(str(work / name), str(pathlib.Path(out) / name))

@@ -151,11 +151,11 @@ class Building(Case):
         u = unit.Port("mygame", self.repo)
         runs = []
 
-        def fake(u, recipe, work, cache, outs):
+        def fake(u, work, cache, arch):
             runs.append(1)
-            (work / "zip/mygame/game.aarch64").write_bytes(ARM)
-            (work / "zip/mygame/packed.dat").write_bytes(b"made too")
-        with unittest.mock.patch.multiple(build, compile_unit=fake, check_programs=lambda *a: None, boatyard=lambda: ""):
+            write(work / "made" / arch, {f"game.{arch}": ARM, "packed.dat": "made too"})
+            return []
+        with unittest.mock.patch.multiple(build, compile_arch=fake):
             a = build.build(u, self.t / "a")
             self.assertEqual((a["made"], a["built"], len(runs)), (["mygame/game.aarch64", "mygame/packed.dat"], ["mygame/game.aarch64"], 1))
             z = self.t / "a/mygame.zip"
@@ -173,6 +173,33 @@ class Building(Case):
         u, _ = self.send(self.push(**{"mygame/conf/.gitkeep": ""}))
         build.build(u, self.t / "a")
         self.assertIn("mygame/conf/.gitkeep", zipfile.ZipFile(self.t / "a/mygame.zip").namelist())
+
+    def test_compiled_on_other_machines(self):
+        self.push(**{"build.sh": "true", "build.toml": f'[source.x]\ngit = "{REPO}"\nrev = "{self.push()}"\n', "port.json": json.dumps({**INFO, "attr": {**INFO["attr"], "arch": ["aarch64", "x86_64"]}})})
+        u = unit.Port("mygame", self.repo)
+        self.assertEqual([(c["arch"], c["on"]) for c in ci.to_compile([u])], [("aarch64", "ubuntu-24.04"), ("x86_64", "ubuntu-24.04")])
+
+        def fake(u, work, cache, arch):
+            write(work / "made" / arch, {f"game.{arch}": ARM, "tool": "ready", **({"same": "for both"} if arch != "bad" else {})})
+            return ["tool"]
+        with unittest.mock.patch.multiple(build, compile_arch=fake):
+            here = build.build(u, self.t / "here")
+            for a in ("aarch64", "x86_64"):
+                build.compile_for(u, a, self.t / "made")
+        with unittest.mock.patch.dict(os.environ, CORE_MADE=str(self.t / "made")):
+            there = build.build(u, self.t / "there")
+        self.assertEqual(here["files"], there["files"])
+        with unittest.mock.patch.dict(os.environ, CORE_MADE=str(self.t / "nothing")), self.assertRaisesRegex(unit.Problem, "didn't work"):
+            build.build(u, self.t / "x")
+
+    def test_architectures_that_disagree(self):
+        self.push(**{"build.sh": "true", "build.toml": f'[source.x]\ngit = "{REPO}"\nrev = "{self.push()}"\n', "port.json": json.dumps({**INFO, "attr": {**INFO["attr"], "arch": ["aarch64", "x86_64"]}})})
+
+        def fake(u, work, cache, arch):
+            write(work / "made" / arch, {"game": arch})
+            return []
+        with unittest.mock.patch.multiple(build, compile_arch=fake), self.assertRaisesRegex(unit.Problem, "Put .ARCH in its name"):
+            build.build(unit.Port("mygame", self.repo), self.t / "a")
 
     def test_a_game_with_its_own_readme(self):
         self.push(**{"mygame/README.md": "the game's own"})

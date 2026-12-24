@@ -31,6 +31,7 @@ jobs:
       matrix: ${{ steps.check.outputs.matrix }}
       build: ${{ steps.check.outputs.build }}
       reuse: ${{ steps.check.outputs.reuse }}
+      compile: ${{ steps.check.outputs.compile }}
     steps:
       - uses: actions/checkout@v4
         with: {ref: main, persist-credentials: false}
@@ -61,11 +62,34 @@ jobs:
         with: {name: report}
       - run: python3 -m core.ci report --pr "${{ needs.check.outputs.pr }}" --report report.json
 
-  build:
+  compile:
+    name: Compile ${{ matrix.name }}
     needs: [check, report]
-    if: needs.check.outputs.build == 'true'
+    if: needs.check.outputs.build == 'true' && needs.check.outputs.compile != '[]'
+    runs-on: ${{ matrix.on }}
+    timeout-minutes: 300
+    permissions: {contents: read}
+    strategy:
+      fail-fast: false
+      matrix:
+        include: ${{ fromJSON(needs.check.outputs.compile || '[{"unit":""}]') }}
+    env: {GH_TOKEN: ""}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main, persist-credentials: false}
+      - uses: actions/checkout@v4   # somebody from the crew has read it: that's what the build label means
+        with: {ref: "${{ needs.check.outputs.sha }}", path: pr, persist-credentials: false, allow-unsafe-pr-checkout: true}
+      - env: {UNIT: "${{ matrix.unit }}", ARCH: "${{ matrix.arch }}", CORE_WORK: /tmp/portmaster}
+        run: python3 -m core.ci compile "$UNIT" "$ARCH" --dir pr --out made
+      - uses: actions/upload-artifact@v4
+        with: {name: "made-${{ matrix.name }}", path: made, retention-days: 1, compression-level: 1}
+
+  build:
+    name: Zip ${{ matrix.unit }}
+    needs: [check, report, compile]
+    if: always() && needs.report.result == 'success' && needs.check.outputs.build == 'true'
     runs-on: ubuntu-24.04
-    timeout-minutes: 180
+    timeout-minutes: 60
     permissions: {contents: read}
     strategy:
       fail-fast: false
@@ -75,16 +99,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: {ref: main, persist-credentials: false}
-      - uses: actions/checkout@v4   # somebody from the crew has read it: that's what the build label means
+      - uses: actions/checkout@v4
         with: {ref: "${{ needs.check.outputs.sha }}", path: pr, persist-credentials: false, allow-unsafe-pr-checkout: true}
       - run: .github/pmcheck.sh
-      - id: build
-        env: {UNIT: "${{ matrix.unit }}", CORE_WORK: /tmp/portmaster, CORE_REUSE: "${{ needs.check.outputs.reuse }}"}
-        run: |
-          python3 -m core.ci build "$UNIT" --dir pr --out built
-          echo "name=${UNIT//\//-}" >> "$GITHUB_OUTPUT"
+      - id: name
+        env: {UNIT: "${{ matrix.unit }}"}
+        run: echo "name=${UNIT//\//-}" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with: {pattern: "made-${{ steps.name.outputs.name }}-*", path: made, merge-multiple: true}
+      - env: {UNIT: "${{ matrix.unit }}", CORE_WORK: /tmp/portmaster, CORE_MADE: "${{ github.workspace }}/made", CORE_REUSE: "${{ needs.check.outputs.reuse }}"}
+        run: python3 -m core.ci build "$UNIT" --dir pr --out built
       - uses: actions/upload-artifact@v4
-        with: {name: "built-${{ steps.build.outputs.name }}", path: built, retention-days: 1, compression-level: 0}
+        with: {name: "built-${{ steps.name.outputs.name }}", path: built, retention-days: 1, compression-level: 0}
 
   publish:
     needs: [check, build]

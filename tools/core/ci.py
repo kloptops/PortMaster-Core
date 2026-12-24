@@ -17,7 +17,7 @@ from urllib.parse import quote
 
 from . import build as builder, check as checker, layout, listing, send
 from .gh import REPO, SERVER, api, gh, hidden, hide, output, pages, plain, summary
-from .unit import Problem, every, file_hash, unit
+from .unit import KINDS, Problem, every, file_hash, unit
 
 HERE = pathlib.Path(__file__).resolve().parents[2]
 BUILD, TESTED, LISTING, NEW, RUNTIME, FIXES = "build", "tested", "listing only", "new port", "runtime", "needs fixes"
@@ -106,7 +106,9 @@ def cmd_check(a):
     _, state = sticky(a.pr)
     matrix = unbuilt(units, {**state, "asked": pr["asked"]})
     go = matrix and BUILD in pr["labels"] and not unread(units, state)
-    output(matrix=matrix, build="true" if go else "false", reuse=reusable(matrix, a.pr_dir, known) if go else {})
+    reuse = reusable(matrix, a.pr_dir, known) if go else {}
+    wholes = {i: builder.whole(unit(i, a.pr_dir), pathlib.Path(a.pr_dir) / ".work/whole" / i, pathlib.Path(a.pr_dir) / ".work/cache") for i in matrix} if go else {}
+    output(matrix=matrix, build="true" if go else "false", reuse=reuse, compile=to_compile(wholes.values(), reuse))
     for u in units:
         print(u["id"], "|", "zip: " + str(u["zip"]), "|", checker.words(u["findings"]))
 
@@ -206,6 +208,12 @@ def unbuilt(units, state):
     """The units that need a zip and have none yet: for what's in the pull request now, made since the label was last put on"""
     have = lambda u: state.get("builds", {}).get(u["id"], {})
     return [u["id"] for u in units if u.get("zip") and (have(u).get("build_hash") != u.get("build_hash") or have(u).get("asked") != state.get("asked"))]
+
+
+def to_compile(units, reuse=()):
+    """One job for each architecture of each unit that has to be compiled, on a machine that suits it"""
+    return [{"unit": u.id, "arch": a, "name": f"{u.kind}-{u.name}-{a}", "on": "ubuntu-24.04-arm" if u.recipe().get("native") and a == "aarch64" else "ubuntu-24.04"}
+            for u in units if u.compiled and u.id not in reuse for a in u.arches()]
 
 
 def reusable(ids, root, known):
@@ -430,8 +438,13 @@ def cmd_build_failed(a):
 
 # --- builds -----------------------------------------------------------------------------------------------------------
 
+def cmd_compile(a):
+    """Compiles one architecture of one unit. This runs its build.sh, so: no secrets here."""
+    builder.compile_for(unit(a.unit, a.dir), a.arch, a.out)
+
+
 def cmd_build(a):
-    """Builds one port or runtime. This runs its build.sh, so: no secrets here."""
+    """Puts a unit's zip together, from what cmd_compile made"""
     u = unit(a.unit, a.dir)
     about = builder.build(u, a.out, commit=a.commit or "")
     if u.kind == "ports":
@@ -521,14 +534,28 @@ def runtime_builds():
 # --- a porter's own ports repo ----------------------------------------------------------------------------------------
 
 def cmd_plan_ports(a):
-    """Which ports in a ports repo have changed since their last test build"""
+    """Which ports in a ports repo have changed since their last test build. The checkout has no files yet: some of these repos are 8 GB."""
+    git = lambda *x: builder.run("git", "-C", a.dir, *x, quiet=True)
+    trees = {}
+    for l in git("ls-tree", "HEAD", *[f"{k}/" for k in KINDS]).splitlines():
+        _, what, tree, path = l.split(None, 3)
+        if what == "tree" and re.match(r"^(ports|runtimes|includes)/[a-z0-9][a-z0-9._+-]*$", path):
+            trees[path] = tree
+        elif what == "tree":
+            print(f"::error::{path} can't be a port's name: small letters, digits, dots, dashes and underscores only")
     last = {}
-    for r in api(f"repos/{REPO}/releases?per_page=100") or []:
+    for r in pages(f"repos/{REPO}/releases"):
         facts = hidden(r["body"], "build")
         if facts.get("unit"):
             last.setdefault(facts["unit"], facts)
+    changed = [i for i, t in trees.items() if a.all or last.get(i, {}).get("tree") != t]
+    if changed:
+        git("sparse-checkout", "set", "--no-cone", *[f"/{i}/" for i in changed])
+        git("checkout", "-q", "HEAD")
     todo, bad = [], []
     for u in every(a.dir):
+        if u.id not in changed:
+            continue
         found = checker.problems(u, HERE)
         errors = [f for f in found if f[0] == "ERROR"]
         for level, file, message, fix in found:
@@ -537,21 +564,25 @@ def cmd_plan_ports(a):
             bad.append(u.id)
             summary(f"### ❌ {u.id}\n" + "\n".join(f"- **{f}** {m}. {x}" for _, f, m, x in errors))
         elif a.all or last.get(u.id, {}).get("build_hash") != u.build_hash():
-            todo.append(u.id)
-    output(matrix=todo, any="true" if todo else "false")
-    print("to build:", todo or "nothing has changed")
+            todo.append(u)
+    ids = [u.id for u in todo][:200]
+    output(matrix=ids, any="true" if ids else "false", compile=to_compile(todo[:200]))
+    print("to build:", ids or "nothing has changed")
+    if len(todo) > 200:
+        summary(f"\n{len(todo) - 200} more are waiting: start this workflow again when it's done.")
     if bad:
         summary("\nFix these, push again, and the build carries on. The other ports aren't held up.")
 
 
 def cmd_publish_ports(a):
     """Each build gets its own release and link in the porter's repo. There's never a ports.json here: only PortMaster-Core makes one."""
+    mine = builder.run("git", "-C", a.dir, "ls-tree", "--name-only", "HEAD", "runtimes/", quiet=True).split()
     for folder in sorted(pathlib.Path(a.builds).iterdir() if pathlib.Path(a.builds).is_dir() else []):
         kind, _, name = folder.name.partition("-")
-        u = unit(f"{kind}/{name}", a.dir)
-        about = take_build(folder, u)
+        u, about = KINDS[kind](name, a.dir), json.loads((folder / f"{name}.build.json").read_text())
         tag = f"{u.name}-build-{a.run}"
-        facts = {"unit": u.id, "commit": a.sha, "build_hash": about["build_hash"], "files_hash": about["files_hash"], "files": sorted(about["files"])}
+        tree = builder.run("git", "-C", a.dir, "rev-parse", f"HEAD:{u.id}", quiet=True).strip()
+        facts = {"unit": u.id, "commit": a.sha, "tree": tree, "build_hash": about["build_hash"], "files_hash": about["files_hash"], "files": sorted(about["files"])}
         base = f"{SERVER}/{REPO}/releases/download/{tag}"
         checks = about.get("checks", {})
         lines = [f"**Test build of {u.name}.** Share this page, or the link to the file:", "", *[f"    {base}/{n}" for n in sorted(about["files"])], "",
@@ -559,7 +590,7 @@ def cmd_publish_ports(a):
                  "This is an include: ports can use it once PortMaster has it. Send it with the link below."]
         for r in about.get("runtimes") or []:
             r = r[:-9] if r.endswith(".squashfs") else r
-            if (pathlib.Path(a.dir) / "runtimes" / r).is_dir():
+            if f"runtimes/{r}" in mine:
                 lines += ["", f"It needs the runtime **{r}**, also on this repo's releases page: put that in `autoinstall` too."]
         if checks:
             lines += ["", f"**Checks:** {checker.words([{'level': 'ERROR'}] * checks['ERROR'] + [{'level': 'WARN'}] * checks['WARN'])}", *finding_lines(about.get("findings", []), "the port")]
@@ -770,7 +801,7 @@ def cmd_release(a):
 def main():
     p = argparse.ArgumentParser()
     s = p.add_subparsers(dest="cmd", required=True)
-    for name, *args in (("pr", "--pr", "--sha"), ("check", "--pr", "--pr-dir", "--out"), ("report", "--pr", "--report"), ("build-failed", "--pr", "--sha"), ("build", "unit", "--dir", "--out", "--commit"),
+    for name, *args in (("pr", "--pr", "--sha"), ("check", "--pr", "--pr-dir", "--out"), ("report", "--pr", "--report"), ("build-failed", "--pr", "--sha"), ("compile", "unit", "arch", "--dir", "--out"), ("build", "unit", "--dir", "--out", "--commit"),
                         ("publish-pr", "--pr", "--pr-dir", "--builds", "--sha", "--run"), ("plan-ports", "--dir"), ("publish-ports", "--dir", "--builds", "--sha", "--run", "--core"),
                         ("what",), ("send", "--link", "--by", "--dir", "--out"), ("open", "--sent", "--issue", "--link", "--branch", "--crew"), ("sorry", "--issue", "--file", "--update"), ("release",)):
         q = s.add_parser(name)
