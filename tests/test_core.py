@@ -146,6 +146,29 @@ class Building(Case):
         self.assertEqual(set(zipfile.ZipFile(self.t / "a/mygame.zip").namelist()),
                          {"My Game.sh", "mygame/port.json", "mygame/README.md", "mygame/gameinfo.xml", "mygame/screenshot.jpg", "mygame/data.bin", "mygame/mygame.gptk"})
 
+    def test_a_fix_in_the_script_does_not_compile_again(self):
+        self.push(**{"build.sh": "true", "build.toml": f'[source.x]\ngit = "{REPO}"\nrev = "{self.push()}"\n'})
+        u = unit.Port("mygame", self.repo)
+        runs = []
+
+        def fake(u, recipe, work, cache, outs):
+            runs.append(1)
+            (work / "zip/mygame/game.aarch64").write_bytes(ARM)
+            (work / "zip/mygame/packed.dat").write_bytes(b"made too")
+        with unittest.mock.patch.multiple(build, compile_unit=fake, check_programs=lambda *a: None, boatyard=lambda: ""):
+            a = build.build(u, self.t / "a")
+            self.assertEqual((a["made"], a["built"], len(runs)), (["mygame/game.aarch64", "mygame/packed.dat"], ["mygame/game.aarch64"], 1))
+            z = self.t / "a/mygame.zip"
+            reuse = {u.id: {"recipe": a["recipe"], "url": z.as_uri(), "sha256": unit.file_hash(z), "made": a["made"]}}
+            with unittest.mock.patch.dict(os.environ, CORE_REUSE=json.dumps(reuse)):
+                write(u.path, {"My Game.sh": "fixed"})
+                b = build.build(u, self.t / "b")
+                self.assertEqual((len(runs), b["made"], b["built"]), (1, a["made"], a["built"]))
+                self.assertEqual(zipfile.ZipFile(self.t / "b/mygame.zip").read("My Game.sh"), b"fixed")
+                write(u.path, {"build.sh": "something else"})
+                build.build(u, self.t / "c")
+                self.assertEqual(len(runs), 2)
+
     def test_a_game_with_its_own_readme(self):
         self.push(**{"mygame/README.md": "the game's own"})
         a = build.build(unit.Port("mygame", self.repo), self.t / "a")

@@ -106,7 +106,7 @@ def cmd_check(a):
     _, state = sticky(a.pr)
     matrix = unbuilt(units, {**state, "asked": pr["asked"]})
     go = matrix and BUILD in pr["labels"] and not unread(units, state)
-    output(matrix=matrix, build="true" if go else "false")
+    output(matrix=matrix, build="true" if go else "false", reuse=reusable(matrix, a.pr_dir, known) if go else {})
     for u in units:
         print(u["id"], "|", "zip: " + str(u["zip"]), "|", checker.words(u["findings"]))
 
@@ -204,6 +204,30 @@ def unbuilt(units, state):
     """The units that need a zip and have none yet: for what's in the pull request now, made since the label was last put on"""
     have = lambda u: state.get("builds", {}).get(u["id"], {})
     return [u["id"] for u in units if u.get("zip") and (have(u).get("build_hash") != u.get("build_hash") or have(u).get("asked") != state.get("asked"))]
+
+
+def reusable(ids, root, known):
+    """Our own earlier builds with the same recipe: what's released, and test builds of any pull request"""
+    want, out = {}, {}
+    for i in ids:
+        try:
+            full = builder.whole(unit(i, root), pathlib.Path(root) / ".work/whole" / i, pathlib.Path(root) / ".work/cache")
+            if full.kind == "ports" and full.recipe_hash():
+                want[i] = full.recipe_hash()
+        except Problem:
+            continue
+    for i, recipe in want.items():
+        r = known.get(unit(i, root).outputs()[0], {})
+        if r.get("recipe") == recipe and r.get("made"):
+            out[i] = {"recipe": recipe, "url": r["url"], "sha256": r["sha256"], "made": r["made"]}
+    if want.keys() - out.keys():
+        for r in pages(f"repos/{REPO}/releases"):
+            f = hidden(r["body"], "build")
+            i = f.get("unit")
+            if r["prerelease"] and r["author"]["login"] == "github-actions[bot]" and i in want and i not in out and f.get("recipe") == want[i] and f.get("made"):
+                name = f["files"][0]
+                out[i] = {"recipe": want[i], "url": f"{SERVER}/{REPO}/releases/download/{r['tag_name']}/{name}", "sha256": f["sha256"][name], "made": f["made"]}
+    return out
 
 
 def unread(units, state):
@@ -469,7 +493,8 @@ def cmd_publish_pr(a):
                 needs.append({"name": r, "url": f"{SERVER}/{REPO}/releases/download/{b['tag']}/{r}"})
             elif f"/{REPO}/" in known.get(r, {}).get("url", ""):  # released here, so PortMaster itself doesn't know it yet
                 needs.append({"name": r, "url": known[r]["url"]})
-        facts = {"unit": u.id, "pr": pr["number"], "build_hash": about["build_hash"], "files_hash": about["files_hash"], "files": sorted(about["files"]), "sha256": {n: f["sha256"] for n, f in about["files"].items()}}
+        facts = {"unit": u.id, "pr": pr["number"], "build_hash": about["build_hash"], "files_hash": about["files_hash"], "files": sorted(about["files"]), "sha256": {n: f["sha256"] for n, f in about["files"].items()},
+                 **({"recipe": about["recipe"], "made": about["made"]} if about.get("recipe") and len(about.get("made", [])) < 500 else {})}
         notes = f"Test build for #{pr['number']}. Not released yet.\n\n{hide(facts, 'build')}"
         gh("release", "create", tag, "-R", REPO, "--prerelease", "--title", f"Test: {u.name} (#{pr['number']})", "--notes", notes, "--latest=false", *[folder / n for n in about["files"]], folder / f"{u.name}.build.json")
         state["builds"][u.id] = {"tag": tag, "asked": state.get("asked"), "build_hash": about["build_hash"], "files": sorted(about["files"]), "supplied": about.get("supplied", []), "includes": about.get("includes", []), "same_as": same, "needs": needs}

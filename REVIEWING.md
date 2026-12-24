@@ -16,6 +16,7 @@ Every pull request has one comment from the robot. Its first line says where thi
 - **Before adding `build`,** read `build.sh` and the patches if there are any. They run on GitHub's computers with no access to anything of ours,
   but testers will install what they make.
 - **`tested` means that exact zip.** If the script or the game changes, both labels come off by themselves. A new description or picture doesn't touch them.
+- **How long it takes:** each port is built on its own machine at the same time, so five heavy ones take as long as the slowest. A fix that doesn't touch the recipe reuses the programs compiled before.
 - **Want the zip made again?** Take the `build` label off and put it back.
 - **`listing only`** needs no zip and no testing: read it and merge.
 - **An include** (`includes/`, like gmloader) is used by many ports, so a version that's in never changes. A newer one goes beside it, and ports move to it when they're tested.

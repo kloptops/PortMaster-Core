@@ -81,6 +81,14 @@ class Unit:
     def compiled(self):
         return (self.path / "build.sh").is_file()
 
+    def recipe_hash(self):
+        """What's compiled and how. The same recipe makes the same programs, so they needn't be compiled again for a fix in the script."""
+        if not self.compiled:
+            return None
+        r = {k: v for k, v in self.recipe().items() if k in ("glibc", "packages", "tools", "source")}
+        files = {self.rel(p): file_hash(p) for p in self.files() if self.rel(p).split("/")[0] in ("build.sh", "patches")}
+        return sha256(json.dumps([r, self.arches(), files], sort_keys=True).encode())
+
     def rel(self, p):
         return p.relative_to(self.path).as_posix()
 

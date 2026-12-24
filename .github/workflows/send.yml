@@ -37,10 +37,10 @@ jobs:
       - env: {LINK: "${{ steps.what.outputs.link }}", SENDER: "${{ steps.what.outputs.by }}"}
         run: python3 -m core.ci send --link "$LINK" --by "$SENDER" --dir base --out sent 2> why.txt || { cat why.txt; exit 1; }
       - uses: actions/upload-artifact@v4
-        with: {name: sent, path: sent, retention-days: 3, include-hidden-files: true}
+        with: {name: sent, path: sent, retention-days: 1, include-hidden-files: true}
       - if: failure()
         uses: actions/upload-artifact@v4
-        with: {name: why, path: why.txt, retention-days: 3, if-no-files-found: ignore}
+        with: {name: why, path: why.txt, retention-days: 1, if-no-files-found: ignore}
 
   open:
     needs: get

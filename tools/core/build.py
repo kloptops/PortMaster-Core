@@ -427,6 +427,26 @@ def build_include(u, out, work, cache):
     return dest, {"files": [dest.name], "built": sorted(n for n, t in programs.items() if not t), "supplied": sorted(n for n, t in programs.items() if t), "files_hash": files_hash(files)}
 
 
+def compiled_before(u, stage, cache):
+    """The programs of an earlier build with the same recipe, if CORE_REUSE has one: {unit id: {recipe, url, sha256, made}}.
+    Only PortMaster-Core's own builds are offered there, never a porter's."""
+    old = json.loads(os.environ.get("CORE_REUSE") or "{}").get(u.id)
+    if not old or old["recipe"] != u.recipe_hash():
+        return None
+    try:
+        z, files = safe_zip(download(old["url"], old["sha256"], cache))
+    except Problem as e:
+        say(f"compiling after all: {e}")
+        return None
+    if not old["made"] or not set(old["made"]) <= set(files):
+        return None
+    say(f"{u.id}: the recipe hasn't changed, so its programs come from {old['url']}")
+    for n in old["made"]:
+        (stage / n).parent.mkdir(parents=True, exist_ok=True)
+        (stage / n).write_bytes(z.read(files[n]))
+    return sorted(old["made"])
+
+
 def build_port(u, out, work, cache):
     info, recipe = u.info(), u.recipe()
     stage = fresh(work / "zip")
@@ -441,18 +461,24 @@ def build_port(u, out, work, cache):
     supplied = programs()
     main = u.dirs(info)[0]
     (stage / main).mkdir(exist_ok=True)
+    everything = lambda: {p.relative_to(stage).as_posix(): (p.stat().st_mtime_ns, p.stat().st_size) for p in stage.rglob("*") if p.is_file()}
+    made, theirs = [], set()
     if u.compiled:
-        compile_unit(u, recipe, work, cache, {a: f"zip/{main}" for a in u.arches()})
-        check_programs(boatyard(), work, f"zip/{main}")
+        made = compiled_before(u, stage, cache)
+        if made is None:
+            before = everything()
+            compile_unit(u, recipe, work, cache, {a: f"zip/{main}" for a in u.arches()})
+            check_programs(boatyard(), work, f"zip/{main}")
+            made = sorted(n for n, s in everything().items() if before.get(n) != s)
+            theirs = ready_made(work)
     files = port_files(u, info, stage)
     dest = pathlib.Path(out) / f"{u.name}.zip"
     write_zip(files, dest)
     now = programs()
-    theirs = ready_made(work)
     built = sorted(n for n, h in now.items() if supplied.get(n) != h and h not in theirs)
     now = {n: h for n, h in now.items() if n not in came}
     played = {n: p for n, p in files.items() if not (n.count("/") == 1 and LISTING.match(n.split("/")[1]))}
-    made = {"files": [dest.name], "built": built, "supplied": sorted(set(now) - set(built)), "includes": sorted(set(came.values())), "files_hash": files_hash(played)}
+    made = {"files": [dest.name], "built": built, "supplied": sorted(set(now) - set(built)), "includes": sorted(set(came.values())), "files_hash": files_hash(played), "recipe": u.recipe_hash(), "made": made}
     return dest, made
 
 

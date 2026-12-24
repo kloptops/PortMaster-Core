@@ -30,6 +30,7 @@ jobs:
       sha: ${{ steps.pr.outputs.sha }}
       matrix: ${{ steps.check.outputs.matrix }}
       build: ${{ steps.check.outputs.build }}
+      reuse: ${{ steps.check.outputs.reuse }}
     steps:
       - uses: actions/checkout@v4
         with: {ref: main, persist-credentials: false}
@@ -46,7 +47,7 @@ jobs:
         run: python3 -m core.ci check --pr "${{ steps.pr.outputs.number }}" --pr-dir pr --out report.json
       - if: steps.pr.outputs.number
         uses: actions/upload-artifact@v4
-        with: {name: report, path: report.json, retention-days: 3}
+        with: {name: report, path: report.json, retention-days: 1}
 
   report:
     needs: check
@@ -78,12 +79,12 @@ jobs:
         with: {ref: "${{ needs.check.outputs.sha }}", path: pr, persist-credentials: false, allow-unsafe-pr-checkout: true}
       - run: .github/pmcheck.sh
       - id: build
-        env: {UNIT: "${{ matrix.unit }}", CORE_WORK: /tmp/portmaster}
+        env: {UNIT: "${{ matrix.unit }}", CORE_WORK: /tmp/portmaster, CORE_REUSE: "${{ needs.check.outputs.reuse }}"}
         run: |
           python3 -m core.ci build "$UNIT" --dir pr --out built
           echo "name=${UNIT//\//-}" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@v4
-        with: {name: "built-${{ steps.build.outputs.name }}", path: built, retention-days: 3, compression-level: 0}
+        with: {name: "built-${{ steps.build.outputs.name }}", path: built, retention-days: 1, compression-level: 0}
 
   publish:
     needs: [check, build]

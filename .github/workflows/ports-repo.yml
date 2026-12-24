@@ -37,7 +37,7 @@ jobs:
           python3 -m core.ci build "$UNIT" --dir mine --out built --commit "$GITHUB_SHA"
           echo "name=${UNIT//\//-}" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@v4
-        with: {name: "built-${{ steps.build.outputs.name }}", path: built, retention-days: 3, compression-level: 0}
+        with: {name: "built-${{ steps.build.outputs.name }}", path: built, retention-days: 1, compression-level: 0}
   publish:
     name: Make the test links
     needs: build

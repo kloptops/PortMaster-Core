@@ -60,7 +60,7 @@ def make(root, records, built, release, base_url, today, out):
                     raise Problem(f"{name} isn't the file that was tested")
                 (out / name).write_bytes(source.read_bytes())
                 add(records, name, out / name, release, base_url, today)
-                records[name].update(build_hash=about["build_hash"], compiled=bool(about.get("compiled")))
+                records[name].update(build_hash=about["build_hash"], compiled=bool(about.get("compiled")), **({"recipe": about["recipe"], "made": about["made"]} if about.get("recipe") else {}))
                 summary["zips"].append(name)
         elif why:
             summary["waiting"].append(u.id)
