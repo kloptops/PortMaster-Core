@@ -14,11 +14,11 @@ from .build import checkout, fresh, git_env, unpack_port
 from .unit import KINDS, RECIPE, Problem
 
 
-def source_text(pin, owners):
+def source_text(pin, owners, was=None):
     out = "# Written when the port is sent. The whole port is there; what's in this folder is what players see, and the script.\n"
     if owners:
         out += f"owners = {json.dumps(list(owners))}\n"
-    return out + "".join(f"{k} = {json.dumps(v)}\n" for k, v in pin.items())
+    return out + "".join(f"{k} = {json.dumps(v)}\n" for k, v in pin.items()) + (f"was = {json.dumps(was)}\n" if was else "")
 
 
 def beside(u, dest):
@@ -105,7 +105,7 @@ def bring_in(root, pin, kind="ports", name=None, owners=()):
             shutil.rmtree(u.path)
         u.path.parent.mkdir(parents=True, exist_ok=True)
         shutil.copytree(t / "result", u.path)
-        (u.path / "source.toml").write_text(source_text(pin, was.get("owners") or owners), "utf-8")
+        (u.path / "source.toml").write_text(source_text(pin, was.get("owners") or owners, was.get("was") if pin is old_pin else None), "utf-8")
     return u, clash
 
 

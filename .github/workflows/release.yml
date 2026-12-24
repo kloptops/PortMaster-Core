@@ -1,21 +1,24 @@
-# After a merge: ships the zips that were tested in the pull request, and publishes ports.json. Nothing is built here.
+# Only runs when somebody from the crew starts it: Actions > Release > Run workflow. Merging a port releases nothing by itself.
+# It ships the zips that were tested in the pull requests merged since the last release, and publishes ports.json. Nothing is built here.
 # Only this repo does this. In anybody's fork it's switched off, so there's never a second ports.json.
 name: Release
 on:
-  push:
-    branches: [main]
-    paths: ["ports/**", "runtimes/**"]
   workflow_dispatch:
+    inputs:
+      really:
+        description: Release it. Leave this off to only see what would be released
+        type: boolean
+        default: false
 permissions: {}
 concurrency: {group: release}
 jobs:
   release:
-    if: ${{ !github.event.repository.fork }}
+    if: ${{ !github.event.repository.fork && github.ref == 'refs/heads/main' }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 60
     permissions: {contents: write, pull-requests: write, issues: write}
     env: {GH_TOKEN: "${{ github.token }}", PYTHONPATH: tools}
     steps:
       - uses: actions/checkout@v4
         with: {persist-credentials: false}
-      - run: python3 -m core.ci release
+      - run: python3 -m core.ci release ${{ inputs.really && '--really' || '' }}

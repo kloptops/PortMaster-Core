@@ -9,7 +9,7 @@ import unittest
 import zipfile
 
 sys.path.insert(0, str(pathlib.Path(__file__).parents[1] / "tools"))
-from core import build, check, ci, gh, legacy, listing, send, unit  # noqa: E402
+from core import backup, build, check, ci, gh, legacy, listing, send, unit  # noqa: E402
 
 REPO, NEW = "https://github.com/someone/my-ports", "https://github.com/PortsMaster/PortMaster-New"
 INFO = {"version": 4, "name": "mygame.zip", "items": ["My Game.sh", "mygame"], "items_opt": [],
@@ -224,6 +224,31 @@ class Building(Case):
         self.push(**{"mygame/big.pak.part.001": b"ab", "mygame/big.pak.part.002": b"cd"})
         build.build(unit.Port("mygame", self.repo), self.t / "a")
         self.assertEqual(zipfile.ZipFile(self.t / "a/mygame.zip").read("mygame/big.pak"), b"abcd")
+
+
+class Backup(Case):
+    def test_a_repo_that_disappears(self):
+        c = self.push(**{"build.toml": f'[source.engine]\ngit = "{REPO}"\nrev = "{self.push()}"\n'})
+        u, _ = self.send(c)
+        keep = self.t / "keep"
+        new, lost = backup.backup(keep, self.core)
+        self.assertEqual((len(new), lost), (2, []))  # the port's commit, and the source its recipe compiles
+        self.assertEqual(backup.backup(keep, self.core), ([], []))
+        self.assertEqual(backup.gone(self.core), [])
+        before = u.build_hash()
+        shutil.rmtree(self.repo)
+        self.assertEqual(backup.gone(self.core), [f"ports/mygame: {REPO}"])
+        self.assertEqual(backup.backup(keep, self.core), ([], []))
+        # put back somewhere else: same commit, so it can be built again
+        new_home = self.t / "someone/rescued"
+        subprocess.run(["git", "init", "-q", "--bare", str(new_home)], check=True)
+        subprocess.run(["git", "-C", str(new_home), "config", "uploadpack.allowAnySHA1InWant", "true"], check=True)
+        subprocess.run(["git", "-C", str(keep / "repos/github.com/someone/my-ports.git"), "push", "-q", str(new_home), f"refs/kept/{c}:refs/heads/main"], check=True, capture_output=True)
+        f = u.path / "source.toml"
+        f.write_text(f.read_text().replace("my-ports", "rescued") + f'was = "{REPO}"\n')
+        self.assertTrue((build.whole(u, self.t / "w").path / "mygame/data.bin").is_file())
+        self.assertEqual(u.build_hash(), before)
+        self.assertEqual(unit.problems(u, self.core, True), [])
 
 
 class Listing(Case):

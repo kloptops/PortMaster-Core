@@ -147,7 +147,7 @@ def next_step(state, labels):
         n = state["errors"]
         return "failure", f"{n} thing{'' if n == 1 else 's'} to fix", "**Porter:** fix what's marked ❌ below, then update this pull request (see the end of this comment)."
     if not need:
-        return "success", "Ready to approve: no new zip needed", "**Crew:** only the listing changes, so nobody gets an update prompt. If it reads well, approve and merge."
+        return "success", "Ready to approve: no new zip needed", "**Crew:** only texts or pictures change, so nobody gets an update prompt. If it reads well, approve and merge. It goes out with the next release."
     if unbuilt(need, state) and BUILD in labels:
         return "pending", "Building the zip", f"GitHub is making it now. The link appears here when it's done: about a minute, or longer if it's compiled. [Watch it]({SERVER}/{REPO}/actions/workflows/pull-request.yml)"
     if unbuilt(need, state):
@@ -156,7 +156,7 @@ def next_step(state, labels):
         return "pending", "Waiting for a crew member to add the build label", "**Crew:** read the changes. If nothing looks hostile, add the `build` label and GitHub makes the zip."
     if TESTED not in labels:
         return "pending", "Waiting for testing", "**Testers:** install the build below and say here what you tried it on. **Crew:** add the `tested` label when it's good."
-    return "success", "Ready to approve", "**Crew:** approve and merge. The zip below is the one that ships."
+    return "success", "Ready to approve", "**Crew:** approve and merge. The zip below is the one that ships, with the next release."
 
 
 def comment_text(pr, state, status):
@@ -574,13 +574,14 @@ def cmd_sorry(a):
 # --- releasing --------------------------------------------------------------------------------------------------------
 
 def cmd_release(a):
-    """After a merge: ships the tested zips and publishes ports.json. The only place that makes one."""
+    """Ships the zips tested in everything merged since the last release, and publishes ports.json: the only place that makes one.
+    Started by hand. Without --really it only says what it would do."""
     known, before = records()
     waiting = {u.id: u for u in every(HERE) if listing.needs_zip(u, known)}
     temp = pathlib.Path(os.environ.get("RUNNER_TEMP", "/tmp")) / "release"
     shutil.rmtree(temp, ignore_errors=True)
     built, used = {}, []
-    for r in api(f"repos/{REPO}/releases?per_page=100") or []:
+    for r in pages(f"repos/{REPO}/releases"):
         facts = hidden(r["body"], "build")
         u = waiting.get(facts.get("unit"))
         if not (r["prerelease"] and u and u.id not in built and facts.get("pr") and facts.get("build_hash") == u.build_hash()):
@@ -598,15 +599,17 @@ def cmd_release(a):
     for i in done["waiting"]:
         print(f"::warning::{i} has no tested zip, so people keep the version they have")
     if before == json.loads((temp / "out/ports.json").read_text()):
-        summary("Nothing for players has changed, so there's no release."); return
+        summary("Nothing for players has changed since the last release, so there's nothing to do."); return
     lines = ([f"**New zips:** {', '.join(done['zips'])}"] if done["zips"] else ["**No new zips.** Only text or pictures changed, so nobody is asked to update."])
     if done["waiting"]:
         lines.append(f"**Not released, no tested zip:** {', '.join(done['waiting'])}")
+    if not a.really:
+        summary("\n\n".join(["### This is what would be released", *lines, "Start it again with the box ticked to release it."])); return
     gh("release", "create", tag, "-R", REPO, "--latest", "--title", tag, "--notes", "\n\n".join(lines), *sorted((temp / "out").iterdir()))
     summary("\n\n".join([f"### [Released {tag}]({SERVER}/{REPO}/releases/tag/{tag})", *lines]))
     for _, number, name in used:
         api(f"repos/{REPO}/issues/{number}/comments", "POST", body=f"🚀 {name} is [released]({SERVER}/{REPO}/releases/tag/{tag}). Players get it the next time PortMaster refreshes its list.")
-        for r in api(f"repos/{REPO}/releases?per_page=100") or []:  # and any earlier tries
+        for r in pages(f"repos/{REPO}/releases"):  # and any earlier tries
             facts = hidden(r["body"], "build")
             if r["prerelease"] and facts.get("pr") == number and facts.get("unit", "").endswith("/" + name):
                 gh("release", "delete", r["tag_name"], "-R", REPO, "--cleanup-tag", "--yes")
@@ -619,6 +622,8 @@ def main():
                         ("publish-pr", "--pr", "--pr-dir", "--builds", "--sha", "--run"), ("plan-ports", "--dir"), ("publish-ports", "--dir", "--builds", "--sha", "--run", "--core"),
                         ("what",), ("send", "--link", "--by", "--dir", "--out"), ("open", "--sent", "--issue", "--link", "--branch", "--crew"), ("sorry", "--issue", "--file", "--update"), ("release",)):
         q = s.add_parser(name)
+        if name == "release":
+            q.add_argument("--really", action="store_true")
         if name == "plan-ports":
             q.add_argument("--all", action="store_true")
         for x in args:

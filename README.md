@@ -27,6 +27,7 @@ Every PortMaster port, in a repo small enough to clone. **This is a proof of con
 - **Porters keep the whole port in their own repo.** Pushing makes a test zip with its own link.
 - **What's here is what players see and what gets reviewed:** the files beside the port's folder. `source.toml` pins the rest to one exact
   commit. The form writes all of it, so nobody has to know which file goes where.
+- **The crew decides when to release.** Merging releases nothing by itself: a release takes everything merged since the last one.
 - **What ships is built here,** from that commit, and it's the same zip that was tested. If the port has a recipe, that means compiled from source.
 - **Changing a description or a picture never makes a new zip,** so nobody is told to update for a typo.
 - **Only this repo makes `ports.json`.** Porters' repos make zips to test, and forks of this one release nothing.
@@ -47,6 +48,7 @@ Python 3.8 or newer, nothing to install. `PYTHONPATH=tools python3 -m unittest d
 | `tools/core/check.py` | our layout checks, then [pmcheck](https://github.com/PortsMaster/pmcheck) at the commit in `tools/pmcheck.version` |
 | `tools/core/ci.py` | what the workflows run |
 | `tools/core/porter.py` | `./port` in a ports repo |
+| `tools/core/backup.py` | keeps copies of porters' repos, in case one disappears |
 | `tools/core/legacy.py` | adds entries for ports that are still in PortMaster-New |
 
 `tools/core/tomli` is [tomli](https://github.com/hukkin/tomli) (MIT).

@@ -66,7 +66,13 @@ class Unit:
         return self.toml("source.toml")
 
     def pin(self):
-        return {k: v for k, v in self.source().items() if k != "owners"}
+        return {k: v for k, v in self.source().items() if k not in ("owners", "was")}
+
+    def identity(self):
+        """The pin as it counts for the build hash. A repo that was rescued (see backup.py) has the same commit at a new address, with the
+        old one in `was`: still the same port, so nobody is told to update."""
+        s = self.source()
+        return {**self.pin(), **({"repo": s["was"]} if s.get("was") else {})}
 
     def recipe(self):
         return self.toml("build.toml")
@@ -124,7 +130,7 @@ class Port(Unit):
         keep["items"] = sorted(i.rstrip("/") for i in keep["items"])
         keep["items_opt"] = sorted(keep["items_opt"] or [])
         keep.update({k: info["attr"].get(k) or [] for k in ("runtime", "arch", "reqs")})
-        inputs = {"port.json": sha256(json.dumps(keep, sort_keys=True).encode()), "source": self.pin(), "build.toml": self.recipe()}
+        inputs = {"port.json": sha256(json.dumps(keep, sort_keys=True).encode()), "source": self.identity(), "build.toml": self.recipe()}
         for p in self.files():
             r = self.rel(p)
             if r not in ("source.toml", "build.toml") and not LISTING.match(r):
@@ -162,7 +168,7 @@ class Runtime(Unit):
 
     def build_hash(self):
         i = self.info()
-        inputs = {"runtime.json": [i["default"], i["arch"]], "source": self.pin(), "build.toml": self.recipe()}
+        inputs = {"runtime.json": [i["default"], i["arch"]], "source": self.identity(), "build.toml": self.recipe()}
         inputs.update({self.rel(p): file_hash(p) for p in self.files() if self.rel(p) not in ("runtime.json", "source.toml", "build.toml", "README.md")})
         return sha256(json.dumps(inputs, sort_keys=True).encode())
 
@@ -185,7 +191,7 @@ class Include(Runtime):
         return [f"{self.name}.include.zip"]
 
     def build_hash(self):
-        inputs = {"include.json": self.info()["arch"], "source": self.pin(), "build.toml": self.recipe()}
+        inputs = {"include.json": self.info()["arch"], "source": self.identity(), "build.toml": self.recipe()}
         inputs.update({self.rel(p): file_hash(p) for p in self.files() if self.rel(p) not in ("include.json", "source.toml", "build.toml", "README.md")})
         return sha256(json.dumps(inputs, sort_keys=True).encode())
 

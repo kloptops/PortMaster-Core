@@ -7,7 +7,7 @@ Every pull request has one comment from the robot. Its first line says where thi
 | ❌ things to fix | Nothing. The porter fixes them |
 | ⏳ waiting for the `build` label | Read the changes. Nothing looks hostile? Add the label. GitHub builds the zip in about a minute, or longer if it compiles |
 | ⏳ waiting for testing | Install the zip from the comment. When it's good on enough devices, add the `tested` label |
-| ✅ ready to approve | Approve and merge. Players have it a few minutes later |
+| ✅ ready to approve | Approve and merge. It goes out with the next release |
 
 - **Comment and suggest as always.** Press the ± button on a line. You can also push a fix to the branch: it stays when the porter sends the next version.
 - **The game's own files** and the recipe are in the porter's repo. The comment links to them, and to what changed since last time.
@@ -19,10 +19,12 @@ Every pull request has one comment from the robot. Its first line says where thi
 - **An include** (`includes/`, like gmloader) is used by many ports, so a version that's in never changes. A newer one goes beside it, and ports move to it when they're tested.
 - **New ports, new runtimes, new includes and a change of owner** need two of you.
 
-## Merging
+## Releasing
 
-Merge one at a time or ten: each merge publishes what's ready. A port that was merged without a tested zip isn't lost. Players keep the version they had until
-there is one.
+Merging releases nothing by itself. When it's time: **Actions**, **Release**, **Run workflow**. First leave the box off: it lists what would go out. Then run it again
+with the box ticked. It takes everything merged since the last release, and ships the same zips that were tested.
+
+A port that was merged without a tested zip isn't lost. Players keep the version they had until there is one, and the list says so.
 
 ## A legacy port needs a fix
 
