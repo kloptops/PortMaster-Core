@@ -4,10 +4,9 @@ You need a GitHub account and a port that runs on your device. You don't need to
 
 ## 1. Get your own ports repo (once)
 
-1. Open [PortMaster-Ports](https://github.com/kloptops/PortMaster-Ports) and press **Use this template**, then **Create a new repository**. Make it public.
-2. In your new repo, delete the example ports in `ports/` and `runtimes/` if you don't want them.
+Open [PortMaster-Port](https://github.com/kloptops/PortMaster-Port) and press **Use this template**, then **Create a new repository**. Make it public.
 
-One repo holds all your ports, however many you make.
+One repo holds all your ports, however many you make. For real examples, look at [these ports](https://github.com/kloptops/PortMaster-Ports).
 
 ## 2. Put your port in it
 
@@ -62,6 +61,11 @@ If somebody from the crew fixed something themselves, that stays. To get it into
 
 The same: change it, test the new zip, send it.
 
+## Somebody else's port, or an old one
+
+`./port pull NAME` puts the whole port in your repo, whoever made it. Change it, test it, send it. The pull request says that it comes from you now, and the crew decides.
+Ask the person who made it first, if you can.
+
 ---
 
 ## More
@@ -114,6 +118,8 @@ rev = "1cbe8aa45b3b3e5626b36257944184aad6af5da5"    # v1.3.1, always a full comm
 folder = "data"                                      # only this folder; leave it out for everything
 to = "widelands/data.tar.gz"                         # .tar.gz and .zip pack it; anything else is a folder
 ```
+
+**Git LFS doesn't work here.** It keeps only a note about the file in your repo. Use `[files]` instead, see "Really big files".
 
 **Files in a zip.** That's fine, and quicker to install when there are thousands. Use an ordinary zip or tar.gz without a password: the bot lists the programs in it, and
 reviewers will ask about one nobody can open.

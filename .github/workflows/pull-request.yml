@@ -23,7 +23,7 @@ env:
 jobs:
   check:
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 90
     permissions: {contents: read, pull-requests: read, issues: read}
     outputs:
       pr: ${{ steps.pr.outputs.number }}

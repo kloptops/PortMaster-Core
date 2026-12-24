@@ -276,6 +276,8 @@ def problems(u, core=None, entry=False):
     for p in files:
         if p.is_symlink():
             bad(u.rel(p), "is a link, and links don't survive SD cards", "Put the real file there.")
+        elif p.stat().st_size < 1024 and p.read_bytes().startswith(b"version https://git-lfs"):
+            bad(u.rel(p), "is stored with Git LFS, so only a note about it is in the repo", "Attach the file to a release and list it under [files] in build.toml.")
         elif not entry and p.stat().st_size > 95 * 1024 * 1024 and not re.search(r"\.part\.\d{3}$", p.name):
             bad(u.rel(p), f"is {p.stat().st_size / 1048576:.0f} MB, and GitHub refuses files over 100 MB", "Attach it to a release and list it under [files] in build.toml.")
     if entry:
@@ -303,9 +305,10 @@ def problems(u, core=None, entry=False):
             bad("include.json", "its folder has no version in its name", "Name it like gmloadernext-2026.06.26: ports say exactly which one they want.")
         if not entry and not u.compiled:
             bad("build.sh", "is missing", "An include needs a recipe: build.toml and build.sh.")
-        there = Include(u.name, core or ROOT)
-        if there.exists and there.path != u.path and there.pin() and u.pin() and there.build_hash() != u.build_hash():
-            bad("source.toml", "changes a version that ports already use", "Make a new version beside it: ports were tested with this one.")
+        for there in (Include(u.name, core or ROOT), Include(u.name, ROOT)):
+            if there.exists and there.path != u.path and there.pin() and u.pin() and there.build_hash() != u.build_hash():
+                bad("source.toml", "changes a version that ports already use", "Make a new version beside it: ports were tested with this one.")
+                break
         return out
 
     try:

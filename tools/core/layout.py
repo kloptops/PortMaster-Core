@@ -42,6 +42,8 @@ def parts(folder):
         if p.is_symlink():
             raise Problem(f"{name} is a link, and links don't survive SD cards")
         if p.is_file():
+            if p.stat().st_size < 1024 and p.read_bytes().startswith(b"version https://git-lfs"):
+                raise Problem(f"{name} is stored with Git LFS, so only a note about it is in the repo. Attach the file to a release and list it under [files] in build.toml")
             out.setdefault(re.sub(r"\.part\.\d{3}$", "", name), []).append(p)
     return out
 

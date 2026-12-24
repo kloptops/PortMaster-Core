@@ -20,6 +20,10 @@ BIG = 2 * 1024 ** 3
 YARD = {"aarch64": "arm64", "x86_64": "x86"}
 
 
+class Unreadable(Problem):
+    """A repo or a commit that isn't there (any more)"""
+
+
 def say(text):
     print(text, file=sys.stderr, flush=True)
 
@@ -55,9 +59,11 @@ def checkout(url, rev, dest, only=None):
         git("config", "remote.origin.promisor", "true")
         git("config", "remote.origin.partialclonefilter", "blob:none")
         git("sparse-checkout", "set", "--no-cone", *[f"/{o}/" for o in only])
-        git("fetch", "-q", "--depth", "1", "--filter=blob:none", "origin", rev)
-    else:
-        git("fetch", "-q", "--depth", "1", "origin", rev)
+    try:
+        git("fetch", "-q", "--depth", "1", *(["--filter=blob:none"] if only else []), "origin", rev)
+    except Problem as e:
+        say(str(e))
+        raise Unreadable(f"can't get {url} at {rev[:10]}. Is that repo public, and is that version pushed?")
     git("checkout", "-q", "FETCH_HEAD")
     if not only and (dest / ".gitmodules").is_file():
         git("submodule", "update", "-q", "--init", "--recursive", "--depth", "1")

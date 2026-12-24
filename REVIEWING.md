@@ -19,6 +19,8 @@ Every pull request has one comment from the robot. Its first line says where thi
 - **Want the zip made again?** Take the `build` label off and put it back.
 - **`listing only`** needs no zip and no testing: read it and merge.
 - **An include** (`includes/`, like gmloader) is used by many ports, so a version that's in never changes. A newer one goes beside it, and ports move to it when they're tested.
+- **"Somebody else's change got in first"** means both changed the same port. `/update` puts the two together on top of what's here now.
+- **No comment from the robot?** On somebody's first pull request GitHub waits for you: press "Approve and run workflows" at the bottom. Ports sent with the form don't need it.
 - **New ports, new runtimes, new includes and a change of owner** need two of you.
 
 ## What if there's something bad in it?
