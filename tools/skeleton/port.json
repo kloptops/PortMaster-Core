@@ -5,10 +5,10 @@
   "items_opt": [],
   "attr": {
     "title": "",
-    "porter": ["TODO: your name"],
-    "desc": "TODO: what is the game about? One or two sentences.",
+    "porter": ["FILL THIS IN: your name"],
+    "desc": "FILL THIS IN: what is the game about? One or two sentences.",
     "desc_md": null,
-    "inst": "TODO: what does the player have to do? Write \"Ready to run.\" if nothing.",
+    "inst": "FILL THIS IN: what does the player have to do? Write \"Ready to run.\" if nothing.",
     "inst_md": null,
     "genres": ["other"],
     "image": null,

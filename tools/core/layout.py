@@ -6,8 +6,8 @@ from whichever repo:
     source.toml                       whose it is, and where the rest is
 
 The bot writes these when a port is sent. The checks make them again and compare, so the list can't say something else than the port."""
-import gzip
 import bz2
+import io
 import lzma
 import hashlib
 
@@ -20,7 +20,7 @@ import tempfile
 import zipfile
 import zlib
 
-from .unit import LISTING, RECIPE, Problem
+from .unit import RECIPE, Problem
 
 FILES = "files.txt"
 OURS = (FILES, "source.toml")
@@ -95,6 +95,35 @@ def archive(head):
 def matters(kind):
     return "program" in kind or kind in ("script", "archive")
 
+class Gunzip(io.RawIOBase):
+    """Like gunzip: every part of a .gz, and whatever follows the last one is ignored rather than an error"""
+
+    def __init__(self, f):
+        self.f, self.d, self.out, self.left, self.first = f, zlib.decompressobj(31), b"", b"", True
+
+    def readable(self):
+        return True
+
+    def readinto(self, b):
+        while not self.out:
+            data = self.left or self.f.read(1 << 16)
+            self.left = b""
+            if not data:
+                if not self.d.eof and not self.first:
+                    raise EOFError("it's cut short")
+                return 0
+            if self.d.eof:
+                if data[:2] != b"\x1f\x8b":
+                    return 0
+                self.d = zlib.decompressobj(31)
+            self.first = False
+            self.out = self.d.decompress(data, 1 << 20)
+            self.left = self.d.unconsumed_tail or self.d.unused_data
+        n = min(len(b), len(self.out))
+        b[:n], self.out = self.out[:n], self.out[n:]
+        return n
+
+
 class CantOpen(Exception):
     pass
 
@@ -112,11 +141,10 @@ def inside(path, kind, work):
         except (zipfile.BadZipFile, NotImplementedError, EOFError, OSError, ValueError, RuntimeError, zlib.error) as e:
             raise CantOpen(str(e) or "it's damaged")
     elif kind in ("gz", "bz2", "xz", "tar"):
-        opener = {"gz": gzip.open, "bz2": bz2.open, "xz": lzma.open, "tar": open}[kind]
+        opener = {"gz": lambda p, m: io.BufferedReader(Gunzip(open(p, m)), 1 << 16), "bz2": bz2.open, "xz": lzma.open, "tar": open}[kind]
         try:
             with opener(path, "rb") as f:
-                head = f.read(512)
-                f.seek(0)
+                head = f.peek(512)[:512] if hasattr(f, "peek") else f.read(512)
                 if head[257:262] == b"ustar":
                     with tarfile.open(fileobj=f, mode="r|") as t:
                         for m in t:
@@ -266,34 +294,57 @@ def lay_out(u, dest, cache):
 
 # --- what changed -----------------------------------------------------------------------------------------------------
 
-LOOK = [(re.compile(p, re.I), why) for p, why in (
-    (r"\b(curl|wget|nc|ncat|socat|ftp|scp|ssh|telnet)\b", "goes online"),
-    (r"base64\s+(-d|--decode)|\bxxd\s+-r|\beval\b|\\x[0-9a-f]{2}\\x[0-9a-f]{2}", "hides or builds a command"),
-    (r"authorized_keys|/etc/(passwd|shadow|sudoers|cron|init|systemd|rc)|crontab|systemctl\s+(enable|mask)|\.bashrc|\.profile", "changes the device itself"),
-    (r"\brm\s+-[a-z]*r[a-z]*\s+[\"']?(/|~|\$HOME|\$directory|\$\{directory)", "deletes outside the port"),
-    (r"\bdd\s+.*of=|\bmkfs|\bflash_erase|/dev/(mmc|sd[a-z]|block)", "writes to a disk"),
-    (r"urllib|requests\.|socket\.|os\.system|subprocess", "runs programs or goes online"))]
+def _rules(*rows):
+    return [(re.compile(p), why) for p, why in rows]
+
+
+# Only what runs is looked at, by the rules of its own language: a warning that's usually wrong is one people stop reading
+SHELL = _rules(
+    (r"(^|[;&|(`]|\bdo|\bthen|\$ESUDO|sudo)\s*(curl|wget|nc|ncat|socat|ftp|scp|ssh|telnet)\s", "goes online"),
+    (r"\|\s*(sudo\s+|\$ESUDO\s+)?(ba|da|z)?sh\b(?!\.)|\bbase64\s+(-d|--decode)|\bxxd\s+-r|(^|[;&|]\s*)eval\s", "runs a command that isn't written here"),
+    (r"authorized_keys|/etc/(passwd|shadow|sudoers|cron|init|systemd|rc|profile|ld\.so)|\bcrontab\b|systemctl\s+(enable|mask|disable)|(~|\$HOME|\$\{HOME\})/\.(bashrc|profile|bash_profile)", "changes the device itself"),
+    (r"\brm\s+(-\w+\s+)*[\"']?(/(\s|$|\*)|/(etc|usr|bin|lib|boot|roms|storage|mnt|home|root|userdata)\b|(~|\$HOME|\$\{HOME\}|\$directory|/\$directory)/?[\"']?(\s|$|\*))", "deletes things outside the port"),
+    (r"\bmkfs|\bflash_erase|\bdd\b.*\bof=[\"']?/dev/|>\s*/dev/(mmc|sd[a-z]|block)", "writes to a disk"),
+    (r"\b(insmod|modprobe|mount\s+-o\s+\S*remount|setenforce|chattr)\b", "changes the system"))
+PYTHON = _rules(
+    (r"\b(urllib|requests|http\.client|socket|ftplib|paramiko)\b.*(import|\.(get|post|urlopen|request|connect|socket)\()|^\s*(import|from)\s+(requests|socket|ftplib|paramiko|urllib)", "goes online"),
+    (r"\b(exec|eval)\s*\(\s*(compile|base64|zlib|codecs|bytes|requests|urllib)|marshal\.loads|b64decode", "runs code that isn't written here"))
+LUA = _rules((r"\bio\.popen\b|\bos\.execute\b", "runs programs"), (r"require\s*\(?\s*[\"'](socket|https?|ssl)", "goes online"))
+
+
+def language(name, first):
+    base = name.split("/")[-1].lower()
+    if base.endswith((".sh", ".bash")) or base in ("patchscript", "build.sh") or re.match(r"#!.*\b(ba|da|z|a)?sh\b", first):
+        return SHELL
+    if base.endswith(".py") or re.match(r"#!.*python", first):
+        return PYTHON
+    return LUA if base.endswith(".lua") else None
+
 
 def worth_a_look(old, new):
     """Lines added since `old` that a person should read: [(file, line number, line, why)]"""
     out = []
     here = {p.relative_to(new).as_posix(): p for p in sorted(new.rglob("*")) if p.is_file() and p.name not in OURS}
     for n, p in here.items():
-        if LISTING.match(n) or "/licenses/" in n or p.stat().st_size > 2 * 1024 * 1024:
+        patch = n.endswith(".patch")
+        if p.stat().st_size > 2 * 1024 * 1024 or "/licenses/" in n:
             continue
         try:
             lines = p.read_text("utf-8").splitlines()
+            rules = SHELL + PYTHON if patch else language(n, lines[0] if lines else "")
+            if not rules:
+                continue
             before = set((old / n).read_text("utf-8").splitlines()) if old and (old / n).is_file() else set()
         except UnicodeDecodeError:
             continue
-        patch = n.endswith(".patch")
         for i, l in enumerate(lines, 1):
-            if l in before or l.lstrip().startswith("#") or (patch and not l.startswith("+")):
+            if l in before or re.match(r"\s*(#|--)", l) or (patch and not l.startswith("+")):
                 continue
-            why = next((w for r, w in LOOK if r.search(l)), None)
+            why = next((w for r, w in rules if r.search(l[1:] if patch else l)), None)
             if why:
                 out.append((n, i, l.strip()[:120], why))
     return out
+
 
 def differences(old, new):
     """What a reviewer should know about the list: {added, removed, changed}, each [(name, kind)], what matters first"""

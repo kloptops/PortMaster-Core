@@ -169,6 +169,11 @@ class Building(Case):
                 build.build(u, self.t / "c")
                 self.assertEqual(len(runs), 2)
 
+    def test_an_empty_folder_the_script_expects(self):
+        u, _ = self.send(self.push(**{"mygame/conf/.gitkeep": ""}))
+        build.build(u, self.t / "a")
+        self.assertIn("mygame/conf/.gitkeep", zipfile.ZipFile(self.t / "a/mygame.zip").namelist())
+
     def test_a_game_with_its_own_readme(self):
         self.push(**{"mygame/README.md": "the game's own"})
         a = build.build(unit.Port("mygame", self.repo), self.t / "a")

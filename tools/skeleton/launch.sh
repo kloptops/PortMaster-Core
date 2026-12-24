@@ -28,7 +28,7 @@ export XDG_DATA_HOME="$CONFDIR"
 export LD_LIBRARY_PATH="$GAMEDIR/libs.${DEVICE_ARCH}:$LD_LIBRARY_PATH"
 export SDL_GAMECONTROLLERCONFIG="$sdl_controllerconfig"
 
-# TODO: the game's program, in both lines below. It goes in @NAME@/ as game.aarch64
+# FILL THIS IN: the game's program, in both lines below. It goes in @NAME@/ as game.aarch64
 $GPTOKEYB "game.${DEVICE_ARCH}" -c "./@NAME@.gptk" &
 pm_platform_helper "$GAMEDIR/game.${DEVICE_ARCH}"
 ./game.${DEVICE_ARCH}

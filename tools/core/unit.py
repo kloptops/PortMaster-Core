@@ -11,7 +11,7 @@ import re
 from . import portinfo, tomli
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-ARCHES = ("aarch64", "x86_64")
+ARCHES = ("aarch64", "x86_64", "armhf")
 IMAGES = re.compile(r"^(screenshot|cover)(\.[a-z0-9]+)?\.(png|jpg)$", re.I)
 LISTING = re.compile(r"^(readme\.md|gameinfo\.xml|port\.json|(screenshot|cover)(\.[a-z0-9]+)?\.(png|jpg))$", re.I)
 NAME = re.compile(r"^[a-z0-9][a-z0-9._+-]*$")
@@ -50,7 +50,9 @@ class Unit:
         return self.path.is_dir()
 
     def files(self):
-        return sorted(p for p in self.path.rglob("*") if (p.is_file() or p.is_symlink()) and p.name not in (".DS_Store", ".gitkeep", ".gitignore") and not p.name.startswith("._"))
+        """Everything in it. Dotfiles beside the port's folder are git's; inside it they're the port's, like a .gitkeep that keeps a folder."""
+        junk = lambda p: p.name == ".DS_Store" or p.name.startswith("._") or p.relative_to(self.path).parts[0].startswith(".")
+        return sorted(p for p in self.path.rglob("*") if (p.is_file() or p.is_symlink()) and not junk(p))
 
     def toml(self, name):
         f = self.path / name
@@ -85,7 +87,7 @@ class Unit:
         """What's compiled and how. The same recipe makes the same programs, so they needn't be compiled again for a fix in the script."""
         if not self.compiled:
             return None
-        r = {k: v for k, v in self.recipe().items() if k in ("glibc", "packages", "tools", "source")}
+        r = {k: v for k, v in self.recipe().items() if k in ("glibc", "packages", "tools", "source", "online")}
         files = {self.rel(p): file_hash(p) for p in self.files() if self.rel(p).split("/")[0] in ("build.sh", "patches")}
         return sha256(json.dumps([r, self.arches(), files], sort_keys=True).encode())
 
@@ -128,8 +130,7 @@ class Port(Unit):
         return [i.rstrip("/") for i in (info or self.info())["items"] if not i.lower().endswith(".sh")]
 
     def arches(self):
-        a = [x for x in ARCHES if x in (self.info()["attr"].get("arch") or [])]
-        return a or ["aarch64"]
+        return [x for x in ARCHES if x in (self.info()["attr"].get("arch") or [])]
 
     def build_inputs(self):
         """Everything that changes how the port installs or runs: {name: hash}. The rest is only the listing."""
@@ -232,7 +233,7 @@ def recipe_problems(u, bad):
         r = u.recipe()
     except Problem as e:
         return bad("build.toml", str(e), "Check the quotes and brackets on that line.")
-    known = {"glibc", "packages", "tools", "files", "get", "source", "include"}
+    known = {"glibc", "packages", "tools", "files", "get", "source", "include", "online"}
     for k in set(r) - known:
         bad("build.toml", f"has '{k}', which means nothing here", f"Use only: {', '.join(sorted(known))}.")
     for i in r.get("include", []):
@@ -258,6 +259,14 @@ def recipe_problems(u, bad):
     for p in [*r.get("packages", []), *r.get("tools", [])]:
         if not re.match(r"^[a-z0-9][a-z0-9.+-]+$", str(p)):
             bad("build.toml", f"{p!r} isn't a package name", "Names are like libfreetype-dev.")
+    if "online" in r and not (isinstance(r["online"], str) and len(r["online"]) > 5):
+        bad("build.toml", "`online` has to say why", 'Like online = "cargo gets the crates in Cargo.lock". Leave it out if you can: then nothing can be downloaded while it compiles.')
+    if u.compiled and u.kind == "ports":
+        try:
+            if not u.arches():
+                bad("port.json", "doesn't say which machines to compile for", 'Add them to arch, like "arch": ["aarch64"].')
+        except Problem:
+            pass
     if u.compiled and not r.get("source"):
         bad("build.toml", "there's a build.sh but no [source.*] to build", "Add what it compiles.")
     if str(r.get("glibc", "2.35")) not in ("2.31", "2.35"):
@@ -350,8 +359,8 @@ def problems(u, core=None, entry=False):
             bad(n + "/", "isn't in port.json's items, so it would never be installed", "Add it to items, or move it into the port's folder.")
     for n in sorted(names):
         p = u.path / n
-        if p.is_file() and not entry and p.suffix in (".json", ".md", ".xml", ".sh") and re.search(r"TODO:|\| TODO \||>TODO<", p.read_text("utf-8", "replace")):
-            bad(n, "still has a TODO in it", "Fill it in, and take the word TODO out.")
+        if p.is_file() and not entry and p.suffix in (".json", ".md", ".xml", ".sh") and "FILL THIS IN" in p.read_text("utf-8", "replace"):
+            bad(n, "still has a FILL THIS IN in it", "Fill it in, and take those words out.")
     # Names nobody else may use: two ports with one script or folder overwrite each other on the device
     for theirs in every(core or u.root):
         if theirs.kind != "ports" or theirs.name == u.name:

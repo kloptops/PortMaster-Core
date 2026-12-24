@@ -136,7 +136,7 @@ def review(old, u, root):
             elif "url" in s and s.get("sha256") != o.get("sha256"):
                 engines.append([name, s["url"], "new"])
     out = {"owners": before.get("owners", []), "owners_now": after.get("owners", []), "from": before.get("repo") or before.get("zip") or "", "to": after.get("repo") or after.get("zip") or "",
-           "rows": rows, "counts": {k: len(v) for k, v in diff.items()}, "engines": engines, "includes": now.get("include", []) if now.get("include") != was.get("include") else [],
+           "rows": rows, "counts": {k: len(v) for k, v in diff.items()}, "engines": engines, "online": now.get("online", "") if now.get("online") != was.get("online") else "", "includes": now.get("include", []) if now.get("include") != was.get("include") else [],
            "look": [list(x) for x in layout.worth_a_look(old.path if old.exists else None, u.path)][:25],
            "readable": {"added": sorted(b.keys() - a.keys())[:60], "removed": sorted(a.keys() - b.keys())[:60], "changed": sorted(n for n in a.keys() & b.keys() if a[n] != b[n])[:60]}}
     if after.get("repo"):
@@ -166,6 +166,8 @@ def review_lines(u, pr, state):
         first.append("⚠️ **Was compiled from source, and this takes that away**")
     for name, link, kind in u.get("engines", []):
         first.append(f"🔧 **{plain(name)}:** " + (f"[what changed in it]({link})" if kind == "changes" else f"[the source it uses]({link})"))
+    if u.get("online"):
+        first.append(f"🌐 **Downloads things while it compiles,** so what's in it isn't all pinned. The porter says why: {plain(u['online'])}")
     if u.get("includes"):
         also.append("includes " + ", ".join(code(n) for n in u["includes"]))
     rows = u.get("rows", {})

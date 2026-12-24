@@ -102,7 +102,7 @@ def cmd_new(a):
         to.write_bytes(fill(f).encode())
     print(f"""Made ports/{a.name}/:
 
-  {script:24} starts the game. Lines with TODO are for you
+  {script:24} starts the game. FILL THIS IN marks what's for you
   {a.name + '/':24} put the game here. Its licenses go in {a.name}/licenses/
   port.json                what PortMaster shows: description, genres, what players need to do
   README.md                thanks, and the controls

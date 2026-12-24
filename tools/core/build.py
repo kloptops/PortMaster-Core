@@ -17,7 +17,7 @@ RECORDS = "https://github.com/kloptops/PortMaster-Core/releases/latest/download/
 
 DATE = (2024, 1, 1, 0, 0, 0)  # every file in every zip: the same files always make the same zip
 BIG = 2 * 1024 ** 3
-YARD = {"aarch64": "arm64", "x86_64": "x86"}
+YARD = {"aarch64": "arm64", "x86_64": "x86", "armhf": "armhf"}
 
 
 class Unreadable(Problem):
@@ -168,6 +168,12 @@ export CFLAGS="-O2 -ffile-prefix-map={project}=. ${{CFLAGS:-}}" CXXFLAGS="-O2 -f
 mkdir -p "$BUILD" "$PORT"
 # try_it PROGRAM...: runs something you just built, for either architecture
 try_it() {{ /opt/boatyard/bin/boatyard-emulate "$BOATYARD_ARCH" "$@"; }}
+# ship_libs PROGRAM...: puts the libraries it needs, and firmware doesn't have, in the port's libs.$ARCH
+ship_libs() {{ /opt/boatyard/bin/boatyard-check collect "$PORT/libs.$ARCH" "$@"; }}
+# lots of older makefiles look for this
+mkdir -p "$BUILD/.bin"
+printf '#!/bin/sh\nexec pkg-config $(echo "$@" | sed "s/--version/--modversion/;s/--static-libs/--libs/") sdl2\n' > "$BUILD/.bin/sdl2-config"
+chmod +x "$BUILD/.bin/sdl2-config"; export PATH="$BUILD/.bin:$PATH"
 cd {project}
 source {project}/build.sh
 """
@@ -200,7 +206,7 @@ def fetch_sources(u, pins, project, cache):
 def compile_unit(u, pins, project, cache, outs):
     """Runs build.sh once per architecture in Boatyard's container, which sees only `project`."""
     yard = boatyard()
-    lines = [f"glibc {pins.get('glibc', '2.35')}"] + [f"tool {p}" for p in pins.get("tools", [])] + list(pins.get("packages", []))
+    lines = [f"glibc {pins.get('glibc', '2.35')}"] + [f"tool {p}" for p in pins.get("tools", [])] + (["arch armhf"] if "armhf" in u.arches() else []) + list(pins.get("packages", []))
     (project / "boatyard.packages").write_text("\n".join(lines) + "\n")
     fetch_sources(u, pins, project, cache)
     shutil.copyfile(u.path / "build.sh", project / "build.sh")
@@ -210,7 +216,8 @@ def compile_unit(u, pins, project, cache, outs):
     for arch in u.arches():
         say(f"building {u.name} for {arch}")
         (project / "run.sh").write_text(RUN_SH.format(arch=arch, project=here, out=outs[arch]))
-        run(yard, YARD[arch], "bash", "run.sh", cwd=here)
+        # Everything a build uses is pinned and already here, so it doesn't get a network: what isn't in build.toml can't sneak in
+        run(yard, YARD[arch], "bash", "run.sh", cwd=here, env={} if pins.get("online") else {"BOATYARD_NETWORK": "none"})
     return yard
 
 

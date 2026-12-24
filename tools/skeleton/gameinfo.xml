@@ -3,11 +3,11 @@
   <game>
     <path>./@SCRIPT@</path>
     <name>@TITLE@</name>
-    <desc>TODO: the same sentence as in port.json</desc>
-    <releasedate>TODO: 20260101T000000</releasedate>
-    <developer>TODO</developer>
-    <publisher>TODO</publisher>
-    <genre>TODO</genre>
+    <desc>FILL THIS IN: the same sentence as in port.json</desc>
+    <releasedate>FILL THIS IN: 20260101T000000</releasedate>
+    <developer>FILL THIS IN</developer>
+    <publisher>FILL THIS IN</publisher>
+    <genre>FILL THIS IN</genre>
     <image>./@NAME@/cover.jpg</image>
   </game>
 </gameList>
