@@ -273,6 +273,8 @@ def cmd_report(a):
     need = [u for u in state["units"] if u.get("zip")]
     # A label from before says nothing about new code. A README fix, or main merged in, isn't that.
     stale = bool(unread(need, before))
+    if BUILD not in pr["labels"] and state["builds"]:  # taking the label off throws the zip away; putting it back makes a new one
+        state["builds"], stale = {}, True
     if not stale and BUILD not in pr["labels"]:
         state["failed"] = before.get("failed")
     on = [LISTING] if state["units"] and not need else []
@@ -400,7 +402,7 @@ def cmd_plan_ports(a):
         if errors:
             bad.append(u.id)
             summary(f"### ❌ {u.id}\n" + "\n".join(f"- **{f}** {m}. {x}" for _, f, m, x in errors))
-        elif last.get(u.id, {}).get("build_hash") != u.build_hash():
+        elif a.all or last.get(u.id, {}).get("build_hash") != u.build_hash():
             todo.append(u.id)
     output(matrix=todo, any="true" if todo else "false")
     print("to build:", todo or "nothing has changed")
@@ -594,9 +596,12 @@ def cmd_release(a):
         lines.append(f"**Not released, no tested zip:** {', '.join(done['waiting'])}")
     gh("release", "create", tag, "-R", REPO, "--latest", "--title", tag, "--notes", "\n\n".join(lines), *sorted((temp / "out").iterdir()))
     summary("\n\n".join([f"### [Released {tag}]({SERVER}/{REPO}/releases/tag/{tag})", *lines]))
-    for old, number, name in used:
+    for _, number, name in used:
         api(f"repos/{REPO}/issues/{number}/comments", "POST", body=f"🚀 {name} is [released]({SERVER}/{REPO}/releases/tag/{tag}). Players get it the next time PortMaster refreshes its list.")
-        gh("release", "delete", old, "-R", REPO, "--cleanup-tag", "--yes")
+        for r in api(f"repos/{REPO}/releases?per_page=100") or []:  # and any earlier tries
+            facts = hidden(r["body"], "build")
+            if r["prerelease"] and facts.get("pr") == number and facts.get("unit", "").endswith("/" + name):
+                gh("release", "delete", r["tag_name"], "-R", REPO, "--cleanup-tag", "--yes")
 
 
 def main():
@@ -606,6 +611,8 @@ def main():
                         ("publish-pr", "--pr", "--pr-dir", "--builds", "--sha", "--run"), ("plan-ports", "--dir"), ("publish-ports", "--dir", "--builds", "--sha", "--run", "--core"),
                         ("what",), ("send", "--link", "--by", "--dir", "--out"), ("open", "--sent", "--issue", "--link", "--branch", "--crew"), ("sorry", "--issue", "--file", "--update"), ("release",)):
         q = s.add_parser(name)
+        if name == "plan-ports":
+            q.add_argument("--all", action="store_true")
         for x in args:
             q.add_argument(x, default=None) if x.startswith("-") else q.add_argument(x)
     a = p.parse_args()

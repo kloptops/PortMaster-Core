@@ -17,7 +17,7 @@ jobs:
         with: {path: mine, persist-credentials: false}
       - id: plan
         env: {GH_TOKEN: "${{ github.token }}"}
-        run: python3 -m core.ci plan-ports --dir mine
+        run: python3 -m core.ci plan-ports --dir mine ${{ github.event_name == 'workflow_dispatch' && '--all' || '' }}   # started by hand: all of them again
   build:
     name: Build ${{ matrix.unit }}
     needs: plan

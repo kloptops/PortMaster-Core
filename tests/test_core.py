@@ -139,7 +139,21 @@ class Building(Case):
         self.assertEqual(a["files"], b["files"])
         self.assertEqual(a["files_hash"], b["files_hash"])
         self.assertEqual(set(zipfile.ZipFile(self.t / "a/mygame.zip").namelist()),
-                         {"My Game.sh", "mygame/port.json", "mygame/mygame.md", "mygame/gameinfo.xml", "mygame/screenshot.jpg", "mygame/data.bin", "mygame/mygame.gptk"})
+                         {"My Game.sh", "mygame/port.json", "mygame/README.md", "mygame/gameinfo.xml", "mygame/screenshot.jpg", "mygame/data.bin", "mygame/mygame.gptk"})
+
+    def test_a_game_with_its_own_readme(self):
+        self.push(**{"mygame/README.md": "the game's own"})
+        a = build.build(unit.Port("mygame", self.repo), self.t / "a")
+        z = zipfile.ZipFile(self.t / "a/mygame.zip")
+        self.assertEqual((z.read("mygame/README.md")[:3], z.read("mygame/README.game.md")), (b"one", b"the game's own"))
+        # and in a zip from PortMaster-New, where ours is mygame.md
+        old = self.t / "old.zip"
+        with zipfile.ZipFile(old, "w") as w:
+            for n in z.namelist():
+                w.writestr({"mygame/README.md": "mygame/mygame.md", "mygame/README.game.md": "mygame/README.md"}.get(n, n), z.read(n))
+        cache = self.t / "cache"; cache.mkdir(); shutil.copy(old, cache / unit.file_hash(old))
+        u = build.unpack_port("https://github.com/x", unit.file_hash(old), self.t / "un", cache)
+        self.assertEqual(build.build(u, self.t / "b")["files"], a["files"])
 
     def test_our_copy_of_the_script_ships(self):
         u, _ = self.send(self.push())

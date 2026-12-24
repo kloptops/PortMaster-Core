@@ -244,6 +244,9 @@ def unpack_port(url, digest, dest, cache):
         raise Problem(f"the port.json's name {name!r} can't be a port's name")
     u = Port(name, dest)
     fresh(u.path)
+    # zips made by PortMaster-New call the port's README <name>.md, and a README.md beside that is the game's own
+    inside = [n.split("/")[1] for n in files if n.startswith(main + "/") and n.count("/") == 1]
+    readme = next((n for want in (f"{name}.md", "readme.md") for n in inside if n.lower() == want), None)
     for n, i in files.items():
         first, _, inner = n.partition("/")
         if first not in items:
@@ -252,7 +255,7 @@ def unpack_port(url, digest, dest, cache):
         if first == main and inner == "port.json":
             (u.path / "port.json").write_text(json.dumps(raw, indent=2, ensure_ascii=False) + "\n", "utf-8")
             continue
-        if first == main and inner.lower() == f"{name}.md":
+        if first == main and inner == readme:
             to = u.path / "README.md"
         elif first == main and "/" not in inner and LISTING.match(inner) and inner.lower() != "readme.md":
             to = u.path / inner
@@ -300,7 +303,9 @@ def port_files(u, info, stage):
         if p.name in info["items"] and p.is_file():
             files[p.name] = p
         elif p.name.lower() == "readme.md":
-            files[f"{main}/{u.name}.md"] = p
+            for own in [n for n in files if n.lower() == f"{main}/readme.md".lower()]:
+                files[f"{main}/README.game.md"] = files.pop(own)  # the game came with one too
+            files[f"{main}/README.md"] = p
         elif LISTING.match(p.name) and p.name.lower() != "port.json":
             files[f"{main}/{p.name}"] = p
     return files
@@ -329,7 +334,7 @@ def build_port(u, out, work, cache):
     write_zip(files, dest)
     now = programs()
     built = sorted(n for n, h in now.items() if supplied.get(n) != h)
-    played = {n: p for n, p in files.items() if not (n.count("/") == 1 and LISTING.match(n.split("/")[1])) and n != f"{main}/{u.name}.md"}
+    played = {n: p for n, p in files.items() if not (n.count("/") == 1 and LISTING.match(n.split("/")[1]))}
     made = {"files": [dest.name], "built": built, "supplied": sorted(set(now) - set(built)), "files_hash": files_hash(played)}
     return dest, made
 

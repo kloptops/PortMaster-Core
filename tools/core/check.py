@@ -31,7 +31,7 @@ def pmcheck(u, zipped=None):
                 (folder / n).parent.mkdir(parents=True, exist_ok=True)
                 (folder / n).write_bytes(z.read(i))
             for p in (folder / dirs[0]).iterdir():  # the listing is beside the script here; a second copy would be reported
-                if p.is_file() and (LISTING.match(p.name) or p.name == f"{u.name}.md"):
+                if p.is_file() and LISTING.match(p.name):
                     p.unlink()
         for p in u.path.iterdir():
             if p.is_file() and p.name not in (*RECIPE, "source.toml") and not p.name.startswith("."):
