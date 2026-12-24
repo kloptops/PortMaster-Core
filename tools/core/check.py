@@ -7,6 +7,7 @@ import subprocess
 import tempfile
 
 from .build import fresh, safe_zip, whole
+from . import layout
 from .unit import LISTING, RECIPE, ROOT, Problem, problems
 
 # pmcheck looks at a finished port. Before it's compiled, these only say that the programs aren't there yet
@@ -34,7 +35,7 @@ def pmcheck(u, zipped=None):
                 if p.is_file() and LISTING.match(p.name):
                     p.unlink()
         for p in u.path.iterdir():
-            if p.is_file() and p.name not in (*RECIPE, "source.toml") and not p.name.startswith("."):
+            if p.is_file() and p.name not in (*RECIPE, *layout.OURS) and not p.name.startswith("."):
                 shutil.copyfile(p, folder / p.name)
             elif p.is_dir() and p.name in dirs and not zipped:
                 shutil.copytree(p, folder / p.name)
@@ -64,6 +65,15 @@ def check(u, core, entry=False, zipped=None):
         if entry and not any(f["level"] == "ERROR" for f in found) and u.pin():
             all_of_it = whole(u, u.root / ".work/whole" / u.id)
             found += [f for f in map(row, problems(all_of_it, core)) if f not in found]
+            # the list is what people review, so it has to be the truth
+            with tempfile.TemporaryDirectory(prefix="core-list-") as t:
+                theirs = whole(u, pathlib.Path(t) / "theirs", u.root / ".work/cache", ours=False)
+                layout.lay_out(theirs, pathlib.Path(t) / "laid", u.root / ".work/cache")
+                if layout.read_list(u.path) != layout.read_list(pathlib.Path(t) / "laid"):
+                    found.append({"level": "ERROR", "file": layout.FILES, "line": 0, "message": "isn't what's really in the port", "fix": "Send the port again: the bot writes this list.", "rule": "layout"})
+            for n, (_, kind, _) in layout.read_list(u.path).items():
+                if "NOT LOOKED INTO" in kind:
+                    found.append({"level": "WARN", "file": layout.FILES, "line": 0, "message": f"nobody can see what's in {n}: {kind.split(': ', 1)[1]}", "fix": "Use an ordinary zip, or put the files in the port's folder.", "rule": "layout"})
         if u.kind == "ports" and not any(f["level"] == "ERROR" for f in found):
             missing = [r for r in u.info()["attr"]["runtime"] or [] if not known_runtime(r, u, core)]
             found += [{"level": "ERROR", "file": "port.json", "line": 0, "message": f"needs the runtime {r}, which PortMaster doesn't have yet", "fix": "Send the runtime first. When it's in, comment /update on the port's pull request.", "rule": "runtime"} for r in missing]

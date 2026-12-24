@@ -222,9 +222,10 @@ def cmd_pull(a):
     if new:  # somebody else's port, or a legacy one: all of it
         shutil.copytree(builder.whole(theirs, MINE / ".work/pull", MINE / ".work/cache").path, u.path)
     else:
-        for p in theirs.path.iterdir():
-            if p.is_file() and p.name != "source.toml":
-                shutil.copyfile(p, u.path / p.name)
+        for p in theirs.files():
+            if p.name not in ("source.toml", "files.txt"):
+                (u.path / theirs.rel(p)).parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(p, u.path / theirs.rel(p))
     changed = git("status", "--porcelain", "-uall", "--", u.id).splitlines()
     print(f"{u.id} is " + ("here now." if new else f"up to date with PortMaster: {len(changed)} files changed." if changed else "already the same."))
     if changed:

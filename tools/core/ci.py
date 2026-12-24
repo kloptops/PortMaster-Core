@@ -13,7 +13,7 @@ import sys
 
 from urllib.parse import quote
 
-from . import build as builder, check as checker, listing, send
+from . import build as builder, check as checker, layout, listing, send
 from .gh import REPO, SERVER, api, gh, hidden, hide, output, pages, plain, summary
 from .unit import Problem, every, file_hash, unit
 
@@ -85,16 +85,8 @@ def cmd_check(a):
             info["zip"] = listing.needs_zip(u, known)
             info["title"] = u.info()["attr"]["title"] if u.kind == "ports" else u.info()["name"]
             info["runtimes"] = (u.info()["attr"]["runtime"] or []) if u.kind == "ports" else []
-            before, after = (old.source() if old.exists else {}), u.source()
-            info["owners"], info["owners_now"] = before.get("owners", []), after.get("owners", [])
-            info["was_compiled"] = old.exists and bool(known.get(f"{u.name}.zip", {}).get("compiled"))
-            if after.get("repo"):
-                info["whole"] = f"{after['repo'].removesuffix('.git')}/tree/{after['commit']}/{u.id}"
-                info["at"] = f"{after['repo'].removesuffix('.git')}/blob/{after['commit']}/{u.id}"
-                if before.get("repo") == after["repo"] and before["commit"] != after["commit"]:
-                    info["diff"] = f"{after['repo'].removesuffix('.git')}/compare/{before['commit']}...{after['commit']}"
-            else:
-                info["whole"] = after.get("zip", "")
+            info.update(review(old, u, HERE))
+            info["was_compiled"] = old.exists and old.compiled
         except Problem:
             pass  # already among the findings
         units.append(info)
@@ -107,6 +99,95 @@ def cmd_check(a):
     output(matrix=matrix, build="true" if go else "false")
     for u in units:
         print(u["id"], "|", "zip: " + str(u["zip"]), "|", checker.words(u["findings"]))
+
+
+def review(old, u, root):
+    """What somebody who reviews this should know first. old is the entry as it is on main."""
+    before, after = (old.source() if old.exists else {}), u.source()
+    diff = layout.differences(old.path if old.exists else None, u.path)
+    known = {}  # programs other ports have too: the same Android library is in hundreds
+    for f in (pathlib.Path(root) / "ports").glob(f"*/{layout.FILES}"):
+        if f.parent.name != u.name:
+            for n, (_, kind, mark) in layout.read_list(f.parent).items():
+                if "program" in kind:
+                    known.setdefault(mark, set()).add(f.parent.name)
+    rows = {k: [[n, kind, len(known.get(mark, ())), size] for n, kind, mark, size in v if layout.matters(kind) or "NOT LOOKED" in kind or k == "removed" and "program" in kind][:40] for k, v in diff.items()}
+    readable = lambda e: {p.relative_to(e.path).as_posix(): file_hash(p) for p in e.files() if p.name not in layout.OURS} if e.exists else {}
+    a, b = readable(old), readable(u)
+    engines = []
+    was, now = (old.recipe() if old.exists else {}), u.recipe()
+    for group in ("source", "get"):
+        for name, s in now.get(group, {}).items():
+            o = was.get(group, {}).get(name, {})
+            if "git" in s and s.get("rev") != o.get("rev"):
+                web = s["git"].removesuffix(".git")
+                same = o.get("git") == s["git"] and "github.com" in web
+                engines.append([name, f"{web}/compare/{o['rev']}...{s['rev']}" if same else f"{web}/tree/{s['rev']}" if "github.com" in web else web, "changes" if same else "new"])
+            elif "url" in s and s.get("sha256") != o.get("sha256"):
+                engines.append([name, s["url"], "new"])
+    out = {"owners": before.get("owners", []), "owners_now": after.get("owners", []), "from": before.get("repo") or before.get("zip") or "", "to": after.get("repo") or after.get("zip") or "",
+           "rows": rows, "counts": {k: len(v) for k, v in diff.items()}, "engines": engines, "includes": now.get("include", []) if now.get("include") != was.get("include") else [],
+           "look": [list(x) for x in layout.worth_a_look(old.path if old.exists else None, u.path)][:25],
+           "readable": {"added": sorted(b.keys() - a.keys())[:60], "removed": sorted(a.keys() - b.keys())[:60], "changed": sorted(n for n in a.keys() & b.keys() if a[n] != b[n])[:60]}}
+    if after.get("repo"):
+        web, at = after["repo"].removesuffix(".git"), after.get("sent") or after["commit"]
+        out.update(whole=f"{web}/tree/{at}/{u.id}", at=f"{web}/blob/{at}/{u.id}")
+    else:
+        out["whole"] = after.get("zip", "")
+    return out
+
+
+def review_lines(u, pr, state):
+    """The part of the comment about one port: what matters first"""
+    first, also, code = [], [], lambda n: f"`{plain(n)}`"
+    tell = lambda r: code(r[0]) + f" ({r[1]}, {r[3]})" + (f", the same one as in {r[2]} other port{'' if r[2] == 1 else 's'}" if r[2] else "")
+    if u.get("new"):
+        first.append("🆕 **New " + {"runtimes": "runtime", "includes": "include"}.get(u["id"].split("/")[0], "port") + ":** two crew members should agree")
+    who = lambda names: plain(", ".join(names)) or "nobody"
+    if not u.get("new") and u.get("owners") != u.get("owners_now"):
+        first.append(f"👤 **{'Adopted: it had no owner' if not u.get('owners') else 'New owner: ' + who(u['owners'])} → {who(u.get('owners_now', []))}**")
+    elif u.get("owners") and pr["author"] not in u["owners"] and state.get("sender") not in u["owners"]:
+        first.append(f"👤 Not from its owner ({who(u['owners'])}): ask them to look")
+    if u.get("from") and u["from"] != u.get("to"):
+        first.append(f"📦 **Comes from somewhere else now:** {plain(u['from'])} → {plain(u['to'])}")
+    if u.get("compiled") and not u.get("was_compiled"):
+        first.append("🔨 **Compiled from source by PortMaster**" + ("" if u.get("new") else ", which it wasn't before") + ". Its `build.sh` and patches run on GitHub: read them")
+    elif u.get("was_compiled") and not u.get("compiled"):
+        first.append("⚠️ **Was compiled from source, and this takes that away**")
+    for name, link, kind in u.get("engines", []):
+        first.append(f"🔧 **{plain(name)}:** " + (f"[what changed in it]({link})" if kind == "changes" else f"[the source it uses]({link})"))
+    if u.get("includes"):
+        also.append("includes " + ", ".join(code(n) for n in u["includes"]))
+    rows = u.get("rows", {})
+    for kind, word in (("added", "New"), ("changed", "Changed")):
+        mine = rows.get(kind, [])
+        odd = [r for r in mine if "NOT LOOKED" in r[1]]
+        programs = [r for r in mine if "program" in r[1] and r not in odd]
+        known, others = [r for r in programs if r[2] >= 3], [r for r in programs if r[2] < 3]
+        scripts = [r for r in mine if r[1] == "script"]
+        if odd:
+            first.append("❓ **Can't be looked into:** " + ", ".join(tell(r) for r in odd[:8]))
+        if others:
+            first.append(f"⚠️ **{word} program{'s' if len(others) > 1 else ''}, not made by us:** " + ", ".join(tell(r) for r in others[:8]) + (f" and {len(others) - 8} more" if len(others) > 8 else ""))
+        if known:
+            also.append(f"{word.lower()}, but well known: " + ", ".join(tell(r) for r in known[:4]) + (f" and {len(known) - 4} more" if len(known) > 4 else ""))
+        if scripts:
+            first.append(f"📜 **{word} script{'s' if len(scripts) > 1 else ''} inside an archive or too big to show:** " + ", ".join(code(r[0]) for r in scripts[:8]) + (f" and {len(scripts) - 8} more" if len(scripts) > 8 else ""))
+    if u.get("look"):
+        base = f"{SERVER}/{REPO}/blob/{state['sha']}/{u['id']}"
+        first.append("👀 **Lines to read closely:**" + "".join(f"<br>[{plain(n)}:{i}]({base}/{quote(n)}#L{i}) {why}: {code(l[:90].replace('`', chr(39)))}" for n, i, l, why in u["look"][:10]) + (f"<br>and {len(u['look']) - 10} more" if len(u["look"]) > 10 else ""))
+    r, c = u.get("readable", {}), u.get("counts", {})
+    if not u.get("new"):
+        for k, word in (("changed", "changed"), ("added", "new"), ("removed", "gone")):
+            if r.get(k):
+                also.append(f"{word}: " + ", ".join(code(n) for n in r[k][:12]) + (f" and {len(r[k]) - 12} more" if len(r[k]) > 12 else ""))
+        total = {k: c.get(k, 0) for k in ("changed", "added", "removed")}
+        if any(total.values()):
+            also.append(f"other files, in `files.txt`: {total['changed']} changed, {total['added']} new, {total['removed']} gone")
+    out = ["**Look at these first**", *[f"- {x}" for x in first]] if first else ["Nothing that needs special care."]
+    if also:
+        out += ["", "**Also**" + ("" if u.get("new") else ", compared with what PortMaster has now"), *[f"- {x}" for x in also]]
+    return [*out, ""]
 
 
 def unbuilt(units, state):
@@ -167,21 +248,8 @@ def comment_text(pr, state, status):
         if u.get("removed"):
             out += [f"#### {title}", "Removed from PortMaster by this pull request.", ""]
             continue
-        facts = []
-        if u.get("new"):
-            facts.append("🆕 New " + {"runtimes": "runtime", "includes": "include"}.get(u["id"].split("/")[0], "port") + ": two crew members should agree")
-        facts.append({None: "Listing only: the zip people have stays the same", "new": "Needs a zip", "changed": "Needs a new zip: something that's installed has changed"}[u.get("zip")])
-        if u.get("compiled"):
-            facts.append("🔨 Compiled from source by PortMaster" + ("" if u.get("was_compiled") or u.get("new") else ", which it wasn't before"))
-        elif u.get("was_compiled"):
-            facts.append("⚠️ Was compiled from source, and this takes that away")
-        if u.get("owners") and u["owners"] != u.get("owners_now"):
-            facts.append(f"⚠️ Changes who looks after it, from {plain(', '.join(u['owners']))} to {plain(', '.join(u.get('owners_now', [])) or 'nobody')}")
-        elif u.get("owners") and pr["author"] not in u["owners"] and state.get("sender") not in u["owners"]:
-            facts.append(f"Not from its owner ({plain(', '.join(u['owners']))}): ask them to look")
-        if u.get("whole"):
-            facts.append(f"📂 [The whole port]({u['whole']})" + (f", and [what changed in it]({u['diff']})" if u.get("diff") else "") + (": please read its build.sh too" if u.get("compiled") and u.get("zip") else ""))
-        out += [f"#### {title}", *[f"- {f}" for f in facts], ""]
+        need = {None: "The zip people have stays the same: nobody is asked to update.", "new": "It needs a zip.", "changed": "It needs a new zip."}[u.get("zip")]
+        out += [f"#### {title}", need + (f" [The whole port]({u['whole']})" if u.get("whole") else ""), "", *review_lines(u, pr, state)]
         b = state.get("builds", {}).get(u["id"])
         if b and u.get("zip"):
             old = b["build_hash"] != u.get("build_hash")
@@ -218,6 +286,7 @@ def put_comment(pr, cid, state):
     if len(body) > 65000:  # GitHub's limit: the notes go first
         for u in state["units"]:
             u["findings"] = [f for f in u["findings"] if f["level"] != "INFO"][:15]
+            u["look"], u["readable"] = u.get("look", [])[:10], {}
         body = comment_text(pr, state, status)
     if cid:
         api(f"repos/{REPO}/issues/comments/{cid}", "PATCH", body=body)
@@ -309,7 +378,7 @@ def cmd_build(a):
     u = unit(a.unit, a.dir)
     about = builder.build(u, a.out, commit=a.commit or "")
     if u.kind == "ports":
-        found, _ = checker.check(u, HERE, entry=bool(u.pin()), zipped=pathlib.Path(a.out) / f"{u.name}.zip")
+        found, _ = checker.check(u, HERE, entry=False, zipped=pathlib.Path(a.out) / f"{u.name}.zip")
         about["checks"] = {x: sum(f["level"] == x for f in found) for x in ("ERROR", "WARN")}
         about["findings"] = [{k: f[k] for k in ("level", "file", "line", "message", "fix")} for f in found if f["level"] != "INFO"][:30]
         (pathlib.Path(a.out) / f"{u.name}.build.json").write_text(json.dumps(about, indent=2) + "\n")

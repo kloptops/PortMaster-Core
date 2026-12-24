@@ -10,7 +10,9 @@ Every pull request has one comment from the robot. Its first line says where thi
 | ✅ ready to approve | Approve and merge. It goes out with the next release |
 
 - **Comment and suggest as always.** Press the ± button on a line. You can also push a fix to the branch: it stays when the porter sends the next version.
-- **The game's own files** and the recipe are in the porter's repo. The comment links to them, and to what changed since last time.
+- **Everything that changed is in "Files changed",** compared with what PortMaster has now. It doesn't matter if it comes from another person or another repo.
+- **`files.txt` has a line for every file you can't read,** like programs, fonts and archives. `a.zip > b.so` is `b.so` inside `a.zip`. A line that changed is a file that changed.
+- **Start with "Look at these first"** in the comment: new owners, programs nobody else ships, archives nobody can open, and lines that go online or change the device.
 - **Before adding `build`,** read `build.sh` and the patches if there are any. They run on GitHub's computers with no access to anything of ours,
   but testers will install what they make.
 - **`tested` means that exact zip.** If the script or the game changes, both labels come off by themselves. A new description or picture doesn't touch them.
@@ -18,6 +20,18 @@ Every pull request has one comment from the robot. Its first line says where thi
 - **`listing only`** needs no zip and no testing: read it and merge.
 - **An include** (`includes/`, like gmloader) is used by many ports, so a version that's in never changes. A newer one goes beside it, and ports move to it when they're tested.
 - **New ports, new runtimes, new includes and a change of owner** need two of you.
+
+## What if there's something bad in it?
+
+Nobody can promise there isn't, but it has to get past all of this:
+
+- A program can't come in quietly. Each one is a line in `files.txt`, also inside archives, and the comment names the ones no other port ships.
+- The bot makes the list again from the porter's repo and compares. A list that leaves something out is an error.
+- Scripts are here to be read. The comment points at lines that go online, hide a command, change the device or delete things outside the port.
+- Ask for a recipe when a program is new. Then we compile it, from source anybody can read.
+- What was tested is what ships. Nobody can swap it afterwards.
+
+A program we didn't compile can still do anything. If you don't know the porter and nobody can say where a program came from, don't merge it.
 
 ## Releasing
 

@@ -1,3 +1,3 @@
-# Written when the port is sent. The whole port is there; what's in this folder is what players see, and the script.
+# Written when the port is sent. The whole port is there, at that commit. This folder has what a person can read of it.
 repo = "https://github.com/PortsMaster/PortMaster-New"
 commit = "a79d5b4c5f19114c8e55f7c24d9c521f080f77c8"

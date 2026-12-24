@@ -1,6 +1,6 @@
 {
  "fallout1.zip": {
-  "build_hash": "bf1905bbf22e270ee69a1cae755d80bb34259f3299269b6b41210aa7c5a8d9a5",
+  "build_hash": "38434c283f7f7231d6bd6c3c9a21ca9124b4765d974e12706db53966b35bad1b",
   "compiled": false,
   "date_added": "2023-02-16",
   "date_updated": "2025-10-04",
@@ -10,7 +10,7 @@
   "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2025-10-04_1030/fallout1.zip"
  },
  "fallout2.zip": {
-  "build_hash": "d6a45e4d0130f7158d5a1f75d929dfcd2d02d1f5fc13c218e9a52d1545353418",
+  "build_hash": "b1119b5effac45b8518b6484f8b3620431664a9e5b374935cab375f25d1853fe",
   "compiled": false,
   "date_added": "2023-01-26",
   "date_updated": "2025-10-04",

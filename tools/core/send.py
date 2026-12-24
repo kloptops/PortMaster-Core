@@ -1,8 +1,8 @@
-"""Brings a port or runtime into this repo, from a porter's ports repo or from a finished zip.
+"""Brings a port, runtime or include into this repo, from a porter's ports repo or from a finished zip.
 
-The rule is about place, not about kinds of file: what's beside the port's folder is copied here, where it's reviewed, and everything
-else stays there and is pinned by source.toml. If somebody here changed one of those files since it was last sent (a reviewer's
-fix), that's kept: it's a three-way merge between what was sent last time, what's here now, and what's new."""
+The bot lays it out (layout.py): what a person can read is copied here, the rest is listed. If somebody here changed one of those files
+since it was last sent (a reviewer's fix), that's kept: it's a three-way merge between what was sent last time, what's here now, and
+what's new."""
 import json
 import os
 import pathlib
@@ -10,36 +10,17 @@ import shutil
 import subprocess
 import tempfile
 
-from .build import checkout, fresh, git_env, unpack_port
-from .unit import KINDS, RECIPE, Problem
+from . import layout
+from .build import fetch_pin, fresh, git_env
+from .unit import Problem
 
 
-def source_text(pin, owners, was=None):
-    out = "# Written when the port is sent. The whole port is there; what's in this folder is what players see, and the script.\n"
+def source_text(pin, owners, was=None, sent=None):
+    out = "# Written when the port is sent. The whole port is there, at that commit. This folder has what a person can read of it.\n"
     if owners:
         out += f"owners = {json.dumps(list(owners))}\n"
-    return out + "".join(f"{k} = {json.dumps(v)}\n" for k, v in pin.items()) + (f"was = {json.dumps(was)}\n" if was else "")
-
-
-def beside(u, dest):
-    """Copies the files beside the port's folder"""
-    fresh(dest)
-    for p in sorted(u.path.iterdir()):
-        if p.is_symlink():
-            raise Problem(f"{p.name} is a link, and links don't survive SD cards")
-        if p.is_file() and p.name not in RECIPE and p.name != "source.toml" and not p.name.startswith("."):
-            shutil.copyfile(p, dest / p.name)
-
-
-def get(pin, kind, name, work):
-    """The whole port a pin points at"""
-    if "zip" in pin:
-        return unpack_port(pin["zip"], pin["sha256"], fresh(work), work.parent / "cache")
-    checkout(pin["repo"], pin["commit"], work, only=[f"{kind}/{name}"])
-    u = KINDS[kind](name, work)
-    if not u.exists:
-        raise Problem(f"{pin['repo']} has no {kind}/{name}/ at that commit")
-    return u
+    more = {**({"was": was} if was else {}), **({"sent": sent} if sent else {})}
+    return out + "".join(f"{k} = {json.dumps(v)}\n" for k, v in {**pin, **more}.items())
 
 
 def merge(base, ours, theirs, result):
@@ -85,36 +66,37 @@ def bring_in(root, pin, kind="ports", name=None, owners=()):
     """Makes or updates the entry <root>/<kind>/<name>/. Returns (unit, files both sides changed)."""
     with tempfile.TemporaryDirectory(prefix="core-send-") as t:
         t = pathlib.Path(t)
-        new = get(pin, kind, name, t / "new")
+        cache = t / "cache"
+        new = fetch_pin(pin, kind, name, t / "new", cache)
         u = type(new)(new.name, root)
         if new.kind == "ports":
             new.info()  # says what's wrong with port.json now rather than later
-        beside(new, t / "theirs")
-        was = u.source() if u.exists else {}
-        old_pin = u.pin() if u.exists else {}
+        layout.lay_out(new, t / "theirs", cache)
         fresh(t / "base")
-        if old_pin:
-            old = get(old_pin, u.kind, u.name, t / "old")
-            beside(old, t / "base")
-            if same_inside(old, new):
-                pin = old_pin  # only the script or the listing changed: the port's folder is still that one
+        was, old_pin, sent = {}, {}, None
         if u.exists:
-            beside(u, t / "ours")
+            was, old_pin = u.source(), u.pin()
+            # what was sent last time isn't always what's pinned: see below
+            last = {**old_pin, "commit": was["sent"]} if was.get("sent") else old_pin
+            if last:
+                layout.lay_out(fetch_pin(last, u.kind, u.name, t / "old", cache), t / "base", cache)
+            shutil.copytree(u.path, t / "ours")
+        (t / "ours").mkdir(exist_ok=True)
+        listed = (t / "theirs" / layout.FILES)
+        listed = listed.read_text("utf-8") if listed.is_file() else ""
+        if u.exists and old_pin and "repo" in pin and old_pin.get("repo") == pin["repo"] and layout.read_list(u.path) == layout.read_list(t / "theirs"):
+            # Only readable files changed, and those are here: the port stays pinned where it is, so a new text doesn't make a new zip
+            sent = pin["commit"] if pin["commit"] != old_pin["commit"] else None
+            pin = old_pin
+        for side in ("base", "ours", "theirs"):
+            for f in layout.OURS:
+                (t / side / f).unlink(missing_ok=True)
         clash = merge(t / "base", t / "ours", t / "theirs", t / "result")
         if u.exists:
             shutil.rmtree(u.path)
         u.path.parent.mkdir(parents=True, exist_ok=True)
         shutil.copytree(t / "result", u.path)
-        (u.path / "source.toml").write_text(source_text(pin, was.get("owners") or owners, was.get("was") if pin is old_pin else None), "utf-8")
+        if listed:
+            (u.path / layout.FILES).write_text(listed, "utf-8")
+        (u.path / "source.toml").write_text(source_text(pin, was.get("owners") or owners, was.get("was") if pin is old_pin else None, sent), "utf-8")
     return u, clash
-
-
-def same_inside(a, b):
-    """Is everything but the files beside the folder the same?"""
-    def inside(u):
-        files = {n: h for n, h in u.build_inputs().items() if "/" in n or n in RECIPE} if u.kind == "ports" else {"all": u.build_hash()}
-        return files
-    try:
-        return inside(a) == inside(b)
-    except Problem:
-        return False

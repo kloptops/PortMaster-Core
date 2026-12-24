@@ -1,8 +1,8 @@
 """A port or a runtime: where its files are, what's wrong with them, and whether a change needs a new zip.
 
 In a porter's ports repo, ports/<name>/ is the whole port: the script, the listing, the port's folder, and a recipe if it's compiled.
-In this repo it's an entry: only the files beside the port's folder, and source.toml, which says where the whole port is and at
-which commit. `send` makes the entries, so nobody has to know that."""
+In this repo it's an entry: everything a person can read, a list of the other files (files.txt), and source.toml, which says where the
+whole port is and at which commit. `send` makes the entries, so nobody has to know that. See layout.py."""
 import hashlib
 import json
 import pathlib
@@ -66,7 +66,7 @@ class Unit:
         return self.toml("source.toml")
 
     def pin(self):
-        return {k: v for k, v in self.source().items() if k not in ("owners", "was")}
+        return {k: v for k, v in self.source().items() if k not in ("owners", "was", "sent")}
 
     def identity(self):
         """The pin as it counts for the build hash. A repo that was rescued (see backup.py) has the same commit at a new address, with the
@@ -133,7 +133,7 @@ class Port(Unit):
         inputs = {"port.json": sha256(json.dumps(keep, sort_keys=True).encode()), "source": self.identity(), "build.toml": self.recipe()}
         for p in self.files():
             r = self.rel(p)
-            if r not in ("source.toml", "build.toml") and not LISTING.match(r):
+            if r not in ("source.toml", "build.toml", "files.txt") and not LISTING.match(r):
                 inputs[r] = file_hash(p)
         return inputs
 
@@ -169,7 +169,7 @@ class Runtime(Unit):
     def build_hash(self):
         i = self.info()
         inputs = {"runtime.json": [i["default"], i["arch"]], "source": self.identity(), "build.toml": self.recipe()}
-        inputs.update({self.rel(p): file_hash(p) for p in self.files() if self.rel(p) not in ("runtime.json", "source.toml", "build.toml", "README.md")})
+        inputs.update({self.rel(p): file_hash(p) for p in self.files() if self.rel(p) not in ("runtime.json", "source.toml", "build.toml", "files.txt", "README.md")})
         return sha256(json.dumps(inputs, sort_keys=True).encode())
 
 
@@ -192,7 +192,7 @@ class Include(Runtime):
 
     def build_hash(self):
         inputs = {"include.json": self.info()["arch"], "source": self.identity(), "build.toml": self.recipe()}
-        inputs.update({self.rel(p): file_hash(p) for p in self.files() if self.rel(p) not in ("include.json", "source.toml", "build.toml", "README.md")})
+        inputs.update({self.rel(p): file_hash(p) for p in self.files() if self.rel(p) not in ("include.json", "source.toml", "build.toml", "files.txt", "README.md")})
         return sha256(json.dumps(inputs, sort_keys=True).encode())
 
 
@@ -224,7 +224,7 @@ def recipe_problems(u, bad):
         r = u.recipe()
     except Problem as e:
         return bad("build.toml", str(e), "Check the quotes and brackets on that line.")
-    known = {"glibc", "packages", "tools", "files", "source", "include"}
+    known = {"glibc", "packages", "tools", "files", "get", "source", "include"}
     for k in set(r) - known:
         bad("build.toml", f"has '{k}', which means nothing here", f"Use only: {', '.join(sorted(known))}.")
     for i in r.get("include", []):
@@ -235,6 +235,11 @@ def recipe_problems(u, bad):
             bad("build.toml", f'[files] "{name}" needs a url and a sha256', "Copy the checksum from the release page.")
         if ".." in name.split("/") or name.startswith("/"):
             bad("build.toml", f'[files] "{name}" points outside the port', "Start it with the port's folder.")
+    for name, g in r.get("get", {}).items():
+        if not (isinstance(g, dict) and str(g.get("git")).startswith("https://") and SHA1.match(str(g.get("rev"))) and g.get("to")) or set(g) - {"git", "rev", "folder", "to"}:
+            bad("build.toml", f"[get.{name}] needs git, rev (the full 40 letters and digits) and to", 'And folder = "...", if you only want part of it.')
+        elif any(".." in str(g.get(k, "")).split("/") or str(g.get(k, "")).startswith("/") for k in ("to", "folder")):
+            bad("build.toml", f"[get.{name}] points outside", "Start `to` with the port's folder.")
     for name, s in r.get("source", {}).items():
         if not NAME.match(name.lower()):
             bad("build.toml", f"[source.{name}] isn't a simple name", "Use letters, digits and dashes.")
@@ -275,11 +280,10 @@ def problems(u, core=None, entry=False):
             bad(u.rel(p), f"is {p.stat().st_size / 1048576:.0f} MB, and GitHub refuses files over 100 MB", "Attach it to a release and list it under [files] in build.toml.")
     if entry:
         source_problems(u, bad)
-        for p in sorted(u.path.iterdir()):
-            if p.is_dir() or p.name in RECIPE:
-                bad(p.name + ("/" if p.is_dir() else ""), "belongs in a ports repo, not here", "Put the whole port in your own ports repo and send it. That fills in this folder for you.")
-    else:
-        recipe_problems(u, bad)
+        for p in files:
+            if not p.is_symlink() and "/" in u.rel(p) and p.stat().st_size > 1024 * 1024 and u.rel(p).split("/")[0] not in RECIPE:
+                bad(u.rel(p), "belongs in a ports repo, not here", "Put the whole port in your own ports repo and send it. That fills in this folder for you.")
+    recipe_problems(u, bad)
     if u.kind == "runtimes":
         try:
             i = u.info()
@@ -329,9 +333,9 @@ def problems(u, core=None, entry=False):
         bad("screenshot.jpg", "is missing", "Add a 640x480 picture of the game being played.")
     for n in sorted(names):
         p = u.path / n
-        if p.is_file() and not (LISTING.match(n) or n in scripts or n in RECIPE or n == "source.toml" or n.startswith(".")):
+        if p.is_file() and not (LISTING.match(n) or n in scripts or n in RECIPE or n in ("source.toml", "files.txt") or n.startswith(".")):
             bad(n, "doesn't belong beside the port's folder", f"Move it into {dirs[0] if dirs else u.name}/, or delete it.")
-        if p.is_dir() and not entry and n not in dirs and n not in RECIPE:
+        if p.is_dir() and n not in dirs and n not in RECIPE:
             bad(n + "/", "isn't in port.json's items, so it would never be installed", "Add it to items, or move it into the port's folder.")
     for n in sorted(names):
         p = u.path / n

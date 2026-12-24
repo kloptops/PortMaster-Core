@@ -104,6 +104,20 @@ A version never changes, so your port keeps the one you tested until you change 
 
 **A runtime,** shared by several ports, is the same recipe in `runtimes/NAME/`, plus a `runtime.json`. See `runtimes/gemrb_0.9.5`. Send it before the ports that need it.
 
+**A game that's in a repo already.** Don't copy it into yours. Say where it is, and it's fetched when the zip is made:
+
+```toml
+# ports/widelands/build.toml
+[get.data]
+git = "https://github.com/widelands/widelands.git"
+rev = "1cbe8aa45b3b3e5626b36257944184aad6af5da5"    # v1.3.1, always a full commit
+folder = "data"                                      # only this folder; leave it out for everything
+to = "widelands/data.tar.gz"                         # .tar.gz and .zip pack it; anything else is a folder
+```
+
+**Files in a zip.** That's fine, and quicker to install when there are thousands. Use an ordinary zip or tar.gz without a password: the bot lists the programs in it, and
+reviewers will ask about one nobody can open.
+
 **Really big files.** GitHub refuses files over 100 MB. Attach them to a release and list them in `build.toml`:
 
 ```toml

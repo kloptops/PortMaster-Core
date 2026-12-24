@@ -1,4 +1,5 @@
 """Makes the zip of a port, or the squashfs of a runtime: fetches what contents.toml pins, compiles if there's a build.sh, puts it together."""
+import gzip
 import json
 import os
 import pathlib
@@ -6,10 +7,11 @@ import re
 import shutil
 import subprocess
 import sys
+import tarfile
 import urllib.request
 import zipfile
 
-from .unit import LISTING, NAME, RECIPE, ROOT, Port, Problem, file_hash, sha256
+from .unit import KINDS, LISTING, NAME, ROOT, Port, Problem, file_hash, sha256
 
 RECORDS = "https://github.com/kloptops/PortMaster-Core/releases/latest/download/records.json"
 
@@ -267,30 +269,82 @@ def unpack_port(url, digest, dest, cache):
     return u
 
 
-def whole(u, work, cache=None):
-    """The whole port behind an entry: what source.toml points at, with this repo's copy of the files beside the folder.
-    In a ports repo that's simply the port itself."""
+def whole(u, work, cache=None, ours=True):
+    """The whole port behind an entry: what source.toml points at, with this repo's copy of everything it has one of.
+    ours=False: as the porter has it. In a ports repo it's simply the port itself."""
     pin = u.pin()
     if not pin:
         return u
-    cache = cache or u.root / ".work/cache"
+    got = fetch_pin(pin, u.kind, u.name, work, cache or u.root / ".work/cache")
+    if ours:
+        from . import layout
+        for n in layout.split(got)[0]:  # this repo decides about these, also when it no longer has one
+            (got.path / n).unlink()
+        for p in u.files():
+            if u.rel(p) not in layout.OURS:
+                (got.path / u.rel(p)).parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(p, got.path / u.rel(p))
+    return got
+
+
+def fetch_pin(pin, kind, name, work, cache):
     if "zip" in pin:
         got = unpack_port(pin["zip"], pin["sha256"], work, cache)
-        if got.name != u.name:
-            raise Problem(f"{pin['zip']} is {got.name}, not {u.name}")
-    else:
-        say(f"{u.id}: from {pin['repo']} at {pin['commit'][:10]}")
-        checkout(pin["repo"], pin["commit"], work, only=[u.id])
-        got = type(u)(u.name, work)
-        if not got.exists:
-            raise Problem(f"{pin['repo']} has no {u.id}/ at that commit")
-    for p in got.path.iterdir():  # the entry decides about these, also when it no longer has one
-        if p.is_file() and p.name not in RECIPE:
-            p.unlink()
-    for p in u.path.iterdir():
-        if p.is_file() and p.name != "source.toml" and p.name not in RECIPE:
-            shutil.copyfile(p, got.path / p.name)
+        if name and got.name != name:
+            raise Problem(f"{pin['zip']} is {got.name}, not {name}")
+        return got
+    say(f"{kind}/{name}: from {pin['repo']} at {pin['commit'][:10]}")
+    checkout(pin["repo"], pin["commit"], work, only=[f"{kind}/{name}"])
+    got = KINDS[kind](name, work)
+    if not got.exists:
+        raise Problem(f"{pin['repo']} has no {kind}/{name}/ at that commit")
     return got
+
+
+def get_from_repos(recipe, stage, work):
+    """[get.*]: a folder of somebody's repo, at one commit, straight into the port. For games that are in a repo already.
+    If `to` ends in .tar.gz or .zip it's packed into that."""
+    for name, g in recipe.get("get", {}).items():
+        say(f"get {name}: {g['git']} at {g['rev'][:10]}")
+        folder = str(g.get("folder", "")).strip("/")
+        d = work / "get" / name
+        checkout(g["git"], g["rev"], d, only=[folder] if folder else None)
+        if not (d / folder).is_dir():
+            raise Problem(f"{g['git']} has no folder {folder!r} at that commit")
+        to = stage / g["to"]
+        if packed(g["to"]):
+            loose = work / "get" / (name + ".files")
+            copy_tree(d / folder, loose)
+            pack({p.relative_to(loose).as_posix(): p for p in loose.rglob("*") if p.is_file()}, to, folder.split("/")[-1])
+            shutil.rmtree(loose)
+        else:
+            copy_tree(d / folder, to)
+        shutil.rmtree(d)
+
+
+def packed(to):
+    return to.endswith((".tar.gz", ".zip"))
+
+
+def pack(files, dest, top):
+    """One archive with everything under `top`/: thousands of small files take forever on an SD card. Same files, same archive."""
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    names = {f"{top}/{n}" if top else n: p for n, p in files.items()}
+    if dest.name.endswith(".zip"):
+        return write_zip(names, dest)
+    with open(dest, "wb") as raw, gzip.GzipFile("", "wb", 6, raw, mtime=0) as z, tarfile.open(fileobj=z, mode="w|", format=tarfile.GNU_FORMAT) as t:
+        for n, p in sorted(names.items()):
+            i = tarfile.TarInfo(n)
+            i.size, i.mode, i.mtime = p.stat().st_size, 0o755 if is_elf(p) or n.endswith(".sh") else 0o644, 1704067200
+            with open(p, "rb") as f:
+                t.addfile(i, f)
+
+
+def get_files(recipe, stage, cache):
+    for name, f in recipe.get("files", {}).items():
+        to = stage / name
+        to.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(download(f["url"], f["sha256"], cache), to)
 
 
 def port_files(u, info, stage):
@@ -371,13 +425,11 @@ def build_port(u, out, work, cache):
     info, recipe = u.info(), u.recipe()
     stage = fresh(work / "zip")
     came = add_includes(u, recipe, stage, cache)
+    get_from_repos(recipe, stage, work)
     for d in u.dirs(info):
         if (u.path / d).is_dir():
             copy_tree(u.path / d, stage / d)
-    for name, f in recipe.get("files", {}).items():
-        to = stage / name
-        to.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(download(f["url"], f["sha256"], cache), to)
+    get_files(recipe, stage, cache)
     join_parts(stage)
     programs = lambda: {p.relative_to(stage).as_posix(): file_hash(p) for p in stage.rglob("*") if p.is_file() and is_elf(p)}
     supplied = programs()

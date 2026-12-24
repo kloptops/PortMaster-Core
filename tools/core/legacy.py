@@ -8,11 +8,10 @@ its checksum. So nothing is downloaded, rebuilt or updated by the move. A port s
 import argparse
 import json
 import pathlib
-import shutil
 import subprocess
 import urllib.request
 
-from . import send, unit
+from . import layout, send, unit
 
 OLD = "https://github.com/PortsMaster/PortMaster-New"
 KEEP = ("date_added", "date_updated", "md5", "release_id", "size", "url")
@@ -20,12 +19,7 @@ KEEP = ("date_added", "date_updated", "md5", "release_id", "size", "url")
 
 def port(name, clone, commit, root):
     old, u = unit.Port(name, clone), unit.Port(name, root)
-    if u.exists:
-        shutil.rmtree(u.path)
-    u.path.mkdir(parents=True)
-    for p in old.path.iterdir():
-        if p.is_file() and not p.name.startswith("."):
-            shutil.copyfile(p, u.path / p.name)
+    layout.lay_out(old, u.path, pathlib.Path(root) / ".work/cache")
     (u.path / "source.toml").write_text(send.source_text({"repo": OLD, "commit": commit}, []))
     return u
 
@@ -62,6 +56,9 @@ def main():
             for n in by_runtime[name]:
                 records[n] = {**{k: status[n][k] for k in KEEP if k in status[n]}, "url": by_runtime[name][n]["url"], "build_hash": u.build_hash(), "compiled": False}
         elif f"{name}.zip" in theirs["ports"]:
+            if not (pathlib.Path(a.new) / "ports" / name).is_dir():
+                print(f"skipped {name}: it isn't in {a.new}")
+                continue
             try:
                 u = port(name, a.new, commit, root)
                 records[f"{name}.zip"] = {**{k: theirs["ports"][f"{name}.zip"]["source"][k] for k in KEEP}, "build_hash": u.build_hash(), "compiled": False}
