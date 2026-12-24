@@ -7,7 +7,7 @@ import subprocess
 import tempfile
 
 from .build import fresh, safe_zip, whole
-from .unit import LISTING, RECIPE, Problem, problems
+from .unit import LISTING, RECIPE, ROOT, Problem, problems
 
 # pmcheck looks at a finished port. Before it's compiled, these only say that the programs aren't there yet
 NOT_YET = ("files.missing", "sh.missing", "port.json.arch", "port.json.min_glibc", "elf.", "files.no-binary")
@@ -17,7 +17,7 @@ def pmcheck_command():
     return os.environ.get("PMCHECK") or shutil.which("pmcheck")
 
 
-def pmcheck(u, core, zipped=None):
+def pmcheck(u, zipped=None):
     """pmcheck's findings on a whole port, or on its finished zip"""
     cmd = pmcheck_command()
     if not cmd:
@@ -43,12 +43,11 @@ def pmcheck(u, core, zipped=None):
             found = json.loads(done.stdout)["findings"]
         except (ValueError, KeyError):
             return [{"level": "WARN", "file": "", "line": 0, "message": "pmcheck didn't finish: " + (done.stderr or done.stdout)[-300:], "fix": "", "rule": "pmcheck"}]
-    ours = {f"{p.name}.squashfs" for root in {u.root, core} for p in (pathlib.Path(root) / "runtimes").glob("*") if p.is_dir()}
     out = []
     for f in found:
         rule = f.get("rule", "")
-        if rule == "port.json.runtime" and any(r in f["message"] for r in ours):
-            continue  # it's in this repo, but not in the list pmcheck came with
+        if rule == "port.json.runtime" and "not in PortMaster's runtime catalog" in f["message"]:
+            continue  # it has its own, older list; check() below looks at the one here
         if not zipped and u.compiled and rule.startswith(NOT_YET):
             continue
         out.append({"level": f["severity"], "file": f.get("file", ""), "line": f.get("line", 0), "message": f["message"], "fix": f.get("fix", ""), "rule": rule, "listing": f.get("listing", [])})
@@ -67,8 +66,8 @@ def check(u, core, entry=False, zipped=None):
             found += [f for f in map(row, problems(all_of_it, core)) if f not in found]
         if u.kind == "ports" and not any(f["level"] == "ERROR" for f in found):
             missing = [r for r in u.info()["attr"]["runtime"] or [] if not known_runtime(r, u, core)]
-            found += [{"level": "WARN", "file": "port.json", "line": 0, "message": f"needs the runtime {r}, which isn't here yet", "fix": "Send the runtime first.", "rule": "runtime"} for r in missing]
-            found += pmcheck(all_of_it, core, zipped)
+            found += [{"level": "ERROR", "file": "port.json", "line": 0, "message": f"needs the runtime {r}, which PortMaster doesn't have yet", "fix": "Send the runtime first. When it's in, comment /update on the port's pull request.", "rule": "runtime"} for r in missing]
+            found += pmcheck(all_of_it, zipped)
     except Problem as e:
         found = [{"level": "ERROR", "file": "", "line": 0, "message": str(e), "fix": "", "rule": "layout"}]
     return sorted(found, key=lambda f: ("ERROR", "WARN", "INFO").index(f["level"])), all_of_it
@@ -76,7 +75,7 @@ def check(u, core, entry=False, zipped=None):
 
 def known_runtime(name, u, core):
     name = name[:-9] if name.endswith(".squashfs") else name
-    return any((pathlib.Path(root) / "runtimes" / name).is_dir() for root in (u.root, core)) or name in (pathlib.Path(__file__).parents[1] / "portmaster-runtimes.txt").read_text().split()
+    return any((pathlib.Path(root) / "runtimes" / name).is_dir() for root in (u.root, core, ROOT)) or name in (ROOT / "tools" / "portmaster-runtimes.txt").read_text().split()
 
 
 def words(found):

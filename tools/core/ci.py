@@ -504,6 +504,8 @@ def cmd_open(a):
     shutil.copytree(pathlib.Path(a.sent) / "unit", u.path)
     git("add", "-A", "--", u.id)
     if not git("status", "--porcelain", "--", u.id).strip():
+        if open_pr:  # nothing new from the porter, but maybe their runtime is in now: just check it again
+            output(pr=str(open_pr[0]["number"])); return
         raise Problem("that's exactly what's already here, so there's nothing to send")
     message = f"{'Add' if sent['new'] else 'Update'} {sent['title']}"
     who = f"{user['id']}+{user['login']}@users.noreply.github.com"
