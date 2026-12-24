@@ -96,11 +96,11 @@ def cmd_check(a):
             pass  # already among the findings
         units.append(info)
     pathlib.Path(a.out).write_text(json.dumps({"sha": pr["sha"], "units": units, "other": other}))
-    # The build label counts for the commit people could read when it was added: the one our comment is already about. After a push the label
-    # goes (see cmd_report), so new code never gets built on an old label.
+    # The build label counts for what people could read when it was added: what our comment is already about. If anything that would be
+    # built has changed since, the label goes (see cmd_report), so new code never gets built on an old label.
     _, state = sticky(a.pr)
     matrix = unbuilt(units, state)
-    go = matrix and BUILD in pr["labels"] and state.get("sha") == pr["sha"]
+    go = matrix and BUILD in pr["labels"] and not unread(units, state)
     output(matrix=matrix, build="true" if go else "false")
     for u in units:
         print(u["id"], "|", "zip: " + str(u["zip"]), "|", checker.words(u["findings"]))
@@ -109,6 +109,12 @@ def cmd_check(a):
 def unbuilt(units, state):
     """The units that need a zip and have none yet for what's in the pull request now"""
     return [u["id"] for u in units if u.get("zip") and state.get("builds", {}).get(u["id"], {}).get("build_hash") != u.get("build_hash")]
+
+
+def unread(units, state):
+    """The units that need a zip and aren't what our last comment was about"""
+    said = {u["id"]: u.get("build_hash") for u in state.get("units", [])}
+    return [u["id"] for u in units if u.get("zip") and (not u.get("build_hash") or said.get(u["id"]) != u["build_hash"])]
 
 
 def sticky(number):
@@ -265,9 +271,9 @@ def cmd_report(a):
         for f in u["findings"]:
             f.pop("listing", None)
     need = [u for u in state["units"] if u.get("zip")]
-    # A label from before this commit says nothing about it, unless everything that ships is still the same
-    stale = before.get("sha") != report["sha"] and unbuilt(need, state)
-    if before.get("sha") == report["sha"] and BUILD not in pr["labels"]:
+    # A label from before says nothing about new code. A README fix, or main merged in, isn't that.
+    stale = bool(unread(need, before))
+    if not stale and BUILD not in pr["labels"]:
         state["failed"] = before.get("failed")
     on = [LISTING] if state["units"] and not need else []
     on += [NEW] if any(u.get("new") and u["id"].startswith("ports/") for u in state["units"]) else []

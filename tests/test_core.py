@@ -6,7 +6,6 @@ import subprocess
 import sys
 import tempfile
 import unittest
-import unittest.mock
 import zipfile
 
 sys.path.insert(0, str(pathlib.Path(__file__).parents[1] / "tools"))
@@ -246,18 +245,13 @@ class Robot(unittest.TestCase):
         s["units"] = [{**self.unit, "zip": None}]
         self.assertEqual(step(), ("success", "Ready to approve: no new zip needed"))
 
-    def check(self, labels, state):
-        """What cmd_check decides about building, for a pull request that is at the commit called new"""
-        said = {}
-        with unittest.mock.patch.multiple(ci, pr_info=lambda n: {"sha": "new", "labels": labels}, pages=lambda p: [], records=lambda: ({}, None), sticky=lambda n: (1, state),
-                                          unbuilt=lambda u, s: ["ports/mygame"], output=lambda **k: said.update(k)):
-            ci.cmd_check(unittest.mock.Mock(pr=1, pr_dir=".", out=os.devnull))
-        return said["build"]
-
     def test_an_old_label_never_builds_new_code(self):
-        self.assertEqual(self.check(["build"], {"sha": "new"}), "true")
-        self.assertEqual(self.check(["build"], {"sha": "old"}), "false")
-        self.assertEqual(self.check([], {"sha": "new"}), "false")
+        said = lambda h: {"sha": "x", "units": [{**self.unit, "build_hash": h}]}
+        self.assertEqual(ci.unread([self.unit], said("h")), [])
+        self.assertEqual(ci.unread([self.unit], said("what it was before")), ["ports/mygame"])
+        self.assertEqual(ci.unread([self.unit], {}), ["ports/mygame"])
+        self.assertEqual(ci.unread([{**self.unit, "build_hash": None}], said(None)), ["ports/mygame"])
+        self.assertEqual(ci.unread([{**self.unit, "zip": None}], {}), [])
 
     def test_other_peoples_text(self):
         self.assertNotIn("@crew", gh.plain("@crew <!-- core: {} --> <img src=x>"))
