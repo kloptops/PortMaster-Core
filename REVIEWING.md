@@ -16,7 +16,8 @@ Every pull request has one comment from the robot. Its first line says where thi
 - **`tested` means that exact zip.** If the script or the game changes, both labels come off by themselves. A new description or picture doesn't touch them.
 - **Want the zip made again?** Take the `build` label off and put it back.
 - **`listing only`** needs no zip and no testing: read it and merge.
-- **New ports, new runtimes and a change of owner** need two of you.
+- **An include** (`includes/`, like gmloader) is used by many ports, so a version that's in never changes. A newer one goes beside it, and ports move to it when they're tested.
+- **New ports, new runtimes, new includes and a change of owner** need two of you.
 
 ## Merging
 

@@ -80,6 +80,10 @@ class Unit:
 
 
 class Port(Unit):
+    def outputs(self):
+        """The files a build of this makes; the first is the one its record is under"""
+        return [f"{self.name}.zip"]
+
     def __init__(self, name, root=ROOT):
         super().__init__("ports", name, root)
 
@@ -147,6 +151,10 @@ class Runtime(Unit):
     def arches(self):
         return self.info()["arch"]
 
+    def outputs(self):
+        i = self.info()
+        return [self.file_name(a) for a in sorted(i["arch"], key=lambda a: a != i["default"])]
+
     def file_name(self, arch):
         """files in runtime.json: only for old runtimes that were named differently"""
         i = self.info()
@@ -159,18 +167,46 @@ class Runtime(Unit):
         return sha256(json.dumps(inputs, sort_keys=True).encode())
 
 
+class Include(Runtime):
+    """includes/<name>-<version>/: something many ports carry a copy of, like gmloader. Built once; a port that says
+    include = ["<name>-<version>"] in its build.toml gets its files. A version never changes: ports were tested with it."""
+
+    def __init__(self, name, root=ROOT):
+        Unit.__init__(self, "includes", name, root)
+
+    def info(self):
+        try:
+            info = json.loads((self.path / "include.json").read_text("utf-8"))
+            return {"name": str(info["name"]), "arch": list(info["arch"])}
+        except (OSError, ValueError, KeyError, TypeError) as e:
+            raise Problem(f"{self.id}/include.json needs a name and an arch list ({e})")
+
+    def outputs(self):
+        return [f"{self.name}.include.zip"]
+
+    def build_hash(self):
+        inputs = {"include.json": self.info()["arch"], "source": self.pin(), "build.toml": self.recipe()}
+        inputs.update({self.rel(p): file_hash(p) for p in self.files() if self.rel(p) not in ("include.json", "source.toml", "build.toml", "README.md")})
+        return sha256(json.dumps(inputs, sort_keys=True).encode())
+
+
+KINDS = {"ports": Port, "runtimes": Runtime, "includes": Include}
+
+
 def unit(text, root=ROOT):
     """'fallout1', 'ports/fallout1' or 'runtimes/gemrb_0.9.5'"""
     kind, _, name = text.strip("/").rpartition("/")
     if not NAME.match(name):
         raise Problem(f"'{name}' can't be a port's name: small letters, digits, dots, dashes and underscores only")
-    if kind == "runtimes" or (not kind and not (pathlib.Path(root) / "ports" / name).is_dir() and (pathlib.Path(root) / "runtimes" / name).is_dir()):
-        return Runtime(name, root)
-    return Port(name, root)
+    if not kind:
+        kind = next((k for k in KINDS if (pathlib.Path(root) / k / name).is_dir()), "ports")
+    if kind not in KINDS:
+        raise Problem(f"there's no {kind}/ here: only {', '.join(KINDS)}")
+    return KINDS[kind](name, root)
 
 
 def every(root=ROOT):
-    for kind, cls in (("ports", Port), ("runtimes", Runtime)):
+    for kind, cls in KINDS.items():
         d = pathlib.Path(root) / kind
         for p in sorted(d.iterdir() if d.is_dir() else []):
             if p.is_dir() and NAME.match(p.name):
@@ -182,9 +218,12 @@ def recipe_problems(u, bad):
         r = u.recipe()
     except Problem as e:
         return bad("build.toml", str(e), "Check the quotes and brackets on that line.")
-    known = {"glibc", "packages", "tools", "files", "source"}
+    known = {"glibc", "packages", "tools", "files", "source", "include"}
     for k in set(r) - known:
         bad("build.toml", f"has '{k}', which means nothing here", f"Use only: {', '.join(sorted(known))}.")
+    for i in r.get("include", []):
+        if not NAME.match(str(i)):
+            bad("build.toml", f"include {i!r} isn't a name", 'Like include = ["gmloadernext-2026.06.26"].')
     for name, f in r.get("files", {}).items():
         if not isinstance(f, dict) or not str(f.get("url")).startswith("https://") or not SHA256.match(str(f.get("sha256"))):
             bad("build.toml", f'[files] "{name}" needs a url and a sha256', "Copy the checksum from the release page.")
@@ -244,6 +283,19 @@ def problems(u, core=None, entry=False):
             bad("runtime.json", str(e), "See another runtime.")
         if not entry and not u.compiled:
             bad("build.sh", "is missing", "A runtime needs a recipe: build.toml and build.sh.")
+        return out
+    if u.kind == "includes":
+        try:
+            u.info()
+        except Problem as e:
+            bad("include.json", str(e), "See another include.")
+        if not re.search(r"-\d", u.name):
+            bad("include.json", "its folder has no version in its name", "Name it like gmloadernext-2026.06.26: ports say exactly which one they want.")
+        if not entry and not u.compiled:
+            bad("build.sh", "is missing", "An include needs a recipe: build.toml and build.sh.")
+        there = Include(u.name, core or ROOT)
+        if there.exists and there.path != u.path and there.pin() and u.pin() and there.build_hash() != u.build_hash():
+            bad("source.toml", "changes a version that ports already use", "Make a new version beside it: ports were tested with this one.")
         return out
 
     try:

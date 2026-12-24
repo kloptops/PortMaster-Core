@@ -92,6 +92,16 @@ $STRIP -o "$PORT/mygame.$ARCH" "$BUILD/mygame/mygame"    # what goes in $PORT sh
 Your own changes to the source go in `patches/mygame/*.patch`. PortMaster then compiles it too, so players don't have to trust anybody's binary.
 See `ports/fallout2` for a real one.
 
+**A GameMaker port, or anything else that needs gmloader.** Don't put a copy in your port. Say which version you want in `build.toml`, and its files are added when the
+zip is made:
+
+```toml
+# ports/mygame/build.toml
+include = ["gmloadernext-2026.06.26"]
+```
+
+A version never changes, so your port keeps the one you tested until you change that line. What there is: [includes/](includes).
+
 **A runtime,** shared by several ports, is the same recipe in `runtimes/NAME/`, plus a `runtime.json`. See `runtimes/gemrb_0.9.5`. Send it before the ports that need it.
 
 **Really big files.** GitHub refuses files over 100 MB. Attach them to a release and list them in `build.toml`:

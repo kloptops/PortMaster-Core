@@ -11,7 +11,7 @@ import subprocess
 import tempfile
 
 from .build import checkout, fresh, git_env, unpack_port
-from .unit import RECIPE, Port, Problem, Runtime
+from .unit import KINDS, RECIPE, Problem
 
 
 def source_text(pin, owners):
@@ -36,7 +36,7 @@ def get(pin, kind, name, work):
     if "zip" in pin:
         return unpack_port(pin["zip"], pin["sha256"], fresh(work), work.parent / "cache")
     checkout(pin["repo"], pin["commit"], work, only=[f"{kind}/{name}"])
-    u = (Port if kind == "ports" else Runtime)(name, work)
+    u = KINDS[kind](name, work)
     if not u.exists:
         raise Problem(f"{pin['repo']} has no {kind}/{name}/ at that commit")
     return u

@@ -28,17 +28,16 @@ def add(records, name, path, release, base_url, today, **more):
     md5 = file_hash(path, "md5")
     old = records.get(name, {})
     if old.get("md5") == md5:
-        old.update(more)
+        old.update(more, sha256=file_hash(path))
         return False
-    records[name] = {"date_added": old.get("date_added", today), "date_updated": today, "md5": md5, "size": path.stat().st_size,
+    records[name] = {"date_added": old.get("date_added", today), "date_updated": today, "md5": md5, "sha256": file_hash(path), "size": path.stat().st_size,
                      "release_id": release, "url": f"{base_url}/{release}/{path.name.replace(' ', '.')}", **more}
     return True
 
 
 def needs_zip(u, records):
     """None if the released zip is still right, else why not"""
-    name = f"{u.name}.zip" if u.kind == "ports" else f"{u.name}.squashfs"
-    old = records.get(name)
+    old = records.get(u.outputs()[0])
     if not old:
         return "new"
     return None if old.get("build_hash") == u.build_hash() else "changed"

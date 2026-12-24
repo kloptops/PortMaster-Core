@@ -65,8 +65,8 @@ def cmd_check(a):
     """Read-only: checks what the pull request changes and says which zips it needs"""
     pr = pr_info(a.pr)
     names = [f["filename"] for f in pages(f"repos/{REPO}/pulls/{a.pr}/files")] 
-    ids = sorted({"/".join(n.split("/")[:2]) for n in names if re.match(r"^(ports|runtimes)/[^/]+/", n)})
-    other = sorted(n for n in names if not re.match(r"^(ports|runtimes)/[^/]+/", n))
+    ids = sorted({"/".join(n.split("/")[:2]) for n in names if re.match(r"^(ports|runtimes|includes)/[^/]+/", n)})
+    other = sorted(n for n in names if not re.match(r"^(ports|runtimes|includes)/[^/]+/", n))
     known, _ = records()
     units = []
     for i in ids:
@@ -169,7 +169,7 @@ def comment_text(pr, state, status):
             continue
         facts = []
         if u.get("new"):
-            facts.append("🆕 New " + ("runtime" if u["id"].startswith("runtimes/") else "port") + ": two crew members should agree")
+            facts.append("🆕 New " + {"runtimes": "runtime", "includes": "include"}.get(u["id"].split("/")[0], "port") + ": two crew members should agree")
         facts.append({None: "Listing only: the zip people have stays the same", "new": "Needs a zip", "changed": "Needs a new zip: something that's installed has changed"}[u.get("zip")])
         if u.get("compiled"):
             facts.append("🔨 Compiled from source by PortMaster" + ("" if u.get("was_compiled") or u.get("new") else ", which it wasn't before"))
@@ -190,6 +190,8 @@ def comment_text(pr, state, status):
             if not old:
                 for r in b.get("needs", []):
                     out.append(f"  - needs the runtime [{r['name']}]({r['url']}): put both in PortMaster's `autoinstall` folder")
+                if b.get("includes"):
+                    out.append(f"  - 🧩 includes {', '.join(plain(n) for n in b['includes'])}, built by PortMaster")
                 if b.get("supplied"):
                     out.append(f"  - ⚠️ not built by us: {', '.join(f'`{plain(n)}`' for n in b['supplied'][:6])}{' and more' if len(b['supplied']) > 6 else ''}")
                 if b.get("same_as"):
@@ -204,7 +206,7 @@ def comment_text(pr, state, status):
         if notes:
             out += [f"<details><summary>{len(notes)} note{'' if len(notes) == 1 else 's'}</summary>", "", *finding_lines(notes, "the port", u.get("at")), "", "</details>", ""]
     if state.get("other"):
-        out += ["⚠️ Also changes files outside `ports/` and `runtimes/`: " + ", ".join(f"`{plain(n)}`" for n in state["other"][:10]), ""]
+        out += ["⚠️ Also changes files outside `ports/`, `runtimes/` and `includes/`: " + ", ".join(f"`{plain(n)}`" for n in state["other"][:10]), ""]
     how = "Push to your ports repo, then comment `/update` here." if state.get("sender") else "Push to this pull request's branch, or edit the files here on GitHub."
     out += [f"<sub>**To change something:** {how} This comment updates itself. Checked commit {state['sha'][:10]}.</sub>", "", hide(state, MARK)]
     return "\n".join(out)
@@ -284,7 +286,7 @@ def cmd_report(a):
         state["failed"] = before.get("failed")
     on = [LISTING] if state["units"] and not need else []
     on += [NEW] if any(u.get("new") and u["id"].startswith("ports/") for u in state["units"]) else []
-    on += [RUNTIME] if any(u["id"].startswith("runtimes/") for u in state["units"]) else []
+    on += [RUNTIME] if any(u["id"].startswith(("runtimes/", "includes/")) for u in state["units"]) else []
     on += [FIXES] if state["errors"] else []
     # a new version of something that ships is unread and untested; a README fix isn't
     set_labels(pr, on, [l for l in (LISTING, FIXES) if l not in on] + ([BUILD] if stale else []) + ([TESTED] if retest else []))
@@ -319,7 +321,7 @@ def take_build(folder, u):
     """A build another job made, checked: the files are what its build.json says, and it's of what's in `u` now"""
     folder = pathlib.Path(folder)
     about = json.loads((folder / f"{u.name}.build.json").read_text())
-    want = {f"{u.name}.zip"} if u.kind == "ports" else {u.file_name(x) for x in u.arches()}
+    want = set(u.outputs())
     if set(about["files"]) != want:
         raise Problem(f"the build of {u.id} has {sorted(about['files'])}, not {sorted(want)}")
     for n in want:
@@ -370,7 +372,7 @@ def cmd_publish_pr(a):
         facts = {"unit": u.id, "pr": pr["number"], "build_hash": about["build_hash"], "files_hash": about["files_hash"], "files": sorted(about["files"])}
         notes = f"Test build for #{pr['number']}. Not released yet.\n\n{hide(facts, 'build')}"
         gh("release", "create", tag, "-R", REPO, "--prerelease", "--title", f"Test: {u.name} (#{pr['number']})", "--notes", notes, "--latest=false", *[folder / n for n in about["files"]], folder / f"{u.name}.build.json")
-        state["builds"][u.id] = {"tag": tag, "asked": state.get("asked"), "build_hash": about["build_hash"], "files": sorted(about["files"]), "supplied": about.get("supplied", []), "same_as": same, "needs": needs}
+        state["builds"][u.id] = {"tag": tag, "asked": state.get("asked"), "build_hash": about["build_hash"], "files": sorted(about["files"]), "supplied": about.get("supplied", []), "includes": about.get("includes", []), "same_as": same, "needs": needs}
         for f in about.get("findings", []):  # what only shows in the finished zip
             for info in state["units"]:
                 if info["id"] == u.id and not any(x["message"] == f["message"] for x in info["findings"]):
@@ -426,7 +428,8 @@ def cmd_publish_ports(a):
         base = f"{SERVER}/{REPO}/releases/download/{tag}"
         checks = about.get("checks", {})
         lines = [f"**Test build of {u.name}.** Share this page, or the link to the file:", "", *[f"    {base}/{n}" for n in sorted(about["files"])], "",
-                 "To install it, put the file in PortMaster's `autoinstall` folder and open PortMaster."]
+                 "To install it, put the file in PortMaster's `autoinstall` folder and open PortMaster." if u.kind != "includes" else
+                 "This is an include: ports can use it once PortMaster has it. Send it with the link below."]
         for r in about.get("runtimes") or []:
             r = r[:-9] if r.endswith(".squashfs") else r
             if (pathlib.Path(a.dir) / "runtimes" / r).is_dir():
@@ -460,7 +463,7 @@ def resolve(link):
         if len(zips) != 1:
             raise Problem(f"link to the zip itself: that release has {len(zips)} zips")
         return {"zip": zips[0]["browser_download_url"], "sha256": (zips[0].get("digest") or "").removeprefix("sha256:")}
-    f = re.match(r"^(?:tree|blob)/([^/]+)/((?:ports|runtimes)/[^/]+)", rest)
+    f = re.match(r"^(?:tree|blob)/([^/]+)/((?:ports|runtimes|includes)/[^/]+)", rest)
     if f:
         head = api(f"repos/{repo}/commits/{f[1]}", ok404=True)
         if not head:

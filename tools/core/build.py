@@ -11,6 +11,8 @@ import zipfile
 
 from .unit import LISTING, NAME, RECIPE, ROOT, Port, Problem, file_hash, sha256
 
+RECORDS = "https://github.com/kloptops/PortMaster-Core/releases/latest/download/records.json"
+
 DATE = (2024, 1, 1, 0, 0, 0)  # every file in every zip: the same files always make the same zip
 BIG = 2 * 1024 ** 3
 YARD = {"aarch64": "arm64", "x86_64": "x86"}
@@ -311,9 +313,64 @@ def port_files(u, info, stage):
     return files
 
 
+def released_include(name, cache):
+    """An include as PortMaster-Core released it: everybody gets the same file"""
+    try:
+        with urllib.request.urlopen(urllib.request.Request(os.environ.get("CORE_RECORDS", RECORDS), headers={"User-Agent": "portmaster-core"}), timeout=60) as r:
+            record = json.load(r).get(f"{name}.include.zip")
+    except (OSError, ValueError) as e:
+        raise Problem(f"can't look up the include {name}: {e}")
+    if not record:
+        raise Problem(f"PortMaster has no include called {name}. If it's new, send that first.")
+    return download(record["url"], record["sha256"], cache)
+
+
+def add_includes(u, recipe, stage, cache):
+    """Puts the files of each include in the port's folder. Returns {name in the zip: include}"""
+    came, main = {}, u.dirs()[0]
+    for name in recipe.get("include", []):
+        z, files = safe_zip(released_include(name, cache))
+        for n, i in files.items():
+            to = f"{main}/{n}"
+            if to in came:
+                raise Problem(f"{n} is in both {came[to]} and {name}")
+            if (u.path / to).exists():
+                raise Problem(f"delete {to}: it comes from the include {name}")
+            came[to] = name
+            (stage / to).parent.mkdir(parents=True, exist_ok=True)
+            (stage / to).write_bytes(z.read(i))
+    return came
+
+
+def check_programs(yard, work, folder):
+    """Boatyard's "will it run on the devices?", for everything but Android's own libraries: a loader like gmloader runs those"""
+    found = [p.relative_to(work).as_posix() for p in sorted((work / folder).rglob("*")) if p.is_file() and is_elf(p) and not re.search(r"/(arm64-v8a|armeabi[^/]*|x86|x86_64)/lib[^/]*\.so$", p.as_posix())]
+    if found:
+        run(yard, "check", *found, cwd=os.path.abspath(work))
+
+
+def ready_made(project):
+    """Programs that were in the sources already: a build.sh that only copies one hasn't compiled it"""
+    return {file_hash(p) for p in (project / "src").rglob("*") if p.is_file() and not p.is_symlink() and is_elf(p)} if (project / "src").is_dir() else set()
+
+
+def build_include(u, out, work, cache):
+    if not u.compiled:
+        raise Problem(f"{u.id} has no recipe")
+    yard = compile_unit(u, u.recipe(), work, cache, {a: "zip" for a in u.arches()})
+    check_programs(yard, work, "zip")
+    files = {p.relative_to(work / "zip").as_posix(): p for p in sorted((work / "zip").rglob("*")) if p.is_file()}
+    dest = pathlib.Path(out) / u.outputs()[0]
+    write_zip(files, dest)
+    theirs = ready_made(work)
+    programs = {n: file_hash(p) in theirs for n, p in files.items() if is_elf(p)}
+    return dest, {"files": [dest.name], "built": sorted(n for n, t in programs.items() if not t), "supplied": sorted(n for n, t in programs.items() if t), "files_hash": files_hash(files)}
+
+
 def build_port(u, out, work, cache):
     info, recipe = u.info(), u.recipe()
     stage = fresh(work / "zip")
+    came = add_includes(u, recipe, stage, cache)
     for d in u.dirs(info):
         if (u.path / d).is_dir():
             copy_tree(u.path / d, stage / d)
@@ -328,14 +385,16 @@ def build_port(u, out, work, cache):
     (stage / main).mkdir(exist_ok=True)
     if u.compiled:
         compile_unit(u, recipe, work, cache, {a: f"zip/{main}" for a in u.arches()})
-        run(boatyard(), "check", f"zip/{main}", cwd=os.path.abspath(work))
+        check_programs(boatyard(), work, f"zip/{main}")
     files = port_files(u, info, stage)
     dest = pathlib.Path(out) / f"{u.name}.zip"
     write_zip(files, dest)
     now = programs()
-    built = sorted(n for n, h in now.items() if supplied.get(n) != h)
+    theirs = ready_made(work)
+    built = sorted(n for n, h in now.items() if supplied.get(n) != h and h not in theirs)
+    now = {n: h for n, h in now.items() if n not in came}
     played = {n: p for n, p in files.items() if not (n.count("/") == 1 and LISTING.match(n.split("/")[1]))}
-    made = {"files": [dest.name], "built": built, "supplied": sorted(set(now) - set(built)), "files_hash": files_hash(played)}
+    made = {"files": [dest.name], "built": built, "supplied": sorted(set(now) - set(built)), "includes": sorted(set(came.values())), "files_hash": files_hash(played)}
     return dest, made
 
 
@@ -367,7 +426,7 @@ def build(u, out, **about):
         shutil.rmtree(work)
     work.mkdir(parents=True)
     all_of_it = whole(u, place / "whole", cache)
-    dest, made = (build_port if u.kind == "ports" else build_runtime)(all_of_it, out, work, cache)
+    dest, made = {"ports": build_port, "runtimes": build_runtime, "includes": build_include}[u.kind](all_of_it, out, work, cache)
     about = {"version": 1, "kind": u.kind, "name": u.name, "build_hash": u.build_hash(), "compiled": all_of_it.compiled, **about, **made}
     about["files"] = {n: {"size": (out / n).stat().st_size, "md5": file_hash(out / n, "md5"), "sha256": file_hash(out / n)} for n in made["files"]}
     if u.kind == "ports":

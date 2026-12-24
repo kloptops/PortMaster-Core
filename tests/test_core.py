@@ -155,6 +155,48 @@ class Building(Case):
         u = build.unpack_port("https://github.com/x", unit.file_hash(old), self.t / "un", cache)
         self.assertEqual(build.build(u, self.t / "b")["files"], a["files"])
 
+    def include(self, files, name="loader-1.0"):
+        z = self.t / f"{name}.include.zip"
+        with zipfile.ZipFile(z, "w") as w:
+            for n, text in files.items():
+                w.writestr(n, text)
+        (self.t / "records.json").write_text(json.dumps({z.name: {"url": z.as_uri(), "sha256": unit.file_hash(z)}}))
+        os.environ["CORE_RECORDS"] = (self.t / "records.json").as_uri()
+        self.addCleanup(os.environ.pop, "CORE_RECORDS")
+
+    def test_an_include_adds_its_files(self):
+        self.include({"loader.aarch64": b"\x7fELF loader", "lib/x.so": "x"})
+        self.push(**{"build.toml": 'include = ["loader-1.0"]\n'})
+        a = build.build(unit.Port("mygame", self.repo), self.t / "a")
+        z = zipfile.ZipFile(self.t / "a/mygame.zip")
+        self.assertEqual(z.read("mygame/loader.aarch64"), b"\x7fELF loader")
+        self.assertIn("mygame/lib/x.so", z.namelist())
+        self.assertEqual((a["includes"], a["supplied"], a["built"]), (["loader-1.0"], [], []))
+
+    def test_an_include_and_a_copy_of_your_own(self):
+        self.include({"loader.aarch64": "x"})
+        self.push(**{"build.toml": 'include = ["loader-1.0"]\n', "mygame/loader.aarch64": "mine"})
+        with self.assertRaisesRegex(unit.Problem, "delete mygame/loader.aarch64"):
+            build.build(unit.Port("mygame", self.repo), self.t / "a")
+
+    def test_an_include_nobody_has(self):
+        self.include({"x": "x"})
+        self.push(**{"build.toml": 'include = ["loader-2.0"]\n'})
+        with self.assertRaisesRegex(unit.Problem, "no include called loader-2.0"):
+            build.build(unit.Port("mygame", self.repo), self.t / "a")
+
+    def test_a_version_of_an_include_never_changes(self):
+        def make(rev):
+            write(self.repo / "includes/loader-1.0", {"include.json": '{"name": "Loader", "arch": ["aarch64"]}', "build.sh": "true", "build.toml": f'[source.x]\ngit = "https://github.com/a/b"\nrev = "{rev * 40}"\n'})
+            return self.push()
+        go = lambda c, root: send.bring_in(root, {"repo": REPO, "commit": c}, "includes", "loader-1.0")[0]
+        first = make("a")
+        u = go(first, self.core)
+        self.assertEqual(unit.problems(u, self.core, True), [])
+        shutil.copytree(self.core, self.t / "pr")
+        again = go(make("b"), self.t / "pr")
+        self.assertIn("changes a version that ports already use", str(unit.problems(again, self.core, True)))
+
     def test_our_copy_of_the_script_ships(self):
         u, _ = self.send(self.push())
         (u.path / "My Game.sh").write_text("ours")
