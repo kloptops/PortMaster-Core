@@ -51,6 +51,10 @@ def main():
             by_runtime.setdefault(e["runtime_name"][:-9], {})[n] = e
     wanted = {n[:-4] for n in theirs["ports"]} | set(by_runtime) if a.all else set(a.names)
     for name in sorted(wanted):
+        mine = next((u for u in (unit.Port(name, root), unit.Runtime(name, root)) if u.exists), None)
+        if mine and mine.pin() and mine.pin().get("repo") != OLD:
+            print(f"left {name} alone: it has moved here already")
+            continue
         if name in by_runtime:
             u = runtime(name, by_runtime[name], root)
             for n in by_runtime[name]:
