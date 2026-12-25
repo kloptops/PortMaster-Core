@@ -1,0 +1,5 @@
+{
+  "name": "GemRB 0.9.5",
+  "default": "aarch64",
+  "arch": ["aarch64", "x86_64"]
+}

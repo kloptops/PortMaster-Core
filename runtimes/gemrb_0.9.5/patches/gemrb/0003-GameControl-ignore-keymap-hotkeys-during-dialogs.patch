@@ -1,0 +1,37 @@
+From 2ea81102bd0abf692d7e2d03649cc3583063cb02 Mon Sep 17 00:00:00 2001
+From: Jacob <kloptops@gmail.com>
+Date: Tue, 22 Dec 2026 16:47:23 +0800
+Subject: [PATCH 3/6] GameControl: ignore keymap hotkeys during dialogs
+
+---
+ gemrb/core/GUI/GameControl.cpp | 7 +++++++
+ 1 file changed, 7 insertions(+)
+
+diff --git a/gemrb/core/GUI/GameControl.cpp b/gemrb/core/GUI/GameControl.cpp
+index c120fe11f..35c160a8c 100644
+--- a/gemrb/core/GUI/GameControl.cpp
++++ b/gemrb/core/GUI/GameControl.cpp
+@@ -731,6 +731,9 @@ bool GameControl::OnKeyPress(const KeyboardEvent& Key, unsigned short mod)
+ 		// the random bitshift is to skip checking hotkeys with mods
+ 		// eg. ctrl-j should be ignored for keymap.ini handling and
+ 		// passed straight on
++		if (InDialog()) {
++			return View::OnKeyPress(Key, mod);
++		}
+ 		if (!core->GetKeyMap()->ResolveKey(Key.keycode, mod << 20)) {
+ 			game->SendHotKey(towupper(Key.character));
+ 			return View::OnKeyPress(Key, mod);
+@@ -818,6 +821,10 @@ bool GameControl::OnKeyPress(const KeyboardEvent& Key, unsigned short mod)
+ 			SelectActor(pc + 1, true);
+ 			break;
+ 		default:
++			// no menus over a dialog
++			if (InDialog()) {
++				return View::OnKeyPress(Key, 0);
++			}
+ 			if (!core->GetKeyMap()->ResolveKey(Key.keycode, 0)) {
+ 				game->SendHotKey(towupper(Key.character));
+ 				return View::OnKeyPress(Key, 0);
+-- 
+2.47.3
+

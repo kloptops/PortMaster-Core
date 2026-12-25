@@ -1,0 +1,170 @@
+From 242bebb07b9aeef67649bc3ed457f6698aad04e6 Mon Sep 17 00:00:00 2001
+From: Jacob <kloptops@gmail.com>
+Date: Tue, 22 Dec 2026 19:28:12 +0800
+Subject: [PATCH 6/6] SDL: GamepadSupport=2, analog scrolling with just the
+ right stick
+
+For setups where another program turns the controller into a mouse and
+keyboard. Arrow keys move the map by whole steps every frame, which a stick
+can't control.
+---
+ gemrb/GemRB.cfg.sample.in               |  2 ++
+ gemrb/core/GUI/GameControl.h            |  2 +-
+ gemrb/plugins/SDLVideo/GamepadControl.h |  5 +++
+ gemrb/plugins/SDLVideo/SDL20Video.cpp   |  7 ++++
+ gemrb/plugins/SDLVideo/SDLVideo.cpp     | 46 +++++++++++++++++++++++++
+ gemrb/plugins/SDLVideo/SDLVideo.h       |  1 +
+ 6 files changed, 62 insertions(+), 1 deletion(-)
+
+diff --git a/gemrb/GemRB.cfg.sample.in b/gemrb/GemRB.cfg.sample.in
+index 66d191fa1..143a43243 100644
+--- a/gemrb/GemRB.cfg.sample.in
++++ b/gemrb/GemRB.cfg.sample.in
+@@ -153,6 +153,8 @@ Bpp=32
+ 
+ #NumFingInfo=2
+ 
++# Set this to 2 to only scroll with the right stick, when something else handles
++# the rest of the controller.
+ # Set this to 0 to disable gamepad/joystick support entirely.
+ # This is useful if you handle such input separately and in case of bugs:
+ # On some Windows systems, SDL's joystick subsystem initialization can hang
+diff --git a/gemrb/core/GUI/GameControl.h b/gemrb/core/GUI/GameControl.h
+index 5e49c4391..4cc3216cc 100644
+--- a/gemrb/core/GUI/GameControl.h
++++ b/gemrb/core/GUI/GameControl.h
+@@ -127,7 +127,6 @@ private:
+ 	FormationPoints GetFormationPoints(const Point& origin, const std::vector<Actor*>& actors, float_t angle) const;
+ 
+ 	void ApplyKeyScrolling();
+-	void Scroll(const Point& amt);
+ 
+ 	void HandleContainer(Container* container, Actor* actor);
+ 	void HandleDoor(Door* door, Actor* actor);
+@@ -160,6 +159,7 @@ private:
+ 	void DumpActorInfo(ActorDump, const Map*) const noexcept;
+ 
+ public:
++	void Scroll(const Point& amt);
+ 	explicit GameControl(const Region& frame);
+ 	~GameControl(void) override;
+ 
+diff --git a/gemrb/plugins/SDLVideo/GamepadControl.h b/gemrb/plugins/SDLVideo/GamepadControl.h
+index ca8f57e43..11b043b96 100644
+--- a/gemrb/plugins/SDLVideo/GamepadControl.h
++++ b/gemrb/plugins/SDLVideo/GamepadControl.h
+@@ -48,6 +48,11 @@ public:
+ 	int16_t xAxisRValue = 0;
+ 	int16_t yAxisRValue = 0;
+ 
++	// analog scrolling: what's left over from moving by whole pixels and list steps
++	float scrollRestX = 0;
++	float scrollRestY = 0;
++	float scrollRestList = 0;
++
+ 	bool gamepadScrollRightKeyPressed = false;
+ 	bool gamepadScrollLeftKeyPressed = false;
+ 	bool gamepadScrollUpKeyPressed = false;
+diff --git a/gemrb/plugins/SDLVideo/SDL20Video.cpp b/gemrb/plugins/SDLVideo/SDL20Video.cpp
+index 134ee876c..14be84508 100644
+--- a/gemrb/plugins/SDLVideo/SDL20Video.cpp
++++ b/gemrb/plugins/SDLVideo/SDL20Video.cpp
+@@ -795,6 +795,13 @@ int SDL20VideoDriver::GetTouchFingers(TouchEvent::Finger (&fingers)[FINGER_MAX],
+ 
+ bool SDL20VideoDriver::ProcessControllerEvent(const SDL_Event& event)
+ {
++	if (core->config.GamepadSupport == 2) {
++		// only the right stick, see ScrollWithStick
++		const bool button = event.type == SDL_CONTROLLERBUTTONDOWN || event.type == SDL_CONTROLLERBUTTONUP;
++		const bool otherAxis = event.type == SDL_CONTROLLERAXISMOTION && event.caxis.axis != SDL_CONTROLLER_AXIS_RIGHTX && event.caxis.axis != SDL_CONTROLLER_AXIS_RIGHTY;
++		if (button || otherAxis) return true;
++	}
++
+ 	bool processed = true;
+ 
+ 	switch (event.type) {
+diff --git a/gemrb/plugins/SDLVideo/SDLVideo.cpp b/gemrb/plugins/SDLVideo/SDLVideo.cpp
+index 652026b4d..062c6f100 100644
+--- a/gemrb/plugins/SDLVideo/SDLVideo.cpp
++++ b/gemrb/plugins/SDLVideo/SDLVideo.cpp
+@@ -23,6 +23,7 @@
+ #include "Interface.h"
+ #include "SDLSurfaceDrawing.h"
+ 
++#include "GUI/GameControl.h"
+ #include "Video/RLE.h"
+ 
+ using namespace GemRB;
+@@ -287,12 +288,57 @@ int SDLVideoDriver::ProcessEvent(const SDL_Event& event)
+ 	return GEM_OK;
+ }
+ 
++// Scroll as far as the right stick is pushed: the map, or what's under the pointer when a window has taken over
++void SDLVideoDriver::ScrollWithStick(float seconds)
++{
++	auto deflection = [this](int16_t value) {
++		const float range = 32767.f - gamepadControl.deadZoneR;
++		const float pushed = Clamp((std::abs(static_cast<float>(value)) - gamepadControl.deadZoneR) / range, 0.f, 1.f);
++		// gentler near the center
++		return value < 0 ? -pushed * pushed : pushed * pushed;
++	};
++	const float x = deflection(gamepadControl.xAxisRValue);
++	const float y = deflection(gamepadControl.yAxisRValue);
++	if (x == 0 && y == 0) {
++		gamepadControl.scrollRestX = gamepadControl.scrollRestY = gamepadControl.scrollRestList = 0;
++		return;
++	}
++
++	GameControl* gc = core->GetGameControl();
++	if (gc && gc->IsReceivingEvents()) {
++		// the default of 64 crosses a 640 pixel wide view in about half a second
++		const float speed = core->GetDictionary().Get("Keyboard Scroll Speed", 64) * 18.f * seconds;
++		gamepadControl.scrollRestX += x * speed;
++		gamepadControl.scrollRestY += y * speed;
++		const Point step(static_cast<int>(gamepadControl.scrollRestX), static_cast<int>(gamepadControl.scrollRestY));
++		gamepadControl.scrollRestX -= step.x;
++		gamepadControl.scrollRestY -= step.y;
++		if (!step.IsZero()) {
++			gc->Scroll(step);
++		}
++		return;
++	}
++
++	gamepadControl.scrollRestList += y * 12.f * seconds;
++	const int steps = static_cast<int>(gamepadControl.scrollRestList);
++	gamepadControl.scrollRestList -= steps;
++	for (int i = 0; i < std::abs(steps); ++i) {
++		EvntManager->DispatchEvent(EventMgr::CreateMouseWheelEvent(Point(0, steps > 0 ? -1 : 1)));
++	}
++}
++
+ void SDLVideoDriver::ProcessAxisMotion()
+ {
+ 	uint32_t currentTime = GetMilliseconds();
+ 	uint32_t deltaTime = currentTime - gamepadControl.lastAxisMovementTime;
+ 	gamepadControl.lastAxisMovementTime = currentTime;
+ 
++	// something else (eg. gptokeyb) already turns the rest of the controller into a mouse and keyboard
++	if (core->config.GamepadSupport == 2) {
++		ScrollWithStick(std::min(deltaTime / 1000.f, 0.1f));
++		return;
++	}
++
+ 	// 1) cursor movement
+ 	const int16_t xAxisLSign = (gamepadControl.xAxisLValue > gamepadControl.deadZoneL) - (gamepadControl.xAxisLValue < gamepadControl.deadZoneL);
+ 	const int16_t yAxisLSign = (gamepadControl.yAxisLValue > gamepadControl.deadZoneL) - (gamepadControl.yAxisLValue < gamepadControl.deadZoneL);
+diff --git a/gemrb/plugins/SDLVideo/SDLVideo.h b/gemrb/plugins/SDLVideo/SDLVideo.h
+index 98888d90c..2501d4606 100644
+--- a/gemrb/plugins/SDLVideo/SDLVideo.h
++++ b/gemrb/plugins/SDLVideo/SDLVideo.h
+@@ -112,6 +112,7 @@ private:
+ 	void DrawCircleImp(const Point& origin, uint16_t r, const Color& color, BlitFlags flags) override;
+ 	void ConfigurePointer(int pointerSpeed, int pointerAccel, int deadZoneL, int deadZoneR) override;
+ 	void ProcessAxisMotion();
++	void ScrollWithStick(float seconds);
+ 
+ public:
+ 	// static functions for manipulating surfaces
+-- 
+2.47.3
+

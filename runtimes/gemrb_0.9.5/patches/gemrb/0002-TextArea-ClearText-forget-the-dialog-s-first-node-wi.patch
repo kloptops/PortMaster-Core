@@ -1,0 +1,27 @@
+From 0bc8a0fa60693d0ddd98fbeb10c3c947d0995cb0 Mon Sep 17 00:00:00 2001
+From: Jacob <kloptops@gmail.com>
+Date: Tue, 22 Dec 2026 16:47:23 +0800
+Subject: [PATCH 2/6] TextArea::ClearText: forget the dialog's first node with
+ the text it's in
+
+It was used after being deleted when the text got cleared during a dialog,
+eg. by pressing Return with the pst inventory open over it.
+---
+ gemrb/core/GUI/TextArea.cpp | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/gemrb/core/GUI/TextArea.cpp b/gemrb/core/GUI/TextArea.cpp
+index 093ea3cb9..4f56ad278 100644
+--- a/gemrb/core/GUI/TextArea.cpp
++++ b/gemrb/core/GUI/TextArea.cpp
+@@ -742,6 +742,7 @@ void TextArea::TextChanged(const TextContainer& /*tc*/)
+ void TextArea::ClearText()
+ {
+ 	dialogScrollTarget = -1;
++	dialogBeginNode = nullptr; // it's part of the text we're deleting
+ 	delete scrollview.RemoveSubview(textContainer);
+ 
+ 	parser.Reset(); // reset in case any tags were left open from before
+-- 
+2.47.3
+

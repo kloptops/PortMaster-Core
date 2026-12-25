@@ -1,0 +1,44 @@
+From 68421cd3cad05cedd40a2ef54e16f3937c612d0f Mon Sep 17 00:00:00 2001
+From: MarcelHB <marscel@googlemail.com>
+Date: Sat, 5 Dec 2026 14:40:53 +0100
+Subject: [PATCH 5/6] SDL2: adds some compatibility for running on
+ `sdl2-compat`
+
+SDL3 appears to have native indexed texture support and
+thus does not take our state management into accout. Seems
+to continue working with non-indexed images.
+
+cf #2584
+---
+ gemrb/plugins/SDLVideo/SDLSurfaceSprite2D.cpp | 14 ++++++++++++--
+ 1 file changed, 12 insertions(+), 2 deletions(-)
+
+diff --git a/gemrb/plugins/SDLVideo/SDLSurfaceSprite2D.cpp b/gemrb/plugins/SDLVideo/SDLSurfaceSprite2D.cpp
+index 57e08e14e..81de82b10 100644
+--- a/gemrb/plugins/SDLVideo/SDLSurfaceSprite2D.cpp
++++ b/gemrb/plugins/SDLVideo/SDLSurfaceSprite2D.cpp
+@@ -312,9 +312,19 @@ Holder<Sprite2D> SDLTextureSprite2D::copy() const
+ SDL_Texture* SDLTextureSprite2D::GetTexture(SDL_Renderer* renderer) const
+ {
+ 	if (texture == nullptr) {
+-		texture = SDL_CreateTextureFromSurface(renderer, GetSurface());
++		auto surface = GetSurface();
++		// For sdl2-compat, it ends up in SDL3's native indexed texture path, losing our render quirks
++		if (SDL_ISPIXELFORMAT_INDEXED(surface->format->format)) {
++			texture = SDL_CreateTexture(renderer, SDL_PIXELFORMAT_ARGB8888, SDL_TEXTUREACCESS_STATIC, surface->w, surface->h);
++			staleTexture = true;
++		} else {
++			texture = SDL_CreateTextureFromSurface(renderer, surface);
++		}
++
+ 		SDL_QueryTexture(texture, &texFormat, nullptr, nullptr, nullptr);
+-	} else if (staleTexture) {
++	}
++
++	if (staleTexture) {
+ 		SDL_Surface* surface = GetSurface();
+ 		if (texFormat == surface->format->format) {
+ 			SDL_UpdateTexture(texture, nullptr, surface->pixels, surface->pitch);
+-- 
+2.47.3
+

@@ -1,0 +1,7 @@
+# Written when the port is sent. The whole port is there, at that commit. This folder has what a person can read of it.
+owners = ["kloptops"]
+repo = "https://github.com/kloptops/PortMaster-Data-01"
+commit = "b6d3bfb2afc3b1d0f00aa1f794a5e3d8f6b10a8d"
+tree = "5f46cddffff4863268601724cdbf000aa1aeb629"
+sent = "e2bb0a5a0e63aa9adc6d65890eb8713c77d26e42"
+porter = "https://github.com/kloptops/PortMaster-Ports"
