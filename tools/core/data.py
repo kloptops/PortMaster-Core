@@ -30,13 +30,15 @@ def ours(u, root=ROOT):
 
 
 class Work:
-    """A repo in a temporary folder that knows a data repo's main without downloading its files"""
+    """A git repo in a temporary folder. With a `home` it knows a data repo's main without downloading its files"""
 
     def __init__(self, folder, home):
         self.folder, self.home = pathlib.Path(folder), home
         self.git = lambda *a, **env: build.run("git", "-C", self.folder, *a, quiet=True, env={**build.git_env(), **WHO, **env}).strip()
         if not (self.folder / ".git").is_dir():
             build.run("git", "init", "-q", self.folder, quiet=True)
+        if not home:  # only to know what a folder's tree would be
+            return
         self.git("remote", "add", "data", home)
         self.git("config", "remote.data.promisor", "true")
         self.git("config", "remote.data.partialclonefilter", "blob:none")

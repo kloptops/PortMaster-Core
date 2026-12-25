@@ -71,6 +71,9 @@ def bring_in(root, pin, kind="ports", name=None, owners=()):
         new = fetch_pin(pin, kind, name, t / "new", cache)
         if "repo" in pin:
             pin = {**pin, "tree": run("git", "-C", t / "new", "rev-parse", f"{pin['commit']}:{new.id}", quiet=True, env=git_env()).strip()}
+        else:  # what the folder will be in our own copy, so that's known to be the same port
+            from . import data
+            pin = {**pin, "tree": data.snapshot(data.Work(t / "tree", None), new.path)}
         u = type(new)(new.name, root)
         if new.kind == "ports":
             new.info()  # says what's wrong with port.json now rather than later

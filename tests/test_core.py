@@ -664,7 +664,9 @@ class DataRepos(Case):
         real = build.download
         with unittest.mock.patch.object(build, "download", lambda url, d, cache: z if d == digest else real(url, d, cache)), unittest.mock.patch.object(data, "BIG", 1000):
             u, _, _ = send.bring_in(self.core, {"zip": "https://github.com/x/y/releases/download/1/mygame.zip", "sha256": digest}, owners=["someone"])
+            before = u.build_hash()
             data.copy(u, "pr-3", "x", self.core)
+        self.assertEqual(u.build_hash(), before)  # the same port, so the crew's build label still counts
         self.assertIn("ports/mygame/mygame/data.bin.part.003", self.there("pr-3"))
         build.build(u, self.t / "out2")
         self.assertEqual(unit.file_hash(self.t / "out2/mygame.zip"), digest)
