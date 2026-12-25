@@ -1,0 +1,38 @@
+# For porters' own repos: the "Get a port" button. Puts a port that PortMaster has in their repo, with all its files, so they can change it.
+# The same as `./port pull NAME` on a computer.
+name: Get a port for a ports repo
+on:
+  workflow_call:
+    inputs:
+      name: {type: string, required: true}
+      issue: {type: string, default: ""}   # it was asked for in this issue: answer there and close it
+permissions: {contents: write, issues: write}
+jobs:
+  get:
+    name: Get ${{ inputs.name }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7   # only the list of files: some of these repos are big
+        with: {filter: "blob:none", sparse-checkout: .github}
+      - env: {PORT: "${{ inputs.name }}", WHO: "${{ github.actor }}", ID: "${{ github.actor_id }}", GITHUB_PAGE: "${{ github.server_url }}/${{ github.repository }}", ISSUE: "${{ inputs.issue }}", GH_TOKEN: "${{ github.token }}"}
+        run: |
+          tell() {
+            cat said.md >> "$GITHUB_STEP_SUMMARY"
+            [ -z "$ISSUE" ] || gh issue comment "$ISSUE" --body-file said.md
+          }
+          python3 port pull "$PORT" 2> why.txt | tee said.txt || true
+          if ! grep -q "^ports/\|^runtimes/\|^includes/" said.txt; then
+            { echo "### ❌ That didn't work"; echo '```'; cat why.txt; echo '```'; } > said.md; cat why.txt; tell; exit 1
+          fi
+          unit=$(cut -d' ' -f1 said.txt | head -1)
+          rm -f said.txt
+          git config core.sparseCheckout false   # or git leaves the new folder out
+          git add -f --sparse -- "$unit"
+          if git diff --cached --quiet; then
+            echo "### ✅ You already have the newest $unit" > said.md; tell; [ -z "$ISSUE" ] || gh issue close "$ISSUE"; exit 0
+          fi
+          git -c user.name="$WHO" -c user.email="$ID+$WHO@users.noreply.github.com" commit -qm "Get $unit from PortMaster"
+          for try in 1 2 3; do git push -q && break; git pull -q --rebase; done
+          { echo "### ✅ $unit is in your repo"; echo; echo "[Open it]($GITHUB_PAGE/tree/$GITHUB_REF_NAME/$unit) and change what you want. Every change makes a test zip."; } > said.md
+          tell; [ -z "$ISSUE" ] || gh issue close "$ISSUE"

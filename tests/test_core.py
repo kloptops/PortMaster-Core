@@ -1,3 +1,4 @@
+import contextlib
 import gzip
 import io
 import json
@@ -14,7 +15,7 @@ import unittest.mock
 import zipfile
 
 sys.path.insert(0, str(pathlib.Path(__file__).parents[1] / "tools"))
-from core import backup, build, check, ci, gh, layout, legacy, listing, send, unit  # noqa: E402
+from core import backup, build, check, ci, gh, layout, legacy, listing, porter, send, unit  # noqa: E402
 
 REPO, NEW = "https://github.com/someone/my-ports", "https://github.com/PortsMaster/PortMaster-New"
 INFO = {"version": 4, "name": "mygame.zip", "items": ["My Game.sh", "mygame"], "items_opt": [],
@@ -369,6 +370,50 @@ class Releasing(Case):
             self.assertEqual((said, [m for m in made if m[1] != "download"]), ([], []))  # a dry run touches nothing
             ci.cmd_release(unittest.mock.Mock(really=True))
         self.assertEqual([re.sub(r"\(.*?\)", "", t) for t in said], ["🚀 My Game is [updated] and available on PortMaster.", "🚀 The @\u200bOther is [released] and available on PortMaster."])
+
+class Pulling(Case):
+    """./port pull: a port that PortMaster has, to work on"""
+
+    def setUp(self):
+        super().setUp()
+        self.mine = self.t / "mine"; self.mine.mkdir()
+        for a in (["init", "-q", "-b", "main"], ["remote", "add", "origin", "https://github.com/newbie/my-ports.git"]):
+            subprocess.run(["git", "-C", str(self.mine), *a], check=True)
+        self.send(self.push())
+        for name, value in (("CORE", self.core), ("MINE", self.mine)):
+            p = unittest.mock.patch.object(porter, name, value); p.start(); self.addCleanup(p.stop)
+
+    def pull(self, name="mygame"):
+        with contextlib.redirect_stdout(io.StringIO()):
+            porter.cmd_pull(type("A", (), {"name": name}))
+
+    def save(self):
+        subprocess.run(["git", "-C", str(self.mine), "add", "-A"], check=True)
+        subprocess.run(["git", "-C", str(self.mine), "-c", "user.name=t", "-c", "user.email=t@t", "commit", "-qm", "x"], check=True)
+
+    def test_ways_to_say_which(self):
+        for text in ("mygame", "Get mygame", "MyGame", "My Game", "my game!", "ports/mygame", "https://github.com/kloptops/PortMaster-Core/tree/main/ports/mygame", "https://portmaster.games/detail.html?name=mygame"):
+            self.assertEqual(porter.find(text).id, "ports/mygame", text)
+        with self.assertRaisesRegex(unit.Problem, "Did you mean[^$]*mygame   .My Game"):
+            porter.find("my gmae")
+        with self.assertRaisesRegex(unit.Problem, "no port called '../../etc'"):
+            porter.find("../../etc")
+
+    def test_all_of_it(self):
+        self.pull()
+        self.assertEqual((self.mine / "ports/mygame/mygame/data.bin").read_bytes(), b"\0" * 1000)
+        self.assertFalse((self.mine / "ports/mygame/source.toml").exists())
+
+    def test_somebody_else_updated_it(self):
+        self.pull(); self.save()
+        self.send(self.push(**{"mygame/data.bin": b"\7", "README.md": "new"}))
+        self.pull()
+        self.assertEqual(((self.mine / "ports/mygame/mygame/data.bin").read_bytes(), (self.mine / "ports/mygame/README.md").read_text()), (b"\7", "new"))
+
+    def test_your_own_work_is_safe(self):
+        self.pull()
+        with self.assertRaisesRegex(unit.Problem, "aren't saved"):
+            self.pull()
 
 
 class Texts(Case):

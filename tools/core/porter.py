@@ -1,5 +1,6 @@
 """./port in a porter's own ports repo. Every command says what it did and what to do next, and none of them needs git knowledge."""
 import argparse
+import difflib
 import json
 import os
 import pathlib
@@ -25,7 +26,8 @@ HELP = """
   ./port share ["what's new"]  put it on GitHub, which makes a test zip with a link you can give people
   ./port status                is the zip ready, and where's the link?
   ./port send NAME             send it to PortMaster
-  ./port pull NAME             get the fixes PortMaster's crew made to it
+  ./port pull NAME             get a port that PortMaster has, with all its files, to work on it. If you have it already: get
+                               what changed. The title works too: ./port pull "Fallout 2"
 
   ./port build NAME            make the zip on this computer (compiled ports need Docker or Podman)
 
@@ -210,16 +212,41 @@ def cmd_send(a):
     webbrowser.open(page)
 
 
+def find(text):
+    """The port or runtime somebody means: its folder, its title, or a link to it"""
+    text = re.sub(r"^Get\s+(?=\S)", "", text.strip()).rstrip("/")  # the title of the issue that a button opens
+    m = re.search(r"\b(ports|runtimes|includes)/([^/?#]+)", text) or re.search(r"[?&#/](?:name|id)=([\w.+-]+)", text)
+    name = "/".join(m.groups()) if m else text
+    if re.match(r"^((ports|runtimes|includes)/)?[\w.+-]+\Z", name) and NAME.match(name.split("/")[-1].lower()):
+        u = unit(name.lower(), CORE)
+        if u.path.is_dir():
+            return u
+    plain = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
+    known = {}
+    for u in every(CORE):
+        try:
+            known.setdefault(plain(u.info()["attr"]["title"] if u.kind == "ports" else u.info()["name"]), []).append(u)
+        except Problem:
+            continue
+    if len(known.get(plain(text), [])) == 1:
+        return known[plain(text)][0]
+    near = known.get(plain(text)) or [u for t, us in known.items() for u in us if plain(text) and plain(text) in t] or \
+        [u for t in difflib.get_close_matches(plain(text), known, 5, .6) for u in known[t]]
+    names = [f"  {u.name}" + (f"   ({u.info()['attr']['title']})" if u.kind == "ports" else "   (a runtime)") for u in near[:12]]
+    raise Problem(f"PortMaster has no port called {text!r}." + ("\nDid you mean one of these?\n" + "\n".join(names) if names else " Look for its name on https://portmaster.games"))
+
+
 def cmd_pull(a):
-    theirs = unit(a.name, CORE)
+    theirs = find(a.name)
     subprocess.run(["git", "-C", str(CORE), "sparse-checkout", "add", f"/{theirs.id}/"], capture_output=True)
-    if not theirs.exists:
-        raise Problem(f"PortMaster has no {theirs.id}")
     u = type(theirs)(theirs.name, MINE)
     if u.exists and git("status", "--porcelain", "--", u.id):
         raise Problem("you have changes to it that aren't saved: ./port share first, so nothing gets lost")
     new = not u.exists
-    if new:  # somebody else's port, or a legacy one: all of it
+    from_me = theirs.pin().get("repo", "").lower().removesuffix(".git") == f"https://github.com/{my_repo()}".lower() if not new else False
+    if not from_me:  # somebody else's port, or a legacy one, or somebody else updated yours: all of it
+        if not new:
+            shutil.rmtree(u.path)
         shutil.copytree(builder.whole(theirs, MINE / ".work/pull", MINE / ".work/cache").path, u.path)
     else:
         for p in theirs.files():
