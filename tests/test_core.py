@@ -398,7 +398,7 @@ class Texts(Case):
         one = self.check(changed, ids)
         self.assertEqual((one["title"], one["zip"], one["findings"]), ("The texts of 100 ports", None, []))
         state = {"units": [one], "errors": 0, "sha": "a" * 40, "other": []}
-        self.assertEqual(ci.next_step(state, [])[1], "Ready to approve: no new zip needed")
+        self.assertEqual(ci.next_step(state, [])[1], "Waiting for 2 approvals")
         self.assertIn("100 × `port.json`", ci.comment_text({"labels": [], "author": "x", "number": 1}, state, ci.next_step(state, [])))
 
     def test_one_bad_text_among_many(self):
@@ -778,9 +778,30 @@ class Robot(unittest.TestCase):
         self.assertEqual(step("tested")[0], "pending")
         s["builds"]["ports/mygame"]["build_hash"] = "h"
         self.assertEqual(step("build"), ("pending", "Waiting for testing"))
-        self.assertEqual(step("build", "tested")[0], "success")
+        self.assertEqual(step("build", "tested"), ("pending", "Waiting for 2 approvals"))
+        s["approved"] = ["one"]
+        self.assertEqual(step("build", "tested"), ("pending", "Waiting for one more approval"))
+        s["approved"] = ["one", "two"]
+        self.assertEqual(step("build"), ("pending", "Waiting for testing"))
+        self.assertEqual(step("build", "tested"), ("success", "Ready to merge"))
+        self.assertEqual(ci.next_step({**s, "against": ["three"]}, ["build", "tested"])[:2], ("pending", "three asked for changes"))
         s["units"] = [{**self.unit, "zip": None}]
-        self.assertEqual(step(), ("success", "Ready to approve: no new zip needed"))
+        self.assertEqual(step(), ("success", "Ready to merge"))
+
+    def test_whose_approval_counts(self):
+        review = lambda who, what, commit="new", is_a="COLLABORATOR": {"user": {"login": who}, "state": what, "commit_id": commit, "author_association": is_a}
+        for reviews, read, expected in (
+                ([review("a", "APPROVED"), review("b", "APPROVED")], ["new"], (["a", "b"], [])),
+                ([review("a", "APPROVED"), review("a", "APPROVED")], ["new"], (["a"], [])),              # once each
+                ([review("porter", "APPROVED")], ["new"], ([], [])),                                       # not your own
+                ([review("a", "APPROVED", is_a="CONTRIBUTOR"), review("b", "APPROVED", is_a="NONE")], ["new"], ([], [])),  # only the crew
+                ([review("a", "APPROVED", "old")], ["new"], ([], [])),                                     # of something else
+                ([review("a", "APPROVED", "old")], ["old", "new"], (["a"], [])),                           # only the text changed since
+                ([review("a", "APPROVED"), review("a", "CHANGES_REQUESTED")], ["new"], ([], ["a"])),
+                ([review("a", "CHANGES_REQUESTED"), review("a", "DISMISSED")], ["new"], ([], [])),
+                ([review("a", "APPROVED"), review("a", "COMMENTED")], ["new"], (["a"], []))):
+            with unittest.mock.patch.object(ci, "pages", lambda path: reviews):
+                self.assertEqual(ci.approvals({"number": 1, "author": "github-actions[bot]"}, {"sender": "porter", "read": read}), expected)
 
     def test_putting_the_label_back_makes_a_new_zip(self):
         built = {"ports/mygame": {"build_hash": "h", "asked": "10:00"}}

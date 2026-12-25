@@ -7,7 +7,8 @@ Every pull request has one comment from the robot. Its first line says where thi
 | ❌ things to fix | Nothing. The porter fixes them |
 | ⏳ waiting for the `build` label | Read the changes. Nothing looks hostile? Add the label. GitHub builds the zip in about a minute, or longer if it compiles |
 | ⏳ waiting for testing | Install the zip from the comment. When it's good on enough devices, add the `tested` label |
-| ✅ ready to approve | Approve and merge. It goes out with the next release |
+| ⏳ waiting for approvals | Approve it if you agree: Files changed, **Review changes**, **Approve** |
+| ✅ ready to merge | Merge. It goes out with the next release |
 
 - **Comment and suggest as always.** Press the ± button on a line. You can also push a fix to the branch: it stays when the porter sends the next version.
 - **Everything that changed is in "Files changed",** compared with what PortMaster has now. It doesn't matter if it comes from another person or another repo.
@@ -22,7 +23,8 @@ Every pull request has one comment from the robot. Its first line says where thi
 - **An include** (`includes/`, like gmloader) is used by many ports, so a version that's in never changes. A newer one goes beside it, and ports move to it when they're tested.
 - **"Somebody else's change got in first"** means both changed the same port. `/update` puts the two together on top of what's here now.
 - **No comment from the robot?** On somebody's first pull request GitHub waits for you: press "Approve and run workflows" at the bottom. Ports sent with the form don't need it.
-- **New ports, new runtimes, new includes and a change of owner** need two of you.
+- **Two of you have to approve it,** whatever it is. If you sent the port yourself, yours doesn't count. If what ships changes after you approved, approve it again; a better
+  text doesn't matter. "Request changes" holds it up until you approve it, or somebody dismisses that.
 - **Old ports** were made before some of the rules. In a port added before 26 January 2024, what was wrong already is only a note. Newer ones get cleaned up by
   whoever changes them next. (`CLEAN_SINCE` in `tools/core/unit.py` is that day.)
 - **A change of only texts and pictures** is judged on those files alone, and can be about a thousand ports at once: no new zips, so nobody is asked to update.

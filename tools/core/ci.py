@@ -24,6 +24,7 @@ HERE = pathlib.Path(__file__).resolve().parents[2]
 BUILD, TESTED, LISTING, NEW, RUNTIME, FIXES = "build", "tested", "listing only", "new port", "runtime", "needs fixes"
 MARK = "core"
 OLD = "https://github.com/PortsMaster/PortMaster-New/"
+ENOUGH = 2  # crew members who have to approve a pull request
 MANY, MOST = 12, 80  # more ports than this in one pull request get a line each; more than that is refused
 COLOR = {"ERROR": "❌", "WARN": "⚠️", "INFO": "ℹ️"}
 
@@ -188,7 +189,7 @@ def review_lines(u, pr, state):
     first, also, code = [], [], lambda n: "`" + plain(n).replace("`", "'") + "`"
     tell = lambda r: code(r[0]) + f" ({r[1]}, {r[3]})" + (f", the same one as in {r[2]} other port{'' if r[2] == 1 else 's'}" if r[2] else "")
     if u.get("new"):
-        first.append("🆕 **New " + {"runtimes": "runtime", "includes": "include"}.get(u["id"].split("/")[0], "port") + ":** two crew members should agree")
+        first.append("🆕 **New " + {"runtimes": "runtime", "includes": "include"}.get(u["id"].split("/")[0], "port") + ":** nobody has looked at any of it yet")
     who = lambda names: plain(", ".join(names)) or "nobody"
     if not u.get("new") and u.get("owners") != u.get("owners_now"):
         first.append(f"👤 **{'Adopted: it had no owner' if not u.get('owners') else 'New owner: ' + who(u['owners'])} → {who(u.get('owners_now', []))}**")
@@ -308,7 +309,7 @@ def next_step(state, labels):
         n = state["errors"]
         return "failure", f"{n} thing{'' if n == 1 else 's'} to fix", "**Porter:** fix what's marked ❌ below, then update this pull request (see the end of this comment)."
     if not need:
-        return "success", "Ready to approve: no new zip needed", "**Crew:** only texts or pictures change, so nobody gets an update prompt. If it reads well, approve and merge. It goes out with the next release."
+        return agreed(state, "**Crew:** only texts or pictures change, so nobody gets an update prompt. If it reads well, approve it.")
     if unbuilt(need, state) and BUILD in labels:
         return "pending", "Building the zip", f"GitHub is making it now. The link appears here when it's done: about a minute, or longer if it's compiled. [Watch it]({SERVER}/{REPO}/actions/workflows/pull-request.yml)"
     if unbuilt(need, state):
@@ -317,7 +318,29 @@ def next_step(state, labels):
         return "pending", "Waiting for a crew member to add the build label", "**Crew:** read the changes. If nothing looks hostile, add the `build` label and GitHub makes the zip."
     if TESTED not in labels:
         return "pending", "Waiting for testing", "**Testers:** install the build below and say here what you tried it on. **Crew:** add the `tested` label when it's good."
-    return "success", "Ready to approve", "**Crew:** approve and merge. The zip below is the one that ships, with the next release."
+    return agreed(state, "**Crew:** approve it if you agree. The zip below is the one that ships.")
+
+
+def agreed(state, todo):
+    """The last step: enough of the crew has approved it"""
+    if state.get("against"):
+        return "pending", f"{plain(state['against'][0])} asked for changes", "Settle that first: they can approve it, or somebody from the crew can dismiss that review."
+    more = ENOUGH - len(state.get("approved", []))
+    if more > 0:
+        return "pending", f"Waiting for {'an approval' if ENOUGH == 1 else f'{more} approvals' if more > 1 else 'one more approval'}", todo
+    return "success", "Ready to merge", "**Crew:** merge it. It goes out with the next release."
+
+
+def approvals(pr, state):
+    """(who approved it, who's against). Only the crew counts, and not for a port they sent themselves: GitHub doesn't know, because the bot opened
+    the pull request. An approval of an older version counts as long as nothing that ships has changed since."""
+    last = {}
+    for r in pages(f"repos/{REPO}/pulls/{pr['number']}/reviews"):
+        if r["user"] and r["state"] in ("APPROVED", "CHANGES_REQUESTED", "DISMISSED") and r["author_association"] in ("OWNER", "MEMBER", "COLLABORATOR"):
+            last[r["user"]["login"]] = r
+    own = {pr["author"], state.get("sender")}
+    return (sorted(n for n, r in last.items() if r["state"] == "APPROVED" and n not in own and r["commit_id"] in state.get("read", [])),
+            sorted(n for n, r in last.items() if r["state"] == "CHANGES_REQUESTED"))
 
 
 def comment_text(pr, state, status):
@@ -380,9 +403,13 @@ def many_text(pr, state, status):
 
 
 def put_comment(pr, cid, state):
+    state["approved"], state["against"] = approvals(pr, state)
     status = next_step(state, pr["labels"])
+    names = f": {plain(', '.join(state['approved']))}" if state["approved"] else ""
+    count = f"**Approvals:** {len(state['approved'])} of {ENOUGH}{names}" + (f" ({plain(state['sender'])} sent it, so theirs doesn't count)" if state.get("sender") else "")
     if pr.get("mergeable") is False and status[0] != "failure":
         status = ("pending", "Somebody else's change got in first", f"**Porter:** comment `/update` here, and the two are put together. **Crew:** or use GitHub's \"Update branch\"." if state.get("sender") else "Use GitHub's \"Update branch\" or \"Resolve conflicts\" below.")
+    status = (*status[:2], f"{status[2]}\n\n{count}")
     body = comment_text(pr, state, status)
     if len(body) > 65000:  # GitHub's limit: the notes go first
         for u in state["units"]:
@@ -449,6 +476,8 @@ def cmd_report(a):
     need = [u for u in state["units"] if u.get("zip")]
     # A label from before says nothing about new code. A README fix, or main merged in, isn't that.
     stale = bool(unread(need, before))
+    # the commits an approval may be of: this one, and older ones if what ships is still the same. For the tools, only this one
+    state["read"] = [*([] if stale or report["other"] else before.get("read", [])), report["sha"]][-40:]
     if BUILD not in pr["labels"]:  # taking the label off throws the zip away
         state["builds"] = {}
     retest = stale or bool(before.get("builds") and unbuilt(need, state))

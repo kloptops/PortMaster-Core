@@ -4,6 +4,8 @@ name: Pull request changed
 on:
   pull_request:
     types: [opened, reopened, synchronize, labeled, unlabeled]
+  pull_request_review:   # the robot counts the approvals
+    types: [submitted, dismissed]
 permissions: {}
 jobs:
   noticed:
