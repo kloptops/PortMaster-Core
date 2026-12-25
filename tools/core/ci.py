@@ -360,7 +360,8 @@ def comment_text(pr, state, status):
             continue
         need = {None: "The zip people have stays the same: nobody is asked to update.", "new": "It needs a zip.", "changed": "It needs a new zip."}[u.get("zip")]
         ours = next((r for r in data.repos() if (u.get("whole") or "").startswith(r + "/")), None)
-        every_file = f" [Every file that changes]({ours}/compare/main...pr-{pr['number']}), or [the whole port]({u['whole']})." if ours and not pr.get("merged") else f" [The whole port]({u['whole']})" if u.get("whole") else ""
+        every_file = (f" Scripts and texts: [Files changed]({SERVER}/{REPO}/pull/{pr['number']}/files), and those are what's used. Everything else: [what changes]({ours}/compare/main...pr-{pr['number']}) "
+                      f"or [the whole port]({u['whole']}) in our own copy, where scripts and texts can be older.") if ours and not pr.get("merged") else f" [The whole port]({u['whole']})" if u.get("whole") else ""
         out += [f"#### {title}", need + every_file, "", *review_lines(u, pr, state)]
         b = state.get("builds", {}).get(u["id"])
         if b and u.get("zip"):
