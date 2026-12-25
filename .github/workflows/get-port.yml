@@ -1,38 +1,37 @@
-# For porters' own repos: the "Get a port" button. Puts a port that PortMaster has in their repo, with all its files, so they can change it.
-# The same as `./port pull NAME` on a computer.
-name: Get a port for a ports repo
+# For porters' own repos: starts a new port, or gets one that PortMaster has, with all its files. The buttons on our web page ask for it by opening
+# an issue there ("New My Game", "Get fallout2"), and the port's to-do list and test zips then appear in that issue. The same as `./port new` and `./port pull`.
+name: Start or get a port in a ports repo
 on:
   workflow_call:
     inputs:
-      name: {type: string, required: true}
-      issue: {type: string, default: ""}   # it was asked for in this issue: answer there and close it
+      ask: {type: string, required: true}      # "New My Game" or "Get fallout2"
+      issue: {type: string, default: ""}
 permissions: {contents: write, issues: write}
 jobs:
-  get:
-    name: Get ${{ inputs.name }}
+  port:
+    name: ${{ inputs.ask }}
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v7   # only the list of files: some of these repos are big
         with: {filter: "blob:none", sparse-checkout: .github}
-      - env: {PORT: "${{ inputs.name }}", WHO: "${{ github.actor }}", ID: "${{ github.actor_id }}", GITHUB_PAGE: "${{ github.server_url }}/${{ github.repository }}", ISSUE: "${{ inputs.issue }}", GH_TOKEN: "${{ github.token }}"}
+      - env: {ASK: "${{ inputs.ask }}", PORTER: "${{ github.actor }}", ID: "${{ github.actor_id }}", PAGE: "${{ github.server_url }}/${{ github.repository }}", ISSUE: "${{ inputs.issue }}", GH_TOKEN: "${{ github.token }}", PYTHONPATH: .work/core/tools}
         run: |
-          tell() {
-            cat said.md >> "$GITHUB_STEP_SUMMARY"
-            [ -z "$ISSUE" ] || gh issue comment "$ISSUE" --body-file said.md
-          }
-          python3 port pull "$PORT" 2> why.txt | tee said.txt || true
-          if ! grep -q "^ports/\|^runtimes/\|^includes/" said.txt; then
-            { echo "### ❌ That didn't work"; echo '```'; cat why.txt; echo '```'; } > said.md; cat why.txt; tell; exit 1
+          say() { cat said.md >> "$GITHUB_STEP_SUMMARY"; [ -z "$ISSUE" ] || gh issue comment "$ISSUE" --body-file said.md; }
+          what=${ASK#[Gg]et }; how=pull
+          case "$ASK" in [Nn]ew\ *) what=${ASK#[Nn]ew }; how=new ;; esac
+          if ! python3 port $how "$what" > out.txt 2> why.txt; then
+            { echo "### That didn't work"; echo; sed 's/^/> /' why.txt; echo; echo "Close this and try again with another name."; } > said.md; cat why.txt; say; exit 1
           fi
-          unit=$(cut -d' ' -f1 said.txt | head -1)
-          rm -f said.txt
+          cat out.txt
+          unit=$(grep -oE "(ports|runtimes|includes)/[a-z0-9._+-]+" out.txt | head -1); unit=${unit%.}
+          rm -f out.txt why.txt
           git config core.sparseCheckout false   # or git leaves the new folder out
           git add -f --sparse -- "$unit"
-          if git diff --cached --quiet; then
-            echo "### ✅ You already have the newest $unit" > said.md; tell; [ -z "$ISSUE" ] || gh issue close "$ISSUE"; exit 0
+          if ! git diff --cached --quiet; then
+            git -c user.name="$PORTER" -c user.email="$ID+$PORTER@users.noreply.github.com" commit -qm "$([ $how = new ] && echo Start || echo Get) $unit"
+            for try in 1 2 3; do git push -q && break; git pull -q --rebase; done
           fi
-          git -c user.name="$WHO" -c user.email="$ID+$WHO@users.noreply.github.com" commit -qm "Get $unit from PortMaster"
-          for try in 1 2 3; do git push -q && break; git pull -q --rebase; done
-          { echo "### ✅ $unit is in your repo"; echo; echo "[Open it]($GITHUB_PAGE/tree/$GITHUB_REF_NAME/$unit) and change what you want. Every change makes a test zip."; } > said.md
-          tell; [ -z "$ISSUE" ] || gh issue close "$ISSUE"
+          { echo "**[$unit]($PAGE/tree/$GITHUB_REF_NAME/$unit) is in your repo.** Change it there: open a file and press the pencil, or press the \`.\` key for an editor with all files."; } > said.md
+          say
+          [ -z "$ISSUE" ] || python3 -m core.ci tell --dir . --issue "$ISSUE" --unit "$unit" --core kloptops/PortMaster-Core

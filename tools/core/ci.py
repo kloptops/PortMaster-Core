@@ -720,10 +720,81 @@ def cmd_publish_ports(a):
                 lines += ["", f"It needs the runtime **{r}**, also on this repo's releases page: put that in `autoinstall` too."]
         if checks:
             lines += ["", f"**Checks:** {checker.words([{'level': 'ERROR'}] * checks['ERROR'] + [{'level': 'WARN'}] * checks['WARN'])}", *finding_lines(about.get("findings", []), "the port")]
-        send_link = f"{SERVER}/{a.core}/issues/new?template=send.yml&title=Send+{u.name}&link={SERVER}/{REPO}/releases/tag/{tag}"
-        lines += ["", f"**Tested and happy with it?** [Send it to PortMaster]({send_link})", "", hide(facts, "build")]
+        lines += ["", f"**Tested and happy with it?** [Send it to PortMaster]({send_link(a.core, u, tag)})", "", hide(facts, "build")]
         gh("release", "create", tag, "-R", REPO, "--prerelease", "--latest=false", "--target", a.sha, "--title", f"{u.name}, build {a.run}", "--notes", "\n".join(lines), *[folder / n for n in about["files"]], folder / f"{u.name}.build.json")
         summary(f"### 📦 {u.name}\n[Test build {a.run}]({SERVER}/{REPO}/releases/tag/{tag})")
+
+
+def send_link(core, u, tag):
+    return f"{SERVER}/{core}/issues/new?template=send.yml&title=Send+{quote(u.name)}&link={SERVER}/{REPO}/releases/tag/{tag}"
+
+
+def left_to_do(u):
+    """What a porter still has to do before there's a zip, with a link to do it: [text]"""
+    at = f"{SERVER}/{REPO}"
+    out = []
+    for level, file, message, fix in checker.problems(u, HERE):
+        if level != "ERROR":
+            continue
+        there = (u.path / file).is_file()
+        link = f"[Open it]({at}/edit/main/{u.id}/{quote(file)})" if there else f"[Add it here]({at}/upload/main/{u.id})"
+        if there and "FILL THIS IN" in message:
+            text = (u.path / file).read_text("utf-8", "replace")
+            asks = [re.sub(r"\\(.)", r"\\1", t.strip(" .|")) for t in re.findall(r'FILL THIS IN: ((?:[^"<\\\n]|\\.)+)', text)]
+            out.append(f"**{plain(file)}** needs you to fill in " + ("; ".join(plain(t) for t in asks[:4]) if asks else "what says FILL THIS IN") + f". {link}")
+            continue
+        out.append(f"**{plain(file)}** {plain(message)}. {plain(fix)} {link}")
+    if u.kind == "ports" and not u.compiled and not u.recipe():
+        main = u.path / u.name
+        mine = [p for p in main.rglob("*") if p.is_file() and p.name != ".gitkeep" and p.suffix != ".gptk"] if main.is_dir() else []
+        if not mine:
+            out.append(f"**The game** isn't there yet. Its files go in `{u.name}/`, and their licenses in `{u.name}/licenses/`. [Put them here]({at}/upload/main/{u.id}/{u.name})")
+    return out
+
+
+def cmd_tell(a):
+    """In a porter's own repo: keeps the conversation about each port up to date. Those start with the buttons on our web page ("New My Game", "Get fallout2").
+    One comment says what's left to do, or where the test zip is. A new comment, and so an email, only when that changes from one to the other."""
+    issues = [i for i in pages(f"repos/{REPO}/issues?state=open") if "pull_request" not in i]
+    if a.issue:
+        issues = [i for i in issues if str(i["number"]) == a.issue]
+    releases = None
+    for i in issues:
+        said = [c for c in pages(f"repos/{REPO}/issues/{i['number']}/comments") if c["user"]["login"] == "github-actions[bot]" and hidden(c["body"], "port")]
+        was = hidden(said[-1]["body"], "port") if said else {}
+        name = a.unit or was.get("unit")
+        if name and (pathlib.Path(a.dir) / ".git").is_dir():  # only this port's files: some of these repos are big
+            subprocess.run(["git", "-C", a.dir, "sparse-checkout", "add", name], capture_output=True)
+        if not name or not unit(name, a.dir).exists:
+            continue
+        u = unit(name, a.dir)
+        title = plain(u.info()["attr"]["title"] if u.kind == "ports" else u.info()["name"])
+        todo = left_to_do(u)
+        if releases is None:
+            releases = pages(f"repos/{REPO}/releases")
+        ready = next((r for r in releases if hidden(r["body"], "build").get("unit") == u.id), None)
+        fresh = ready and hidden(ready["body"], "build").get("build_hash") == u.build_hash() if not todo else False
+        if todo:
+            state = "todo"
+            body = [f"### {title}: {len(todo)} thing{'' if len(todo) == 1 else 's'} left", "", *[f"- [ ] {t}" for t in todo], "",
+                    "This list updates itself a minute after every change. When it's empty, GitHub makes a test zip and the link appears here."]
+        elif fresh:
+            state = "ready"
+            files = " and ".join(f"[{x['name']}]({x['browser_download_url']})" for x in ready["assets"] if not x["name"].endswith(".json"))
+            body = [f"### {title}: your test zip is ready", "", f"📦 {files}, from [this page]({ready['html_url']})", "",
+                    "1. **Try it.** Put the file in PortMaster's `autoinstall` folder and open PortMaster.",
+                    "2. **Let others try it.** Give them the link. Every change you make gets a new zip and a new link, so everybody knows which one they tested.",
+                    f"3. **Happy with it?** [Send it to PortMaster]({send_link(a.core, u, ready['tag_name'])}). The crew takes it from there."]
+        else:
+            state = "making"
+            body = [f"### {title}: GitHub is making the zip", "", f"It takes a minute, or longer if it's compiled. [Watch it]({SERVER}/{REPO}/actions). The link appears here."]
+        text = "\n".join([*body, "", hide({"unit": u.id, "state": state}, "port")])
+        loud = {"todo": was.get("state") != "todo", "ready": was.get("state") != "ready", "making": not was}[state]
+        if said and not (loud and state != "making"):
+            api(f"repos/{REPO}/issues/comments/{said[-1]['id']}", "PATCH", body=text)
+        else:
+            api(f"repos/{REPO}/issues/{i['number']}/comments", "POST", body=text)
+        print(i["number"], u.id, state)
 
 
 # --- sending ----------------------------------------------------------------------------------------------------------
@@ -933,7 +1004,7 @@ def cmd_release(a):
 def main():
     p = argparse.ArgumentParser()
     s = p.add_subparsers(dest="cmd", required=True)
-    for name, *args in (("pr", "--pr", "--sha"), ("check", "--pr", "--pr-dir", "--out"), ("report", "--pr", "--report"), ("build-failed", "--pr", "--sha"), ("compile", "unit", "arch", "--dir", "--out"), ("copy", "--pr", "--pr-dir", "--sha", "--units"), ("land", "--before", "--after"), ("build", "unit", "--dir", "--out", "--commit"),
+    for name, *args in (("pr", "--pr", "--sha"), ("check", "--pr", "--pr-dir", "--out"), ("report", "--pr", "--report"), ("build-failed", "--pr", "--sha"), ("compile", "unit", "arch", "--dir", "--out"), ("copy", "--pr", "--pr-dir", "--sha", "--units"), ("land", "--before", "--after"), ("tell", "--dir", "--issue", "--unit", "--core"), ("build", "unit", "--dir", "--out", "--commit"),
                         ("publish-pr", "--pr", "--pr-dir", "--builds", "--sha", "--run"), ("plan-ports", "--dir"), ("publish-ports", "--dir", "--builds", "--sha", "--run", "--core"),
                         ("what",), ("send", "--link", "--by", "--dir", "--out"), ("open", "--sent", "--issue", "--link", "--branch", "--crew"), ("sorry", "--issue", "--file", "--update"), ("release",)):
         q = s.add_parser(name)

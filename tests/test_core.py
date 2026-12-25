@@ -414,6 +414,58 @@ class Pulling(Case):
         self.pull()
         with self.assertRaisesRegex(unit.Problem, "aren't saved"):
             self.pull()
+class Newcomers(Case):
+    """Somebody who only uses the browser: a button starts the port, and its issue says what's next"""
+
+    def setUp(self):
+        super().setUp()
+        self.said = []
+
+        def api(path, method="GET", **f):
+            if method == "POST":
+                self.said.append({"id": len(self.said) + 1, "user": {"login": "github-actions[bot]"}, "body": f["body"]})
+            elif method == "PATCH":
+                self.said[int(path.split("/")[-1]) - 1]["body"] = f["body"]
+        self.releases = []
+        pages = lambda path: self.said if "/comments" in path else self.releases if path.endswith("/releases") else [{"number": 3, "title": "New My Game"}]
+        for target, name, value in ((ci, "api", api), (ci, "pages", pages), (ci, "REPO", "newbie/my-ports"), (porter, "MINE", self.repo), (porter, "CORE", self.core)):
+            p = unittest.mock.patch.object(target, name, value); p.start(); self.addCleanup(p.stop)
+        shutil.copytree(unit.ROOT / "tools/skeleton", self.core / "tools/skeleton")
+        with unittest.mock.patch.dict(os.environ, {"PORTER": "newbie"}), contextlib.redirect_stdout(io.StringIO()):
+            porter.cmd_new(type("A", (), {"name": "My Gäme & Co", "title": None}))
+        self.u = unit.Port("mygameco", self.repo)
+
+    def tell(self, unit=None):
+        with contextlib.redirect_stdout(io.StringIO()):
+            ci.cmd_tell(type("A", (), {"dir": str(self.repo), "issue": None, "unit": unit, "core": "them/core"}))
+        return self.said[-1]["body"]
+
+    def test_from_nothing_to_a_zip(self):
+        self.assertEqual((self.u.info()["attr"]["porter"], self.u.info()["items"]), (["newbie"], ["My Gäme & Co.sh", "mygameco"]))
+        text = self.tell("ports/mygameco")
+        self.assertRegex(text, r"### My Gäme & Co: \d+ things left")
+        self.assertIn("https://github.com/newbie/my-ports/edit/main/ports/mygameco/port.json", text)
+        self.assertIn("https://github.com/newbie/my-ports/upload/main/ports/mygameco/mygameco", text)
+        n = text.count("- [ ]")
+        # they fill one thing in: the same comment, one line less
+        write(self.u.path, {"README.md": "Thanks!"})
+        self.assertEqual((self.tell().count("- [ ]"), len(self.said)), (n - 1, 1))
+        # and the rest
+        for f in self.u.path.glob("*"):
+            if f.is_file():
+                f.write_text(re.sub(r"FILL THIS IN[^<\"]*", "19970101T000000" if f.suffix == ".xml" else "done", f.read_text()).replace("cover.jpg", "screenshot.jpg"))
+        write(self.u.path, {"screenshot.jpg": JPG, "mygameco/game.aarch64": "x"})
+        self.assertIn("GitHub is making the zip", self.tell())
+        self.assertEqual(len(self.said), 1)
+        self.releases = [{"body": gh.hide({"unit": self.u.id, "build_hash": self.u.build_hash()}, "build"), "tag_name": "mygameco-build-2", "html_url": "https://x/2",
+                          "assets": [{"name": "mygameco.zip", "browser_download_url": "https://x/mygameco.zip"}, {"name": "mygameco.build.json", "browser_download_url": "https://x/j"}]}]
+        text = self.tell()
+        self.assertEqual(len(self.said), 2)  # good news is a new comment, so they get an email
+        self.assertIn("your test zip is ready", text)
+        self.assertIn("them/core/issues/new?template=send.yml", text)
+        self.tell()
+        self.assertEqual(len(self.said), 2)
+
 
 class Index(Case):
     def test_the_web_page_that_lists_every_port(self):

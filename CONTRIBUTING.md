@@ -1,55 +1,17 @@
-# Your first port
+# Making and changing ports
 
-You need a GitHub account and a port that runs on your device. You don't need to know git.
+**[The guide](https://kloptops.github.io/PortMaster-Core/guide.html) shows the whole way in pictures:** making a port, sending it, what happens then, and changing one that's there. You don't
+need git for any of it.
 
-## 1. Get your own ports repo (once)
+| | |
+|---|---|
+| **Start a new port** | [Type its name](https://kloptops.github.io/PortMaster-Core/start.html) |
+| **Work on a port that's there,** yours or somebody else's | [Find it](https://kloptops.github.io/PortMaster-Core/), press "Put it in my repo" |
+| **Fix a text or a picture** | [Find it](https://kloptops.github.io/PortMaster-Core/), press "Fix a text or picture" |
+| **Send a finished zip** | [Fill in the form](../../issues/new?template=send.yml) with its link |
+| **See what's on the way** | [In the works](https://kloptops.github.io/PortMaster-Core/works.html) |
 
-Open [PortMaster-Port](https://github.com/kloptops/PortMaster-Port) and press **Use this template**, then **Create a new repository**. Make it public.
-
-One repo holds all your ports, however many you make. For real examples, look at [these ports](https://github.com/kloptops/PortMaster-Ports).
-
-## 2. Put your port in it
-
-Your port is one folder:
-
-```
-ports/
-  mygame/
-    My Game.sh           starts the game
-    port.json            what PortMaster shows
-    README.md            thanks, and the controls
-    gameinfo.xml         the same for the device's own menu
-    screenshot.jpg       640x480
-    cover.jpg            640x480
-    mygame/              the game itself, with its licenses in mygame/licenses/
-```
-
-**In the browser:** open your repo, press **Add file**, then **Upload files**, and drag the `ports` folder in. Press **Commit changes**.
-(Files over 25 MB don't go this way: use the next one.)
-
-**On your computer:** this makes those files for you and checks them.
-
-```shell
-./port new mygame "My Game"     # makes the folder, with everything to fill in
-./port check                    # what's missing?
-./port share                    # puts it on GitHub
-```
-
-It needs [git](https://git-scm.com) and [Python](https://python.org), and once, so GitHub knows you: install
-[GitHub's own tool](https://cli.github.com) and run `gh auth login`. On Windows, type `python port` instead of `./port`.
-
-## 3. Get the test zip
-
-A few minutes later there's a zip on your repo's **Releases** page. It has its own link: post it on Discord and let people try it. Every change you
-make gets a new zip with a new link, so everybody knows which one they tested.
-
-No zip? Look at the **Actions** tab: a red cross says what to fix.
-
-## 4. Send it
-
-On the test zip's page, press **Send it to PortMaster**. Say what you tested it on and press **Create**.
-
-That's all. A pull request appears by itself. One comment there always says what happens next, and for whom.
+The rest of this page is reference: for when you need it.
 
 ## The texts
 
@@ -57,31 +19,6 @@ That's all. A pull request appears by itself. One comment there always says what
   they'd say the same.
 - **`gameinfo.xml`** fills in the device's own menu. It needs one `<game>` for each script, with the script's exact name.
 - **`availability`:** `full` everything is in the port, `demo` a demo is, `free` the player adds files that are free, `paid` files they bought.
-
-`./port check` tells you what's wrong, before anybody else sees it.
-
-## If they ask for changes
-
-Change it in your repo, wait for the new test zip, then write `/update` as a comment on the pull request.
-
-If somebody from the crew fixed something themselves, that stays. To get it into your repo as well: `./port pull mygame`.
-
-## A new version, later
-
-The same: change it, test the new zip, send it.
-
-## Working on a port that's there already
-
-Yours, somebody else's or an old one: you get all of it, whoever made it.
-
-- **In the browser:** find it in [the list of ports](https://kloptops.github.io/PortMaster-Core/) and press **Put it in my repo**. Or in your repo: **Actions**, **Get a port**,
-  **Run workflow**, and type its name. A minute later it's in `ports/`.
-- **On your computer:** `./port pull fallout2`, or `./port pull "Fallout 2"`.
-
-Change it, test the new zip, send it. To change several files in the browser, press the `.` key in your repo: that opens an editor. The pull request says that the port comes from you now,
-and the crew decides. Ask the person who made it first, if you can.
-
----
 
 ## More
 

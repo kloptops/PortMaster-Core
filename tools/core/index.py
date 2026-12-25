@@ -25,7 +25,7 @@ def entry(u, records, repo):
 
 def make(root, out, records, repo=REPO, template="kloptops/PortMaster-Port", name="PortMaster"):
     out = pathlib.Path(out)
-    shutil.copytree(ROOT / "web", out, dirs_exist_ok=True)
+    shutil.copytree(ROOT / "web", out, dirs_exist_ok=True, ignore=shutil.ignore_patterns("*.py", "__pycache__"))
     rows = []
     for u in every(root):
         try:

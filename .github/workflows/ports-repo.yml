@@ -57,6 +57,19 @@ jobs:
         run: python3 -m core.ci build "$UNIT" --dir mine --out built --commit "$GITHUB_SHA"
       - uses: actions/upload-artifact@v7
         with: {name: "built-${{ steps.name.outputs.name }}", path: built, retention-days: 1, compression-level: 0}
+  tell:
+    name: Say what's next
+    needs: [plan, publish]
+    if: always()
+    runs-on: ubuntu-24.04
+    permissions: {contents: read, issues: write}
+    steps:
+      - uses: actions/checkout@v7
+        with: {repository: kloptops/PortMaster-Core, ref: main, path: core, persist-credentials: false}
+      - uses: actions/checkout@v7
+        with: {path: mine, persist-credentials: false, filter: "blob:none", sparse-checkout: .github}
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: python3 -m core.ci tell --dir mine --core kloptops/PortMaster-Core
   publish:
     name: Make the test links
     needs: build

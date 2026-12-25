@@ -8,6 +8,7 @@ import re
 import shutil
 import subprocess
 import sys
+import unicodedata
 import urllib.error
 import urllib.request
 import webbrowser
@@ -21,7 +22,7 @@ CORE_REPO = "kloptops/PortMaster-Core"
 MINE = pathlib.Path(os.environ.get("PORTS_REPO", os.getcwd())).resolve()
 
 HELP = """
-  ./port new NAME "Title"      start a port: makes ports/NAME/ with everything to fill in
+  ./port new "Title"           start a port: makes its folder in ports/, with everything to fill in
   ./port check [NAME]          is anything wrong with it?
   ./port share ["what's new"]  put it on GitHub, which makes a test zip with a link you can give people
   ./port status                is the zip ready, and where's the link?
@@ -84,21 +85,27 @@ def show(u, found):
 
 
 def cmd_new(a):
+    if not a.title and not (NAME.match(a.name) and a.name.isalnum()):  # only a title: the name comes from that
+        a.title, a.name = a.name.strip(), re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", a.name).lower())
     if not NAME.match(a.name):
         raise Problem(f"'{a.name}' can't be a port's name: small letters, digits, dots, dashes and underscores only, like mygame")
     u = Port(a.name, MINE)
     if u.exists:
         raise Problem(f"ports/{a.name}/ is already there")
     if (CORE / "ports" / a.name).is_dir():
-        raise Problem(f"PortMaster already has a port called {a.name}. To work on that one: ./port pull {a.name}")
+        raise Problem(f"PortMaster already has a port called {a.name}. To work on that one, get it: ./port pull {a.name}")
     title = a.title or a.name
     script = re.sub(r"[^\w .'!&+-]", "", title) + ".sh"
     inner = u.path / a.name
     (inner / "licenses").mkdir(parents=True)
-    fill = lambda f: (CORE / "tools/skeleton" / f).read_text("utf-8").replace("@NAME@", a.name).replace("@TITLE@", title if f != "gameinfo.xml" else title.replace("&", "&amp;").replace("<", "&lt;")).replace("@SCRIPT@", script)
+    (inner / "licenses/.gitkeep").touch()  # or git forgets the folder
+    xml = lambda f, s: s.replace("&", "&amp;").replace("<", "&lt;") if f.endswith(".xml") else s
+    fill = lambda f: (CORE / "tools/skeleton" / f).read_text("utf-8").replace("@NAME@", a.name).replace("@TITLE@", xml(f, title)).replace("@SCRIPT@", xml(f, script))
     info = json.loads(fill("port.json"))
     info["attr"]["title"] = title
     info["items"] = [script, a.name]
+    if os.environ.get("PORTER"):
+        info["attr"]["porter"] = [os.environ["PORTER"]]
     (u.path / "port.json").write_text(json.dumps(info, indent=2, ensure_ascii=False) + "\n", "utf-8")
     for f, to in (("launch.sh", u.path / script), ("README.md", u.path / "README.md"), ("gameinfo.xml", u.path / "gameinfo.xml"), ("controls.gptk", inner / f"{a.name}.gptk")):
         to.write_bytes(fill(f).encode())

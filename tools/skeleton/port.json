@@ -6,9 +6,9 @@
   "attr": {
     "title": "",
     "porter": ["FILL THIS IN: your name"],
-    "desc": "FILL THIS IN: what is the game about? One or two sentences.",
+    "desc": "FILL THIS IN: what the game is about, in a sentence or two",
     "desc_md": null,
-    "inst": "FILL THIS IN: what does the player have to do? Write \"Ready to run.\" if nothing.",
+    "inst": "FILL THIS IN: what the player has to do (or write Ready to run)",
     "inst_md": null,
     "genres": ["other"],
     "image": null,

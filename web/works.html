@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ports in the works</title>
+<meta name="description" content="Every port on its way into PortMaster, and whose turn it is.">
+<link rel="stylesheet" href="site.css">
+<style>
+.lanes { display: grid; grid-template-columns: repeat(auto-fit, minmax(13.5rem, 1fr)); gap: 1.4rem; margin-top: 1.6rem }
+.lane h2 { font: 600 1.4rem/1.1 "Barlow Semi Condensed", sans-serif; margin: 0; padding-bottom: .4rem; border-bottom: 4px solid var(--line) }
+.lane.busy h2 { border-color: var(--orange) }
+.lane > p { color: var(--soft); margin: .5rem 0 .8rem; min-height: 3em }
+.lane ul { list-style: none; margin: 0; padding: 0 }
+.lane li { background: var(--sheet); padding: .6rem .8rem; margin-bottom: .6rem }
+.lane li a { font: 600 1.2rem/1.2 "Barlow Semi Condensed", sans-serif; display: block }
+.lane li span { color: var(--soft) }
+</style>
+<header class="bar"><nav aria-label="Pages">
+  <a href="./">PortMaster ports</a>
+  <a href="./">Find</a>
+  <a href="start.html">Start</a>
+  <a href="works.html" aria-current="page">In the works</a>
+  <a href="guide.html">Guide</a>
+</nav></header>
+<main class="page">
+  <h1>In the works</h1>
+  <p id="say" role="status">Asking GitHub</p>
+  <div class="lanes" id="lanes"></div>
+</main>
+<script>
+const lanes = [
+  ["fix", "Something to fix", "The porter's turn. The pull request says what."],
+  ["read", "Being read", "The crew's turn. They look at what changed before anything is built."],
+  ["test", "Being tested", "Everybody's turn: install the zip from the pull request and say how it runs."],
+  ["ready", "Ready", "Tested. It goes out with a release after it's merged."]];
+const ago = t => { const d = Math.floor((Date.now() - new Date(t)) / 864e5); return d < 1 ? "today" : d === 1 ? "yesterday" : `${d} days ago` };
+const make = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e };
+(async () => {
+  const core = (await (await fetch("index.json")).json()).core, r = await fetch(core.replace("https://github.com/", "https://api.github.com/repos/") + "/pulls?state=open&per_page=100");
+  if (!r.ok) throw r.status;
+  const prs = await r.json(), at = { fix: [], read: [], test: [], ready: [] };
+  for (const p of prs) {
+    const has = l => p.labels.some(x => x.name === l), who = (p.body || "").match(/^Sent by @([\w-]+)/)?.[1] || p.user.login;
+    at[has("needs fixes") ? "fix" : has("tested") || has("listing only") ? "ready" : has("build") ? "test" : "read"].push(make("li", {}, make("a", { href: p.html_url }, p.title), make("span", {}, `${who}, ${ago(p.updated_at)}`)));
+  }
+  document.querySelector("#say").textContent = prs.length ? `${prs.length} on the way.` : "Nothing is on the way right now.";
+  document.querySelector("#lanes").append(...lanes.map(([k, title, text]) => make("section", { className: "lane" + (at[k].length ? " busy" : "") }, make("h2", {}, title), make("p", {}, text), make("ul", {}, ...at[k]))));
+})().catch(() => document.querySelector("#say").textContent = "GitHub didn't answer. Reload the page in a few minutes.");
+</script>
+</html>

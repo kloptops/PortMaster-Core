@@ -1,11 +1,11 @@
 ## Notes
 
-FILL THIS IN: thank the people who made the game, with links.
+FILL THIS IN: thanks to the people who made the game, with links
 
 ## Controls
 
 | Button | Action |
 |--|--|
-| D-pad | FILL THIS IN |
+| D-pad | FILL THIS IN: what each button does |
 | A | FILL THIS IN |
 | Select + Start | Quit |

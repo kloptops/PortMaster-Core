@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Start a port</title>
+<meta name="description" content="Start a new port for PortMaster, without git.">
+<link rel="stylesheet" href="site.css">
+<style>
+.repoless { background: var(--sheet); border-left: 6px solid var(--orange); padding: .8rem 1rem; margin: 0 0 1.4rem; max-width: 40rem }
+.repoless p { margin: 0 0 .7rem }
+#there { border-left: 6px solid var(--orange); padding: .3rem 1rem; margin: 0 0 1rem }
+</style>
+<header class="bar"><nav aria-label="Pages">
+  <a href="./">PortMaster ports</a>
+  <a href="./">Find</a>
+  <a href="start.html" aria-current="page">Start</a>
+  <a href="works.html">In the works</a>
+  <a href="guide.html">Guide</a>
+</nav></header>
+<main class="page">
+  <h1>Start a new port</h1>
+  <p>The robot makes the folder with everything in it, then tells you step by step what's left. You don't need git.</p>
+  <div class="repoless" id="norepo">
+    <p><b>First time?</b> Make your own repo. It's free, takes a minute, and holds all your ports.</p>
+    <a class="do" id="template" href="https://github.com/kloptops/PortMaster-Port/generate" target="_blank" rel="noopener">Make my ports repo</a>
+  </div>
+  <form id="f">
+    <label class="field"><span>Your ports repo</span><input id="repo" placeholder="you/my-ports" autocapitalize="off" spellcheck="false" autocomplete="off"></label>
+    <label class="field"><span>What's the game called?</span><input id="title" placeholder="Cave Story" autocomplete="off"></label>
+    <div id="there" role="status" hidden></div>
+    <button class="do">Start this port</button>
+    <p class="hint" id="note" role="alert">Opens an issue in your repo. Press the green button there, and the robot answers in about a minute.</p>
+  </form>
+  <p>On a computer you can also type <code>./port new "Cave Story"</code> in your repo's folder. The <a href="guide.html#new">guide</a> shows the whole way.</p>
+</main>
+<script>
+const $ = s => document.querySelector(s), plain = s => s.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
+let all = [];
+const asked = new URLSearchParams(location.search).get("repo");
+try { if (/^[\w.-]+\/[\w.-]+$/.test(asked || "")) localStorage.repo = asked; $("#repo").value = localStorage.repo || "" } catch {}
+$("#norepo").hidden = !!$("#repo").value;
+fetch("index.json").then(r => r.json()).then(d => { all = d.ports; $("#template").href = d.template + "/generate"; look() });
+function look() {
+  const t = plain($("#title").value), p = t.length > 1 && all.find(p => p.id.startsWith("ports/") && (plain(p.title) === t || p.id === "ports/" + t));
+  $("#there").hidden = !p;
+  if (p) { $("#there").innerHTML = "<p>PortMaster has this one already. <a></a></p>"; const a = $("#there a"); a.href = "./#" + p.id; a.textContent = `Get ${p.title} and work on that` }
+}
+$("#title").oninput = look;
+$("#f").onsubmit = e => {
+  e.preventDefault();
+  const m = $("#repo").value.trim().replace(/^(https?:\/\/)?(www\.)?github\.com\//, "").replace(/\.git$/, "").match(/^([\w.-]+\/[\w.-]+)/), t = $("#title").value.trim();
+  if (!m) { $("#note").textContent = "Your repo looks like you/my-ports. You can paste its address."; return $("#repo").focus() }
+  if (!t) { $("#note").textContent = "Type the game's name."; return $("#title").focus() }
+  try { localStorage.repo = m[1] } catch {}
+  open(`https://github.com/${m[1]}/issues/new?` + new URLSearchParams({ title: "New " + t, body: "Press the green button. In about a minute the robot says here what to do next." }), "_blank", "noopener");
+};
+</script>
+</html>

@@ -3,11 +3,11 @@
   <game>
     <path>./@SCRIPT@</path>
     <name>@TITLE@</name>
-    <desc>FILL THIS IN: the same sentence as in port.json</desc>
-    <releasedate>FILL THIS IN: 20260101T000000</releasedate>
-    <developer>FILL THIS IN</developer>
+    <desc>FILL THIS IN: what the game is about, the same as in port.json</desc>
+    <releasedate>FILL THIS IN: when the game came out, like 19970930T000000</releasedate>
+    <developer>FILL THIS IN: who made the game</developer>
     <publisher>FILL THIS IN</publisher>
     <genre>FILL THIS IN</genre>
-    <image>./@NAME@/cover.jpg</image>
+    <image>./@NAME@/screenshot.jpg</image>
   </game>
 </gameList>
