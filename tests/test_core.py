@@ -15,7 +15,7 @@ import unittest.mock
 import zipfile
 
 sys.path.insert(0, str(pathlib.Path(__file__).parents[1] / "tools"))
-from core import backup, build, check, ci, gh, layout, legacy, listing, porter, send, unit  # noqa: E402
+from core import backup, build, check, ci, gh, index, layout, legacy, listing, porter, send, unit  # noqa: E402
 
 REPO, NEW = "https://github.com/someone/my-ports", "https://github.com/PortsMaster/PortMaster-New"
 INFO = {"version": 4, "name": "mygame.zip", "items": ["My Game.sh", "mygame"], "items_opt": [],
@@ -414,6 +414,20 @@ class Pulling(Case):
         self.pull()
         with self.assertRaisesRegex(unit.Problem, "aren't saved"):
             self.pull()
+
+class Index(Case):
+    def test_the_web_page_that_lists_every_port(self):
+        self.send(self.push())
+        write(self.core / "ports/broken", {"README.md": "x"})
+        with contextlib.redirect_stderr(io.StringIO()):
+            n = index.make(self.core, self.t / "web", {"mygame.zip": {"date_updated": "2026-12-25", "url": "https://x/mygame.zip"}}, repo="them/core")
+        d = json.loads((self.t / "web/index.json").read_text())
+        self.assertEqual((n, d["core"]), (1, "https://github.com/them/core"))
+        p = d["ports"][0]
+        self.assertEqual((p["id"], p["title"], p["by"], p["updated"], p["from"]), ("ports/mygame", "My Game", ["me"], "2026-12-25", "someone/my-ports"))
+        self.assertTrue(p["whole"].startswith(REPO + "/tree/") and p["whole"].endswith("/ports/mygame"))
+        self.assertEqual(p["picture"], "https://raw.githubusercontent.com/them/core/main/ports/mygame/screenshot.jpg")
+        self.assertTrue((self.t / "web/index.html").is_file())
 
 
 class Texts(Case):

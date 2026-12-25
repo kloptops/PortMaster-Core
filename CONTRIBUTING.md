@@ -70,10 +70,16 @@ If somebody from the crew fixed something themselves, that stays. To get it into
 
 The same: change it, test the new zip, send it.
 
-## Somebody else's port, or an old one
+## Working on a port that's there already
 
-`./port pull NAME` puts the whole port in your repo, whoever made it. Change it, test it, send it. The pull request says that it comes from you now, and the crew decides.
-Ask the person who made it first, if you can.
+Yours, somebody else's or an old one: you get all of it, whoever made it.
+
+- **In the browser:** find it in [the list of ports](https://kloptops.github.io/PortMaster-Core/) and press **Put it in my repo**. Or in your repo: **Actions**, **Get a port**,
+  **Run workflow**, and type its name. A minute later it's in `ports/`.
+- **On your computer:** `./port pull fallout2`, or `./port pull "Fallout 2"`.
+
+Change it, test the new zip, send it. To change several files in the browser, press the `.` key in your repo: that opens an editor. The pull request says that the port comes from you now,
+and the crew decides. Ask the person who made it first, if you can.
 
 ---
 

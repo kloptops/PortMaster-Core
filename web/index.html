@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find a port</title>
+<meta name="description" content="Every port, with all its files, ready to work on.">
+<style>
+@font-face { font-family: Barlow; font-weight: 400; src: url(barlow-400.woff2) format("woff2"); font-display: swap }
+@font-face { font-family: Barlow; font-weight: 600; src: url(barlow-600.woff2) format("woff2"); font-display: swap }
+@font-face { font-family: "Barlow Semi Condensed"; font-weight: 600; src: url(barlow-semi-condensed-600.woff2) format("woff2"); font-display: swap }
+:root {
+  color-scheme: light dark;
+  --deck: light-dark(#d9dcdf, #1c1f22); --sheet: light-dark(#f3f4f5, #272b2f); --ink: light-dark(#15181b, #eceeef); --soft: light-dark(#50585f, #a9b1b8);
+  --line: light-dark(#b9bfc4, #3d4349); --orange: #f49519; --onorange: #1c1204; --link: light-dark(#1d5573, #8cc4e2);
+}
+* { box-sizing: border-box }
+html { scroll-padding-top: var(--finder, 9.5rem) }
+body { margin: 0; background: var(--deck); color: var(--ink); font: 400 1.0625rem/1.45 Barlow, sans-serif }
+a { color: var(--link); text-underline-offset: .18em }
+button, input { font: inherit; color: inherit }
+:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px }
+.wrap { max-width: 62rem; margin: 0 auto; padding: 0 3.25rem 0 1rem }
+.finder { position: sticky; top: 0; z-index: 2; background: var(--deck); padding: 1rem 0 .7rem; border-bottom: 2px solid var(--ink) }
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 1rem; margin-bottom: .5rem; color: var(--soft) }
+.top label { font: 600 1.7rem/1.1 "Barlow Semi Condensed", sans-serif; color: var(--ink) }
+.finder input[type=search] { width: 100%; padding: .55rem .8rem; font-size: 1.25rem; background: var(--sheet); border: 2px solid var(--ink); border-radius: 4px }
+.finder input::placeholder { color: var(--soft); opacity: 1 }
+.choices { display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; align-items: baseline; margin-top: .55rem; color: var(--soft) }
+.choices button { border: 0; background: none; padding: .15rem 0; cursor: pointer; color: var(--link) }
+.choices button[aria-pressed=true] { color: var(--ink); font-weight: 600; box-shadow: inset 0 -3px var(--orange) }
+.letters { position: fixed; z-index: 3; right: max(0rem, calc(50vw - 31rem)); top: 0; bottom: 0; width: 2.6rem; display: flex; flex-direction: column; justify-content: center }
+.letters a { flex: 0 1 1.75rem; min-height: 0; display: grid; place-items: center; font: 600 .95rem/1 "Barlow Semi Condensed", sans-serif; text-decoration: none; color: var(--ink) }
+.letters a:hover, .letters a[aria-current] { background: var(--orange); color: var(--onorange) }
+section { content-visibility: auto; contain-intrinsic-size: auto 60rem }
+h2 { font: 600 3.4rem/1 "Barlow Semi Condensed", sans-serif; margin: 1.6rem 0 .5rem }
+ul { list-style: none; margin: 0; padding: 0 }
+.row { display: grid; grid-template-columns: 5.35rem 1fr auto; gap: 0 .9rem; align-items: center; width: 100%; padding: .4rem 0; border: 0; border-bottom: 1px solid var(--line); background: none; text-align: left; cursor: pointer }
+.shot { grid-row: span 2; width: 5.35rem; aspect-ratio: 4/3; object-fit: cover; background: var(--line); display: block }
+.noshot { display: grid; place-items: center; font: 600 1.5rem/1 "Barlow Semi Condensed", sans-serif; color: var(--soft) }
+.title, .by { grid-column: 2 }
+.title { font: 600 1.3rem/1.15 "Barlow Semi Condensed", sans-serif; align-self: end; overflow-wrap: anywhere }
+.by { color: var(--soft); align-self: start; overflow-wrap: anywhere }
+.when { grid-row: 1 / span 2; grid-column: 3; color: var(--soft); font-variant-numeric: tabular-nums; white-space: nowrap }
+.row:hover .title { text-decoration: underline; text-decoration-thickness: 2px; text-decoration-color: var(--orange) }
+li.open { background: var(--sheet); margin: .6rem 0; padding: .3rem 1rem 1.1rem; border-left: 6px solid var(--orange) }
+li.open .row { border: 0 }
+.more { display: grid; grid-template-columns: minmax(0, 20rem) minmax(0, 1fr); gap: 1.2rem; padding-top: .6rem }
+.more.bare { grid-template-columns: minmax(0, 1fr) }
+.more .big { width: 100%; aspect-ratio: 4/3; object-fit: contain; background: #000; display: block }
+.more p { margin: 0 0 .9rem; max-width: 60ch }
+.do { display: inline-block; background: var(--orange); color: var(--onorange); border: 0; border-radius: 4px; padding: .6rem 1.1rem; font-weight: 600; font-size: 1.1rem; cursor: pointer; text-decoration: none }
+.do:hover { filter: brightness(1.07) }
+.hint { color: var(--soft); margin-top: .45rem !important }
+.cmd { display: flex; gap: .4rem; margin: 0 0 .9rem; max-width: 26rem }
+.cmd code { flex: 1; min-width: 0; overflow-x: auto; white-space: nowrap; background: var(--deck); padding: .45rem .6rem; font: 400 1rem/1.3 ui-monospace, Menlo, monospace }
+.cmd button, .repo button { border: 2px solid var(--ink); background: none; border-radius: 4px; padding: .3rem .8rem; cursor: pointer; font-weight: 600 }
+.links { display: flex; flex-wrap: wrap; gap: .3rem 1.3rem; padding: 0; margin: 0 }
+.repo { margin: 0 0 1rem; max-width: 30rem }
+.repo div { display: flex; gap: .4rem; margin: .3rem 0 }
+.repo input { flex: 1; min-width: 0; padding: .4rem .6rem; background: var(--deck); border: 2px solid var(--ink); border-radius: 4px }
+.none { padding: 3rem 0; max-width: 40ch }
+@media (max-width: 40rem) {
+  .wrap { padding: 0 2.7rem 0 .8rem }
+  .letters { width: 2.1rem }
+  .when { display: none }
+  .more { grid-template-columns: minmax(0, 1fr) }
+  h2 { font-size: 2.6rem; margin-top: .8rem }
+  .top label { font-size: 1.45rem }
+}
+</style>
+<div class="wrap">
+  <div class="finder" role="search">
+    <div class="top"><label for="q">Find a port to work on</label><span id="count" aria-live="polite">Loading</span></div>
+    <input id="q" type="search" placeholder="A game, or who ported it" autocomplete="off" autocapitalize="off" spellcheck="false">
+    <div class="choices">
+      <button data-show="az" aria-pressed="true">A to Z</button>
+      <button data-show="new" aria-pressed="false">Newest first</button>
+      <button data-show="runtimes" aria-pressed="false">Runtimes</button>
+    </div>
+  </div>
+  <main id="list"></main>
+</div>
+<nav class="letters" aria-label="Jump to a letter"></nav>
+<script>
+const $ = s => document.querySelector(s), plain = s => s.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+const make = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e };
+let all = [], about = {}, show = "az", open = null;
+const store = { get repo() { try { return localStorage.repo || "" } catch { return "" } }, set repo(r) { try { localStorage.repo = r } catch {} } };
+const short = p => p.id.split("/")[1], asked = p => p.id.startsWith("ports/") ? short(p) : p.id;
+const letter = p => { const c = plain(p.title).replace(/^(the|a|an) (?=.)/, "")[0] || "#"; return /[a-z]/.test(c) ? c.toUpperCase() : "#" };
+
+function picture(p, cls) {
+  const blank = () => make("span", { className: cls + " noshot", ariaHidden: "true" }, p.title.trim()[0] || "?");
+  if (!p.picture) return blank();
+  const i = make("img", { className: cls, alt: "", loading: "lazy", decoding: "async" });
+  i.onerror = () => i.replaceWith(blank());
+  i.src = p.picture;
+  return i;
+}
+
+function details(p) {
+  const act = make("div");
+  if (p.about) act.append(make("p", {}, p.about));
+  const put = make("div");
+  const issue = () => `https://github.com/${store.repo}/issues/new?` + new URLSearchParams({ title: "Get " + asked(p), body: "Press the green button, and all files of this port are in your repo in about a minute." });
+  const ready = () => put.replaceChildren(
+    make("a", { className: "do", href: issue(), target: "_blank", rel: "noopener" }, "Put it in my repo"),
+    make("p", { className: "hint" }, `Opens an issue in ${store.repo}. Press the green button there, and its files follow in about a minute. `,
+      make("button", { className: "plain", onclick: ask, style: "border:0;background:none;padding:0;color:var(--link);text-decoration:underline;cursor:pointer" }, "Use another repo")));
+  function ask() {
+    const box = make("input", { id: "repo", placeholder: "you/my-ports", value: store.repo, autocapitalize: "off", spellcheck: false });
+    const wrong = make("p", { className: "hint", role: "alert" });
+    const form = make("form", { className: "repo" }, make("label", { htmlFor: "repo" }, "Your ports repo on GitHub"), make("div", {}, box, make("button", {}, "Save")), wrong,
+      make("p", { className: "hint" }, "No repo yet? ", make("a", { href: about.template + "/generate", target: "_blank", rel: "noopener" }, "Make one"), ". It takes a minute, and one repo holds all your ports."));
+    form.onsubmit = e => {
+      e.preventDefault();
+      const m = box.value.trim().replace(/^(https?:\/\/)?(www\.)?github\.com\//, "").replace(/\.git$/, "").match(/^([\w.-]+\/[\w.-]+)/);
+      if (!m) { wrong.textContent = "Write it like you/my-ports, or paste its address."; return }
+      store.repo = m[1]; ready();
+    };
+    put.replaceChildren(form); box.focus();
+  }
+  if (store.repo) ready();
+  else put.append(make("button", { className: "do", onclick: ask }, "Put it in my repo"), make("p", { className: "hint" }, "All its files, so you can change it. You don't need git."));
+  const cmd = `./port pull ${asked(p)}`, copy = make("button", {}, "Copy");
+  copy.onclick = async () => { try { await navigator.clipboard.writeText(cmd); copy.textContent = "Copied" } catch { copy.textContent = "Select it" } setTimeout(() => copy.textContent = "Copy", 1600) };
+  if (!p.whole) act.append(make("p", {}, "An old one: nobody has written down yet how it's made, so there's nothing to work on."));
+  else act.append(put, make("p", { className: "hint", style: "margin-bottom:.3rem" }, "On a computer, in your repo's folder:"), make("div", { className: "cmd" }, make("code", {}, cmd), copy));
+  const link = (href, text) => href ? [make("a", { href, target: "_blank", rel: "noopener" }, text)] : [];
+  act.append(make("p", { className: "links" }, ...link(p.whole, "See its files"), ...link(`${about.core}/tree/main/${p.id}`, "Fix a text or picture"), ...link(p.zip, "Download it to play")));
+  return p.picture ? make("div", { className: "more" }, picture(p, "big"), act) : make("div", { className: "more bare" }, act);
+}
+
+function row(p) {
+  const by = p.by?.join(", ") || (p.id.startsWith("runtimes/") ? "Runtime" : "");
+  const b = make("button", { className: "row", ariaExpanded: "false" }, picture(p, "shot"), make("span", { className: "title" }, p.title), make("span", { className: "by" }, by), make("span", { className: "when" }, p.updated || ""));
+  const li = make("li", {}, b);
+  li.port = p;
+  b.onclick = () => toggle(li);
+  return li;
+}
+
+function toggle(li, scroll) {
+  const was = open;
+  if (open) { open.classList.remove("open"); open.querySelector(".more").remove(); open.firstChild.ariaExpanded = "false"; open = null }
+  if (was !== li) {
+    li.classList.add("open"); li.append(details(li.port)); li.firstChild.ariaExpanded = "true"; open = li;
+    history.replaceState(null, "", "#" + li.port.id);
+    if (scroll) { let n = 0; const go = () => { li.scrollIntoView({ block: "start" }); if (n++ < 12) setTimeout(go, 40) }; go() }  // sections get their real height only when they're near
+    else if (li.getBoundingClientRect().top < $(".finder").offsetHeight) li.scrollIntoView({ block: "start" });
+  } else history.replaceState(null, "", location.pathname);
+}
+
+function draw() {
+  open = null;
+  const want = plain($("#q").value).split(" ").filter(Boolean), list = $("#list"), nav = $(".letters");
+  let found = all.filter(p => p.id.startsWith("runtimes/") === (show === "runtimes") || want.length);
+  if (want.length) found = found.filter(p => want.every(w => p.words.includes(w))).sort((a, b) => b.first.startsWith(want[0]) - a.first.startsWith(want[0]));
+  if (show === "new" && !want.length) found = [...found].sort((a, b) => (b.updated || "").localeCompare(a.updated || ""));
+  $("#count").textContent = found.length === 1 ? "1 port" : `${found.length.toLocaleString("en")} ${show === "runtimes" && !want.length ? "runtimes" : "ports"}`;
+  nav.replaceChildren(); list.replaceChildren();
+  if (!found.length) return list.append(make("p", { className: "none" }, `Nothing here is called that. Try one word of the title, or a porter's name.`));
+  if (want.length || show !== "az") return list.append(make("ul", {}, ...found.slice(0, 400).map(row)), ...(found.length > 400 ? [make("p", { className: "none" }, "These are the first 400. Search to find an older one.")] : []));
+  const groups = Map.groupBy ? Map.groupBy(found, letter) : found.reduce((m, p) => m.set(letter(p), [...(m.get(letter(p)) || []), p]), new Map());
+  for (const l of [...groups.keys()].sort()) {
+    const id = l === "#" ? "letter-0" : "letter-" + l;
+    const s = make("section", { id }, make("h2", {}, l), make("ul", {}, ...groups.get(l).map(row)));
+    s.style.containIntrinsicSize = `auto ${groups.get(l).length * 77 + 90}px`;
+    list.append(s);
+    const a = make("a", { href: "#" + id }, l); a.onclick = e => { e.preventDefault(); s.scrollIntoView(); setTimeout(() => s.scrollIntoView(), 60) };
+    nav.append(a);
+  }
+}
+
+new ResizeObserver(() => document.documentElement.style.setProperty("--finder", $(".finder").offsetHeight + "px")).observe($(".finder"));
+$("#q").oninput = draw;
+document.querySelectorAll("[data-show]").forEach(b => b.onclick = () => {
+  show = b.dataset.show; document.querySelectorAll("[data-show]").forEach(x => x.setAttribute("aria-pressed", x === b)); draw(); scrollTo(0, 0);
+});
+fetch("index.json").then(r => { if (!r.ok) throw r.status; return r.json() }).then(d => {
+  about = d; all = d.ports; document.title = `Find a port | ${d.name}`;
+  for (const p of all) { p.first = plain(p.title); p.words = `${p.first} ${short(p)} ${plain((p.by || []).join(" "))} ${p.first.replace(/ /g, "")}` }
+  const want = decodeURIComponent(location.hash.slice(1)), p = all.find(x => x.id === want);
+  if (p?.id.startsWith("runtimes/")) document.querySelector("[data-show=runtimes]").click(); else draw();
+  const li = p && [...document.querySelectorAll("#list li")].find(x => x.port === p);
+  if (li) toggle(li, true);
+}).catch(() => $("#count").textContent = "The list didn't load. Reload the page to try again.");
+</script>
+</html>

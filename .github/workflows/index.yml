@@ -1,0 +1,26 @@
+# The web page that lists every port: https://kloptops.github.io/PortMaster-Core/ (Settings, Pages has to say "GitHub Actions")
+name: List of ports
+on:
+  push:
+    branches: [main]
+    paths: ["ports/**", "runtimes/**", "web/**", "tools/core/index.py", ".github/workflows/index.yml"]
+  workflow_run:   # a release changes the dates and the downloads
+    workflows: [Release]
+    types: [completed]
+  workflow_dispatch:
+permissions: {}
+concurrency: {group: pages, cancel-in-progress: true}
+jobs:
+  page:
+    runs-on: ubuntu-24.04
+    permissions: {contents: read, pages: write, id-token: write}
+    environment: {name: github-pages, url: "${{ steps.pages.outputs.page_url }}"}
+    steps:
+      - uses: actions/checkout@v7
+        with: {persist-credentials: false}
+      - run: python3 -m core.index page
+        env: {GH_TOKEN: "${{ github.token }}", PYTHONPATH: tools}
+      - uses: actions/upload-pages-artifact@v5
+        with: {path: page}
+      - id: pages
+        uses: actions/deploy-pages@v5

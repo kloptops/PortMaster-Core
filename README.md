@@ -51,6 +51,7 @@ Python 3.8 or newer, nothing to install. `PYTHONPATH=tools python3 -m unittest d
 | `tools/core/check.py` | our layout checks, then [pmcheck](https://github.com/PortsMaster/pmcheck) at the commit in `tools/pmcheck.version` |
 | `tools/core/ci.py` | what the workflows run |
 | `tools/core/porter.py` | `./port` in a ports repo |
+| `tools/core/index.py`, `web/` | the web page that lists every port |
 | `tools/core/backup.py` | keeps copies of porters' repos, in case one disappears |
 | `tools/core/legacy.py` | adds entries for ports that are still in PortMaster-New |
 
