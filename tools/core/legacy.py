@@ -51,15 +51,15 @@ def main():
             by_runtime.setdefault(e["runtime_name"][:-9], {})[n] = e
     wanted = {n[:-4] for n in theirs["ports"]} | set(by_runtime) if a.all else set(a.names)
     for name in sorted(wanted):
-        mine = next((u for u in (unit.Port(name, root), unit.Runtime(name, root)) if u.exists), None)
-        if mine and mine.pin() and mine.pin().get("repo") != OLD:
+        moved = lambda u: u.exists and (u.pin() and u.pin().get("repo") != OLD)
+        if name in by_runtime and moved(unit.Runtime(name, root)) or f"{name}.zip" in theirs["ports"] and moved(unit.Port(name, root)):
             print(f"left {name} alone: it has moved here already")
             continue
-        if name in by_runtime:
+        if name in by_runtime:  # rlvm is both
             u = runtime(name, by_runtime[name], root)
             for n in by_runtime[name]:
                 records[n] = {**{k: status[n][k] for k in KEEP if k in status[n]}, "url": by_runtime[name][n]["url"], "build_hash": u.build_hash(), "compiled": False}
-        elif f"{name}.zip" in theirs["ports"]:
+        if f"{name}.zip" in theirs["ports"]:
             if not (pathlib.Path(a.new) / "ports" / name).is_dir():
                 print(f"skipped {name}: it isn't in {a.new}")
                 continue
@@ -68,7 +68,7 @@ def main():
                 records[f"{name}.zip"] = {**{k: theirs["ports"][f"{name}.zip"]["source"][k] for k in KEEP}, "build_hash": u.build_hash(), "compiled": False}
             except (unit.Problem, OSError) as e:
                 print(f"skipped {name}: {e}")
-        else:
+        elif name not in by_runtime:
             print(f"PortMaster has no port or runtime called {name}")
     f.parent.mkdir(exist_ok=True)
     f.write_text(json.dumps(records, indent=1, sort_keys=True) + "\n")
