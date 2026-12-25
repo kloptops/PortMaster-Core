@@ -127,7 +127,7 @@ function details(p) {
   if (!p.whole) act.append(make("p", {}, "An old one: nobody has written down yet how it's made, so there's nothing to work on."));
   else act.append(put, make("p", { className: "hint", style: "margin-bottom:.3rem" }, "On a computer, in your repo's folder:"), make("div", { className: "cmd" }, make("code", {}, cmd), copy));
   const link = (href, text) => href ? [make("a", { href, target: "_blank", rel: "noopener" }, text)] : [];
-  act.append(make("p", { className: "links" }, ...link(p.whole, "See its files"), ...link(`${about.core}/tree/main/${p.id}`, "Fix a text or picture"), ...link(p.zip, "Download it to play")));
+  act.append(make("p", { className: "links" }, ...link(p.whole, "See its files"), ...link(`${about.core}/tree/main/${p.id}`, "Fix a text or picture"), ...link(p.zip, p.picture ? "Download it to play" : "Download it")));
   return p.picture ? make("div", { className: "more" }, picture(p, "big"), act) : make("div", { className: "more bare" }, act);
 }
 
