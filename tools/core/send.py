@@ -11,15 +11,15 @@ import subprocess
 import tempfile
 
 from . import layout
-from .build import Unreadable, fetch_pin, fresh, git_env
+from .build import Unreadable, fetch_pin, fresh, git_env, run
 from .unit import Problem
 
 
-def source_text(pin, owners, was=None, sent=None):
+def source_text(pin, owners, was=None, sent=None, porter=None):
     out = "# Written when the port is sent. The whole port is there, at that commit. This folder has what a person can read of it.\n"
     if owners:
         out += f"owners = {json.dumps(list(owners))}\n"
-    more = {**({"was": was} if was else {}), **({"sent": sent} if sent else {})}
+    more = {**({"was": was} if was else {}), **({"sent": sent} if sent else {}), **({"porter": porter} if porter else {})}
     return out + "".join(f"{k} = {json.dumps(v)}\n" for k, v in {**pin, **more}.items())
 
 
@@ -69,20 +69,27 @@ def bring_in(root, pin, kind="ports", name=None, owners=()):
         t = pathlib.Path(t)
         cache = t / "cache"
         new = fetch_pin(pin, kind, name, t / "new", cache)
+        if "repo" in pin:
+            pin = {**pin, "tree": run("git", "-C", t / "new", "rev-parse", f"{pin['commit']}:{new.id}", quiet=True, env=git_env()).strip()}
         u = type(new)(new.name, root)
         if new.kind == "ports":
             new.info()  # says what's wrong with port.json now rather than later
         layout.lay_out(new, t / "theirs", cache)
         fresh(t / "base")
-        was, old_pin, sent, notes = {}, {}, None, []
+        was, old_pin, sent, notes, porter, before = {}, {}, None, [], None, ""
         if u.exists:
-            was, old_pin = u.source(), u.pin()
+            was, old_pin, before = u.source(), u.pin(), u.origin()
             # what was sent last time isn't always what's pinned: see below
-            last = {**old_pin, "commit": was["sent"]} if was.get("sent") else old_pin
+            last = {"repo": u.origin(), "commit": was["sent"]} if was.get("sent") else old_pin
             shutil.copytree(u.path, t / "ours")
             try:
-                if last:
-                    layout.lay_out(fetch_pin(last, u.kind, u.name, t / "old", cache), t / "base", cache)
+                try:
+                    if last:
+                        layout.lay_out(fetch_pin(last, u.kind, u.name, t / "old", cache), t / "base", cache)
+                except Unreadable:
+                    if last is old_pin or not was.get("porter"):
+                        raise
+                    layout.lay_out(fetch_pin(old_pin, u.kind, u.name, t / "old", cache), t / "base", cache)  # we have our own copy
             except Unreadable:  # the old repo is gone. What's here is then the best "before" there is
                 shutil.copytree(u.path, t / "base", dirs_exist_ok=True)
                 notes.append("The version PortMaster has came from a repo that's gone, so fixes the crew made to it since can't be told apart and may be undone here. "
@@ -90,16 +97,17 @@ def bring_in(root, pin, kind="ports", name=None, owners=()):
         (t / "ours").mkdir(exist_ok=True)
         listed = (t / "theirs" / layout.FILES)
         listed = listed.read_text("utf-8") if listed.is_file() else ""
-        if u.exists and old_pin and "repo" in pin and old_pin.get("repo") == pin["repo"] and layout.read_list(t / "base") == layout.read_list(t / "theirs"):
+        if u.exists and old_pin and "repo" in pin and u.origin() == pin["repo"] and layout.read_list(t / "base") == layout.read_list(t / "theirs"):
             # Only readable files changed, and those are here: the port stays pinned where it is, so a new text doesn't make a new zip
             sent = pin["commit"] if pin["commit"] != old_pin["commit"] else None
+            porter = was.get("porter")
             pin = old_pin
         for side in ("base", "ours", "theirs"):
             for f in layout.OURS:
                 (t / side / f).unlink(missing_ok=True)
         clash = merge(t / "base", t / "ours", t / "theirs", t / "result")
         keep = was.get("owners") or []
-        moved = pin is not old_pin and pin.get("repo", pin.get("zip")) != old_pin.get("repo", old_pin.get("zip"))
+        moved = pin is not old_pin and pin.get("repo", pin.get("zip")) != before
         if not keep or moved and not set(owners) & set(keep):
             keep = list(owners)  # it lives with somebody else from now on. The comment on the pull request says so first
         if u.exists:
@@ -108,7 +116,7 @@ def bring_in(root, pin, kind="ports", name=None, owners=()):
         shutil.copytree(t / "result", u.path)
         if listed:
             (u.path / layout.FILES).write_text(listed, "utf-8")
-        (u.path / "source.toml").write_text(source_text(pin, keep, was.get("was") if pin is old_pin else None, sent), "utf-8")
+        (u.path / "source.toml").write_text(source_text(pin, keep, was.get("was") if pin is old_pin else None, sent, porter), "utf-8")
     return u, clash, notes
 
 

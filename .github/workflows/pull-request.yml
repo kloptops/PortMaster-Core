@@ -32,6 +32,7 @@ jobs:
       build: ${{ steps.check.outputs.build }}
       reuse: ${{ steps.check.outputs.reuse }}
       compile: ${{ steps.check.outputs.compile }}
+      copy: ${{ steps.check.outputs.copy }}
     steps:
       - uses: actions/checkout@v7
         with: {ref: main, persist-credentials: false}
@@ -45,6 +46,7 @@ jobs:
         run: .github/pmcheck.sh
       - if: steps.pr.outputs.number
         id: check
+        env: {HAS_DATA: "${{ secrets.DATA_KEY && 'yes' || '' }}"}
         run: python3 -m core.ci check --pr "${{ steps.pr.outputs.number }}" --pr-dir pr --out report.json
       - if: steps.pr.outputs.number
         uses: actions/upload-artifact@v7
@@ -61,6 +63,21 @@ jobs:
       - uses: actions/download-artifact@v8
         with: {name: report}
       - run: python3 -m core.ci report --pr "${{ needs.check.outputs.pr }}" --report report.json
+
+  copy:   # into PortMaster's own data repo, once the crew has read it. Then all of this runs again, and builds from there
+    needs: [check, report]
+    if: needs.check.outputs.copy != '[]' && needs.check.outputs.copy != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    permissions: {contents: write, pull-requests: read, issues: read, actions: write}
+    steps:
+      - uses: actions/checkout@v7
+        with: {ref: main, persist-credentials: false}
+      - uses: actions/checkout@v7
+        with: {ref: "${{ needs.check.outputs.sha }}", path: pr, allow-unsafe-pr-checkout: true}
+      - env: {DATA_KEY: "${{ secrets.DATA_KEY }}", UNITS: "${{ needs.check.outputs.copy }}"}
+        run: python3 -m core.ci copy --pr "${{ needs.check.outputs.pr }}" --pr-dir pr --sha "${{ needs.check.outputs.sha }}" --units "$UNITS"
+      - run: gh workflow run pull-request.yml -f pr="${{ needs.check.outputs.pr }}"
 
   compile:
     name: Compile ${{ matrix.name }}

@@ -1,0 +1,20 @@
+# After a merge: brings PortMaster's own data repos (data.toml) up to date with what's here, and removes the branches of closed pull requests.
+# It only moves files, nothing from a port is run.
+name: Data repos
+on:
+  push:
+    branches: [main]
+    paths: ["ports/**", "runtimes/**", "includes/**"]
+  schedule: [{cron: "23 17 * * *"}]   # and once a day, for pull requests that were closed without merging
+permissions: {contents: read, pull-requests: read, issues: read}
+concurrency: {group: data-repos}
+jobs:
+  land:
+    if: ${{ !github.event.repository.fork }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+        with: {fetch-depth: 0, filter: "blob:none", persist-credentials: false}
+      - env: {DATA_KEY: "${{ secrets.DATA_KEY }}", GH_TOKEN: "${{ github.token }}", PYTHONPATH: tools, BEFORE: "${{ github.event.before }}"}
+        run: '[ -z "$DATA_KEY" ] && echo "there is no DATA_KEY yet" || python3 -m core.ci land --before "${BEFORE:-0}" --after "$GITHUB_SHA"'

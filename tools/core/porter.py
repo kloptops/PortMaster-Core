@@ -243,7 +243,7 @@ def cmd_pull(a):
     if u.exists and git("status", "--porcelain", "--", u.id):
         raise Problem("you have changes to it that aren't saved: ./port share first, so nothing gets lost")
     new = not u.exists
-    from_me = theirs.pin().get("repo", "").lower().removesuffix(".git") == f"https://github.com/{my_repo()}".lower() if not new else False
+    from_me = theirs.origin().lower().removesuffix(".git") == f"https://github.com/{my_repo()}".lower() if not new else False
     if not from_me:  # somebody else's port, or a legacy one, or somebody else updated yours: all of it
         if not new:
             shutil.rmtree(u.path)

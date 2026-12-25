@@ -87,12 +87,19 @@ class Unit:
         return self.toml("source.toml")
 
     def pin(self):
-        return {k: v for k, v in self.source().items() if k not in ("owners", "was", "sent")}
+        return {k: v for k, v in self.source().items() if k not in ("owners", "was", "sent", "porter")}
+
+    def origin(self):
+        """Whose it is: the porter's repo or zip, also when the files come from our own copy (data.py)"""
+        s = self.source()
+        return s.get("porter") or s.get("repo") or s.get("zip") or ""
 
     def identity(self):
         """The pin as it counts for the build hash. A repo that was rescued (see backup.py) has the same commit at a new address, with the
         old one in `was`: still the same port, so nobody is told to update."""
         s = self.source()
+        if s.get("tree"):  # the folder's own fingerprint: the same port, in whichever repo it is
+            return {"tree": s["tree"]}
         return {**self.pin(), **({"repo": s["was"]} if s.get("was") else {})}
 
     def recipe(self):
@@ -313,9 +320,9 @@ def source_problems(u, bad):
         s = u.pin()
     except Problem as e:
         return bad("source.toml", str(e), "Send the port again: that writes this file.")
-    repo = GITHUB.match(str(s.get("repo"))) and SHA1.match(str(s.get("commit"))) and set(s) == {"repo", "commit"}
-    zipped = str(s.get("zip")).startswith("https://github.com/") and SHA256.match(str(s.get("sha256"))) and set(s) == {"zip", "sha256"}
-    if not repo and not zipped:
+    repo = GITHUB.match(str(s.get("repo"))) and SHA1.match(str(s.get("commit"))) and set(s) - {"tree"} == {"repo", "commit"}
+    zipped = str(s.get("zip")).startswith("https://github.com/") and SHA256.match(str(s.get("sha256"))) and set(s) - {"tree"} == {"zip", "sha256"}
+    if not repo and not zipped or not SHA1.match(str(s.get("tree", "a" * 40))):
         bad("source.toml", "doesn't say where the port is", "Send the port again: that writes this file.")
 
 

@@ -13,6 +13,8 @@ Every pull request has one comment from the robot. Its first line says where thi
 - **Comment and suggest as always.** Press the ± button on a line. You can also push a fix to the branch: it stays when the porter sends the next version.
 - **Everything that changed is in "Files changed",** compared with what PortMaster has now. It doesn't matter if it comes from another person or another repo.
 - **`files.txt` has a line for every file you can't read,** like programs, fonts and archives. `a.zip > b.so` is `b.so` inside `a.zip`. A line that changed is a file that changed.
+- **Files you can't read here** (pictures inside the game, big files) are in our data repo once `build` is on: "Every file that changes" in the comment goes there. Comment on the
+  pull request here, not there.
 - **Start with "Look at these first"** in the comment: new owners, programs nobody else ships, archives nobody can open, and lines that go online or change the device.
 - **Before adding `build`,** read `build.sh` and the patches if there are any. They run on GitHub's computers with no access to anything of ours,
   but testers will install what they make.

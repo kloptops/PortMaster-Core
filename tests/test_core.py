@@ -15,7 +15,7 @@ import unittest.mock
 import zipfile
 
 sys.path.insert(0, str(pathlib.Path(__file__).parents[1] / "tools"))
-from core import backup, build, check, ci, gh, index, layout, legacy, listing, porter, send, unit  # noqa: E402
+from core import backup, build, check, ci, data, gh, index, layout, legacy, listing, porter, send, unit  # noqa: E402
 
 REPO, NEW = "https://github.com/someone/my-ports", "https://github.com/PortsMaster/PortMaster-New"
 INFO = {"version": 4, "name": "mygame.zip", "items": ["My Game.sh", "mygame"], "items_opt": [],
@@ -75,7 +75,7 @@ class Sending(Case):
         u, clash = self.send(c)
         self.assertEqual({u.rel(p) for p in u.files()}, {"port.json", "README.md", "gameinfo.xml", "screenshot.jpg", "My Game.sh", "mygame/mygame.gptk", "build.sh", "build.toml", "patches/x/1.patch", "source.toml", "files.txt"})
         self.assertEqual(list(layout.read_list(u.path)), ["mygame/data.bin"])
-        self.assertEqual(u.source(), {"owners": ["someone"], "repo": REPO, "commit": c})
+        self.assertEqual(u.source(), {"owners": ["someone"], "repo": REPO, "commit": c, "tree": self.git("rev-parse", f"{c}:ports/mygame")})
         self.assertEqual(clash, [])
 
     def test_a_reviewers_fix_survives_the_next_version(self):
@@ -428,6 +428,111 @@ class Index(Case):
         self.assertTrue(p["whole"].startswith(REPO + "/tree/") and p["whole"].endswith("/ports/mygame"))
         self.assertEqual(p["picture"], "https://raw.githubusercontent.com/them/core/main/ports/mygame/screenshot.jpg")
         self.assertTrue((self.t / "web/index.html").is_file())
+
+class DataRepos(Case):
+    """Our own copies of the ports' files"""
+    HOME = "https://github.com/someone/data-01"
+
+    def setUp(self):
+        super().setUp()
+        self.data = self.t / "someone/data-01"
+        subprocess.run(["git", "init", "-q", "--bare", "-b", "main", str(self.data)], check=True)
+        for k in ("uploadpack.allowAnySHA1InWant", "uploadpack.allowFilter"):
+            subprocess.run(["git", "-C", str(self.data), "config", k, "true"], check=True)
+        first = self.t / "first"
+        subprocess.run(["git", "init", "-q", "-b", "main", str(first)], check=True)
+        write(first, {"README.md": "Data", "ports/other/other/x.bin": "somebody else's"})
+        for a in (["add", "-A"], ["-c", "user.name=t", "-c", "user.email=t@t", "commit", "-qm", "first"], ["push", "-q", str(self.data), "main"]):
+            subprocess.run(["git", "-C", str(first), *a], check=True)
+        p = unittest.mock.patch.object(data, "repos", lambda root=None: [self.HOME]); p.start(); self.addCleanup(p.stop)
+
+    def there(self, rev="main"):
+        out = subprocess.run(["git", "-C", str(self.data), "ls-tree", "-r", "--name-only", rev], capture_output=True, text=True, check=True).stdout.split("\n")
+        return [n for n in out if n]
+
+    def show(self, name, rev="main"):
+        return subprocess.run(["git", "-C", str(self.data), "show", f"{rev}:{name}"], capture_output=True, check=True).stdout
+
+    def reachable(self, repo, commit):
+        return subprocess.run(["git", "-C", str(self.data), "merge-base", "--is-ancestor", commit, "main"], capture_output=True).returncode == 0
+
+    def test_the_whole_life_of_a_port(self):
+        c = self.push(**{"mygame/.gitattributes": "* linguist-generated\n", "mygame/crlf.txt": "a\r\nb\r\n"})
+        u, _ = self.send(c)
+        before, tree = u.build_hash(), u.source()["tree"]
+        self.assertEqual(data.copy(u, "pr-7", "My Game", self.core), self.HOME)
+        s = u.source()
+        self.assertEqual((s["repo"], s["tree"], s["porter"], s["owners"]), (self.HOME, tree, REPO, ["someone"]))
+        self.assertEqual(u.build_hash(), before)  # the same port: nothing has to be built or tested again
+        self.assertIn("ports/other/other/x.bin", self.there("pr-7"))
+        self.assertEqual(self.show("ports/mygame/mygame/crlf.txt", "pr-7"), b"a\r\nb\r\n")
+        self.assertNotIn("ports/mygame/port.json", self.there())  # not before it's merged
+        # the porter's repo is gone, and it still builds
+        self.repo.rename(self.t / "gone")
+        build.build(u, self.t / "out")
+        self.assertIn("mygame/data.bin", zipfile.ZipFile(self.t / "out/mygame.zip").namelist())
+        # merged, with a better text from the crew
+        write(u.path, {"README.md": "better"})
+        self.assertTrue(data.land(u, self.reachable, self.core))
+        self.assertEqual((self.show("ports/mygame/README.md"), self.show("ports/other/other/x.bin")), (b"better", b"somebody else's"))
+        self.assertTrue(self.reachable(None, s["commit"]))
+        data.forget(self.HOME, ["pr-7"])
+        self.assertEqual(data.branches(self.HOME), {})
+        self.assertFalse(data.land(u, self.reachable, self.core))  # nothing new
+        # only a text is fixed later
+        write(u.path, {"README.md": "better still"}); (u.path / "mygame/mygame.gptk").unlink()
+        self.assertTrue(data.land(u, self.reachable, self.core))
+        self.assertEqual((self.show("ports/mygame/README.md"), "ports/mygame/mygame/mygame.gptk" in self.there()), (b"better still", False))
+        self.assertEqual(u.build_hash() == before, False)  # the controls count, the text doesn't
+        # and the porter sends the next version
+        (self.t / "gone").rename(self.repo)
+        u, clash = self.send(self.push(**{"mygame/data.bin": b"\2"}))
+        self.assertEqual((u.source()["repo"], u.source()["owners"], clash, (u.path / "README.md").read_text()), (REPO, ["someone"], [], "better still"))
+        data.copy(u, "pr-9", "My Game 2", self.core); data.land(u, self.reachable, self.core)
+        self.assertEqual((self.show("ports/mygame/mygame/data.bin"), self.show("ports/mygame/README.md")), (b"\2", b"better still"))
+
+    def test_only_a_text_from_the_porter_moves_nothing(self):
+        u, _ = self.send(self.push())
+        data.copy(u, "pr-1", "x", self.core); data.land(u, self.reachable, self.core)
+        before = u.build_hash()
+        c = self.push(**{"README.md": "a new text"})
+        u, _ = self.send(c)
+        self.assertEqual((u.build_hash(), u.source()["repo"], u.source()["sent"], u.source()["porter"], (u.path / "README.md").read_text()), (before, self.HOME, c, REPO, "a new text"))
+
+    def test_somebody_changed_the_copy(self):
+        u, _ = self.send(self.push())
+        data.copy(u, "pr-1", "x", self.core)
+        f = u.path / "source.toml"
+        f.write_text(f.read_text().replace(u.source()["tree"], "b" * 40))
+        with self.assertRaisesRegex(unit.Problem, "isn't the port that was sent"):
+            build.build(u, self.t / "out")
+
+    def test_a_zip_with_a_file_too_big_for_github(self):
+        whole_port(self.t / "w", **{"mygame/data.bin": os.urandom(3000)})
+        build.build(unit.Port("mygame", self.t / "w"), self.t / "out")
+        z = self.t / "out/mygame.zip"
+        digest = unit.file_hash(z)
+        real = build.download
+        with unittest.mock.patch.object(build, "download", lambda url, d, cache: z if d == digest else real(url, d, cache)), unittest.mock.patch.object(data, "BIG", 1000):
+            u, _, _ = send.bring_in(self.core, {"zip": "https://github.com/x/y/releases/download/1/mygame.zip", "sha256": digest}, owners=["someone"])
+            data.copy(u, "pr-3", "x", self.core)
+        self.assertIn("ports/mygame/mygame/data.bin.part.003", self.there("pr-3"))
+        build.build(u, self.t / "out2")
+        self.assertEqual(unit.file_hash(self.t / "out2/mygame.zip"), digest)
+
+    def test_what_a_recipe_downloads_is_kept_too(self):
+        big = os.urandom(5000)
+        digest = unit.sha256(big)
+        write(self.t, {"big.bin": big})
+        c = self.push(**{"build.toml": f'[files]\n"mygame/big.bin" = {{url = "https://gone.example/big.bin", sha256 = "{digest}"}}\n'})
+        real = build.download
+        with unittest.mock.patch.object(build, "download", lambda url, d, cache: self.t / "big.bin" if d == digest else real(url, d, cache)), unittest.mock.patch.object(data, "BIG", 2000):
+            u, _ = self.send(c)
+            data.copy(u, "pr-4", "x", self.core)
+        data.land(u, self.reachable, self.core)
+        self.assertIn(f"files/{digest}/003", self.there())
+        build.build(u, self.t / "out")  # https://gone.example doesn't exist
+        self.assertEqual(zipfile.ZipFile(self.t / "out/mygame.zip").read("mygame/big.bin"), big)
 
 
 class Texts(Case):

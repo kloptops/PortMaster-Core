@@ -433,7 +433,30 @@ def fetch_pin(pin, kind, name, work, cache):
     got = KINDS[kind](name, work)
     if not got.exists:
         raise Problem(f"{pin['repo']} has no {kind}/{name}/ at that commit")
+    if pin.get("tree") and run("git", "-C", work, "rev-parse", f"{pin['commit']}:{kind}/{name}", quiet=True, env=git_env()).strip() != pin["tree"]:
+        raise Problem(f"{kind}/{name} in {pin['repo']} isn't the port that was sent")
+    from . import data
+    if pin["repo"] in data.repos():
+        kept_files(got, pin, work.parent / (work.name + ".files"), cache)
     return got
+
+
+def kept_files(u, pin, work, cache):
+    """What the recipe's [files] downloads, from our own copy of it: then it doesn't matter if it's gone from where the porter had it"""
+    for f in u.recipe().get("files", {}).values():
+        to = cache / f["sha256"]
+        if to.is_file():
+            continue
+        checkout(pin["repo"], pin["commit"], work, only=[f"files/{f['sha256']}"])
+        parts = sorted((work / "files" / f["sha256"]).glob("*"))
+        if parts:
+            cache.mkdir(parents=True, exist_ok=True)
+            with open(str(to) + ".part", "wb") as w:
+                for p in parts:
+                    with open(p, "rb") as r:
+                        shutil.copyfileobj(r, w)
+            pathlib.Path(str(to) + ".part").rename(to)  # download() checks it before it's used
+        shutil.rmtree(work)
 
 
 def get_from_repos(recipe, stage, work):

@@ -13,8 +13,8 @@ def entry(u, records, repo):
     info, s = u.info(), u.source()
     attr = info.get("attr", {})
     zipped = records.get(u.outputs()[0], {})
-    web = s.get("repo", "").removesuffix(".git")
-    whole = f"{web}/tree/{s.get('sent') or s['commit']}/{u.id}" if web else s.get("zip", "")
+    web = u.origin().removesuffix(".git") if "repo" in s else ""
+    whole = f"{s['repo'].removesuffix('.git')}/tree/{s['commit']}/{u.id}" if web else s.get("zip", "")
     e = {"id": u.id, "title": attr.get("title") or info["name"], "by": attr.get("porter") or [], "genres": attr.get("genres") or [], "about": " ".join((attr.get("desc") or "").split())[:260],
          "updated": zipped.get("date_updated", ""), "zip": zipped.get("url", ""), "whole": whole, "from": web.removeprefix("https://github.com/") if s.get("owners") else ""}
     shot = (attr.get("image") or {}).get("screenshot")

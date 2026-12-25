@@ -16,7 +16,7 @@ import tempfile
 
 from urllib.parse import quote
 
-from . import build as builder, check as checker, layout, listing, send
+from . import build as builder, check as checker, data, layout, listing, send
 from .gh import REPO, SERVER, api, gh, hidden, hide, output, pages, plain, summary
 from .unit import KINDS, LISTING, SHA1, Problem, every, file_hash, names_taken, problems, unit
 
@@ -124,7 +124,11 @@ def cmd_check(a):
     go = matrix and BUILD in pr["labels"] and not unread(units, state)
     reuse = reusable(matrix, a.pr_dir, known) if go else {}
     wholes = {i: builder.whole(unit(i, a.pr_dir), pathlib.Path(a.pr_dir) / ".work/whole" / i, pathlib.Path(a.pr_dir) / ".work/cache") for i in matrix} if go else {}
-    output(matrix=matrix, build="true" if go else "false", reuse=reuse, compile=to_compile(wholes.values(), reuse))
+    # Our own copy first (data.py): then this runs again and builds from that. A pull request from somebody's fork can't be changed by us.
+    away = [i for i in matrix if data.repos() and not data.ours(unit(i, a.pr_dir))] if go and os.environ.get("HAS_DATA") and pr["head_repo"] == REPO else []
+    if away:
+        go, reuse, wholes = False, {}, {}
+    output(copy=away, matrix=matrix, build="true" if go else "false", reuse=reuse, compile=to_compile(wholes.values(), reuse))
     for u in units:
         print(u["id"], "|", "zip: " + str(u["zip"]), "|", checker.words(u["findings"]))
 
@@ -172,12 +176,13 @@ def review(old, u, root):
                 engines.append([name, f"{web}/compare/{o['rev']}...{s['rev']}" if same else f"{web}/tree/{s['rev']}" if "github.com" in web else web, "changes" if same else "new"])
             elif "url" in s and s.get("sha256") != o.get("sha256"):
                 engines.append([name, s["url"], "new"])
-    out = {"owners": before.get("owners", []), "owners_now": after.get("owners", []), "from": before.get("repo") or before.get("zip") or "", "to": after.get("repo") or after.get("zip") or "",
+    out = {"owners": before.get("owners", []), "owners_now": after.get("owners", []), "from": old.origin() if old.exists else "", "to": u.origin(),
            "rows": rows, "counts": {k: len(v) for k, v in diff.items()}, "engines": engines, "online": now.get("online", "") if now.get("online") != was.get("online") else "", "includes": now.get("include", []) if now.get("include") != was.get("include") else [],
            "look": [list(x) for x in layout.worth_a_look(old.path if old.exists else None, u.path)][:25],
            "readable": {"added": sorted(b.keys() - a.keys())[:60], "removed": sorted(a.keys() - b.keys())[:60], "changed": sorted(n for n in a.keys() & b.keys() if a[n] != b[n])[:60]}}
     if after.get("repo"):
-        web, at = after["repo"].removesuffix(".git"), after.get("sent") or after["commit"]
+        # the pinned copy: when only texts changed since, those are here
+        web, at = after["repo"].removesuffix(".git"), after["commit"]
         out.update(whole=f"{web}/tree/{at}/{u.id}", at=f"{web}/blob/{at}/{u.id}")
     else:
         out["whole"] = after.get("zip", "")
@@ -354,7 +359,9 @@ def comment_text(pr, state, status):
             out += [f"#### {title}", "Removed from PortMaster by this pull request.", ""]
             continue
         need = {None: "The zip people have stays the same: nobody is asked to update.", "new": "It needs a zip.", "changed": "It needs a new zip."}[u.get("zip")]
-        out += [f"#### {title}", need + (f" [The whole port]({u['whole']})" if u.get("whole") else ""), "", *review_lines(u, pr, state)]
+        ours = next((r for r in data.repos() if (u.get("whole") or "").startswith(r + "/")), None)
+        every_file = f" [Every file that changes]({ours}/compare/main...pr-{pr['number']}), or [the whole port]({u['whole']})." if ours and not pr.get("merged") else f" [The whole port]({u['whole']})" if u.get("whole") else ""
+        out += [f"#### {title}", need + every_file, "", *review_lines(u, pr, state)]
         b = state.get("builds", {}).get(u["id"])
         if b and u.get("zip"):
             old = b["build_hash"] != u.get("build_hash")
@@ -505,6 +512,44 @@ def cmd_build_failed(a):
 
 # --- builds -----------------------------------------------------------------------------------------------------------
 
+def cmd_copy(a):
+    """The crew has read it: puts the ports of a pull request in our own data repos, and pins those copies. The pull request's branch is ours."""
+    pr = pr_info(a.pr)
+    if pr["sha"] != a.sha or pr["head_repo"] != REPO:
+        print("the pull request has moved on"); return
+    root, git = pathlib.Path(a.pr_dir), lambda *x: builder.run("git", "-C", a.pr_dir, *x, quiet=True)
+    for i in json.loads(a.units):
+        u = unit(i, root)
+        home = data.copy(u, f"pr-{a.pr}", f"{pr['title']}\n\nFrom {u.origin()}\nSent in {SERVER}/{REPO}/pull/{a.pr}", HERE)
+        git("add", "--", f"{i}/source.toml")
+        print(f"{i} is in {home}")
+        used = (api(f"repos/{home.removeprefix('https://github.com/')}", ok404=True) or {}).get("size", 0) * 1024
+        if used > data.FULL * .85:
+            print(f"::warning::{home} has {used / 1024 ** 3:.1f} GB. Time to make the next one and add it to data.toml")
+    git("-c", "user.name=github-actions[bot]", "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com", "commit", "-qm", "Our own copy of the files")
+    git("push", "-q", "origin", f"HEAD:refs/heads/{pr['branch']}")
+
+
+def cmd_land(a):
+    """After a merge: our data repos get the ports as they are here now, and lose the branches of pull requests that are closed"""
+    known = data.repos(HERE)
+    changed = builder.run("git", "-C", HERE, "diff", "--name-only", a.before, a.after, quiet=True).splitlines() if a.before.strip("0") else []
+    reachable = lambda repo, commit: (api(f"repos/{repo.removeprefix('https://github.com/')}/compare/main...{commit}", ok404=True) or {}).get("status") in ("behind", "identical")
+    for i in sorted({"/".join(n.split("/")[:2]) for n in changed if n.split("/")[0] in KINDS and n.count("/") > 1}):
+        u = unit(i, HERE)
+        if u.exists and data.ours(u, HERE):
+            print(i, "updated" if data.land(u, reachable, HERE) else "is the same already")
+    for home in known:
+        done = []
+        for branch, n in data.branches(home).items():
+            pr = api(f"repos/{REPO}/pulls/{n}", ok404=True) or {}
+            if pr.get("merged") and not reachable(home, branch):
+                print(f"::warning::{home} still has to get what was merged from {branch}")  # main has to have it before the branch goes
+            elif pr.get("state") == "closed":
+                done.append(branch)
+        data.forget(home, done)
+
+
 def cmd_compile(a):
     """Compiles one architecture of one unit. This runs its build.sh, so: no secrets here."""
     builder.compile_for(unit(a.unit, a.dir), a.arch, a.out)
@@ -580,7 +625,7 @@ def cmd_publish_pr(a):
     todo.sort(key=lambda t: t[0].kind, reverse=True)  # runtimes first, so ports can link to them
     for u, about, folder in todo:
         tag = f"pr-{pr['number']}-{u.name}-{a.run}"
-        same = porters_build(u, about, {u.pin().get("repo", "").replace("https://github.com/", "").removesuffix(".git"), hidden(pr["body"], "sent").get("repo", ""), pr["head_repo"]})
+        same = porters_build(u, about, {u.origin().replace("https://github.com/", "").removesuffix(".git"), hidden(pr["body"], "sent").get("repo", ""), pr["head_repo"]})
         needs = []
         for r in about.get("runtimes") or []:
             r = r if r.endswith(".squashfs") else r + ".squashfs"
@@ -888,7 +933,7 @@ def cmd_release(a):
 def main():
     p = argparse.ArgumentParser()
     s = p.add_subparsers(dest="cmd", required=True)
-    for name, *args in (("pr", "--pr", "--sha"), ("check", "--pr", "--pr-dir", "--out"), ("report", "--pr", "--report"), ("build-failed", "--pr", "--sha"), ("compile", "unit", "arch", "--dir", "--out"), ("build", "unit", "--dir", "--out", "--commit"),
+    for name, *args in (("pr", "--pr", "--sha"), ("check", "--pr", "--pr-dir", "--out"), ("report", "--pr", "--report"), ("build-failed", "--pr", "--sha"), ("compile", "unit", "arch", "--dir", "--out"), ("copy", "--pr", "--pr-dir", "--sha", "--units"), ("land", "--before", "--after"), ("build", "unit", "--dir", "--out", "--commit"),
                         ("publish-pr", "--pr", "--pr-dir", "--builds", "--sha", "--run"), ("plan-ports", "--dir"), ("publish-ports", "--dir", "--builds", "--sha", "--run", "--core"),
                         ("what",), ("send", "--link", "--by", "--dir", "--out"), ("open", "--sent", "--issue", "--link", "--branch", "--crew"), ("sorry", "--issue", "--file", "--update"), ("release",)):
         q = s.add_parser(name)
