@@ -7,6 +7,7 @@
   --line: light-dark(#b9bfc4, #3d4349); --orange: #f49519; --onorange: #1c1204; --link: light-dark(#1d5573, #8cc4e2);
 }
 * { box-sizing: border-box }
+[hidden] { display: none !important }
 html { scroll-padding-top: var(--finder, 9.5rem) }
 body { margin: 0; background: var(--deck); color: var(--ink); font: 400 1.0625rem/1.45 Barlow, sans-serif }
 a { color: var(--link); text-underline-offset: .18em }

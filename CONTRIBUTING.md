@@ -90,7 +90,10 @@ reviewers will ask about one nobody can open.
 **Really big files.** GitHub refuses files over 100 MB. `./port share` takes care of that: it splits them into parts (`data.pak.part.001`, `.002`...), and tells git to
 leave the whole file alone with a `.gitignore`. Keep working on the whole file. The parts are joined again before the zip is made, so players never see them.
 
-In the browser GitHub takes files up to 25 MB. For bigger ones use `./port share`, or attach them to a release of your repo and list them in `build.toml`:
+In the browser GitHub takes files up to 25 MB. [This page](https://kloptops.github.io/PortMaster-Core/split.html) splits bigger ones on your own computer, and then you upload the
+parts. The robot tells you if one is missing, or left from an older version.
+
+You can also attach a file to a release of your repo and list it in `build.toml`:
 
 ```toml
 [files]

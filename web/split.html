@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Split a big file</title>
+<meta name="description" content="Cut a file that's too big for GitHub's website into parts, on your own computer.">
+<link rel="stylesheet" href="site.css">
+<style>
+#drop { display: block; max-width: 40rem; padding: 1.6rem 1rem; margin: 0 0 1.6rem; background: var(--sheet); border: 3px dashed var(--ink); border-radius: 4px; text-align: center; cursor: pointer }
+#drop.over { border-color: var(--orange); border-style: solid }
+#drop:focus-within { outline: 3px solid var(--orange); outline-offset: 2px }
+#drop input { position: absolute; opacity: 0; width: 1px; height: 1px }
+#drop span { display: block; margin-top: .6rem }
+.page h2 { font: 600 1.6rem/1.15 "Barlow Semi Condensed", sans-serif; margin: 1.8rem 0 .4rem; overflow-wrap: anywhere }
+.bar-of-parts { display: flex; gap: 4px; list-style: none; margin: .8rem 0 1rem; padding: 0; max-width: 40rem; flex-wrap: wrap }
+.bar-of-parts li { flex: 1 0 3.2rem; max-width: none }
+.bar-of-parts a { display: block; padding: .7rem 0; text-align: center; text-decoration: none; font-weight: 600; color: var(--ink); background: var(--sheet); border: 2px solid var(--ink); border-radius: 2px }
+.bar-of-parts a.saved { background: var(--orange); color: var(--onorange) }
+.warn { border-left: 6px solid var(--orange); padding: .3rem 1rem; max-width: 40rem }
+.warn p, .warn ul { margin: .3rem 0 }
+code { overflow-wrap: anywhere }
+</style>
+<header class="bar"><nav aria-label="Pages">
+  <a href="./">PortMaster ports</a>
+  <a href="./">Find</a>
+  <a href="start.html">Start</a>
+  <a href="works.html">In the works</a>
+  <a href="guide.html">Guide</a>
+</nav></header>
+<main class="page">
+  <h1>Split a big file</h1>
+  <p>GitHub's website only takes files up to 25 MB. This page cuts a bigger one into parts that fit, and they're joined again when the zip is made. It happens in your browser: the file isn't sent anywhere.</p>
+  <label id="drop"><input type="file" id="file" multiple><b class="do">Choose a file</b><span>or drop it here</span></label>
+  <div id="files" aria-live="polite"></div>
+  <section id="next" hidden>
+    <h2>Now put the parts on GitHub</h2>
+    <label class="field"><span>The folder the file belongs in</span><input id="to" placeholder="you/my-ports/ports/mygame/mygame" autocapitalize="off" spellcheck="false" autocomplete="off"></label>
+    <div id="old" class="warn" role="status" hidden></div>
+    <p><a class="do" id="upload" target="_blank" rel="noopener">Open that folder's upload page</a></p>
+    <p>Drag in all the parts at once, but not the whole file, and don't rename them. Then press the green button at the bottom.</p>
+  </section>
+  <p class="hint">With <code>./port share</code> you don't need this page: it splits big files by itself.</p>
+</main>
+<script>
+const $ = s => document.querySelector(s), MB = 1048576, LIMIT = 25 * MB;
+const mb = n => (n / MB < 10 ? (n / MB).toFixed(1) : Math.round(n / MB)) + " MB";
+const el = (tag, set, ...inside) => { const e = Object.assign(document.createElement(tag), set); e.append(...inside); return e };
+const files = new Map();  // name: how many parts
+
+// The last part is always smaller than the others: that's how the robot sees that none is missing
+function sizes(total) { let part = 24 * MB; if (total % part === 0) part -= MB; return { part, n: Math.ceil(total / part) } }
+
+function add(file) {
+  document.getElementById("f:" + file.name)?.remove();
+  files.delete(file.name);
+  const box = el("section", { id: "f:" + file.name }, el("h2", { textContent: file.name }));
+  $("#files").append(box);
+  if (file.size <= LIMIT) return box.append(el("p", { textContent: `It's ${mb(file.size)}, so it doesn't need splitting. Upload it as it is.` }));
+  const { part, n } = sizes(file.size), links = [];
+  if (n > 999) return box.append(el("p", { textContent: "That's too big to split." }));
+  files.set(file.name, n);
+  for (let i = 0; i < n; i++) {
+    const name = `${file.name}.part.${String(i + 1).padStart(3, "0")}`;
+    const a = el("a", { href: "#", textContent: i + 1, title: name });
+    a.setAttribute("aria-label", "Save part " + (i + 1));
+    a.onclick = e => { e.preventDefault(); save(file.slice(i * part, (i + 1) * part, "application/octet-stream"), name); a.classList.add("saved"); a.setAttribute("aria-label", `Part ${i + 1}, saved`) };
+    links.push(a);
+  }
+  const all = el("button", { className: "do", textContent: `Save the ${n} parts` });
+  all.onclick = async () => { all.disabled = true; for (const a of links) { a.click(); await new Promise(r => setTimeout(r, 700)) } all.disabled = false };
+  box.append(el("p", { textContent: `${mb(file.size)}, in ${n} parts. If your browser asks whether this page may save more than one file, allow it. If it saves only one, press the numbers one by one.` }),
+    el("ol", { className: "bar-of-parts" }, ...links.map(a => el("li", {}, a))), all);
+}
+
+function save(blob, name) {
+  const a = el("a", { href: URL.createObjectURL(blob), download: name });
+  document.body.append(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 120000);
+}
+
+function take(list) { for (const f of list) add(f); $("#next").hidden = !files.size; where() }
+
+let asked = 0;
+async function where() {
+  const m = $("#to").value.trim().replace(/^(https?:\/\/)?(www\.)?github\.com\//, "").replace(/\/(tree|upload|blob)\/main(?=\/|$)/, "").match(/^([\w.-]+\/[\w.-]+)((?:\/[^\/?#]+)*)\/?$/);
+  const up = $("#upload"), old = $("#old"), turn = ++asked;
+  old.hidden = true;
+  up.hidden = !m;
+  if (!m) up.removeAttribute("href");
+  if (!m) return;
+  const folder = m[2].slice(1).split("/").map(encodeURIComponent).join("/");
+  up.href = `https://github.com/${m[1]}/upload/main/${folder}`;
+  if (!files.size) return;
+  let there;
+  try { const r = await fetch(`https://api.github.com/repos/${m[1]}/contents/${folder}?ref=main`); there = r.ok ? await r.json() : [] } catch { return }
+  if (turn !== asked || !Array.isArray(there)) return;
+  const extra = there.filter(f => { const p = f.name.match(/^(.*)\.part\.(\d{3})$/); return p ? files.has(p[1]) && +p[2] > files.get(p[1]) : files.has(f.name) });
+  if (!extra.length) return;
+  old.replaceChildren(el("p", { textContent: "GitHub still has these from last time, and they don't belong to the new file. Delete them:" }),
+    el("ul", {}, ...extra.map(f => el("li", {}, el("a", { href: `https://github.com/${m[1]}/delete/main/${f.path.split("/").map(encodeURIComponent).join("/")}`, target: "_blank", rel: "noopener", textContent: f.name })))));
+  old.hidden = false;
+}
+
+let wait;
+$("#to").oninput = () => { clearTimeout(wait); $("#old").hidden = true; $("#upload").hidden = true; wait = setTimeout(where, 500) };
+$("#file").onchange = e => { take(e.target.files); e.target.value = "" };
+const drop = $("#drop");
+drop.ondragover = e => { e.preventDefault(); drop.classList.add("over") };
+drop.ondragleave = () => drop.classList.remove("over");
+drop.ondrop = e => { e.preventDefault(); drop.classList.remove("over"); take(e.dataTransfer.files) };
+$("#to").value = new URLSearchParams(location.search).get("to") || "";
+</script>
+</html>

@@ -95,9 +95,9 @@ def snapshot(work, folder):
 
 
 def split(work, path):
-    out = []
+    out, size = [], BIG if path.stat().st_size % BIG else BIG - 1  # the last one is always smaller: see unit.wrong_parts
     with open(path, "rb") as f, tempfile.TemporaryDirectory() as t:
-        while block := f.read(BIG):
+        while block := f.read(size):
             part = pathlib.Path(t) / "part"
             part.write_bytes(block)
             out.append(work.blob(part))

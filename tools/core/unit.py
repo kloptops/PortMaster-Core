@@ -368,6 +368,29 @@ def names_taken(core):
     return out
 
 
+def wrong_parts(files):
+    """[(file, what's wrong, what to do)] with files split into .part.001, .002... Every tool that splits makes all parts the same size and
+    the last one smaller. So one that's forgotten shows, and so does one that's left from an older version, and neither ends up in a zip."""
+    split, out = {}, []
+    for name, size in files.items():
+        if m := re.fullmatch(r"(.+)\.part\.(\d{3})", name):
+            split.setdefault(m[1], {})[int(m[2])] = size
+        elif m := re.fullmatch(r"(.+\.part)(?:\.(\d{3}))?(?: ?\(\d+\)|-\d+)(?:\.(\d{3}))?", name):
+            if n := m[2] or m[3]:
+                out.append((name, "got another name when it was saved", f"It has to be {m[1].split('/')[-1]}.{n}: delete this one, and upload it with that name."))
+    for name, parts in sorted(split.items()):
+        last, first = max(parts), parts.get(1)
+        missing = [n for n in range(1, last) if n not in parts]
+        short = [n for n in range(2, last) if parts.get(n, first) != first]
+        if missing:
+            out.append((f"{name}.part.{missing[0]:03d}", "isn't there" + (f", and neither are {len(missing) - 1} other parts" if len(missing) > 1 else ""), "Upload the missing parts."))
+        elif short or parts[last] > first:
+            out.append((name, "has parts that don't belong together, probably some from an older version", "Delete all its parts, and upload the new ones."))
+        elif parts[last] == first:
+            out.append((f"{name}.part.{last + 1:03d}", "isn't there: the end of the file is missing", "Upload the rest of the parts."))
+    return out
+
+
 def everything_wrong(u, core, entry, names=None):
     out = []
     bad = lambda file, message, fix, level="ERROR": out.append((level, file, message, fix))
@@ -381,6 +404,8 @@ def everything_wrong(u, core, entry, names=None):
             bad(u.rel(p), f"is {p.stat().st_size / 1048576:.0f} MB, and GitHub refuses files over 100 MB", "./port share splits it into parts. Without ./port: attach it to a release and list it under [files] in build.toml.")
     for n, why in awkward(u.rel(p) for p in files):
         bad(n, why, "Rename it.")
+    for n, why, fix in wrong_parts({u.rel(p): p.stat().st_size for p in files if ".part" in p.name and not p.is_symlink()}):
+        bad(n, why, fix)
     if entry:
         source_problems(u, bad)
         for p in files:

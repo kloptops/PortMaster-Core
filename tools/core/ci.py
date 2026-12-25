@@ -729,7 +729,12 @@ def send_link(core, u, tag):
     return f"{SERVER}/{core}/issues/new?template=send.yml&title=Send+{quote(u.name)}&link={SERVER}/{REPO}/releases/tag/{tag}"
 
 
-def left_to_do(u):
+def split_page(core, folder):
+    owner, _, name = core.partition("/")
+    return f"https://{owner.lower()}.github.io/{name}/split.html?to={REPO}/{quote(folder)}"
+
+
+def left_to_do(u, core):
     """What a porter still has to do before there's a zip, with a link to do it: [text]"""
     at = f"{SERVER}/{REPO}"
     out = []
@@ -737,7 +742,7 @@ def left_to_do(u):
         if level != "ERROR":
             continue
         there = (u.path / file).is_file()
-        link = f"[Open it]({at}/edit/main/{u.id}/{quote(file)})" if there else f"[Add it here]({at}/upload/main/{u.id})"
+        link = f"[Open it]({at}/edit/main/{u.id}/{quote(file)})" if there else f"[Add it here]({at}/upload/main/{quote(str(pathlib.PurePosixPath(u.id, file).parent))})"
         if there and "FILL THIS IN" in message:
             text = (u.path / file).read_text("utf-8", "replace")
             asks = [re.sub(r"\\(.)", r"\\1", t.strip(" .|")) for t in re.findall(r'FILL THIS IN: ((?:[^"<\\\n]|\\.)+)', text)]
@@ -748,7 +753,8 @@ def left_to_do(u):
         main = u.path / u.name
         mine = [p for p in main.rglob("*") if p.is_file() and p.name != ".gitkeep" and p.suffix != ".gptk"] if main.is_dir() else []
         if not mine:
-            out.append(f"**The game** isn't there yet. Its files go in `{u.name}/`, and their licenses in `{u.name}/licenses/`. [Put them here]({at}/upload/main/{u.id}/{u.name})")
+            out.append(f"**The game** isn't there yet. Its files go in `{u.name}/`, and their licenses in `{u.name}/licenses/`. [Put them here]({at}/upload/main/{u.id}/{u.name}). "
+                       f"Is one over 25 MB? [Split it first]({split_page(core, f'{u.id}/{u.name}')})")
     return out
 
 
@@ -769,7 +775,7 @@ def cmd_tell(a):
             continue
         u = unit(name, a.dir)
         title = plain(u.info()["attr"]["title"] if u.kind == "ports" else u.info()["name"])
-        todo = left_to_do(u)
+        todo = left_to_do(u, a.core)
         if releases is None:
             releases = pages(f"repos/{REPO}/releases")
         ready = next((r for r in releases if hidden(r["body"], "build").get("unit") == u.id), None)

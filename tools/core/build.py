@@ -182,9 +182,10 @@ def big_files(u, seen):
                 raise Problem(f"{u.id}/{name} was changed here, and on GitHub too. Keep one: delete {whole.name} to get GitHub's, or delete {whole.name}.part.* to keep yours. Then try again.")
             for p in parts:
                 p.unlink()
+            part = PART if whole.stat().st_size % PART else PART - 1  # the last one is always smaller: see unit.wrong_parts
             with open(whole, "rb") as f:
                 n = 0
-                while block := f.read(PART):
+                while block := f.read(part):
                     n += 1
                     whole.with_name(f"{whole.name}.part.{n:03d}").write_bytes(block)
             done.append(f"{name}: split into {n} parts, because GitHub refuses files over 100 MB. Keep working on {whole.name} itself")
