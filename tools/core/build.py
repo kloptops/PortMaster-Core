@@ -1,6 +1,7 @@
 """Makes the zip of a port, or the squashfs of a runtime: fetches what build.toml pins, compiles if there's a build.sh, puts it together."""
 import glob
 import gzip
+import http.client
 import json
 import os
 import pathlib
@@ -10,6 +11,8 @@ import subprocess
 import sys
 import tarfile
 import tempfile
+import time
+import urllib.error
 import urllib.request
 import zipfile
 
@@ -49,6 +52,22 @@ def git_env():
     return {**old, "GIT_ALLOW_PROTOCOL": os.environ.get("CORE_GIT_PROTOCOLS", "https"), "GIT_TERMINAL_PROMPT": "0", "GIT_LFS_SKIP_SMUDGE": "1"}
 
 
+WAITS = (5, 20, 60, 120)  # seconds: servers are away for a moment every day, and a build shouldn't fail over that
+AWAY = re.compile(r"could not resolve|couldn't connect|failed to connect|unreachable|timed out|connection (was )?(reset|refused)|early EOF|RPC failed|unexpected disconnect|returned error: (429|5\d\d)", re.I)
+
+
+def patiently(do, away):
+    """Tries again a few times if the server is away. away(problem): is it that, or is there no point?"""
+    for wait in (*WAITS, None):
+        try:
+            return do()
+        except Exception as e:
+            if wait is None or not away(e):
+                raise
+            say(f"  {str(e).strip().splitlines()[-1][:200]}\n  trying again in {wait} seconds")
+            time.sleep(wait)
+
+
 def fresh(path):
     if path.exists():
         shutil.rmtree(path)
@@ -61,7 +80,7 @@ def checkout(url, rev, dest, only=None):
     fresh(dest)
     env = git_env()
     run("git", "init", "-q", dest, quiet=True)
-    git = lambda *a: run("git", "-C", dest, *a, quiet=True, env=env)
+    git = lambda *a: patiently(lambda: run("git", "-C", dest, *a, quiet=True, env=env), lambda e: AWAY.search(str(e)))
     git("remote", "add", "origin", url)
     if only:
         git("config", "remote.origin.promisor", "true")
@@ -88,7 +107,8 @@ def download(url, digest, cache):
     say(f"getting {url}")
     cache.mkdir(parents=True, exist_ok=True)
     part = cache / (digest + ".part")
-    try:
+
+    def get():
         with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "portmaster-core"}), timeout=60) as r, open(part, "wb") as w:
             size = 0
             for block in iter(lambda: r.read(1 << 20), b""):
@@ -96,7 +116,12 @@ def download(url, digest, cache):
                 if size > BIG:
                     raise Problem(f"{url} is over 2 GB")
                 w.write(block)
-    except OSError as e:
+            if size < int(r.headers.get("Content-Length") or 0):
+                raise OSError("the connection was lost halfway")
+
+    try:
+        patiently(get, lambda e: isinstance(e, (OSError, http.client.HTTPException)) and (getattr(e, "code", 500) >= 500 or e.code == 429))
+    except (OSError, http.client.HTTPException) as e:
         raise Problem(f"couldn't download {url}: {e}")
     got = file_hash(part)
     if got != digest:

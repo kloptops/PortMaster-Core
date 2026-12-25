@@ -156,6 +156,31 @@ class Tricks(Case):
     def info(self, **more):
         return json.dumps({**INFO, **more})
 
+    def test_a_server_that_is_away_for_a_moment(self):
+        import http.server, threading
+        asked = []
+
+        class Server(http.server.BaseHTTPRequestHandler):
+            def do_GET(self):
+                asked.append(self.path)
+                n = asked.count(self.path)
+                code = {"/busy": 503 if n == 1 else 200, "/gone": 404}.get(self.path, 200)
+                self.send_response(code); self.send_header("Content-Length", "4"); self.end_headers()
+                self.wfile.write(b"da" if self.path == "/half" and n == 1 else b"data")
+            log_message = lambda *a: None
+
+        server = http.server.HTTPServer(("127.0.0.1", 0), Server); self.addCleanup(server.server_close)
+        threading.Thread(target=server.serve_forever, daemon=True).start(); self.addCleanup(server.shutdown)
+        get = lambda what: build.download(f"http://127.0.0.1:{server.server_port}/{what}", unit.sha256(b"data"), self.t / what)
+        with unittest.mock.patch.object(build, "WAITS", (0, 0)), contextlib.redirect_stderr(io.StringIO()):
+            for what, times in (("fine", 1), ("busy", 2), ("half", 2)):
+                self.assertEqual((get(what).read_bytes(), asked.count("/" + what)), (b"data", times), what)
+            with self.assertRaisesRegex(unit.Problem, "404"):
+                get("gone")
+            self.assertEqual(asked.count("/gone"), 1)  # no point in asking again
+        self.assertTrue(build.AWAY.search("fatal: unable to access 'https://github.com/x/y/': Failed to connect to github.com port 443"))
+        self.assertFalse(build.AWAY.search("fatal: remote error: upload-pack: not our ref bbbb"))
+
     def test_downloads_only_go_in_the_ports_own_folder(self):
         for name in ("Fallout 2.sh", "PortMaster/x", "../x", "mygame/../x", "mygame2/x"):
             self.assertIn("points outside", self.errors(self.port(**{"build.toml": f'[files]\n"{name}" = {{url = "https://x/y", sha256 = "{"a" * 64}"}}\n'})), name)
