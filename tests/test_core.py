@@ -15,7 +15,7 @@ import unittest.mock
 import zipfile
 
 sys.path.insert(0, str(pathlib.Path(__file__).parents[1] / "tools"))
-from core import intro, backup, build, check, ci, data, gh, index, layout, legacy, listing, porter, send, unit  # noqa: E402
+from core import intro, backup, build, check, ci, data, gh, index, layout, legacy, listing, porter, send, tested, unit  # noqa: E402
 
 REPO, NEW = "https://github.com/someone/my-ports", "https://github.com/PortsMaster/PortMaster-New"
 INFO = {"version": 4, "name": "mygame.zip", "items": ["My Game.sh", "mygame"], "items_opt": [],
@@ -546,6 +546,52 @@ class Intro(Case):
         self.assertTrue(body.startswith(intro.START) and body.endswith("Tested on two.\n\n<!-- sent: {} -->"))
         self.assertEqual(intro.put(body, t), body)
         self.assertEqual(intro.put(body, t.replace("A game", "Better")), body.replace("A game", "Better"))
+
+
+class Tested(unittest.TestCase):
+    """Nothing is sent before it's tested"""
+
+    def form(self, *on):
+        text = (unit.ROOT / ".github/ISSUE_TEMPLATE/send.yml").read_text()
+        out = "### Link to your port\n\nhttps://x\n\n"
+        for part in text.split("  - type: ")[1:]:  # how GitHub writes a filled in form
+            if part.startswith("checkboxes") and "id: rules" not in part:
+                out += f"### {re.search(r'label: (.+)', part)[1]}\n\n" + "".join(f"- [{'X' if o in on else ' '}] {o}\n" for o in re.findall(r"- label: (.+)", part)) + "\n"
+        return (out + "### What's new, and how did testing go?\n\n- [x] muOS\n").replace("\n", "\r\n")
+
+    def test_the_form_asks_what_we_know(self):
+        self.assertEqual(tested.ticks(self.form(*tested.FIRMWARES, *tested.SCREENS)), [list(tested.FIRMWARES), list(tested.SCREENS)])
+
+    def test_enough(self):
+        self.assertIsNone(tested.not_enough(self.form("Knulli", "ROCKNIX (Panfrost)", "640x480")))
+        for on in ((), ("Knulli", "640x480"), ("Knulli", "dArkOS")):  # and a tick in the free text doesn't count
+            self.assertIn("at least 2 firmwares and 1 screen size", tested.not_enough(self.form(*on)))
+        self.assertIn("Ticked so far: Knulli, 640x480", tested.not_enough(self.form("Knulli", "640x480")))
+
+    def test_one_comment_however_many_boxes(self):
+        said = []
+
+        def api(path, method="GET", body=None, **_):
+            if method == "POST":
+                said.append({"id": len(said), "user": {"login": "github-actions[bot]"}, "body": body})
+            else:
+                said[int(path.split("/")[-1])]["body"] = body
+        with tempfile.TemporaryDirectory() as t, unittest.mock.patch.object(ci, "api", api), unittest.mock.patch.object(ci, "pages", lambda path: said):
+            for why in ("test it", "test it more"):
+                (pathlib.Path(t) / "why").write_text(f"ports/x: from https://x\n{ci.WRONG}\n{why}\n")
+                ci.cmd_sorry(type("A", (), {"issue": "5", "file": f"{t}/why", "update": ""}))
+        self.assertEqual(len(said), 1)
+        self.assertTrue(said[0]["body"].startswith("**Not sent yet:** test it more\n\nThen edit"))
+
+    def test_ticks_are_about_one_version(self):
+        body = tested.put("What the porter said", "v1", [["muOS"], ["640x480"]])
+        self.assertEqual((body.count("- [x]"), body.count("- [ ]")), (2, 9))
+        more = body.replace("- [ ] Knulli", "- [x] Knulli")  # the crew ticks what a tester reports
+        self.assertEqual(tested.put(more, "v1"), more)
+        new = tested.put(more, "v2")
+        self.assertEqual((new.count("- [x]"), new.count("- [ ]"), new.endswith("What the porter said")), (0, 11, True))
+        self.assertEqual(tested.put(new, "v2", [["dArkOS"], []]).count("- [x]"), 1)
+        self.assertEqual(tested.put(new, None), "What the porter said")  # only texts changed after all
 
 
 class Held(unittest.TestCase):

@@ -17,7 +17,7 @@ import time
 
 from urllib.parse import quote
 
-from . import build as builder, check as checker, data, intro, layout, listing, send
+from . import build as builder, check as checker, data, intro, layout, listing, send, tested
 from .gh import REPO, SERVER, api, gh, hidden, hide, output, pages, plain, summary
 from .unit import KINDS, LISTING, SHA1, Problem, every, file_hash, names_taken, problems, unit
 
@@ -324,7 +324,7 @@ def next_step(state, labels):
             return "failure", "The build failed", f"**Porter:** [the log]({state['failed']}) says why. Fix it and update this pull request. **Crew:** if it was only GitHub having a bad moment, add the `build` label again."
         return "pending", "Waiting for a crew member to add the build label", "**Crew:** read the changes. If nothing looks hostile, add the `build` label and GitHub makes the zip."
     if TESTED not in labels:
-        return "pending", "Waiting for testing", "**Testers:** install the build below and say here what you tried it on. **Crew:** add the `tested` label when it's good."
+        return "pending", "Waiting for testing", "**Testers:** install the build below and say here what you tried it on. **Crew:** tick it above, and add the `tested` label when it's enough."
     return agreed(state, "**Crew:** approve it if you agree. The zip below is the one that ships.")
 
 
@@ -485,7 +485,8 @@ def cmd_report(a):
     facts = {u["id"]: (u.pop("intro", None), u.get("whole")) for u in state["units"]}
     mine = hidden(pr["body"], "sent").get("unit")
     if pr["author"] == "github-actions[bot]" and facts.get(mine, (None,))[0]:  # the form opened it, so its text is ours
-        body = intro.put(pr["body"], intro.text(mine, facts[mine][0], report["sha"], facts[mine][1]))
+        hashes = {u["id"]: u.get("build_hash") for u in state["units"] if u.get("zip") and not u["id"].startswith("includes/")}
+        body = intro.put(tested.put(pr["body"], hashes.get(mine)), intro.text(mine, facts[mine][0], report["sha"], facts[mine][1]))
         if body != pr["body"] and len(body) < 65000:
             api(f"repos/{REPO}/pulls/{pr['number']}", "PATCH", body=body)
     for u in state["units"]:
@@ -813,7 +814,7 @@ def cmd_tell(a):
             files = " and ".join(f"[{x['name']}]({x['browser_download_url']})" for x in ready["assets"] if not x["name"].endswith(".json"))
             body = [f"### {title}: your test zip is ready", "", f"📦 {files}, from [this page]({ready['html_url']})", "",
                     "1. **Try it.** Put the file in PortMaster's `autoinstall` folder and open PortMaster.",
-                    "2. **Let others try it.** Give them the link. Every change you make gets a new zip and a new link, so everybody knows which one they tested.",
+                    f"2. **Let others try it.** Give them the link. PortMaster takes it when it ran on at least {tested.ENOUGH[0]} firmwares. Every change you make gets a new zip and a new link, so everybody knows which one they tested.",
                     f"3. **Happy with it?** [Send it to PortMaster]({send_link(a.core, u, ready['tag_name'])}). The crew takes it from there."]
         else:
             state = "making"
@@ -898,6 +899,9 @@ def cmd_send(a):
             raise Problem("that test build doesn't say which commit it's of")
         kind, name = unit(str(want["unit"]), base).id.split("/")
         u, clash, notes = send.bring_in(base, {"repo": want["repo"], "commit": want["commit"]}, kind, name, owners=[a.by])
+    form = os.environ.get("BODY", "")
+    if "### Link to your port" in form and u.kind != "includes" and listing.needs_zip(u, records()[0]) and (why := tested.not_enough(form)):
+        raise Problem(why)  # an /update comes here without a form: that pull request waits for the `tested` label anyway
     out = pathlib.Path(a.out)
     shutil.rmtree(out, ignore_errors=True)
     shutil.copytree(u.path, out / "unit")
@@ -947,13 +951,18 @@ def cmd_open(a):
     who = f"{user['id']}+{user['login']}@users.noreply.github.com"
     builder.run("git", "-C", HERE, "-c", "user.name=github-actions[bot]", "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com", "commit", "-qm", message, f"--author={user['login']} <{who}>", quiet=True)
     git("push", "-q", "--force", "origin", f"HEAD:refs/heads/{branch}")
+    form = os.environ.get("BODY", "")
+    ticked = tested.ticks(form) if u.kind != "includes" else [[], []]
     if open_pr:
         number = open_pr[0]["number"]
+        if any(ticked):  # sent again, with a form: what they ticked is about this version
+            api(f"repos/{REPO}/pulls/{number}", "PATCH", body=tested.put(open_pr[0]["body"] or "", u.build_hash(), ticked))
     else:
-        said = re.search(r"### What's new, and what did you test it on\?\s+(.*?)(?=\n### |\Z)", os.environ.get("BODY", "").replace("\r", ""), re.S)
+        said = re.search(r"### What's new, and how did testing go\?\s+(.*?)(?=\n### |\Z)", form.replace("\r", ""), re.S)
         said = plain(said[1].strip(), lines=True)[:8000] if said and said[1].strip() != "_No response_" else ""
-        said = "**What's new, and what it was tested on**\n\n" + (said or f"@{by} didn't say. Please add it in a comment.")
-        body = (f"{said}\n\nSent by @{by}" + (f" in #{a.issue}" if a.issue else "") + ".\n\n" + hide({"by": by, "repo": sent["repo"], "unit": u.id}, "sent"))
+        said = "**What's new, and how testing went**\n\n" + (said or f"@{by} didn't say. Please add it in a comment.")
+        body = f"{said}\n\nSent by @{by}" + (f" in #{a.issue}" if a.issue else "") + ".\n\n" + hide({"by": by, "repo": sent["repo"], "unit": u.id}, "sent")
+        body = tested.put(body, u.build_hash(), ticked) if any(ticked) else body  # the first check adds the boxes if they're needed
         number = api(f"repos/{REPO}/pulls", "POST", title=message, head=branch, base="main", body=body, maintainer_can_modify=True)["number"]
         if not sent["repo"]:
             api(f"repos/{REPO}/issues/{number}/labels", "POST", labels=["from a zip"])
@@ -969,10 +978,18 @@ def cmd_open(a):
     output(pr=str(number))
 
 
+WRONG = "What went wrong:"  # in the log it comes after what was going well
+
+
 def cmd_sorry(a):
-    """Tells somebody why their port wasn't taken in"""
-    api(f"repos/{REPO}/issues/{a.issue}/comments", "POST", body=f"That didn't work: {plain(pathlib.Path(a.file).read_text().strip()[-1500:], lines=True) or 'something broke on our side. The crew can see the log.'}\n\nFix it and " +
-        ("comment `/update` again." if a.update else "edit your message above: it's tried again by itself."))
+    """Tells somebody why their port wasn't taken in. In one comment: every box they tick after that tries again"""
+    why = plain(pathlib.Path(a.file).read_text().split(WRONG)[-1].strip()[-1500:], lines=True) or "something broke on our side. The crew can see the log."
+    body = f"**Not sent yet:** {why}\n\n" + ("Fix it and comment `/update` again." if a.update else "Then edit your message above, or tick its boxes: it's tried again by itself.") + "\n\n" + hide({"issue": a.issue}, "sorry")
+    old = None if a.update else next((c for c in pages(f"repos/{REPO}/issues/{a.issue}/comments") if c["user"]["login"] == "github-actions[bot]" and hidden(c["body"], "sorry")), None)
+    if old:
+        api(f"repos/{REPO}/issues/comments/{old['id']}", "PATCH", body=body)
+    else:
+        api(f"repos/{REPO}/issues/{a.issue}/comments", "POST", body=body)
 
 
 # --- releasing --------------------------------------------------------------------------------------------------------
@@ -1050,7 +1067,7 @@ def main():
         globals()["cmd_" + a.cmd.replace("-", "_")](a)
     except Problem as e:
         print(f"::error::{str(e).splitlines()[0]}")
-        sys.exit(str(e))
+        sys.exit(f"{WRONG}\n{e}")
 
 
 if __name__ == "__main__":

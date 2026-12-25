@@ -10,11 +10,34 @@ body:
         The page of a test build in your ports repo is best. A PortMaster zip attached to any GitHub release works too.
       placeholder: https://github.com/you/your-ports/releases/tag/mygame-build-7
     validations: {required: true}
+  - type: checkboxes
+    id: firmwares
+    attributes:
+      label: Which firmwares does it run on?
+      description: |
+        At least 2. Tick what you or somebody else tried this test zip on. Only texts or pictures changed? Then skip this one and the next.
+      options:
+        - label: AmberELEC
+        - label: dArkOS
+        - label: Knulli
+        - label: muOS
+        - label: ROCKNIX (Libmali)
+        - label: ROCKNIX (Panfrost)
+        - label: ROCKNIX (Adreno)
+  - type: checkboxes
+    id: screens
+    attributes:
+      label: On which screens?
+      options:
+        - label: 480x320
+        - label: 640x480
+        - label: 720x720
+        - label: Bigger, like 1280x720
   - type: textarea
     id: notes
     attributes:
-      label: What's new, and what did you test it on?
-      placeholder: "First version. Played for an hour on an RG35XX (muOS) and an RG353V (dArkOS)."
+      label: What's new, and how did testing go?
+      placeholder: "First version. Played for an hour on an RG35XX (muOS), and a friend finished it on an RG353V (dArkOS)."
     validations: {required: true}
   - type: checkboxes
     id: rules
