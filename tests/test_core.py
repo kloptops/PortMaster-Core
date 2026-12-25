@@ -526,6 +526,25 @@ class Index(Case):
         self.assertEqual(p["picture"], "https://raw.githubusercontent.com/them/core/main/ports/mygame/screenshot.jpg")
         self.assertTrue((self.t / "web/index.html").is_file())
 
+class Held(unittest.TestCase):
+    def test_only_the_robots_own_bell_goes(self):
+        bell, bot = ".github/workflows/pull-request-changed.yml", "github-actions[bot]"
+        runs = [{"id": n, "html_url": str(n), "path": path, "actor": {"login": who}} for n, path, who in
+                ((1, bell, bot), (2, bell, "somebody"), (3, ".github/workflows/tools.yml", bot))]
+        asked, gone = [], []
+
+        def api(path, method="GET", **_):
+            if method == "DELETE":
+                gone.append(path); return None
+            asked.append(path)
+            return {"workflow_runs": runs if len(asked) > 1 else []}  # it isn't there right away
+        with unittest.mock.patch.object(ci, "api", api), unittest.mock.patch.object(ci, "pr_info", lambda n: {"sha": "abc"}), \
+                unittest.mock.patch.object(ci.time, "sleep", lambda s: None), contextlib.redirect_stdout(io.StringIO()):
+            ci.cmd_hush(type("A", (), {"pr": "6"}))
+        self.assertEqual([g.split("/")[-1] for g in gone], ["1"])
+        self.assertIn("head_sha=abc", asked[0])
+
+
 class BigFiles(Case):
     """GitHub refuses files over 100 MB: the porter has the whole file, git has its parts, and the zip has the whole file again"""
 

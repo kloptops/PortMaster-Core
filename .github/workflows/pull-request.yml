@@ -78,6 +78,8 @@ jobs:
       - env: {DATA_KEY: "${{ secrets.DATA_KEY }}", UNITS: "${{ needs.check.outputs.copy }}"}
         run: python3 -m core.ci copy --pr "${{ needs.check.outputs.pr }}" --pr-dir pr --sha "${{ needs.check.outputs.sha }}" --units "$UNITS"
       - run: gh workflow run pull-request.yml -f pr="${{ needs.check.outputs.pr }}"
+      - continue-on-error: true
+        run: python3 -m core.ci hush --pr "${{ needs.check.outputs.pr }}"
 
   compile:
     name: Compile ${{ matrix.name }}

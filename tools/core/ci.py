@@ -13,6 +13,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
 
 from urllib.parse import quote
 
@@ -531,6 +532,21 @@ def cmd_copy(a):
     git("push", "-q", "origin", f"HEAD:refs/heads/{pr['branch']}")
 
 
+def cmd_hush(a):
+    """GitHub holds every workflow that a change by the robot itself sets off, and asks the crew to approve it. Ours only says that something
+    changed, and the robot has started the real one already: so the held one goes, and nobody is asked for anything."""
+    sha = pr_info(a.pr)["sha"]
+    for _ in range(6):
+        time.sleep(5)  # it takes GitHub a moment to make it
+        held = [r for r in (api(f"repos/{REPO}/actions/runs?head_sha={sha}&event=pull_request&status=action_required") or {}).get("workflow_runs", [])
+                if r["actor"]["login"] == "github-actions[bot]" and r["path"].split("@")[0] == ".github/workflows/pull-request-changed.yml"]
+        for r in held:
+            api(f"repos/{REPO}/actions/runs/{r['id']}", "DELETE", ok404=True)
+            print("removed", r["html_url"])
+        if held:
+            return
+
+
 def cmd_land(a):
     """After a merge: our data repos get the ports as they are here now, and lose the branches of pull requests that are closed"""
     known = data.repos(HERE)
@@ -1011,7 +1027,7 @@ def cmd_release(a):
 def main():
     p = argparse.ArgumentParser()
     s = p.add_subparsers(dest="cmd", required=True)
-    for name, *args in (("pr", "--pr", "--sha"), ("check", "--pr", "--pr-dir", "--out"), ("report", "--pr", "--report"), ("build-failed", "--pr", "--sha"), ("compile", "unit", "arch", "--dir", "--out"), ("copy", "--pr", "--pr-dir", "--sha", "--units"), ("land", "--before", "--after"), ("tell", "--dir", "--issue", "--unit", "--core"), ("build", "unit", "--dir", "--out", "--commit"),
+    for name, *args in (("pr", "--pr", "--sha"), ("check", "--pr", "--pr-dir", "--out"), ("report", "--pr", "--report"), ("build-failed", "--pr", "--sha"), ("compile", "unit", "arch", "--dir", "--out"), ("copy", "--pr", "--pr-dir", "--sha", "--units"), ("hush", "--pr"), ("land", "--before", "--after"), ("tell", "--dir", "--issue", "--unit", "--core"), ("build", "unit", "--dir", "--out", "--commit"),
                         ("publish-pr", "--pr", "--pr-dir", "--builds", "--sha", "--run"), ("plan-ports", "--dir"), ("publish-ports", "--dir", "--builds", "--sha", "--run", "--core"),
                         ("what",), ("send", "--link", "--by", "--dir", "--out"), ("open", "--sent", "--issue", "--link", "--branch", "--crew"), ("sorry", "--issue", "--file", "--update"), ("release",)):
         q = s.add_parser(name)

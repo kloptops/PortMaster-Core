@@ -55,6 +55,8 @@ jobs:
         env: {LINK: "${{ needs.get.outputs.link }}", BRANCH: "${{ needs.get.outputs.branch }}", CREW: "${{ needs.get.outputs.crew }}", ISSUE: "${{ !github.event.issue.pull_request && github.event.issue.number || '' }}"}
         run: python3 -m core.ci open --sent sent --issue "$ISSUE" --link "$LINK" --branch "$BRANCH" --crew "$CREW" 2> why.txt || { cat why.txt; exit 1; }
       - run: gh workflow run pull-request.yml -f pr="${{ steps.open.outputs.pr }}"
+      - continue-on-error: true
+        run: python3 -m core.ci hush --pr "${{ steps.open.outputs.pr }}"
       - if: failure()
         run: python3 -m core.ci sorry --issue "${{ github.event.issue.number }}" --file why.txt --update "${{ github.event.issue.pull_request && 'yes' || '' }}"
 
