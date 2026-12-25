@@ -440,6 +440,16 @@ class Newcomers(Case):
             ci.cmd_tell(type("A", (), {"dir": str(self.repo), "issue": None, "unit": unit, "core": "them/core"}))
         return self.said[-1]["body"]
 
+    def test_a_game_that_portmaster_has(self):
+        (self.core / "ports/half-life").mkdir(parents=True)
+        (self.core / "ports/half-life/port.json").write_text('{"attr": {"title": "Half-Life"}}')
+        new = lambda name, title=None: porter.cmd_new(type("A", (), {"name": name, "title": title}))
+        with contextlib.redirect_stdout(io.StringIO()):
+            for name in ("Half-Life", "half life", "halflife"):
+                with self.assertRaisesRegex(unit.Problem, "pull half-life"):
+                    new(name)
+            new("halflife2", "Half-Life")  # they gave it its own name: they know
+
     def test_from_nothing_to_a_zip(self):
         self.assertEqual((self.u.info()["attr"]["porter"], self.u.info()["items"]), (["newbie"], ["My Gäme & Co.sh", "mygameco"]))
         text = self.tell("ports/mygameco")

@@ -84,9 +84,15 @@ def show(u, found):
     return any(f["level"] == "ERROR" for f in found)
 
 
+def plain(title):
+    """A title without what people write differently: "Half-Life" and "half life" are the same"""
+    return re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", title).lower())
+
+
 def cmd_new(a):
+    named = bool(a.title)
     if not a.title and not (NAME.match(a.name) and a.name.isalnum()):  # only a title: the name comes from that
-        a.title, a.name = a.name.strip(), re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", a.name).lower())
+        a.title, a.name = a.name.strip(), plain(a.name)
     if not NAME.match(a.name):
         raise Problem(f"'{a.name}' can't be a port's name: small letters, digits, dots, dashes and underscores only, like mygame")
     u = Port(a.name, MINE)
@@ -95,6 +101,14 @@ def cmd_new(a):
     if (CORE / "ports" / a.name).is_dir():
         raise Problem(f"PortMaster already has a port called {a.name}. To work on that one, get it: ./port pull {a.name}")
     title = a.title or a.name
+    for info in () if named else (CORE / "ports").glob("*/port.json"):  # the same game in a folder with another name
+        try:
+            same = plain(json.loads(info.read_text("utf-8"))["attr"]["title"]) == plain(title)
+        except (ValueError, KeyError, TypeError):
+            continue
+        if same:
+            raise Problem(f"PortMaster already has {title}, as {info.parent.name}. To work on that one, get it: ./port pull {info.parent.name}\n"
+                          f"If yours really is a different one, give it its own name: ./port new {a.name}2 \"{title}\"")
     script = re.sub(r"[^\w .'!&+-]", "", title) + ".sh"
     inner = u.path / a.name
     (inner / "licenses").mkdir(parents=True)
@@ -228,7 +242,6 @@ def find(text):
         u = unit(name.lower(), CORE)
         if u.path.is_dir():
             return u
-    plain = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
     known = {}
     for u in every(CORE):
         try:
