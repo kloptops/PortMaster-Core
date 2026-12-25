@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7   # only the list of files: some of these repos are big
         with: {filter: "blob:none", sparse-checkout: .github}
-      - env: {ASK: "${{ inputs.ask }}", PORTER: "${{ github.actor }}", ID: "${{ github.actor_id }}", PAGE: "${{ github.server_url }}/${{ github.repository }}", ISSUE: "${{ inputs.issue }}", GH_TOKEN: "${{ github.token }}", PYTHONPATH: .work/core/tools}
+      - env: {ASK: "${{ inputs.ask }}", PORTER: "${{ github.actor }}", ID: "${{ github.actor_id }}", PAGE: "${{ github.server_url }}/${{ github.repository }}", ISSUE: "${{ inputs.issue }}", GH_TOKEN: "${{ github.token }}"}
         run: |
           say() { cat said.md >> "$GITHUB_STEP_SUMMARY"; [ -z "$ISSUE" ] || gh issue comment "$ISSUE" --body-file said.md; }
           what=${ASK#[Gg]et }; how=pull
@@ -34,4 +34,4 @@ jobs:
           fi
           { echo "**[$unit]($PAGE/tree/$GITHUB_REF_NAME/$unit) is in your repo.** Change it there: open a file and press the pencil, or press the \`.\` key for an editor with all files."; } > said.md
           say
-          [ -z "$ISSUE" ] || python3 -m core.ci tell --dir . --issue "$ISSUE" --unit "$unit" --core kloptops/PortMaster-Core
+          [ -z "$ISSUE" ] || PYTHONPATH=.work/core/tools python3 -m core.ci tell --dir . --issue "$ISSUE" --unit "$unit" --core kloptops/PortMaster-Core
