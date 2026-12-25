@@ -24,7 +24,7 @@ HERE = pathlib.Path(__file__).resolve().parents[2]
 BUILD, TESTED, LISTING, NEW, RUNTIME, FIXES = "build", "tested", "listing only", "new port", "runtime", "needs fixes"
 MARK = "core"
 OLD = "https://github.com/PortsMaster/PortMaster-New/"
-ENOUGH = 2  # crew members who have to approve a pull request
+ENOUGH = 0  # crew members who have to approve a pull request. 2 when the crew starts using this: one person is trying it out now
 MANY, MOST = 12, 80  # more ports than this in one pull request get a line each; more than that is refused
 COLOR = {"ERROR": "❌", "WARN": "⚠️", "INFO": "ℹ️"}
 
@@ -407,6 +407,8 @@ def put_comment(pr, cid, state):
     status = next_step(state, pr["labels"])
     names = f": {plain(', '.join(state['approved']))}" if state["approved"] else ""
     count = f"**Approvals:** {len(state['approved'])} of {ENOUGH}{names}" + (f" ({plain(state['sender'])} sent it, so theirs doesn't count)" if state.get("sender") else "")
+    if not ENOUGH:
+        count = "**Approvals:** none needed while this is being tried out. Later it takes two."
     if pr.get("mergeable") is False and status[0] != "failure":
         status = ("pending", "Somebody else's change got in first", f"**Porter:** comment `/update` here, and the two are put together. **Crew:** or use GitHub's \"Update branch\"." if state.get("sender") else "Use GitHub's \"Update branch\" or \"Resolve conflicts\" below.")
     status = (*status[:2], f"{status[2]}\n\n{count}")

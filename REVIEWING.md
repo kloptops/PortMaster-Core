@@ -23,7 +23,7 @@ Every pull request has one comment from the robot. Its first line says where thi
 - **An include** (`includes/`, like gmloader) is used by many ports, so a version that's in never changes. A newer one goes beside it, and ports move to it when they're tested.
 - **"Somebody else's change got in first"** means both changed the same port. `/update` puts the two together on top of what's here now.
 - **No comment from the robot?** On somebody's first pull request GitHub waits for you: press "Approve and run workflows" at the bottom. Ports sent with the form don't need it.
-- **Two of you have to approve it,** whatever it is. If you sent the port yourself, yours doesn't count. If what ships changes after you approved, approve it again; a better
+- **Two of you have to approve it,** whatever it is. (Switched off while one person tries this out: `ENOUGH` in `tools/core/ci.py`.) If you sent the port yourself, yours doesn't count. If what ships changes after you approved, approve it again; a better
   text doesn't matter. "Request changes" holds it up until you approve it, or somebody dismisses that.
 - **Old ports** were made before some of the rules. In a port added before 26 January 2024, what was wrong already is only a note. Newer ones get cleaned up by
   whoever changes them next. (`CLEAN_SINCE` in `tools/core/unit.py` is that day.)

@@ -398,7 +398,7 @@ class Texts(Case):
         one = self.check(changed, ids)
         self.assertEqual((one["title"], one["zip"], one["findings"]), ("The texts of 100 ports", None, []))
         state = {"units": [one], "errors": 0, "sha": "a" * 40, "other": []}
-        self.assertEqual(ci.next_step(state, [])[1], "Waiting for 2 approvals")
+        self.assertEqual(ci.next_step(state, [])[1], "Ready to merge")
         self.assertIn("100 × `port.json`", ci.comment_text({"labels": [], "author": "x", "number": 1}, state, ci.next_step(state, [])))
 
     def test_one_bad_text_among_many(self):
@@ -766,6 +766,7 @@ class Checking(Case):
 class Robot(unittest.TestCase):
     unit = {"id": "ports/mygame", "zip": "changed", "build_hash": "h", "findings": []}
 
+    @unittest.mock.patch.object(ci, "ENOUGH", 2)
     def test_whose_turn_it_is(self):
         s = {"units": [self.unit], "errors": 1, "builds": {}, "sha": "x"}
         step = lambda *labels: ci.next_step(s, labels)[:2]
