@@ -1,0 +1,7 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+bytepath/bytepath.love  |  54.1 MB  |  archive of 316 files  |  68ea57bfe7d3406c
+bytepath/bytepath.love > libraries/HC/docs/conf.py  |  9 KB  |  script  |  e6648d143019b19c
+bytepath/bytepath.love > libraries/hump/docs/conf.py  |  9 KB  |  script  |  9f900567825cd56e
+bytepath/bytepath.love > libraries/moses/.travis/platform.sh  |  264 bytes  |  script  |  222dd11014983ab4
+bytepath/bytepath.love > libraries/moses/.travis/setenv_lua.sh  |  150 bytes  |  script  |  bc2b6b3ca7913e5f
+bytepath/bytepath.love > libraries/moses/.travis/setup_lua.sh  |  3 KB  |  script  |  9f2f2457b7104db6

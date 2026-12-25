@@ -1,0 +1,11 @@
+{
+  "name": "Pyxel 2.3.18",
+  "default": "aarch64",
+  "arch": [
+    "aarch64",
+    "x86_64"
+  ],
+  "files": {
+    "x86_64": "pyxel_2.3.18_python_3.11_x86_64.squashfs"
+  }
+}

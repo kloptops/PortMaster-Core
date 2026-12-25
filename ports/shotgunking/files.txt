@@ -1,0 +1,22 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+shotgunking/bin/machismo  |  548 KB  |  program, aarch64  |  b8c95fa9529133fc
+shotgunking/libs/libFLAC.so.8  |  206 KB  |  program, aarch64  |  4d09a9553f953293
+shotgunking/libs/libSDL3.so.0  |  3.4 MB  |  program, aarch64  |  612d504a68acdf25
+shotgunking/libs/libatomic.so.1  |  34 KB  |  program, aarch64  |  43bbd1594d394c83
+shotgunking/libs/libc++.so.1  |  1.1 MB  |  program, aarch64  |  84205996ffcabb12
+shotgunking/libs/libc++abi.so.1  |  243 KB  |  program, aarch64  |  b28d772c87313b39
+shotgunking/libs/libluajit-5.1.so.2  |  536 KB  |  program, aarch64  |  cdc89ae76093eb57
+shotgunking/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  00267b9f4cd0e651
+shotgunking/libs/libsugar_patches_sdl3.so  |  14 KB  |  program, aarch64  |  3d7b5ae9bff7e958
+shotgunking/libs/libsystem_shim.so  |  31 KB  |  program, aarch64  |  4883757dcc01861c
+shotgunking/libs/libvorbis.so.0  |  162 KB  |  program, aarch64  |  7a47392715d2868d
+shotgunking/libs/libvorbisenc.so.2  |  638 KB  |  program, aarch64  |  8393e8bb008aa47e
+shotgunking/libs/libvorbisfile.so.3  |  34 KB  |  program, aarch64  |  719c0288d8fc1b55
+shotgunking/patch/patch.bash  |  16 KB  |  script  |  78b7a46e89e1b542
+shotgunking/splash.png  |  20 KB  |  png  |  93ac229531c631fc
+shotgunking/tools/oggdec  |  18 KB  |  program, aarch64  |  e2d733fa6cab6943
+shotgunking/tools/oggenc  |  72 KB  |  program, aarch64  |  9423a73a99a0a35c
+shotgunking/tools/pcm_cache_write  |  67 KB  |  program, aarch64  |  315b35757482a9e8
+shotgunking/tools/sgr_extract  |  67 KB  |  program, aarch64  |  1f8943acdf0e0d38
+shotgunking/tools/sgr_repack  |  67 KB  |  program, aarch64  |  0c39440b438eac06
+shotgunking/tools/splash  |  10 KB  |  program, aarch64  |  6d9df740d179d28a

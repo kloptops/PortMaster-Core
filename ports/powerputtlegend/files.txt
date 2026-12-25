@@ -1,0 +1,86 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+powerputtlegend/game.apk  |  8.6 MB  |  archive of 73 files  |  6ca1cb2a9aeb3c78
+powerputtlegend/game.apk > lib/arm64-v8a/libc++_shared.so  |  969 KB  |  program, aarch64  |  01011d4bc0de289a
+powerputtlegend/game.apk > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  ed4b8c8f8e07a9e8
+powerputtlegend/game.apk > lib/arm64-v8a/libyoyo.so  |  8.1 MB  |  program, aarch64  |  d98069b9b47cc5a1
+powerputtlegend/game.apk > assets/mus_castle.ogg  |  507 KB  |  ogg  |  914d070c9926950d
+powerputtlegend/game.apk > assets/mus_courtyard.ogg  |  600 KB  |  ogg  |  7153c2f310c86527
+powerputtlegend/game.apk > assets/mus_factory.ogg  |  501 KB  |  ogg  |  5361f889f84173d8
+powerputtlegend/game.apk > assets/mus_impyard.ogg  |  536 KB  |  ogg  |  19bc4b9588417593
+powerputtlegend/game.apk > assets/mus_score.ogg  |  25 KB  |  ogg  |  c91294e973e89038
+powerputtlegend/game.apk > assets/mus_shop.ogg  |  94 KB  |  ogg  |  9d030bd157bc5782
+powerputtlegend/game.apk > assets/mus_snow.ogg  |  577 KB  |  ogg  |  8bba57811f5acc39
+powerputtlegend/game.apk > assets/mus_starway.ogg  |  588 KB  |  ogg  |  e84f05f284f937d2
+powerputtlegend/game.apk > assets/mus_sunset.ogg  |  583 KB  |  ogg  |  6f101d53b1fab06c
+powerputtlegend/game.apk > assets/mus_title.ogg  |  186 KB  |  ogg  |  e07844c2f59968d3
+powerputtlegend/game.apk > assets/mus_tutorial.ogg  |  53 KB  |  ogg  |  2c354ace6bc1c26a
+powerputtlegend/game.apk > assets/mus_youwin.ogg  |  106 KB  |  ogg  |  6dd38046a5a1cac8
+powerputtlegend/game.apk > assets/snd_intro.ogg  |  25 KB  |  ogg  |  f8a5da7b3de94da8
+powerputtlegend/game.apk > assets/stage/names.txt  |  94 bytes  |  txt  |  c8ee1b6dd4efbac1
+powerputtlegend/game.apk > assets/stage/1/1.json  |  17 KB  |  json  |  442e7e3eb400e767
+powerputtlegend/game.apk > assets/stage/1/2.json  |  17 KB  |  json  |  948c7f16949adbb4
+powerputtlegend/game.apk > assets/stage/1/3.json  |  17 KB  |  json  |  bf7713e491fb5597
+powerputtlegend/game.apk > assets/stage/1/4.json  |  17 KB  |  json  |  b78edef05859fe0c
+powerputtlegend/game.apk > assets/stage/1/5.json  |  11 KB  |  json  |  9a0f946e34b8837b
+powerputtlegend/game.apk > assets/stage/1/6.json  |  17 KB  |  json  |  7526a297fbf5491d
+powerputtlegend/game.apk > assets/stage/2/1.json  |  16 KB  |  json  |  f9f443b71791f7cd
+powerputtlegend/game.apk > assets/stage/2/2.json  |  17 KB  |  json  |  a5a43d82f44bfc5e
+powerputtlegend/game.apk > assets/stage/2/3.json  |  17 KB  |  json  |  9e53117094ef274b
+powerputtlegend/game.apk > assets/stage/2/4.json  |  17 KB  |  json  |  6a3ca5335688dbc5
+powerputtlegend/game.apk > assets/stage/2/5.json  |  17 KB  |  json  |  24627576dc1d9422
+powerputtlegend/game.apk > assets/stage/3/1.json  |  17 KB  |  json  |  23c678fe54c92213
+powerputtlegend/game.apk > assets/stage/3/2.json  |  17 KB  |  json  |  d6f1864b2fb3fd81
+powerputtlegend/game.apk > assets/stage/3/3.json  |  17 KB  |  json  |  bb8ca6b6cd04b057
+powerputtlegend/game.apk > assets/stage/3/4.json  |  18 KB  |  json  |  6877c57fd80c41fb
+powerputtlegend/game.apk > assets/stage/3/5.json  |  18 KB  |  json  |  8fe2601235215761
+powerputtlegend/game.apk > assets/stage/4/1.json  |  17 KB  |  json  |  f65de56634c8d9d6
+powerputtlegend/game.apk > assets/stage/4/2.json  |  17 KB  |  json  |  0f9358f137031f8d
+powerputtlegend/game.apk > assets/stage/4/3.json  |  17 KB  |  json  |  b2f1a2ff8328c730
+powerputtlegend/game.apk > assets/stage/4/4.json  |  19 KB  |  json  |  3a12bb460e735bcb
+powerputtlegend/game.apk > assets/stage/4/5.json  |  18 KB  |  json  |  5e9f86e978a8fd0c
+powerputtlegend/game.apk > assets/stage/5/1.json  |  18 KB  |  json  |  79d01d3bb61a3409
+powerputtlegend/game.apk > assets/stage/5/2.json  |  17 KB  |  json  |  67684b8f87969223
+powerputtlegend/game.apk > assets/stage/5/3.json  |  17 KB  |  json  |  3f68ab97e0181663
+powerputtlegend/game.apk > assets/stage/5/4.json  |  18 KB  |  json  |  49165d7796ed7ad9
+powerputtlegend/game.apk > assets/stage/5/5.json  |  17 KB  |  json  |  f6199bd79581af20
+powerputtlegend/game.apk > assets/stage/5/6.json  |  17 KB  |  json  |  4a5033cdb4fee017
+powerputtlegend/game.apk > assets/stage/6/1.json  |  17 KB  |  json  |  9171453b91fb7a37
+powerputtlegend/game.apk > assets/stage/6/2.json  |  17 KB  |  json  |  ca5f41d6ee40cae0
+powerputtlegend/game.apk > assets/stage/6/3.json  |  17 KB  |  json  |  2b32bdc473e95b24
+powerputtlegend/game.apk > assets/stage/6/4.json  |  17 KB  |  json  |  1e012f1bfcaf682f
+powerputtlegend/game.apk > assets/stage/6/5.json  |  17 KB  |  json  |  19aed276ef3d49d8
+powerputtlegend/game.apk > assets/stage/6/6.json  |  18 KB  |  json  |  a2172935848f6a2b
+powerputtlegend/game.apk > assets/stage/6/7.json  |  18 KB  |  json  |  47b4e765fccb31eb
+powerputtlegend/game.apk > assets/stage/7/1.json  |  19 KB  |  json  |  cc4b1430f637da17
+powerputtlegend/game.apk > assets/stage/7/2.json  |  18 KB  |  json  |  4c8fc2e982225c06
+powerputtlegend/game.apk > assets/stage/7/3.json  |  22 KB  |  json  |  5ac33b1d41bec2e1
+powerputtlegend/game.apk > assets/stage/7/4.json  |  28 KB  |  json  |  29c2e49a63047c2e
+powerputtlegend/game.apk > assets/stage/7/5.json  |  20 KB  |  json  |  f9f70e917f7fd32d
+powerputtlegend/game.apk > assets/stage/7/6.json  |  23 KB  |  json  |  f2e433bc0c93d42e
+powerputtlegend/game.apk > assets/stage/8/1.json  |  18 KB  |  json  |  8471474a715277e2
+powerputtlegend/game.apk > assets/stage/8/2.json  |  18 KB  |  json  |  7cbf9f8221e54b2e
+powerputtlegend/game.apk > assets/stage/8/3.json  |  17 KB  |  json  |  88d1500816eaa4b7
+powerputtlegend/game.apk > assets/stage/8/4.json  |  18 KB  |  json  |  79bbffb293074bac
+powerputtlegend/game.apk > assets/stage/8/5.json  |  17 KB  |  json  |  ffa467fc823ac683
+powerputtlegend/game.apk > assets/stage/8/6.json  |  18 KB  |  json  |  aca1250fbc64d74e
+powerputtlegend/game.apk > assets/stage/8/7.json  |  18 KB  |  json  |  797aaf2c04064e49
+powerputtlegend/game.apk > assets/stage/8/8.json  |  18 KB  |  json  |  e41da43e33597f0a
+powerputtlegend/game.apk > assets/stage/9/1.json  |  18 KB  |  json  |  4132787536696577
+powerputtlegend/game.apk > assets/stage/9/2.json  |  19 KB  |  json  |  cfa465f878165219
+powerputtlegend/game.apk > assets/stage/9/3.json  |  18 KB  |  json  |  5ab5c3c5ceef9961
+powerputtlegend/game.apk > assets/stage/9/4.json  |  18 KB  |  json  |  ad7b8fbf7e0031f0
+powerputtlegend/game.apk > assets/stage/9/5.json  |  23 KB  |  json  |  f5b342dc1cb3c912
+powerputtlegend/game.apk > assets/stage/9/6.json  |  18 KB  |  json  |  a906b9c0546b62ec
+powerputtlegend/game.apk > assets/stage/9/7.json  |  18 KB  |  json  |  6063b6d3cb91bc3f
+powerputtlegend/game.apk > assets/stage/9/8.json  |  19 KB  |  json  |  fe2da419fc8c2164
+powerputtlegend/gamedata/game.droid  |  6.2 MB  |  droid  |  16e66183c56b52ca
+powerputtlegend/gmloadernext  |  714 KB  |  program, aarch64  |  1ccc256dd20f8e7e
+powerputtlegend/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+powerputtlegend/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+powerputtlegend/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+powerputtlegend/libs/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+powerputtlegend/libs/libopenal.so.1  |  716 KB  |  program, aarch64  |  8f7842c6ca2316b1
+powerputtlegend/libs/libzip.so.5  |  99 KB  |  program, aarch64  |  5f10f33e2bfb2e4c
+powerputtlegend/libs/splash  |  14 KB  |  program, aarch64  |  9998c15248166829
+powerputtlegend/licenses/20240307_TeamBugulon-DistributionAgreement.png  |  16 KB  |  png  |  b9d7501793548989
+powerputtlegend/splash.png  |  38 KB  |  png  |  68a97dc99e7607f3

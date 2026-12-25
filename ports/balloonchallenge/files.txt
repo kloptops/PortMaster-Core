@@ -1,0 +1,14 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+balloonchallenge/balloonc.aarch64  |  6.0 MB  |  program, aarch64  |  584e0bf136a6fd38
+balloonchallenge/gamedata/BALC_REG.DOC  |  3 KB  |  doc  |  5571e79caf488689
+balloonchallenge/gamedata/BALLOON1.JFT  |  9 KB  |  jft  |  ac11369da2590c93
+balloonchallenge/gamedata/BALLOON2.JFT  |  3 KB  |  jft  |  ed9c74be397c2715
+balloonchallenge/gamedata/BALLOON3.JFT  |  3 KB  |  jft  |  33f7b1ef92d48272
+balloonchallenge/gamedata/BALLOONC.DOC  |  6 KB  |  doc  |  872e12efc68f1fb3
+balloonchallenge/gamedata/BALLOONC.EXE  |  77 KB  |  Windows program  |  aa152b8b064ef6d8
+balloonchallenge/gamedata/BALLOONC.OV0  |  7 KB  |  ov0  |  3012316022735581
+balloonchallenge/gamedata/BALLOONC.OV1  |  42 KB  |  ov1  |  97b9015436cd51ee
+balloonchallenge/gamedata/BALLOONC.OV2  |  135 bytes  |  ov2  |  67fba0e0ab16e849
+balloonchallenge/gamedata/BALLOONC.OV3  |  3 KB  |  ov3  |  5d3cee374814afaf
+balloonchallenge/gamedata/FILE_ID.DIZ  |  422 bytes  |  diz  |  aaeaef7e81261a13
+balloonchallenge/gamedata/SOLSOFT.DOC  |  8 KB  |  doc  |  51d028c80cd0b38a

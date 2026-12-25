@@ -1,0 +1,6 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+tripletrouble/gamedata/audio/Master.bank  |  9.2 MB  |  bank  |  7c36d3487816f4d2
+tripletrouble/gamedata/audio/Master.strings.bank  |  2 KB  |  bank  |  5e73949be47603ab
+tripletrouble/gamedata/game.love  |  596 KB  |  archive of 211 files  |  9bdb984cae6680d2
+tripletrouble/gamedata/libfmod.so  |  1.2 MB  |  program, aarch64  |  da0af80dbd4055e3
+tripletrouble/gamedata/libfmodstudio.so  |  1.2 MB  |  program, aarch64  |  bc3f3364ef15e273

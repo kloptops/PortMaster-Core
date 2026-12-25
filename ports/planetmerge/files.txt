@@ -1,0 +1,19 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+planetmerge/assets/background.png  |  267 KB  |  png  |  971bb40612db30b6
+planetmerge/assets/earth.png  |  489 KB  |  png  |  1bdaa166bb259fe9
+planetmerge/assets/ganymede.png  |  340 KB  |  png  |  0f8d46e22b443f56
+planetmerge/assets/hi_background.jpg  |  363 KB  |  jpg  |  f8e38871697b4fb8
+planetmerge/assets/jupiter.png  |  323 KB  |  png  |  1c2a97debe17a0e4
+planetmerge/assets/mars.png  |  478 KB  |  png  |  e2030db8a5f26e3f
+planetmerge/assets/mercury.png  |  298 KB  |  png  |  c7e1c4ef09163816
+planetmerge/assets/moon.png  |  353 KB  |  png  |  84b5fb786c483eb2
+planetmerge/assets/neptune.png  |  134 KB  |  png  |  3adf98d8515a4926
+planetmerge/assets/pluto.png  |  399 KB  |  png  |  5924169ffc4f06f6
+planetmerge/assets/saturn.png  |  270 KB  |  png  |  df9c4cf4344ac476
+planetmerge/assets/sounds.dat  |  21 KB  |  dat  |  e6f92c24e08dc8fa
+planetmerge/assets/title.png  |  96 KB  |  png  |  4b8af39d279f145d
+planetmerge/assets/uranus.png  |  219 KB  |  png  |  fee3b9b71545693c
+planetmerge/assets/venus.png  |  421 KB  |  png  |  d43eec0d29d940f2
+planetmerge/assets/wiggle-until-you-giggle.fda  |  8.2 MB  |  fda  |  d536b0e0798986bc
+planetmerge/planets.aarch64  |  258 KB  |  program, aarch64  |  45ea0bad86195c9b
+planetmerge/planets.x86_64  |  302 KB  |  program, x86_64  |  c45382ae5155d6c7

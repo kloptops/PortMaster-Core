@@ -1,0 +1,105 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+sonic3sms/gmloader  |  294 KB  |  program, armhf  |  044edf0c881e3132
+sonic3sms/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+sonic3sms/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+sonic3sms/libs/libssl.so.1.1  |  332 KB  |  program, armhf  |  b0a354dd088c8916
+sonic3sms/libs/libzip.so.4  |  62 KB  |  program, armhf  |  a4a8e57589e9dcab
+sonic3sms/sonic3sms.apk  |  19.6 MB  |  archive of 98 files  |  7e2c693b4ebb3091
+sonic3sms/sonic3sms.apk > AndroidManifest.xml  |  6 KB  |  xml  |  35b54bd07d638309
+sonic3sms/sonic3sms.apk > assets/splash.png  |  119 KB  |  png  |  7868c6b3648a9873
+sonic3sms/sonic3sms.apk > assets/game.droid  |  4.1 MB  |  droid  |  e13eb1842ec06e9e
+sonic3sms/sonic3sms.apk > assets/portrait_splash.png  |  2 KB  |  png  |  ae380aa5b040b80d
+sonic3sms/sonic3sms.apk > assets/sfx_alex_espada.ogg  |  6 KB  |  ogg  |  e1886a62ffa25c34
+sonic3sms/sonic3sms.apk > assets/sfx_alex_espada_com_espada.ogg  |  11 KB  |  ogg  |  66edfe1783b251fb
+sonic3sms/sonic3sms.apk > assets/sfx_alex_espada_power.ogg  |  7 KB  |  ogg  |  ae31e9d6fc99cab7
+sonic3sms/sonic3sms.apk > assets/sfx_alex_explosao.ogg  |  8 KB  |  ogg  |  04c0832c5b32a022
+sonic3sms/sonic3sms.apk > assets/sfx_alex_fire.ogg  |  8 KB  |  ogg  |  9d183773626f85bf
+sonic3sms/sonic3sms.apk > assets/sfx_alex_get_life.ogg  |  9 KB  |  ogg  |  7ef88af2fb696f59
+sonic3sms/sonic3sms.apk > assets/sfx_alex_get_power_up.ogg  |  15 KB  |  ogg  |  a153eb60c45b023b
+sonic3sms/sonic3sms.apk > assets/sfx_alex_lost.ogg  |  6 KB  |  ogg  |  40b295fe8f935245
+sonic3sms/sonic3sms.apk > assets/sfx_alex_morte.ogg  |  46 KB  |  ogg  |  5361530fb1b175d9
+sonic3sms/sonic3sms.apk > assets/sfx_alex_power_discovery.ogg  |  7 KB  |  ogg  |  31b6f5c2415bc96a
+sonic3sms/sonic3sms.apk > assets/sfx_alex_pulo.ogg  |  6 KB  |  ogg  |  794dd926128e5c12
+sonic3sms/sonic3sms.apk > assets/sfx_alex_shinobi_attack.ogg  |  7 KB  |  ogg  |  f5df9ef58864d30e
+sonic3sms/sonic3sms.apk > assets/sfx_alex_tiro.ogg  |  7 KB  |  ogg  |  30c117c50f5ee230
+sonic3sms/sonic3sms.apk > assets/sfx_amy_hammer.ogg  |  14 KB  |  ogg  |  06f19c9bdd522d18
+sonic3sms/sonic3sms.apk > assets/sfx_badnik.ogg  |  16 KB  |  ogg  |  e9f8df253df2876b
+sonic3sms/sonic3sms.apk > assets/sfx_badnik_12_explosao.ogg  |  11 KB  |  ogg  |  f44ad54e65696004
+sonic3sms/sonic3sms.apk > assets/sfx_boss_attack.ogg  |  15 KB  |  ogg  |  649d8188b23c0f5d
+sonic3sms/sonic3sms.apk > assets/sfx_bubble_out.ogg  |  13 KB  |  ogg  |  7003f598164dc106
+sonic3sms/sonic3sms.apk > assets/sfx_bumper.ogg  |  15 KB  |  ogg  |  494ffd7b34552d6f
+sonic3sms/sonic3sms.apk > assets/sfx_clique.ogg  |  7 KB  |  ogg  |  25252def7a3f94e3
+sonic3sms/sonic3sms.apk > assets/sfx_clique_2.ogg  |  11 KB  |  ogg  |  548ddcc88bfd23bb
+sonic3sms/sonic3sms.apk > assets/sfx_explosao.ogg  |  12 KB  |  ogg  |  db8b8dfcb919617a
+sonic3sms/sonic3sms.apk > assets/sfx_get_sphere_blue.ogg  |  16 KB  |  ogg  |  5e49f2cd129b40f8
+sonic3sms/sonic3sms.apk > assets/sfx_get_sphere_red.ogg  |  17 KB  |  ogg  |  66a5842e99eae239
+sonic3sms/sonic3sms.apk > assets/sfx_go.ogg  |  15 KB  |  ogg  |  fb6591d146217600
+sonic3sms/sonic3sms.apk > assets/sfx_lab_lanca.ogg  |  16 KB  |  ogg  |  5cf31a56b3e26076
+sonic3sms/sonic3sms.apk > assets/sfx_level_bomba.ogg  |  13 KB  |  ogg  |  426b6524781b6a1e
+sonic3sms/sonic3sms.apk > assets/sfx_level_fogo.ogg  |  49 KB  |  ogg  |  7e875ba7fa2f71cd
+sonic3sms/sonic3sms.apk > assets/sfx_level_grass.ogg  |  22 KB  |  ogg  |  4d3567b43181d7fe
+sonic3sms/sonic3sms.apk > assets/sfx_level_obj_destruir.ogg  |  19 KB  |  ogg  |  d2e9e792581e66b3
+sonic3sms/sonic3sms.apk > assets/sfx_level_obj_frozen.ogg  |  9 KB  |  ogg  |  c54f3f3697fb8b61
+sonic3sms/sonic3sms.apk > assets/sfx_level_plat_subir.ogg  |  18 KB  |  ogg  |  657505d13f538754
+sonic3sms/sonic3sms.apk > assets/sfx_level_ponte_caindo.ogg  |  28 KB  |  ogg  |  d2f3600a5c207e63
+sonic3sms/sonic3sms.apk > assets/sfx_level_porta.ogg  |  19 KB  |  ogg  |  517d5ff29bf96a81
+sonic3sms/sonic3sms.apk > assets/sfx_level_raio.ogg  |  31 KB  |  ogg  |  ea0893846fe4c3f3
+sonic3sms/sonic3sms.apk > assets/sfx_level_raio_boss.ogg  |  10 KB  |  ogg  |  41334f4b0f748255
+sonic3sms/sonic3sms.apk > assets/sfx_level_tiro.ogg  |  12 KB  |  ogg  |  ac6233f4be11b4b7
+sonic3sms/sonic3sms.apk > assets/sfx_mover_animal.ogg  |  7 KB  |  ogg  |  fd89f95f06f3429b
+sonic3sms/sonic3sms.apk > assets/sfx_pegar_animal.ogg  |  6 KB  |  ogg  |  a5830bc1c113f350
+sonic3sms/sonic3sms.apk > assets/sfx_placa_giro.ogg  |  801 KB  |  ogg  |  7ec4a4ce1ade3349
+sonic3sms/sonic3sms.apk > assets/sfx_placa_no_chao.ogg  |  17 KB  |  ogg  |  5575df2783176a47
+sonic3sms/sonic3sms.apk > assets/sfx_red_star_ring.ogg  |  14 KB  |  ogg  |  150e0ec0b8b0d369
+sonic3sms/sonic3sms.apk > assets/sfx_rings.ogg  |  12 KB  |  ogg  |  f51d40940fae7c3b
+sonic3sms/sonic3sms.apk > assets/sfx_ring_timewarp.ogg  |  21 KB  |  ogg  |  9cb7b73d5639bb67
+sonic3sms/sonic3sms.apk > assets/sfx_score.ogg  |  6 KB  |  ogg  |  55e3a0179e6c559d
+sonic3sms/sonic3sms.apk > assets/sfx_soltar_animal.ogg  |  7 KB  |  ogg  |  85ea9165e3a8f723
+sonic3sms/sonic3sms.apk > assets/sfx_sonic_agua.ogg  |  13 KB  |  ogg  |  975613d1e44bbf57
+sonic3sms/sonic3sms.apk > assets/sfx_sonic_air_bubble.ogg  |  12 KB  |  ogg  |  f718b61253d3055b
+sonic3sms/sonic3sms.apk > assets/sfx_sonic_break.ogg  |  13 KB  |  ogg  |  a2d8af6e7f55f935
+sonic3sms/sonic3sms.apk > assets/sfx_sonic_giro.ogg  |  27 KB  |  ogg  |  47ec2cee76ab6740
+sonic3sms/sonic3sms.apk > assets/sfx_sonic_lost_rings.ogg  |  18 KB  |  ogg  |  2d3ec6880574ac96
+sonic3sms/sonic3sms.apk > assets/sfx_sonic_mola.ogg  |  18 KB  |  ogg  |  71b5b9857598ad33
+sonic3sms/sonic3sms.apk > assets/sfx_sonic_pulo.ogg  |  13 KB  |  ogg  |  99a91d31fd274d33
+sonic3sms/sonic3sms.apk > assets/sfx_sonic_super_jump.ogg  |  19 KB  |  ogg  |  27b19681008bf0fe
+sonic3sms/sonic3sms.apk > assets/sfx_time_stone.ogg  |  43 KB  |  ogg  |  71970b5746d1c7ae
+sonic3sms/sonic3sms.apk > assets/sfx_vida.ogg  |  24 KB  |  ogg  |  0b2060ae7cc6df70
+sonic3sms/sonic3sms.apk > assets/snd_act_clear.ogg  |  74 KB  |  ogg  |  9221d675e5b81f5b
+sonic3sms/sonic3sms.apk > assets/snd_esmeralda.ogg  |  63 KB  |  ogg  |  45d44fa0d46920a2
+sonic3sms/sonic3sms.apk > assets/snd_fm_act_clear.ogg  |  102 KB  |  ogg  |  95275d6f052ebca9
+sonic3sms/sonic3sms.apk > assets/snd_fm_alex_kidd_shinobi.ogg  |  1.5 MB  |  ogg  |  9116912539ad46da
+sonic3sms/sonic3sms.apk > assets/snd_fm_boss.ogg  |  1.3 MB  |  ogg  |  c49dc6d168849b20
+sonic3sms/sonic3sms.apk > assets/snd_fm_home.ogg  |  176 KB  |  ogg  |  f0daf5ee49c6f11c
+sonic3sms/sonic3sms.apk > assets/snd_fm_morte.ogg  |  70 KB  |  ogg  |  9798097a2da57f60
+sonic3sms/sonic3sms.apk > assets/snd_fm_special_stage.ogg  |  890 KB  |  ogg  |  41cbd1c61060c9d7
+sonic3sms/sonic3sms.apk > assets/snd_fm_thz.ogg  |  1.2 MB  |  ogg  |  199ec39fb2e5c540
+sonic3sms/sonic3sms.apk > assets/snd_fm_time_warp.ogg  |  859 KB  |  ogg  |  2163f08e80d36f0e
+sonic3sms/sonic3sms.apk > assets/snd_fm_tiny_animal_place.ogg  |  565 KB  |  ogg  |  0207222c1c4da148
+sonic3sms/sonic3sms.apk > assets/snd_home.ogg  |  347 KB  |  ogg  |  d815718ff2a062ea
+sonic3sms/sonic3sms.apk > assets/snd_morte.ogg  |  72 KB  |  ogg  |  edd76e608fe73070
+sonic3sms/sonic3sms.apk > assets/snd_super_sonic_trans.ogg  |  107 KB  |  ogg  |  78c33dfb0b3f23b8
+sonic3sms/sonic3sms.apk > classes.dex  |  1.6 MB  |  dex  |  8fd35d80a2cc5c0d
+sonic3sms/sonic3sms.apk > lib/armeabi/libopenal.so  |  306 KB  |  program, armhf  |  65c4c4a14b567793
+sonic3sms/sonic3sms.apk > lib/armeabi/libyoyo.so  |  4.8 MB  |  program, armhf  |  20261d5e933cf96e
+sonic3sms/sonic3sms.apk > lib/armeabi-v7a/libopenal.so  |  282 KB  |  program, armhf  |  1be397415ad16652
+sonic3sms/sonic3sms.apk > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  9ac3d40119c773e9
+sonic3sms/sonic3sms.apk > lib/mips/libopenal.so  |  405 KB  |  program, mips  |  5a534ddb6c87bf9d
+sonic3sms/sonic3sms.apk > lib/mips/libyoyo.so  |  6.9 MB  |  program, mips  |  fedf9fbb488f7ae1
+sonic3sms/sonic3sms.apk > lib/x86/libopenal.so  |  310 KB  |  program, x86  |  13d4439cbd77fc44
+sonic3sms/sonic3sms.apk > lib/x86/libyoyo.so  |  6.1 MB  |  program, x86  |  344ca33587ed342c
+sonic3sms/sonic3sms.apk > META-INF/CERT.RSA  |  1 KB  |  rsa  |  8d4545fbe4a796a7
+sonic3sms/sonic3sms.apk > META-INF/CERT.SF  |  7 KB  |  sf  |  94b05e0ce8e8aea3
+sonic3sms/sonic3sms.apk > META-INF/MANIFEST.MF  |  7 KB  |  mf  |  581e861cc7219a1c
+sonic3sms/sonic3sms.apk > res/drawable/icon.png  |  6 KB  |  png  |  0504e04a063e4317
+sonic3sms/sonic3sms.apk > res/drawable-hdpi-v4/icon.png  |  5 KB  |  png  |  c3126dbc762c2113
+sonic3sms/sonic3sms.apk > res/drawable-ldpi-v4/icon.png  |  2 KB  |  png  |  888a1fafda5dd10e
+sonic3sms/sonic3sms.apk > res/drawable-mdpi-v4/icon.png  |  3 KB  |  png  |  f87ab956f8da3fde
+sonic3sms/sonic3sms.apk > res/drawable-xhdpi-v4/icon.png  |  6 KB  |  png  |  0504e04a063e4317
+sonic3sms/sonic3sms.apk > res/drawable-xxhdpi-v4/icon.png  |  8 KB  |  png  |  480e512803402161
+sonic3sms/sonic3sms.apk > res/drawable-xxxhdpi-v4/icon.png  |  7 KB  |  png  |  6440b5048284e309
+sonic3sms/sonic3sms.apk > res/layout/download.xml  |  5 KB  |  xml  |  701046ee5b0462b4
+sonic3sms/sonic3sms.apk > res/layout/main.xml  |  804 bytes  |  xml  |  0cad88feaa3b46bd
+sonic3sms/sonic3sms.apk > res/layout/userpasslayout.xml  |  1 KB  |  xml  |  40cf5159d72ed981
+sonic3sms/sonic3sms.apk > res/xml/preferences.xml  |  1 KB  |  xml  |  a4848aed645554c3
+sonic3sms/sonic3sms.apk > resources.arsc  |  5 KB  |  arsc  |  6ad69afa5ae26644

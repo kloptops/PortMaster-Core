@@ -1,0 +1,19 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+trickykeys2/TeamBugulon-DistributionAgreement-20240307.png  |  34 KB  |  png  |  e455a1e632c7f6c6
+trickykeys2/gamedata/editor/objects.png  |  3 KB  |  png  |  090df820123fea75
+trickykeys2/gamedata/editor/objects.tsx  |  3 KB  |  tsx  |  e8bfef9294301779
+trickykeys2/gamedata/editor/tileset0.png  |  1 KB  |  png  |  fd8239ed021a00c5
+trickykeys2/gamedata/editor/tileset0.tsx  |  229 bytes  |  tsx  |  e527f1b08a5e6522
+trickykeys2/gamedata/editor/tileset1.png  |  990 bytes  |  png  |  e32212caf55aef33
+trickykeys2/gamedata/editor/tileset1.tsx  |  228 bytes  |  tsx  |  0344770fbfd8a060
+trickykeys2/gamedata/editor/untitled.tiled-project  |  173 bytes  |  tiled-project  |  d869942e079091ce
+trickykeys2/gamedata/editor/untitled.tiled-session  |  4 KB  |  tiled-session  |  36b8c48c972527c3
+trickykeys2/gamedata/game.droid  |  619 KB  |  droid  |  88cfc39279b20a1f
+trickykeys2/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+trickykeys2/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+trickykeys2/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+trickykeys2/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+trickykeys2/trickykeys2.apk  |  23.0 MB  |  archive of 334 files  |  1ea71cd7e04e6077
+trickykeys2/trickykeys2.apk > lib/armeabi-v7a/libc++_shared.so  |  587 KB  |  program, armhf  |  7fd089d33cb1ec18
+trickykeys2/trickykeys2.apk > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  7afb01694250e59a
+trickykeys2/trickykeys2.apk > lib/armeabi-v7a/libyoyo.so  |  7.1 MB  |  program, armhf  |  4fa948f2804af1ca

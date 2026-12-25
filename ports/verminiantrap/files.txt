@@ -1,0 +1,16 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+verminiantrap/gmloader  |  294 KB  |  program, armhf  |  044edf0c881e3132
+verminiantrap/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+verminiantrap/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+verminiantrap/libs/libssl.so.1.1  |  336 KB  |  program, armhf  |  5bea7a23c514704d
+verminiantrap/libs/libzip.so.4  |  62 KB  |  program, armhf  |  a4a8e57589e9dcab
+verminiantrap/readme.txt  |  1 KB  |  txt  |  259edeef5e13e850
+verminiantrap/saves/splash.png  |  109 KB  |  png  |  f51ada9e0d3b1c63
+verminiantrap/verminiantrap.port  |  11.0 MB  |  archive of 7 files  |  cd8a9d0697a23c7a
+verminiantrap/verminiantrap.port > lib/armeabi-v7a/libopenal.so  |  274 KB  |  program, armhf  |  cf46ea7ac4f79371
+verminiantrap/verminiantrap.port > lib/armeabi-v7a/libyoyo.so  |  3.8 MB  |  program, armhf  |  3f7979df2ff74806
+verminiantrap/verminiantrap.port > lib/armeabi/libopenal.so  |  298 KB  |  program, armhf  |  65fff7d7df06b8de
+verminiantrap/verminiantrap.port > lib/armeabi/libyoyo.so  |  4.0 MB  |  program, armhf  |  84f2a19be1e640d4
+verminiantrap/verminiantrap.port > assets/place all game files here  |  0 bytes  |  data  |  e3b0c44298fc1c14
+verminiantrap/verminiantrap.port > assets/readme.txt  |  1 KB  |  txt  |  94670d85de478c66
+verminiantrap/verminiantrap.port > assets/game.droid  |  2.6 MB  |  droid  |  912211232ab500ea

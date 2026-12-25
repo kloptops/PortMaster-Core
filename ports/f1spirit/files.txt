@@ -1,0 +1,311 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+f1spirit/demos/demo1.rpl  |  286 KB  |  rpl  |  25544224ae2b75d8
+f1spirit/demos/demo2.rpl  |  154 KB  |  rpl  |  064f0bcd2d7e3919
+f1spirit/demos/demo3.rpl  |  242 KB  |  rpl  |  c94f305f1a7404dc
+f1spirit/demos/demo4.rpl  |  255 KB  |  rpl  |  82ae6f9bfdc5b144
+f1spirit/demos/demo5.rpl  |  104 KB  |  rpl  |  a61c4179fbd71c98
+f1spirit/demos/demo6.rpl  |  157 KB  |  rpl  |  2f61e7df5a00a78f
+f1spirit/f1spirit  |  4.9 MB  |  program, aarch64  |  277e93a595d07ffd
+f1spirit/gl4es.aarch64/libGL.so.1  |  2.0 MB  |  program, aarch64  |  37927976ab5d8fb3
+f1spirit/graphics/brake-1.png  |  7 KB  |  png  |  2ea6d954bf5ae354
+f1spirit/graphics/brake-2.png  |  7 KB  |  png  |  0f9c1b8feda17fd3
+f1spirit/graphics/brake-3.png  |  7 KB  |  png  |  dd1332c4aa1bf8bb
+f1spirit/graphics/car-endurance-1-side.png  |  6 KB  |  png  |  49a5308300b9a872
+f1spirit/graphics/car-endurance-1-top.png  |  5 KB  |  png  |  a0722f2377e99de5
+f1spirit/graphics/car-endurance-2-side.png  |  6 KB  |  png  |  2f0fceaaebb53792
+f1spirit/graphics/car-endurance-2-top.png  |  7 KB  |  png  |  cacb11133284ff31
+f1spirit/graphics/car-endurance-3-side.png  |  6 KB  |  png  |  cbc3357aabad377b
+f1spirit/graphics/car-endurance-3-top.png  |  5 KB  |  png  |  5581cd1868ce7af7
+f1spirit/graphics/car-f1-1-side.png  |  6 KB  |  png  |  8316b1554132a039
+f1spirit/graphics/car-f1-1-top.png  |  1008 bytes  |  png  |  8054f34b928c9bc7
+f1spirit/graphics/car-f1-2-side.png  |  6 KB  |  png  |  a69866c65a076fcb
+f1spirit/graphics/car-f1-2-top.png  |  1 KB  |  png  |  83207a4d02fa8c1e
+f1spirit/graphics/car-f1-3-side.png  |  6 KB  |  png  |  8fbac60254426281
+f1spirit/graphics/car-f1-3-top.png  |  1 KB  |  png  |  e847cbbe74c771d2
+f1spirit/graphics/car-f3-1-side.png  |  5 KB  |  png  |  5046e7c2e5a18b51
+f1spirit/graphics/car-f3-1-top.png  |  1 KB  |  png  |  fcf67ae01c3f731b
+f1spirit/graphics/car-f3-2-side.png  |  5 KB  |  png  |  09ee7553e45f7dd1
+f1spirit/graphics/car-f3-2-top.png  |  1 KB  |  png  |  3f9ca0f77b176ee0
+f1spirit/graphics/car-f3-3-side.png  |  5 KB  |  png  |  c112425edc70b15b
+f1spirit/graphics/car-f3-3-top.png  |  1 KB  |  png  |  34cab2746e78bcbe
+f1spirit/graphics/car-f3000-1-side.png  |  6 KB  |  png  |  a4d8c5cc4a651988
+f1spirit/graphics/car-f3000-1-top.png  |  2 KB  |  png  |  120181b2810bbeeb
+f1spirit/graphics/car-f3000-2-side.png  |  6 KB  |  png  |  f1caa8a27dfe246f
+f1spirit/graphics/car-f3000-2-top.png  |  2 KB  |  png  |  039d30b997935550
+f1spirit/graphics/car-f3000-3-side.png  |  6 KB  |  png  |  de32cd78ddebbc33
+f1spirit/graphics/car-f3000-3-top.png  |  2 KB  |  png  |  6ad9dfa55c574955
+f1spirit/graphics/car-rally-1-side.png  |  9 KB  |  png  |  b71ddadb548fd3c0
+f1spirit/graphics/car-rally-1-top.png  |  6 KB  |  png  |  f11de46fffb855f3
+f1spirit/graphics/car-rally-2-side.png  |  8 KB  |  png  |  c1e9606ed19bc6f0
+f1spirit/graphics/car-rally-2-top.png  |  7 KB  |  png  |  244b1241252eecad
+f1spirit/graphics/car-rally-3-side.png  |  8 KB  |  png  |  f0bc2c4db295e5af
+f1spirit/graphics/car-rally-3-top.png  |  5 KB  |  png  |  d5ae67d8f8624ec5
+f1spirit/graphics/car-stock-1-side.png  |  6 KB  |  png  |  91fcf0168133dc66
+f1spirit/graphics/car-stock-1-top.png  |  5 KB  |  png  |  62586f48497c83ff
+f1spirit/graphics/car-stock-2-side.png  |  6 KB  |  png  |  7d3dbda51f73f046
+f1spirit/graphics/car-stock-2-top.png  |  6 KB  |  png  |  49761584ef58344a
+f1spirit/graphics/car-stock-3-side.png  |  9 KB  |  png  |  5ed9eee36bc11793
+f1spirit/graphics/car-stock-3-top.png  |  1 KB  |  png  |  bd4f0e8774dc1954
+f1spirit/graphics/cars-endurance.png  |  36 KB  |  png  |  28f1dbe26f55100b
+f1spirit/graphics/cars-f1.png  |  29 KB  |  png  |  61a960755db90c59
+f1spirit/graphics/cars-f3.png  |  49 KB  |  png  |  3f9315ce4fb6c202
+f1spirit/graphics/cars-f3000.png  |  52 KB  |  png  |  f55c7702ebdb80ea
+f1spirit/graphics/cars-rally.png  |  67 KB  |  png  |  cc428ba39fe6c9e0
+f1spirit/graphics/cars-stock.png  |  54 KB  |  png  |  9ec1f5442179e01f
+f1spirit/graphics/cloud1.png  |  4 KB  |  png  |  3ef2039f000349db
+f1spirit/graphics/cloud2.png  |  5 KB  |  png  |  4aca62b2494772c7
+f1spirit/graphics/cloud3.png  |  4 KB  |  png  |  32dada9e6853c0d6
+f1spirit/graphics/damage.png  |  3 KB  |  png  |  15ee081f7ba44eda
+f1spirit/graphics/disclaimer.jpg  |  82 KB  |  jpg  |  594d8eb4c1541cef
+f1spirit/graphics/end.png  |  12 KB  |  png  |  7be7ade01720231b
+f1spirit/graphics/endurance/extras.png  |  9 KB  |  png  |  ae545cb66ad100b0
+f1spirit/graphics/endurance/lroad-chicane.png  |  889 bytes  |  png  |  52f87fc17a5d615f
+f1spirit/graphics/endurance/rroad-chicane.png  |  914 bytes  |  png  |  aed4697c8ac2a463
+f1spirit/graphics/engine-1.png  |  17 KB  |  png  |  469e026f644f411e
+f1spirit/graphics/engine-2.png  |  13 KB  |  png  |  659c0f3f3cd33cf0
+f1spirit/graphics/engine-3.png  |  13 KB  |  png  |  ac2d4da9a587d5ac
+f1spirit/graphics/engine-4.png  |  14 KB  |  png  |  b45c43acf9ba9d1a
+f1spirit/graphics/engine-5.png  |  13 KB  |  png  |  f73a1733d402380e
+f1spirit/graphics/engine-6.png  |  17 KB  |  png  |  b24dde7b78e14ace
+f1spirit/graphics/extras.png  |  264 bytes  |  png  |  87f631f3bab83f19
+f1spirit/graphics/f1-brazil/grass.png  |  10 KB  |  png  |  eabf22a2e6191331
+f1spirit/graphics/f1-france/isle.png  |  31 KB  |  png  |  6c029901dc91a15a
+f1spirit/graphics/f1-france/lroad-chicane.png  |  390 bytes  |  png  |  79a806c9674b4da4
+f1spirit/graphics/f1-france/road3.png  |  8 KB  |  png  |  b41e4de97bd86c5c
+f1spirit/graphics/f1-france/rroad-chicane.png  |  380 bytes  |  png  |  df6acc75e112e4c1
+f1spirit/graphics/f1-portugal/extras.png  |  6 KB  |  png  |  9bc6f22d1564c6cf
+f1spirit/graphics/f1-sanmarino/grass.png  |  10 KB  |  png  |  72c8834e0c27adb6
+f1spirit/graphics/f1-westgermany/isle.png  |  23 KB  |  png  |  7835e184cc80ca05
+f1spirit/graphics/f1-westgermany/lroad-chicane.png  |  999 bytes  |  png  |  a6bb4ffbda715a83
+f1spirit/graphics/f1-westgermany/rroad-chicane.png  |  983 bytes  |  png  |  5c1b7c7baf65da6f
+f1spirit/graphics/f3/extras.png  |  4 KB  |  png  |  d10939c50b23d3e3
+f1spirit/graphics/f3/isle.png  |  25 KB  |  png  |  86d4b4493035ecd7
+f1spirit/graphics/f3/lfences.png  |  25 KB  |  png  |  bf645968f679bc0c
+f1spirit/graphics/f3/rfences.png  |  515 bytes  |  png  |  1d24e6e96533c6cf
+f1spirit/graphics/flag0.png  |  4 KB  |  png  |  022f5ea27a7cf2ba
+f1spirit/graphics/flag1.png  |  6 KB  |  png  |  c3af0ef6b805e224
+f1spirit/graphics/font-unicode-alpha.png  |  6 KB  |  png  |  c713bd8819a8526e
+f1spirit/graphics/gamestart1.png  |  22 KB  |  png  |  23c19da9d91df8fc
+f1spirit/graphics/gamestart2.png  |  5 KB  |  png  |  f745804370844787
+f1spirit/graphics/gear-1.png  |  5 KB  |  png  |  2808ee9177f32524
+f1spirit/graphics/gear-2.png  |  6 KB  |  png  |  27ac47f518569bea
+f1spirit/graphics/gear-3.png  |  5 KB  |  png  |  38c20c6090db10bc
+f1spirit/graphics/hud/fuel.png  |  3 KB  |  png  |  f85180978ebf8833
+f1spirit/graphics/hud/hud_damage.png  |  3 KB  |  png  |  30c155810d5d0c37
+f1spirit/graphics/hud/hud_fixed_1.png  |  4 KB  |  png  |  e78f7d2d77fbe62a
+f1spirit/graphics/hud/hud_fixed_2.png  |  7 KB  |  png  |  e2233dded91e808b
+f1spirit/graphics/hud/hud_fixed_3.png  |  16 KB  |  png  |  647f72f6ca28ec1e
+f1spirit/graphics/hud/hud_fixed_3_sidefuel.png  |  14 KB  |  png  |  7ccf3107c58dd143
+f1spirit/graphics/hud/hud_fixed_4.png  |  4 KB  |  png  |  b276d19e4dbbfab6
+f1spirit/graphics/hud/hud_gears.png  |  3 KB  |  png  |  3fc99b410b14d9ca
+f1spirit/graphics/hud/hud_rpm_1.png  |  3 KB  |  png  |  e94960d82582aea4
+f1spirit/graphics/hud/hud_rpm_10.png  |  3 KB  |  png  |  e327527603b1d273
+f1spirit/graphics/hud/hud_rpm_11.png  |  3 KB  |  png  |  4510b17110b9a1dd
+f1spirit/graphics/hud/hud_rpm_2.png  |  3 KB  |  png  |  ea262507bc0f3dd6
+f1spirit/graphics/hud/hud_rpm_3.png  |  3 KB  |  png  |  2a797bee29e99231
+f1spirit/graphics/hud/hud_rpm_4.png  |  3 KB  |  png  |  de6e34a31b38a82e
+f1spirit/graphics/hud/hud_rpm_5.png  |  3 KB  |  png  |  5fa59a5863f903e2
+f1spirit/graphics/hud/hud_rpm_6.png  |  3 KB  |  png  |  3c8fb8e157f9a48f
+f1spirit/graphics/hud/hud_rpm_7.png  |  3 KB  |  png  |  23f3bf36e7446344
+f1spirit/graphics/hud/hud_rpm_8.png  |  3 KB  |  png  |  b098730e19fc611b
+f1spirit/graphics/hud/hud_rpm_9.png  |  3 KB  |  png  |  951456572df28081
+f1spirit/graphics/hud/hud_speed_font.png  |  6 KB  |  png  |  0c9e262679a8947e
+f1spirit/graphics/hud/hud_time_font.png  |  8 KB  |  png  |  01d3046bd3f3fd66
+f1spirit/graphics/hud/minihud_fuel.png  |  4 KB  |  png  |  20f3675e892019a4
+f1spirit/graphics/konami1.jpg  |  69 KB  |  jpg  |  ccd701ea32ab776f
+f1spirit/graphics/konami2.png  |  91 KB  |  png  |  9e69149ed9799de5
+f1spirit/graphics/laps.png  |  813 bytes  |  png  |  d91900adc769d284
+f1spirit/graphics/locked.png  |  21 KB  |  png  |  d628e89ae008a836
+f1spirit/graphics/menu_background.jpg  |  95 KB  |  jpg  |  9d26554a4c87b238
+f1spirit/graphics/minimap-car.png  |  3 KB  |  png  |  a19d4a869c32470e
+f1spirit/graphics/minimap-enemycar.png  |  3 KB  |  png  |  027170090f1d96ff
+f1spirit/graphics/rally/crowd.png  |  24 KB  |  png  |  384fc8f2324bb91c
+f1spirit/graphics/rally/extras.png  |  67 KB  |  png  |  02fd0133c04e1896
+f1spirit/graphics/rally/lroad-chicane.png  |  885 bytes  |  png  |  c2aa9d7238521d10
+f1spirit/graphics/rally/road1.png  |  12 KB  |  png  |  6afe444edff3408b
+f1spirit/graphics/rally/road3.png  |  12 KB  |  png  |  c8d328d3c7d30f33
+f1spirit/graphics/rally/rock.png  |  3 KB  |  png  |  1e2879d98bb6a3a0
+f1spirit/graphics/rally/rroad-chicane.png  |  893 bytes  |  png  |  587f860e3c956bc6
+f1spirit/graphics/rally/tiles.png  |  15 KB  |  png  |  9ed427f959f9b46c
+f1spirit/graphics/rally/walls.png  |  30 KB  |  png  |  db5cd23d8aef7ada
+f1spirit/graphics/rpm.png  |  5 KB  |  png  |  38c296d4b813b84c
+f1spirit/graphics/semaphore.png  |  50 KB  |  png  |  d89ca4e6c2bbd377
+f1spirit/graphics/signs.png  |  15 KB  |  png  |  30faa6ef965400f3
+f1spirit/graphics/smallfont-unicode-alpha.png  |  2 KB  |  png  |  aa537e0483201050
+f1spirit/graphics/stock/arrows.png  |  470 bytes  |  png  |  83d1a28adbf8f584
+f1spirit/graphics/stock/crowd.png  |  115 KB  |  png  |  b6ec7fd1f28e2fe5
+f1spirit/graphics/stock/fences.png  |  28 KB  |  png  |  195a184b29987a22
+f1spirit/graphics/stock/lroad-chicane.png  |  885 bytes  |  png  |  c2aa9d7238521d10
+f1spirit/graphics/stock/lroad.png  |  1 KB  |  png  |  1f7b277f6ab1b2a9
+f1spirit/graphics/stock/pit.png  |  351 bytes  |  png  |  6cf688d7c5dc4770
+f1spirit/graphics/stock/road-lines.png  |  169 bytes  |  png  |  7c528491be592520
+f1spirit/graphics/stock/road1.png  |  8 KB  |  png  |  70ad981741d8cb6e
+f1spirit/graphics/stock/road2.png  |  9 KB  |  png  |  95562630cefc80cf
+f1spirit/graphics/stock/road3.png  |  8 KB  |  png  |  ad88a2e1ac786233
+f1spirit/graphics/stock/rroad-chicane.png  |  893 bytes  |  png  |  587f860e3c956bc6
+f1spirit/graphics/stock/rroad.png  |  1 KB  |  png  |  7fbbe213f953ff19
+f1spirit/graphics/stock/tiles.png  |  16 KB  |  png  |  ac371401090bab7b
+f1spirit/graphics/suspension-1.png  |  9 KB  |  png  |  95c60de90149193b
+f1spirit/graphics/suspension-2.png  |  8 KB  |  png  |  be631538969e49e4
+f1spirit/graphics/suspension-3.png  |  9 KB  |  png  |  66265a69e652b923
+f1spirit/graphics/title1-a-alpha.png  |  6 KB  |  png  |  5f6fd7f6f7b1cf14
+f1spirit/graphics/title1-b-alpha.png  |  6 KB  |  png  |  c31f34bf63a4aa26
+f1spirit/graphics/title1-c-alpha.png  |  3 KB  |  png  |  fd0b19fff862010e
+f1spirit/graphics/title1-d-alpha.png  |  443 bytes  |  png  |  984c626b488223bb
+f1spirit/graphics/title2-alpha.png  |  107 KB  |  png  |  89b85126a9c668ac
+f1spirit/graphics/track-previews/endurance.png  |  60 KB  |  png  |  34b184bdeb6d4e41
+f1spirit/graphics/track-previews/f1-1.png  |  64 KB  |  png  |  554a89a705d0ad8a
+f1spirit/graphics/track-previews/f1-10.png  |  63 KB  |  png  |  876c883ad9125ba1
+f1spirit/graphics/track-previews/f1-11.png  |  59 KB  |  png  |  71e262b1b9c3a8d2
+f1spirit/graphics/track-previews/f1-12.png  |  59 KB  |  png  |  3ad6587410aa1ff6
+f1spirit/graphics/track-previews/f1-13.png  |  58 KB  |  png  |  1ef9a07e0f2079ed
+f1spirit/graphics/track-previews/f1-14.png  |  58 KB  |  png  |  703f7f00639026d0
+f1spirit/graphics/track-previews/f1-15.png  |  59 KB  |  png  |  fe52215bd0d3d72c
+f1spirit/graphics/track-previews/f1-16.png  |  60 KB  |  png  |  17c49657f7924180
+f1spirit/graphics/track-previews/f1-2.png  |  65 KB  |  png  |  2106727fd8b14ee9
+f1spirit/graphics/track-previews/f1-3.png  |  62 KB  |  png  |  e369bbbee93a23ce
+f1spirit/graphics/track-previews/f1-4.png  |  55 KB  |  png  |  a8c15468527dcb69
+f1spirit/graphics/track-previews/f1-5.png  |  55 KB  |  png  |  b4a1b2f9f751084d
+f1spirit/graphics/track-previews/f1-6.png  |  60 KB  |  png  |  6c71fcedd4f44053
+f1spirit/graphics/track-previews/f1-7.png  |  56 KB  |  png  |  301f8a91dddfde5c
+f1spirit/graphics/track-previews/f1-8.png  |  60 KB  |  png  |  ccdbf9e152640f84
+f1spirit/graphics/track-previews/f1-9.png  |  62 KB  |  png  |  df9e6f84bd672ff2
+f1spirit/graphics/track-previews/f3.png  |  58 KB  |  png  |  a7eb494bdba0757d
+f1spirit/graphics/track-previews/f3000.png  |  55 KB  |  png  |  4cdc9efe61b93cfb
+f1spirit/graphics/track-previews/micro.png  |  3 KB  |  png  |  ea5d7bec982ae48e
+f1spirit/graphics/track-previews/oval.png  |  3 KB  |  png  |  ea5d7bec982ae48e
+f1spirit/graphics/track-previews/rally.png  |  64 KB  |  png  |  e25eb59ae40666b4
+f1spirit/graphics/track-previews/stock.png  |  60 KB  |  png  |  d22c8754b9eff4c2
+f1spirit/libs/libFLAC.so.8  |  202 KB  |  program, aarch64  |  fb84a504580e16a6
+f1spirit/libs/libSDL-1.2.so.0  |  292 KB  |  program, aarch64  |  65d95b067d78ff0e
+f1spirit/libs/libSDL_image-1.2.so.0  |  58 KB  |  program, aarch64  |  6544d8dec161308a
+f1spirit/libs/libSDL_mixer-1.2.so.0  |  186 KB  |  program, aarch64  |  c303132c30d36582
+f1spirit/libs/libSDL_net-1.2.so.0  |  18 KB  |  program, aarch64  |  a48aa75871f9a853
+f1spirit/libs/libasn1.so.8  |  597 KB  |  program, aarch64  |  abb8a846b142ce64
+f1spirit/libs/libbrotlicommon.so.1  |  130 KB  |  program, aarch64  |  5f23fdbe6de8f67e
+f1spirit/libs/libbrotlidec.so.1  |  42 KB  |  program, aarch64  |  9c34295aa778cc22
+f1spirit/libs/libcom_err.so.2  |  14 KB  |  program, aarch64  |  580a033bf8b838ae
+f1spirit/libs/libcrypt.so.1  |  194 KB  |  program, aarch64  |  be793443aec05058
+f1spirit/libs/libcrypto.so.1.1  |  2.5 MB  |  program, aarch64  |  7f78e54add153922
+f1spirit/libs/libcurl-nss.so.4  |  538 KB  |  program, aarch64  |  51d57af3df727286
+f1spirit/libs/libcurl.so.4  |  1.3 MB  |  program, aarch64  |  f91ead4df2ea071c
+f1spirit/libs/libfluidsynth.so.2  |  446 KB  |  program, aarch64  |  b73e010fecf9076b
+f1spirit/libs/libgssapi.so.3  |  251 KB  |  program, aarch64  |  2535d001659e128b
+f1spirit/libs/libgssapi_krb5.so.2  |  286 KB  |  program, aarch64  |  5d9c9876dba6b253
+f1spirit/libs/libhcrypto.so.4  |  216 KB  |  program, aarch64  |  2024eb349a81cdc3
+f1spirit/libs/libheimbase.so.1  |  59 KB  |  program, aarch64  |  a8d7ba3c1ae8a105
+f1spirit/libs/libheimntlm.so.0  |  38 KB  |  program, aarch64  |  e8b3b1dd4369834e
+f1spirit/libs/libhogweed.so.5  |  215 KB  |  program, aarch64  |  65c63b864a1ddde3
+f1spirit/libs/libhx509.so.5  |  293 KB  |  program, aarch64  |  883f6b8ca69454c3
+f1spirit/libs/libidn2.so.0  |  118 KB  |  program, aarch64  |  d8e281aef2021664
+f1spirit/libs/libinstpatch-1.0.so.2  |  755 KB  |  program, aarch64  |  4f9732032cf53c1a
+f1spirit/libs/libjack.so.0  |  292 KB  |  program, aarch64  |  d3d680f11545428b
+f1spirit/libs/libjbig.so.0  |  53 KB  |  program, aarch64  |  9afaf6ad0b46a0b5
+f1spirit/libs/libk5crypto.so.3  |  178 KB  |  program, aarch64  |  bc1e3b598ab2c93b
+f1spirit/libs/libkeyutils.so.1  |  18 KB  |  program, aarch64  |  26028e2f7b95e8dd
+f1spirit/libs/libkrb5.so.26  |  559 KB  |  program, aarch64  |  939788a5aea0e4b8
+f1spirit/libs/libkrb5.so.3  |  856 KB  |  program, aarch64  |  0d5c20d82afbd1e9
+f1spirit/libs/libkrb5support.so.0  |  51 KB  |  program, aarch64  |  b532a6056455e990
+f1spirit/libs/liblber-2.4.so.2  |  58 KB  |  program, aarch64  |  0c8bb35674536da8
+f1spirit/libs/libldap_r-2.4.so.2  |  319 KB  |  program, aarch64  |  f0e31767d169fcd1
+f1spirit/libs/liblzma.so.5  |  142 KB  |  program, aarch64  |  39295b2a71893ae0
+f1spirit/libs/libmad.so.0  |  122 KB  |  program, aarch64  |  bebe6276f539c0c0
+f1spirit/libs/libmikmod.so.3  |  243 KB  |  program, aarch64  |  f6d652f2e4bd8907
+f1spirit/libs/libnettle.so.7  |  214 KB  |  program, aarch64  |  b4069eee3350923f
+f1spirit/libs/libnspr4.so  |  242 KB  |  program, aarch64  |  ee825aa388d46a7b
+f1spirit/libs/libnss3.so  |  1.2 MB  |  program, aarch64  |  97a258f442899e01
+f1spirit/libs/libnssutil3.so  |  191 KB  |  program, aarch64  |  171d1f8b76e1ca64
+f1spirit/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+f1spirit/libs/libplc4.so  |  18 KB  |  program, aarch64  |  e7b429e70fcb8e34
+f1spirit/libs/libplds4.so  |  14 KB  |  program, aarch64  |  6b073215cf5a9c09
+f1spirit/libs/libpsl.so.5  |  66 KB  |  program, aarch64  |  ebe03d65472de990
+f1spirit/libs/libreadline.so.8  |  312 KB  |  program, aarch64  |  170e852880b40c44
+f1spirit/libs/libroken.so.18  |  87 KB  |  program, aarch64  |  c5c8068ab438b590
+f1spirit/libs/librtmp.so.1  |  111 KB  |  program, aarch64  |  153ae61aa8704658
+f1spirit/libs/libsasl2.so.2  |  107 KB  |  program, aarch64  |  da44196982403f70
+f1spirit/libs/libssh.so.4  |  423 KB  |  program, aarch64  |  2c7e0dec7c790b03
+f1spirit/libs/libssl.so.1.1  |  552 KB  |  program, aarch64  |  278540b39ba74524
+f1spirit/libs/libssl3.so  |  349 KB  |  program, aarch64  |  bd66922790ef7462
+f1spirit/libs/libtiff.so.5  |  486 KB  |  program, aarch64  |  c89665680537ebfe
+f1spirit/libs/libtinfo.so.6  |  183 KB  |  program, aarch64  |  0f7959c5e83412fd
+f1spirit/libs/libunistring.so.2  |  1.5 MB  |  program, aarch64  |  7dd616369439e726
+f1spirit/libs/libwebp.so.6  |  314 KB  |  program, aarch64  |  d215bc3d2d6450f0
+f1spirit/libs/libwind.so.0  |  162 KB  |  program, aarch64  |  abf8d43afa56e29a
+f1spirit/libs/libz.so.1  |  102 KB  |  program, aarch64  |  f7421fde80363917
+f1spirit/libs/libzstd.so.1  |  578 KB  |  program, aarch64  |  2b6c1b1fedc02c64
+f1spirit/sound/braingames.ogg  |  30 KB  |  ogg  |  fc696bf87244a42c
+f1spirit/sound/endurance/car_brake.ogg  |  8 KB  |  ogg  |  cbf91b261959ec49
+f1spirit/sound/endurance/car_pass.ogg  |  11 KB  |  ogg  |  c1f915a9b73c16de
+f1spirit/sound/endurance/car_running.ogg  |  7 KB  |  ogg  |  057d98508024cbcb
+f1spirit/sound/endurance/music.ogg  |  938 KB  |  ogg  |  2089b9f21fb860cd
+f1spirit/sound/endurance/tire_squeal.ogg  |  8 KB  |  ogg  |  eda20807f0f357a6
+f1spirit/sound/f1/car_brake.ogg  |  13 KB  |  ogg  |  39f25ccc4b38edeb
+f1spirit/sound/f1/car_idle.wav  |  330 KB  |  wav  |  7b1b7b2d66af5c31
+f1spirit/sound/f1/car_pass.ogg  |  21 KB  |  ogg  |  a16ea2fbab8adef0
+f1spirit/sound/f1/car_running.ogg  |  11 KB  |  ogg  |  25191df6d3c933b3
+f1spirit/sound/f1/car_running.wav  |  168 KB  |  wav  |  ea6c6f6329f2857e
+f1spirit/sound/f1/car_shiftdown.wav  |  45 KB  |  wav  |  7a4e4ecdaa218722
+f1spirit/sound/f1/car_shiftup.wav  |  30 KB  |  wav  |  448fb84f4143f56c
+f1spirit/sound/f1/music.ogg  |  738 KB  |  ogg  |  007e58d3b5481d78
+f1spirit/sound/f1/tire_squeal.ogg  |  12 KB  |  ogg  |  32cbe65de4b7b8d4
+f1spirit/sound/f3/car_brake.ogg  |  13 KB  |  ogg  |  39f25ccc4b38edeb
+f1spirit/sound/f3/car_pass.ogg  |  16 KB  |  ogg  |  bd691dd33fc84654
+f1spirit/sound/f3/car_running.ogg  |  9 KB  |  ogg  |  c2bb4715fe44c3bc
+f1spirit/sound/f3/tire_squeal.ogg  |  12 KB  |  ogg  |  9ff074967c30f6da
+f1spirit/sound/f3000/car_brake.ogg  |  13 KB  |  ogg  |  39f25ccc4b38edeb
+f1spirit/sound/f3000/car_pass.ogg  |  11 KB  |  ogg  |  255f5398b05be0b8
+f1spirit/sound/f3000/car_running.ogg  |  9 KB  |  ogg  |  53cf4f4892c99153
+f1spirit/sound/f3000/music.ogg  |  954 KB  |  ogg  |  7c6e44485716feab
+f1spirit/sound/f3000/tire_squeal.ogg  |  12 KB  |  ogg  |  cf0f633bc3c44baa
+f1spirit/sound/game_ending.ogg  |  2.5 MB  |  ogg  |  73c39935ec91ea0a
+f1spirit/sound/game_menu.ogg  |  1.2 MB  |  ogg  |  1133277cdd57c30c
+f1spirit/sound/game_next.ogg  |  429 KB  |  ogg  |  67ab96e8498c4b6e
+f1spirit/sound/game_start.ogg  |  92 KB  |  ogg  |  3b37bb09be5742ce
+f1spirit/sound/game_title.ogg  |  199 KB  |  ogg  |  20a2baf401e7e110
+f1spirit/sound/menu_cursor.ogg  |  14 KB  |  ogg  |  cd7627a6e2aa2b36
+f1spirit/sound/menu_select.ogg  |  25 KB  |  ogg  |  a7327af28f1d1c9c
+f1spirit/sound/pause.ogg  |  24 KB  |  ogg  |  2a9f49aef002f8c5
+f1spirit/sound/rally/car_hit1.ogg  |  15 KB  |  ogg  |  cb03fae5e493a3f1
+f1spirit/sound/rally/car_pass.ogg  |  24 KB  |  ogg  |  e919eaa25b1a24be
+f1spirit/sound/rally/car_running.ogg  |  8 KB  |  ogg  |  254f894a40760ebb
+f1spirit/sound/rally/music.ogg  |  1.6 MB  |  ogg  |  fbd57385bfc0c6f5
+f1spirit/sound/stock/car_brake.ogg  |  7 KB  |  ogg  |  6e6809e8aff1f97f
+f1spirit/sound/stock/car_finish.ogg  |  48 KB  |  ogg  |  46a6f98377fa55fd
+f1spirit/sound/stock/car_fuel.ogg  |  28 KB  |  ogg  |  862420ef4ad6cfae
+f1spirit/sound/stock/car_hit1.ogg  |  11 KB  |  ogg  |  2f68c1bed768a0ac
+f1spirit/sound/stock/car_hit2.ogg  |  13 KB  |  ogg  |  3ce91b3753916e1d
+f1spirit/sound/stock/car_hit3.ogg  |  29 KB  |  ogg  |  c0a5966d9b744030
+f1spirit/sound/stock/car_hit4.ogg  |  10 KB  |  ogg  |  8fe4bd4b6a5b6f48
+f1spirit/sound/stock/car_pass.ogg  |  18 KB  |  ogg  |  840006562a05b7d4
+f1spirit/sound/stock/car_running.ogg  |  7 KB  |  ogg  |  86b96253b5d2f870
+f1spirit/sound/stock/curbs.ogg  |  5 KB  |  ogg  |  8bd931180af749dc
+f1spirit/sound/stock/music.ogg  |  2.1 MB  |  ogg  |  ebcd8a33be07b7d7
+f1spirit/sound/stock/rain.ogg  |  87 KB  |  ogg  |  4ad2a503e75098a5
+f1spirit/sound/stock/semaphore_high.ogg  |  17 KB  |  ogg  |  9e738b4d20a2ff60
+f1spirit/sound/stock/semaphore_low.ogg  |  12 KB  |  ogg  |  9e62c5134e1b6b68
+f1spirit/sound/stock/tire_squeal.ogg  |  12 KB  |  ogg  |  35ebd649e43c9bb7
+f1spirit/sound/stock/water_splash.ogg  |  19 KB  |  ogg  |  ba00bdb0f72433d7
+f1spirit/sound/wrong.ogg  |  11 KB  |  ogg  |  cd9618ed6b328d10
+f1spirit/tracks/endurance.f1t  |  579 KB  |  f1t  |  77d73c7fa2d7d684
+f1spirit/tracks/extras/micro.f1t  |  87 KB  |  f1t  |  7ab73fa958bf71f9
+f1spirit/tracks/extras/oval.f1t  |  322 KB  |  f1t  |  436feef8891d9b9c
+f1spirit/tracks/f1-australia.f1t  |  424 KB  |  f1t  |  e6135715753ff8ca
+f1spirit/tracks/f1-austria.f1t  |  609 KB  |  f1t  |  3ca430cc5f44805f
+f1spirit/tracks/f1-belgium.f1t  |  587 KB  |  f1t  |  e4c6be887270c941
+f1spirit/tracks/f1-brazil.f1t  |  571 KB  |  f1t  |  faedbb6e4b44fb1b
+f1spirit/tracks/f1-france.f1t  |  579 KB  |  f1t  |  2f7888aa89cf2e29
+f1spirit/tracks/f1-greatbritain.f1t  |  505 KB  |  f1t  |  d0b7e649cb8c2cd9
+f1spirit/tracks/f1-hungary.f1t  |  718 KB  |  f1t  |  73cf68fb80d4958a
+f1spirit/tracks/f1-italy.f1t  |  525 KB  |  f1t  |  f4b1b64ad7158f05
+f1spirit/tracks/f1-japan.f1t  |  675 KB  |  f1t  |  03f5da00b7b75563
+f1spirit/tracks/f1-mexico.f1t  |  564 KB  |  f1t  |  1f1f1d4e5b6a827e
+f1spirit/tracks/f1-monaco.f1t  |  482 KB  |  f1t  |  4cfda8b2317f6841
+f1spirit/tracks/f1-portugal.f1t  |  729 KB  |  f1t  |  828852948fb6de59
+f1spirit/tracks/f1-sanmarino.f1t  |  584 KB  |  f1t  |  eab575019e43be2d
+f1spirit/tracks/f1-spain.f1t  |  589 KB  |  f1t  |  c73f0dfa12c13477
+f1spirit/tracks/f1-usa.f1t  |  685 KB  |  f1t  |  2e87f6cafd956d99
+f1spirit/tracks/f1-westgermany.f1t  |  670 KB  |  f1t  |  5dfd6897bfd81986
+f1spirit/tracks/f3.f1t  |  572 KB  |  f1t  |  871e5ddfcbecde6a
+f1spirit/tracks/f3000.f1t  |  549 KB  |  f1t  |  0b31bad403f0aa85
+f1spirit/tracks/rally.f1t  |  784 KB  |  f1t  |  74f05a79c03f8652
+f1spirit/tracks/stock.f1t  |  503 KB  |  f1t  |  c199074df7f58827

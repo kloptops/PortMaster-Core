@@ -1,0 +1,12 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+slipstream/defaults/settings-1.2.bin  |  152 bytes  |  bin  |  c61057a79e7cb5e5
+slipstream/defaults/version-check-1.2.bin  |  37 bytes  |  bin  |  d736479cc19bec46
+slipstream/gamedata/place_slipstream_FNA.dll_assets_here  |  0 bytes  |  dll_assets_here  |  e3b0c44298fc1c14
+slipstream/libs/libFAudio.so.0  |  247 KB  |  program, aarch64  |  099a314f6925d172
+slipstream/libs/libFNA3D.so.0  |  637 KB  |  program, aarch64  |  a13431ba70b06556
+slipstream/libs/libsteam_api.so  |  10 KB  |  program, aarch64  |  68cb76485bf2b26d
+slipstream/libs/libtheorafile.so  |  328 KB  |  program, aarch64  |  6ec294240a10d3aa
+slipstream/patches/aspect/Mono.Cecil.Rocks.dll  |  26 KB  |  Windows program  |  bf992f3dce364ebc
+slipstream/patches/aspect/Mono.Cecil.dll  |  353 KB  |  Windows program  |  831dca77470d85cb
+slipstream/patches/aspect/SlipstreamAspect.dll  |  6 KB  |  Windows program  |  e7443543f3106c35
+slipstream/patches/aspect/aspect-patch.dll  |  16 KB  |  Windows program  |  a35808303fa0c840

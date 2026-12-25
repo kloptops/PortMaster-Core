@@ -1,0 +1,33 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+jukeboxadventure/bbja  |  253 KB  |  program, aarch64  |  b7ae51bad8578353
+jukeboxadventure/gamedata/almost.mod  |  21 KB  |  mod  |  cbc4c7863df87f68
+jukeboxadventure/gamedata/back0.eat  |  8 KB  |  eat  |  2c21c12135aa75de
+jukeboxadventure/gamedata/back1.eat  |  4 KB  |  eat  |  7123a6e156c3ee90
+jukeboxadventure/gamedata/back2.eat  |  6 KB  |  eat  |  786e7185074e5fab
+jukeboxadventure/gamedata/back3.eat  |  8 KB  |  eat  |  39de59a99b0e241f
+jukeboxadventure/gamedata/bartende.mod  |  25 KB  |  mod  |  d6daf90ab65eee26
+jukeboxadventure/gamedata/board.eat  |  2 KB  |  eat  |  30773e59c44703cd
+jukeboxadventure/gamedata/dif01.eat  |  14 KB  |  eat  |  a94a121230f3ea89
+jukeboxadventure/gamedata/dif02.eat  |  14 KB  |  eat  |  a9f15b8c3caa06cd
+jukeboxadventure/gamedata/dif03.eat  |  16 KB  |  eat  |  ed23e126aa851abf
+jukeboxadventure/gamedata/dif04.eat  |  15 KB  |  eat  |  e71b6bdd8076b387
+jukeboxadventure/gamedata/egout.eat  |  16 KB  |  eat  |  6d28690e4ae634e3
+jukeboxadventure/gamedata/end.eat  |  8 KB  |  eat  |  f812c292c69464a2
+jukeboxadventure/gamedata/entrepot.eat  |  20 KB  |  eat  |  32ab26c7e29f7488
+jukeboxadventure/gamedata/every.mod  |  22 KB  |  mod  |  b0ad91b0e8e86cdb
+jukeboxadventure/gamedata/fond.eat  |  4 KB  |  eat  |  8e3eff4a0833c34e
+jukeboxadventure/gamedata/font256.eat  |  2 KB  |  eat  |  2fde25a5617c7323
+jukeboxadventure/gamedata/jardin.eat  |  24 KB  |  eat  |  bbb5c6b7bb8bcb54
+jukeboxadventure/gamedata/menu.eat  |  18 KB  |  eat  |  a213b98ea42a9984
+jukeboxadventure/gamedata/motif.eat  |  12 KB  |  eat  |  c306166199eff3d2
+jukeboxadventure/gamedata/password.eat  |  12 KB  |  eat  |  2321a2d4d60e8f9f
+jukeboxadventure/gamedata/petergun.mod  |  32 KB  |  mod  |  95463742dbefb5ef
+jukeboxadventure/gamedata/prison.eat  |  22 KB  |  eat  |  d3242b7359c3601c
+jukeboxadventure/gamedata/samples.eat  |  43 KB  |  eat  |  26f51a0e93be4dd5
+jukeboxadventure/gamedata/select.eat  |  17 KB  |  eat  |  51096d83961fc07a
+jukeboxadventure/gamedata/shoot.mod  |  18 KB  |  mod  |  832b138523212f6d
+jukeboxadventure/gamedata/sprites.eat  |  66 KB  |  eat  |  73114bd7f84142c3
+jukeboxadventure/gamedata/tiny.eat  |  2 KB  |  eat  |  43c3397e7e87b679
+jukeboxadventure/gamedata/titus.eat  |  5 KB  |  eat  |  2e37f374b773e603
+jukeboxadventure/gamedata/win.eat  |  10 KB  |  eat  |  a1c58fdbc3e99505
+jukeboxadventure/lib/libmodplug.so.1  |  259 KB  |  program, aarch64  |  54e494273f144cdb

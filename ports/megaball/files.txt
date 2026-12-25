@@ -1,0 +1,6 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+megaball/gamedata/.gitignore  |  13 bytes  |  data  |  32dae3052f331ee3
+megaball/gamedata/assets/img0.png  |  3 KB  |  png  |  95c0a0a105f3dc60
+megaball/gamedata/assets/my_resource.pyxres  |  7 KB  |  archive of 1 file  |  a8cd617f7bb9095d
+megaball/gamedata/assets/my_resource.pyxres > pyxel_resource.toml  |  178 KB  |  toml  |  27157ed6604fad03
+megaball/gamedata/icon.ico  |  1 KB  |  ico  |  8151b53d078e455a

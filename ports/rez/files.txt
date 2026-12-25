@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+rez/rez.patch  |  42.6 MB  |  patch  |  7d34e59373709d0b
+rez/tools/rez-patch  |  1.4 MB  |  program, aarch64  |  08857f5e388adecc

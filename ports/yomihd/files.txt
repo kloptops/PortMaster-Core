@@ -1,0 +1,4 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+yomihd/Licenses/License.game.png  |  202 KB  |  png  |  836732d11a59c6ee
+yomihd/gamedata/yomihd.pck  |  17.8 MB  |  pck  |  807f58b59143b87e
+yomihd/lib/libturn_based_fighting_game.so  |  1.3 MB  |  program, aarch64  |  2f0de7bcdf156048

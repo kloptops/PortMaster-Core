@@ -1,0 +1,18 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+nvpw/gamedata/README.txt  |  806 bytes  |  txt  |  f462631cce0fd83b
+nvpw/gamedata/data.win  |  240 KB  |  win  |  ff6667b901880a76
+nvpw/gamedata/license.png  |  234 KB  |  png  |  facbfd77fbdbd929
+nvpw/gamedata/splash.png  |  671 KB  |  png  |  4a21a31cb7a5e525
+nvpw/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+nvpw/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+nvpw/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+nvpw/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+nvpw/nvpw.apk  |  7.4 MB  |  archive of 8 files  |  a7a8d3c55ac06e15
+nvpw/nvpw.apk > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  ad2c9de9def225d6
+nvpw/nvpw.apk > lib/armeabi/libyoyo.so  |  4.7 MB  |  program, armhf  |  d4c6a34c5567b1fa
+nvpw/nvpw.apk > assets/sdBump.ogg  |  5 KB  |  ogg  |  035de04609aed5ff
+nvpw/nvpw.apk > assets/msWin.ogg  |  932 KB  |  ogg  |  5f661c62f670e952
+nvpw/nvpw.apk > assets/msMenu.ogg  |  733 KB  |  ogg  |  c8a9bd0889fffdb4
+nvpw/nvpw.apk > assets/msLose.ogg  |  851 KB  |  ogg  |  51bb00ce8a449bdb
+nvpw/nvpw.apk > assets/msGame.ogg  |  979 KB  |  ogg  |  60e30cb4ac9a590b
+nvpw/nvpw.apk > lib/armeabi-v7a/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e

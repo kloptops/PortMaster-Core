@@ -1,0 +1,19 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+tamiku/gmloadernext  |  714 KB  |  program, aarch64  |  2cdd59af73248d3d
+tamiku/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+tamiku/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+tamiku/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+tamiku/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+tamiku/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+tamiku/lib/libzip.so.5  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+tamiku/patch/game.apk.itch  |  12.5 MB  |  archive of 2 files  |  dc34df60eb8b9d59
+tamiku/patch/game.apk.itch > assets/splash.png  |  14 KB  |  png  |  6d8340c5fa35ee79
+tamiku/patch/game.apk.itch > lib/arm64-v8a/libyoyo.so  |  12.5 MB  |  program, aarch64  |  d034e1758ff48d65
+tamiku/patch/game.apk.steam  |  3.5 MB  |  archive of 2 files  |  fe9e831c9b7ea661
+tamiku/patch/game.apk.steam > lib/arm64-v8a/libc++_shared.so  |  1003 KB  |  program, aarch64  |  28e7a3a306d7fc22
+tamiku/patch/game.apk.steam > lib/arm64-v8a/libyoyo.so  |  9.0 MB  |  program, aarch64  |  5b24a1cadf75df19
+tamiku/splash.png  |  93 KB  |  png  |  bbafe117d298e0db
+tamiku/tools/oggdec  |  18 KB  |  program, aarch64  |  ede5c9be81eef6c6
+tamiku/tools/oggenc  |  72 KB  |  program, aarch64  |  77451fde8dd8f7b3
+tamiku/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829
+tamiku/tools/xdelta3  |  263 KB  |  program, aarch64  |  74a6cb55ed600b23

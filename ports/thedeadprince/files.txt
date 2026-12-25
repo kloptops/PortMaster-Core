@@ -1,0 +1,33 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+thedeadprince/demo.port  |  241.8 MB  |  archive of 17 files  |  0ad4e51b45976731
+thedeadprince/demo.port > lib/arm64-v8a/libc++_shared.so  |  969 KB  |  program, aarch64  |  01011d4bc0de289a
+thedeadprince/demo.port > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  ed4b8c8f8e07a9e8
+thedeadprince/demo.port > lib/arm64-v8a/libyoyo.so  |  8.1 MB  |  program, aarch64  |  d98069b9b47cc5a1
+thedeadprince/demo.port > lib/armeabi-v7a/libc++_shared.so  |  587 KB  |  program, armhf  |  7fd089d33cb1ec18
+thedeadprince/demo.port > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  7afb01694250e59a
+thedeadprince/demo.port > lib/armeabi-v7a/libyoyo.so  |  7.0 MB  |  program, armhf  |  74faac0cf6cf59b1
+thedeadprince/demo.port > lib/x86/libc++_shared.so  |  961 KB  |  program, x86  |  50eecf85e0f84fae
+thedeadprince/demo.port > lib/x86/liboboe.so  |  234 KB  |  program, x86  |  a6430c0cd29252cc
+thedeadprince/demo.port > lib/x86/libyoyo.so  |  8.1 MB  |  program, x86  |  92ae01fb99d18a6e
+thedeadprince/demo.port > lib/x86_64/libc++_shared.so  |  1015 KB  |  program, x86_64  |  4061e37d076ca6b6
+thedeadprince/demo.port > lib/x86_64/liboboe.so  |  258 KB  |  program, x86_64  |  05d1eccc9f03ab1f
+thedeadprince/demo.port > lib/x86_64/libyoyo.so  |  8.6 MB  |  program, x86_64  |  5a026ddf2f7dee2c
+thedeadprince/demo.port > assets/audiogroup2.dat  |  3.3 MB  |  dat  |  19f3df9732bcd27d
+thedeadprince/demo.port > assets/game.droid  |  42.4 MB  |  droid  |  5ce78e9a16ea71cf
+thedeadprince/demo.port > assets/audiogroup1.dat  |  61.6 MB  |  dat  |  298a21ca3a65f1d9
+thedeadprince/demo.port > assets/EN.dat  |  18 KB  |  dat  |  14cc964600a9c8ee
+thedeadprince/demo.port > assets/options.ini  |  41 bytes  |  ini  |  9a1699c168ae8978
+thedeadprince/gmloadernext.aarch64  |  823 KB  |  program, aarch64  |  436e242761117651
+thedeadprince/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+thedeadprince/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+thedeadprince/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+thedeadprince/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+thedeadprince/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+thedeadprince/lib/libzip.so.4  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+thedeadprince/licences/R2Rpermission.png  |  282 KB  |  png  |  b089b5584135beaa
+thedeadprince/paid.port  |  6.7 MB  |  archive of 4 files  |  5c278a60cb12bfb1
+thedeadprince/paid.port > lib/arm64-v8a/libc++_shared.so  |  1003 KB  |  program, aarch64  |  dfdbbc6d633d7d77
+thedeadprince/paid.port > lib/arm64-v8a/libyoyo.so  |  8.7 MB  |  program, aarch64  |  637273a79d9b50b0
+thedeadprince/paid.port > lib/armeabi-v7a/libc++_shared.so  |  596 KB  |  program, armhf  |  4d48066957347b44
+thedeadprince/paid.port > lib/armeabi-v7a/libyoyo.so  |  7.5 MB  |  program, armhf  |  4060407466f6d73b
+thedeadprince/patch/data.win.xdelta3  |  58 KB  |  xdelta3  |  4404524cff8df558

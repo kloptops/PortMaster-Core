@@ -1,0 +1,15 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+jumpnbump/data/jumpnbump/jumpbump.dat  |  357 KB  |  dat  |  e151eeba65672ad1
+jumpnbump/enter_text  |  26 KB  |  program, aarch64  |  3ca8818641934182
+jumpnbump/jumpnbump  |  130 KB  |  program, aarch64  |  e07163a2d31079fc
+jumpnbump/libs/libFLAC.so.8  |  202 KB  |  program, aarch64  |  fb84a504580e16a6
+jumpnbump/libs/libFLAC.so.8.3.0  |  202 KB  |  program, aarch64  |  fb84a504580e16a6
+jumpnbump/libs/libSDL2_mixer-2.0.so.0  |  136 KB  |  program, aarch64  |  a7eec63ef344cb3f
+jumpnbump/libs/libfluidsynth.so.1  |  354 KB  |  program, aarch64  |  6c7859578b1638a2
+jumpnbump/libs/libjack.so.0  |  292 KB  |  program, aarch64  |  0aeaa48901523687
+jumpnbump/libs/libmodplug.so.1  |  250 KB  |  program, aarch64  |  026b2287c9d68f92
+jumpnbump/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+jumpnbump/libs/libreadline.so.8  |  312 KB  |  program, aarch64  |  b033d0310cc8297d
+jumpnbump/libs/libtinfo.so.6  |  183 KB  |  program, aarch64  |  c1ed32420c8c7c72
+jumpnbump/robo.ttf  |  157 KB  |  ttf  |  02868d6a7e80d4e7
+jumpnbump/text_viewer  |  759 KB  |  program, aarch64  |  43c3fa91d54441be

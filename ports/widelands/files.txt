@@ -1,0 +1,9 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+widelands/data.tar.gz  |  853.9 MB  |  archive of 20275 files  |  6936511b7b9f0a86
+widelands/gl4es.aarch64/libEGL.so.1  |  37 KB  |  program, aarch64  |  567f4a78bbd80c31
+widelands/gl4es.aarch64/libGL.so.1  |  2.0 MB  |  program, aarch64  |  37927976ab5d8fb3
+widelands/libs/libglbinding.so.2  |  4.2 MB  |  program, aarch64  |  18da218887071180
+widelands/libs/libicudata.so.66  |  26.7 MB  |  program, aarch64  |  2678dca08d30cabf
+widelands/libs/libicuuc.so.66  |  1.9 MB  |  program, aarch64  |  712d28f7e05d429b
+widelands/libs/libminizip.so.1  |  38 KB  |  program, aarch64  |  f27e8edfd42c8735
+widelands/widelands  |  11.6 MB  |  program, aarch64  |  a4e0fa6762db14ca

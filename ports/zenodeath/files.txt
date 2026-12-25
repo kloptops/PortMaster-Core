@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+zenodeath/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+zenodeath/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+zenodeath/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+zenodeath/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+zenodeath/tools/patch.xdelta  |  50 KB  |  xdelta  |  1383f9ac8468dc57
+zenodeath/zenodeath.port  |  2.6 MB  |  archive of 3 files  |  0ff9471aa25e44cf
+zenodeath/zenodeath.port > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  d0248aaa1770b02b
+zenodeath/zenodeath.port > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  2d1624d1e9f363ba
+zenodeath/zenodeath.port > lib/arm64-v8a/libyoyo.so  |  6.3 MB  |  program, aarch64  |  665890812a4963e7

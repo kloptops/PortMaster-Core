@@ -1,0 +1,4 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+RigelEngine/RigelEngine  |  2.9 MB  |  program, aarch64  |  cb9a9ddae0eeae33
+RigelEngine/required files retail.png  |  5 KB  |  png  |  8d39e5a5544cd46e
+RigelEngine/required files shareware.png  |  4 KB  |  png  |  c682faa0b1e65b10

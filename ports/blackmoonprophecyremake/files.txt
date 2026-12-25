@@ -1,0 +1,4 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+blackmoonprophecyremake/asset-index.json  |  10.4 MB  |  json  |  ba4141b242cc0276
+blackmoonprophecyremake/bootstrap.js  |  676 KB  |  js  |  6a4955d0e72fd645
+blackmoonprophecyremake/patches/ultramode7-flat.js  |  3 KB  |  js  |  d50c5bc6177564d6

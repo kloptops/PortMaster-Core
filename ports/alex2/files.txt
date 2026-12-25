@@ -1,0 +1,8 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+alex2/alex2.aarch64  |  50 KB  |  program, aarch64  |  a3d0dfefec479536
+alex2/alleg-alsadigi.so  |  51 KB  |  program, aarch64  |  a02a06a5efe762b1
+alex2/data/alex2.dat  |  122 KB  |  dat  |  384b2147821b53e9
+alex2/hiscores.sav  |  219 bytes  |  sav  |  ccc33780f75efeda
+alex2/libs.aarch64/liballeg.so.4.4  |  4.4 MB  |  program, aarch64  |  dd06e06a23cb70cd
+alex2/patches.dat  |  27.9 MB  |  dat  |  31e180157188c322
+alex2/sound.sav  |  7 bytes  |  sav  |  56069218804306d6

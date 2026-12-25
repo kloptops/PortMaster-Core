@@ -1,0 +1,55 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+megamansunrise/gmloader  |  294 KB  |  program, armhf  |  044edf0c881e3132
+megamansunrise/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+megamansunrise/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+megamansunrise/libs/libssl.so.1.1  |  336 KB  |  program, armhf  |  5bea7a23c514704d
+megamansunrise/libs/libzip.so.4  |  62 KB  |  program, armhf  |  a4a8e57589e9dcab
+megamansunrise/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+megamansunrise/license/r2r_permission.jpg  |  113 KB  |  jpg  |  5eb922ec046d386f
+megamansunrise/megamansunrise.port  |  15.8 MB  |  archive of 46 files  |  52a853794efcdbee
+megamansunrise/megamansunrise.port > assets/bgm_boss.ogg  |  292 KB  |  ogg  |  3c8c8e61da4f96e1
+megamansunrise/megamansunrise.port > assets/bgm_boss_intro.ogg  |  43 KB  |  ogg  |  34c4b41bd542766d
+megamansunrise/megamansunrise.port > assets/bgm_circuitman.ogg  |  439 KB  |  ogg  |  b1f11d153bc28f50
+megamansunrise/megamansunrise.port > assets/bgm_circuitman_intro.ogg  |  56 KB  |  ogg  |  9420c374e84b57b6
+megamansunrise/megamansunrise.port > assets/bgm_credits.ogg  |  97 KB  |  ogg  |  156ac7f3a9644426
+megamansunrise/megamansunrise.port > assets/bgm_cutscene_1.ogg  |  192 KB  |  ogg  |  2f42f381777bc4e5
+megamansunrise/megamansunrise.port > assets/bgm_cutscene_1_intro.ogg  |  192 KB  |  ogg  |  fd9ff297d3c9cbe7
+megamansunrise/megamansunrise.port > assets/bgm_cutscene_2.ogg  |  72 KB  |  ogg  |  ae8b7d53e1630d15
+megamansunrise/megamansunrise.port > assets/bgm_game_over.ogg  |  58 KB  |  ogg  |  0912ac26dddf0bde
+megamansunrise/megamansunrise.port > assets/bgm_hazeman.ogg  |  501 KB  |  ogg  |  4bd1fbe3d8e05711
+megamansunrise/megamansunrise.port > assets/bgm_key_config.ogg  |  114 KB  |  ogg  |  2aca56bc5c263d13
+megamansunrise/megamansunrise.port > assets/bgm_key_config_intro.ogg  |  7 KB  |  ogg  |  968ce66df2f8c7ac
+megamansunrise/megamansunrise.port > assets/bgm_kunaiman.ogg  |  243 KB  |  ogg  |  0b2117c79eb4b32b
+megamansunrise/megamansunrise.port > assets/bgm_mirageman.ogg  |  537 KB  |  ogg  |  d61ff2f6cc0bd015
+megamansunrise/megamansunrise.port > assets/bgm_mirageman_intro.ogg  |  17 KB  |  ogg  |  69a975e6dd98338f
+megamansunrise/megamansunrise.port > assets/bgm_password.ogg  |  97 KB  |  ogg  |  9d68e62ffa1e5db9
+megamansunrise/megamansunrise.port > assets/bgm_password_intro.ogg  |  7 KB  |  ogg  |  86c5a08dcbac438b
+megamansunrise/megamansunrise.port > assets/bgm_scorchman.ogg  |  501 KB  |  ogg  |  ac8559675d098077
+megamansunrise/megamansunrise.port > assets/bgm_scorchman_intro.ogg  |  13 KB  |  ogg  |  854ff4ada415a034
+megamansunrise/megamansunrise.port > assets/bgm_soundman.ogg  |  607 KB  |  ogg  |  dedbb493a5912120
+megamansunrise/megamansunrise.port > assets/bgm_stage_intro.ogg  |  75 KB  |  ogg  |  aeeae295c7d69cfa
+megamansunrise/megamansunrise.port > assets/bgm_stage_select.ogg  |  56 KB  |  ogg  |  ffe67cc59c28861e
+megamansunrise/megamansunrise.port > assets/bgm_stage_select_eery.ogg  |  117 KB  |  ogg  |  4fc1df3d50df076b
+megamansunrise/megamansunrise.port > assets/bgm_title.ogg  |  219 KB  |  ogg  |  3af166dad65c3580
+megamansunrise/megamansunrise.port > assets/bgm_trance.ogg  |  1.5 MB  |  ogg  |  8fac9821e7c47422
+megamansunrise/megamansunrise.port > assets/bgm_trance_intro.ogg  |  53 KB  |  ogg  |  7295d1bd56049883
+megamansunrise/megamansunrise.port > assets/bgm_valveman.ogg  |  535 KB  |  ogg  |  e308ce5b01b40f58
+megamansunrise/megamansunrise.port > assets/bgm_valveman_intro.ogg  |  25 KB  |  ogg  |  4e48a0db0527db2b
+megamansunrise/megamansunrise.port > assets/bgm_victory.ogg  |  30 KB  |  ogg  |  a66a811be3a35b67
+megamansunrise/megamansunrise.port > assets/bgm_vineman.ogg  |  291 KB  |  ogg  |  274c203179cb68a0
+megamansunrise/megamansunrise.port > assets/bgm_vineman_intro.ogg  |  25 KB  |  ogg  |  6484f7bbf04ffcd4
+megamansunrise/megamansunrise.port > assets/bgm_weapon_get.ogg  |  32 KB  |  ogg  |  29afbf06e8e9466b
+megamansunrise/megamansunrise.port > assets/bgm_wily_boss.ogg  |  240 KB  |  ogg  |  28ab8cdb756ed548
+megamansunrise/megamansunrise.port > assets/bgm_wily_boss_intro.ogg  |  125 KB  |  ogg  |  280641fe450a301d
+megamansunrise/megamansunrise.port > assets/bgm_wily_intro.ogg  |  56 KB  |  ogg  |  deb2c71cdd9e87e5
+megamansunrise/megamansunrise.port > assets/bgm_wily_stage_1.ogg  |  1.5 MB  |  ogg  |  6dede5be210ccd5b
+megamansunrise/megamansunrise.port > assets/bgm_wily_stage_2.ogg  |  556 KB  |  ogg  |  335c756b0fb379f9
+megamansunrise/megamansunrise.port > assets/bgm_wily_stage_3.ogg  |  700 KB  |  ogg  |  744988ea6f5c4b3e
+megamansunrise/megamansunrise.port > assets/game.droid  |  4.1 MB  |  droid  |  76a66ccbf49d0545
+megamansunrise/megamansunrise.port > assets/portrait_splash.png  |  48 KB  |  png  |  25d67ffca2dd59f3
+megamansunrise/megamansunrise.port > assets/sfx_absorb.ogg  |  9 KB  |  ogg  |  58aa5ab9954720b9
+megamansunrise/megamansunrise.port > assets/splash.png  |  466 bytes  |  png  |  26a25580b3921541
+megamansunrise/megamansunrise.port > lib/armeabi-v7a/libopenal.so  |  282 KB  |  program, armhf  |  1be397415ad16652
+megamansunrise/megamansunrise.port > lib/armeabi-v7a/libyoyo.so  |  3.8 MB  |  program, armhf  |  bd5e83e6f002e4dd
+megamansunrise/megamansunrise.port > lib/armeabi/libopenal.so  |  306 KB  |  program, armhf  |  65c4c4a14b567793
+megamansunrise/megamansunrise.port > lib/armeabi/libyoyo.so  |  4.0 MB  |  program, armhf  |  a89175cddaee4b77

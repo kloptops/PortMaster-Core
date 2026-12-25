@@ -1,0 +1,39 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+roguelegacy/dlls/DotNetZip.dll  |  461 KB  |  Windows program  |  8e9c0362e9bfb3c4
+roguelegacy/dlls/FNA.dll  |  814 KB  |  Windows program  |  1360b1c4c74277ba
+roguelegacy/dlls/FNA.dll.config  |  1 KB  |  config  |  bf05092241b06060
+roguelegacy/dlls/FNA.dll.so  |  2.0 MB  |  program, aarch64  |  148742267b9135e1
+roguelegacy/dlls/OpenAL-CS.dll  |  19 KB  |  Windows program  |  e40a040556a01982
+roguelegacy/dlls/OpenAL-CS.dll.config  |  268 bytes  |  config  |  3ecbe28b6f770ff8
+roguelegacy/dlls/SDL2-CS.dll  |  142 KB  |  Windows program  |  b4dbe403f811462d
+roguelegacy/dlls/SDL2-CS.dll.config  |  1 KB  |  config  |  bf214a501150b341
+roguelegacy/dlls/SDL2-CS.dll.so  |  155 KB  |  program, aarch64  |  499a15970a3ef9ba
+roguelegacy/gamedata/DS2DEngine.dll  |  114 KB  |  Windows program  |  44a497fc78d9a8aa
+roguelegacy/gamedata/InputSystem.dll  |  17 KB  |  Windows program  |  1889adbaa681d901
+roguelegacy/gamedata/RogueLegacy.exe  |  1.4 MB  |  Windows program  |  8c995852529ae5ba
+roguelegacy/gamedata/RogueLegacy.exe.config  |  169 bytes  |  config  |  5c801fbada9b6bd1
+roguelegacy/gamedata/SpriteSystem.dll  |  14 KB  |  Windows program  |  784e5c5f0bb2188c
+roguelegacy/gamedata/Tweener.dll  |  16 KB  |  Windows program  |  ebc201b24d49f9a7
+roguelegacy/gamedata/de/RogueLegacy.resources.dll  |  277 KB  |  Windows program  |  c677dc13eac5cf32
+roguelegacy/gamedata/es/RogueLegacy.resources.dll  |  275 KB  |  Windows program  |  cbe832611e6ac376
+roguelegacy/gamedata/fr/RogueLegacy.resources.dll  |  278 KB  |  Windows program  |  0afb1ad8bb98c2a8
+roguelegacy/gamedata/pl/RogueLegacy.resources.dll  |  270 KB  |  Windows program  |  4868924835f42d19
+roguelegacy/gamedata/pt/RogueLegacy.resources.dll  |  270 KB  |  Windows program  |  44370d047a0514ea
+roguelegacy/gamedata/ru/RogueLegacy.resources.dll  |  335 KB  |  Windows program  |  92413b9c2323caa9
+roguelegacy/gamedata/zh/RogueLegacy.resources.dll  |  134 KB  |  Windows program  |  9f43b3e6959b9841
+roguelegacy/libs/hacksdl.so  |  75 KB  |  program, aarch64  |  43b91b34a1e9c12c
+roguelegacy/libs/libFAudio.so.0  |  1.1 MB  |  program, aarch64  |  4631c144eae7303a
+roguelegacy/libs/libFNA3D.so.0  |  637 KB  |  program, aarch64  |  fc6888e8254f421e
+roguelegacy/libs/libastcUtil.so  |  147 KB  |  program, aarch64  |  23f288179021c5ff
+roguelegacy/libs/libtheorafile.so  |  323 KB  |  program, aarch64  |  7d1b66b0bad39f75
+roguelegacy/licenses/fna.LICENSE  |  3 KB  |  license  |  956883a4e1fb2402
+roguelegacy/licenses/libogg.LICENSE  |  1 KB  |  license  |  4556caac1f48b1de
+roguelegacy/licenses/libtheora.LICENSE  |  1 KB  |  license  |  93cc9628ee8d9d99
+roguelegacy/licenses/libvorbis.LICENSE  |  1 KB  |  license  |  45a08be0c9721d6f
+roguelegacy/licenses/lzxdecoder.LICENSE  |  1 KB  |  license  |  7a53e82fccc27ee1
+roguelegacy/licenses/mono.LICENSE  |  72 KB  |  license  |  844242559dbdb96c
+roguelegacy/licenses/monoxna.LICENSE  |  1 KB  |  license  |  96fd21a0b6a9c3cd
+roguelegacy/licenses/roguelegacy.LICENSE  |  3 KB  |  license  |  5101df0e5c230066
+roguelegacy/licenses/theorafile.LICENSE  |  1 KB  |  license  |  93ff5e4252976322
+roguelegacy/tools/FNARepacker.exe  |  14 KB  |  Windows program  |  124f0401ce983b41
+roguelegacy/tools/xwbshrink.exe  |  28 KB  |  Windows program  |  73e84bc978ef5bfa

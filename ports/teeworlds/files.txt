@@ -1,0 +1,13 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+teeworlds/gamedata.tar.gz  |  29.3 MB  |  archive of 1342 files  |  a77684f5142c8c0a
+teeworlds/gl4es.aarch64/libEGL.so.1  |  37 KB  |  program, aarch64  |  871c21fa180bdf29
+teeworlds/gl4es.aarch64/libGL.so.1  |  2.0 MB  |  program, aarch64  |  a628e6460efffd98
+teeworlds/libs.aarch64/libomni_osk.so  |  875 KB  |  program, aarch64  |  e0979cbfcce42985
+teeworlds/loader_menu.png  |  1.9 MB  |  png  |  3d200b4219d537d7
+teeworlds/map_picker.aarch64  |  90 KB  |  program, aarch64  |  6df4dc12648f624c
+teeworlds/map_picker_bg.png  |  1.9 MB  |  png  |  26127a4dd9e95162
+teeworlds/menu_picker.aarch64  |  82 KB  |  program, aarch64  |  4b8490ec895d33fe
+teeworlds/selector.png  |  430 KB  |  png  |  40e942106b6b75a8
+teeworlds/teeworlds.aarch64  |  1.7 MB  |  program, aarch64  |  e8df89a460aaff12
+teeworlds/teeworlds_bot_srv.aarch64  |  569 KB  |  program, aarch64  |  ef0fcc8d7a9e71ce
+teeworlds/teeworlds_srv.aarch64  |  525 KB  |  program, aarch64  |  8387f22c09f01b78

@@ -1,0 +1,4 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+wolfensteinrpg/gl4es.aarch64/libEGL.so.1  |  41 KB  |  program, aarch64  |  ed4a1e05a0717a37
+wolfensteinrpg/gl4es.aarch64/libGL.so.1  |  2.2 MB  |  program, aarch64  |  6b0b6a8c7d7c2af9
+wolfensteinrpg/wolfensteinrpg.aarch64  |  5.4 MB  |  program, aarch64  |  e371cddc4867f55a

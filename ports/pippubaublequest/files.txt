@@ -1,0 +1,23 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+pippubaublequest/gmloadernext.aarch64  |  875 KB  |  program, aarch64  |  70ab3acb64bdd7df
+pippubaublequest/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+pippubaublequest/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+pippubaublequest/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+pippubaublequest/libs.aarch64/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+pippubaublequest/libs.aarch64/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+pippubaublequest/libs.aarch64/libzip.so.5  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+pippubaublequest/pippubaublequest.port  |  10.8 MB  |  archive of 12 files  |  cca53c41480b7f6e
+pippubaublequest/pippubaublequest.port > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  3508fdf5ee5a9b1e
+pippubaublequest/pippubaublequest.port > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  ed4b8c8f8e07a9e8
+pippubaublequest/pippubaublequest.port > lib/arm64-v8a/libyoyo.so  |  6.4 MB  |  program, aarch64  |  371d54e3965f9a50
+pippubaublequest/pippubaublequest.port > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  2e83be42eda730ec
+pippubaublequest/pippubaublequest.port > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  dba37eaed921f95f
+pippubaublequest/pippubaublequest.port > lib/armeabi-v7a/libyoyo.so  |  5.7 MB  |  program, armhf  |  1ac19979fa72beed
+pippubaublequest/pippubaublequest.port > lib/x86/libc++_shared.so  |  1.0 MB  |  program, x86  |  f3fc6e90813a7881
+pippubaublequest/pippubaublequest.port > lib/x86/liboboe.so  |  234 KB  |  program, x86  |  55f1e8f9fad5a544
+pippubaublequest/pippubaublequest.port > lib/x86/libyoyo.so  |  6.4 MB  |  program, x86  |  8b811e0c51dff4fb
+pippubaublequest/pippubaublequest.port > lib/x86_64/libc++_shared.so  |  1.1 MB  |  program, x86_64  |  8bc8608b29022739
+pippubaublequest/pippubaublequest.port > lib/x86_64/liboboe.so  |  258 KB  |  program, x86_64  |  4f575c79c9e74063
+pippubaublequest/pippubaublequest.port > lib/x86_64/libyoyo.so  |  6.6 MB  |  program, x86_64  |  7379350b003f8b3f
+pippubaublequest/splash.png  |  3 KB  |  png  |  000512475dbf06ee
+pippubaublequest/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

@@ -1,0 +1,7 @@
+{
+  "name": "Java jdk8.0.452",
+  "default": "aarch64",
+  "arch": [
+    "aarch64"
+  ]
+}

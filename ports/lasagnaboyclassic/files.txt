@@ -1,0 +1,26 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+lasagnaboyclassic/assets.gitkeep  |  0 bytes  |  gitkeep  |  e3b0c44298fc1c14
+lasagnaboyclassic/assets/BLIP_sound.ogg  |  4 KB  |  ogg  |  3c640e883664b81c
+lasagnaboyclassic/assets/GENERATOR_HUM_sound.ogg  |  85 KB  |  ogg  |  c5cc0b6ca58d0058
+lasagnaboyclassic/assets/ScaryGorfield.exe  |  4.7 MB  |  Windows program  |  50e5e1e41a70949b
+lasagnaboyclassic/assets/data.win  |  38.8 MB  |  win  |  fb41fffd733819ec
+lasagnaboyclassic/assets/sound21.ogg  |  4 KB  |  ogg  |  3c640e883664b81c
+lasagnaboyclassic/game.port  |  9.5 MB  |  archive of 8 files  |  8d37e46173b6b0ec
+lasagnaboyclassic/game.port > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  1d3551513b78695a
+lasagnaboyclassic/game.port > lib/arm64-v8a/libyoyo.so  |  5.9 MB  |  program, aarch64  |  8aa7a48cf3e2ac2a
+lasagnaboyclassic/game.port > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  27e29db36ef5010c
+lasagnaboyclassic/game.port > lib/armeabi-v7a/libyoyo.so  |  5.3 MB  |  program, armhf  |  bfc1d8f11580e6ae
+lasagnaboyclassic/game.port > lib/x86/libc++_shared.so  |  1.0 MB  |  program, x86  |  13a43027e170745b
+lasagnaboyclassic/game.port > lib/x86/libyoyo.so  |  5.9 MB  |  program, x86  |  958ed2dd5d80b72d
+lasagnaboyclassic/game.port > lib/x86_64/libc++_shared.so  |  1.1 MB  |  program, x86_64  |  b8623f3ca279671f
+lasagnaboyclassic/game.port > lib/x86_64/libyoyo.so  |  6.1 MB  |  program, x86_64  |  588f26c995414974
+lasagnaboyclassic/gmloadernext.aarch64  |  940 KB  |  program, aarch64  |  11d6ed6a951fe973
+lasagnaboyclassic/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+lasagnaboyclassic/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+lasagnaboyclassic/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+lasagnaboyclassic/license/R2R Permission.jpg  |  682 KB  |  jpg  |  cc7ac6948f5d2fce
+lasagnaboyclassic/license/bionic.LICENSE  |  11 KB  |  license  |  51c76f796b6f621d
+lasagnaboyclassic/license/gmloader-next.LICENSE  |  17 KB  |  license  |  5d05a329bdd65bc1
+lasagnaboyclassic/splash.png  |  7 KB  |  png  |  5ffcb8de298a590c
+lasagnaboyclassic/tools/lasagnaboyclassic.xdelta  |  504 KB  |  xdelta  |  bb766dc7520d1e2b
+lasagnaboyclassic/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

@@ -1,0 +1,12 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+environmentalstationalpha/box64  |  28.6 MB  |  program, aarch64  |  321ccfa2c1baef51
+environmentalstationalpha/libs.aarch64/libcrusty_inputblocker.so  |  19 KB  |  program, aarch64  |  747eb8eb0bd8b9c4
+environmentalstationalpha/libs.x64/esa-chowdren-shim.c  |  25 KB  |  c  |  b58e9d648d716d0d
+environmentalstationalpha/libs.x64/esa-chowdren-shim.so  |  23 KB  |  program, x86_64  |  acff6005e636f085
+environmentalstationalpha/libs.x64/libgcc_s.so.1  |  103 KB  |  program, x86_64  |  489803ded8a4d803
+environmentalstationalpha/libs.x64/libstdc++.so.6  |  1.9 MB  |  program, x86_64  |  26916e7389a56153
+environmentalstationalpha/licenses/box64.LICENSE  |  1 KB  |  license  |  b162255017ea805a
+environmentalstationalpha/licenses/esa-chowdren-shim.LICENSE  |  1 KB  |  license  |  81836f41db387fea
+environmentalstationalpha/licenses/libcrusty_inputblocker.LICENSE  |  1 KB  |  license  |  08cc5b689dce1e77
+environmentalstationalpha/licenses/libgcc_s.LICENSE  |  35 KB  |  license  |  3bc5b1edaeb7ffd2
+environmentalstationalpha/licenses/libstdc++.LICENSE  |  35 KB  |  license  |  3bc5b1edaeb7ffd2

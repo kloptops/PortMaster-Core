@@ -1,0 +1,15 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+jimmyslostfruits/assets/audiogroup1.dat  |  6.7 MB  |  dat  |  cc209337f138ee8e
+jimmyslostfruits/assets/audiogroup2.dat  |  14.8 MB  |  dat  |  b891aa7fdae9206a
+jimmyslostfruits/assets/game.droid  |  6.4 MB  |  droid  |  37af91b87b3a5d4a
+jimmyslostfruits/gmloadernext.aarch64  |  1014 KB  |  program, aarch64  |  8cc351ae5a3911db
+jimmyslostfruits/jimmyslostfruits.port  |  30.1 MB  |  archive of 5 files  |  88b5a1f8032b83af
+jimmyslostfruits/jimmyslostfruits.port > lib/arm64-v8a/libyoyo.so  |  5.7 MB  |  program, aarch64  |  c271c3616a336ae1
+jimmyslostfruits/jimmyslostfruits.port > assets/audiogroup1.dat  |  6.7 MB  |  dat  |  cc209337f138ee8e
+jimmyslostfruits/jimmyslostfruits.port > assets/audiogroup2.dat  |  14.8 MB  |  dat  |  b891aa7fdae9206a
+jimmyslostfruits/jimmyslostfruits.port > assets/game.droid  |  6.4 MB  |  droid  |  37af91b87b3a5d4a
+jimmyslostfruits/jimmyslostfruits.port > assets/options.ini  |  97 bytes  |  ini  |  e267293f58d257d2
+jimmyslostfruits/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+jimmyslostfruits/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+jimmyslostfruits/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+jimmyslostfruits/license/LICENSE.GAME.png  |  243 KB  |  png  |  20a76c9e683b0316

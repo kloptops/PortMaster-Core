@@ -1,0 +1,21 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+cyberseraph/README.png  |  208 KB  |  png  |  b449fdd21d1688cb
+cyberseraph/cyberseraph.port  |  9.5 MB  |  archive of 8 files  |  8d37e46173b6b0ec
+cyberseraph/cyberseraph.port > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  1d3551513b78695a
+cyberseraph/cyberseraph.port > lib/arm64-v8a/libyoyo.so  |  5.9 MB  |  program, aarch64  |  8aa7a48cf3e2ac2a
+cyberseraph/cyberseraph.port > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  27e29db36ef5010c
+cyberseraph/cyberseraph.port > lib/armeabi-v7a/libyoyo.so  |  5.3 MB  |  program, armhf  |  bfc1d8f11580e6ae
+cyberseraph/cyberseraph.port > lib/x86/libc++_shared.so  |  1.0 MB  |  program, x86  |  13a43027e170745b
+cyberseraph/cyberseraph.port > lib/x86/libyoyo.so  |  5.9 MB  |  program, x86  |  958ed2dd5d80b72d
+cyberseraph/cyberseraph.port > lib/x86_64/libc++_shared.so  |  1.1 MB  |  program, x86_64  |  b8623f3ca279671f
+cyberseraph/cyberseraph.port > lib/x86_64/libyoyo.so  |  6.1 MB  |  program, x86_64  |  588f26c995414974
+cyberseraph/gamedata/patch.xdelta3  |  14 KB  |  xdelta3  |  bfa14e0e795ec7d2
+cyberseraph/gmloadernext.aarch64  |  875 KB  |  program, aarch64  |  70ab3acb64bdd7df
+cyberseraph/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+cyberseraph/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+cyberseraph/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+cyberseraph/libs.aarch64/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+cyberseraph/libs.aarch64/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+cyberseraph/libs.aarch64/libzip.so.5  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+cyberseraph/splash.png  |  3 KB  |  png  |  000512475dbf06ee
+cyberseraph/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

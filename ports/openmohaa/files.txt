@@ -1,0 +1,37 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+openmohaa/game/cgame.arm64.so  |  1.3 MB  |  program, aarch64  |  c3cf1c5aa86b286f
+openmohaa/game/game.arm64.so  |  6.5 MB  |  program, aarch64  |  f139526605af7e16
+openmohaa/game/launch_openmohaa_base.arm64  |  56 KB  |  program, aarch64  |  506874c15e047122
+openmohaa/game/launch_openmohaa_breakthrough.arm64  |  56 KB  |  program, aarch64  |  5b99988dd2cd6bb5
+openmohaa/game/launch_openmohaa_spearhead.arm64  |  56 KB  |  program, aarch64  |  b5da85cf038f9976
+openmohaa/game/openmohaa.arm64  |  6.2 MB  |  program, aarch64  |  c239e78866cbf1d9
+openmohaa/gl4es.aarch64/libEGL.so.1  |  37 KB  |  program, aarch64  |  73cefe4d472c3aea
+openmohaa/gl4es.aarch64/libGL.so.1  |  2.2 MB  |  program, aarch64  |  b2b24ebe56b894e4
+openmohaa/launcher/assets/audio/fx/enter.ogg  |  8 KB  |  ogg  |  46e00f5e1ac5e32f
+openmohaa/launcher/assets/audio/fx/toggle.ogg  |  9 KB  |  ogg  |  59df7ee04e2acdcb
+openmohaa/launcher/assets/audio/music/menu.ogg  |  894 KB  |  ogg  |  5e9df4df0078ca35
+openmohaa/launcher/assets/font/Proxima Nova Regular Italic.otf  |  93 KB  |  otf  |  3930b63f1ad11d9d
+openmohaa/launcher/assets/mohaabg.png  |  186 KB  |  png  |  e070d02266fd16f0
+openmohaa/launcher/assets/video/star_tiles.png  |  2 KB  |  png  |  5f94429b01bf877b
+openmohaa/launcher/assets/video/tothemoonback.png  |  4 KB  |  png  |  9e15cba6e7369c57
+openmohaa/launcher/assets/video/tothemoonfront.png  |  51 KB  |  png  |  0cdebafeadf6d44b
+openmohaa/launcher/libs/libSDL2_ttf-2.0.so.0  |  30 KB  |  program, aarch64  |  c83b538d4e0ea2e2
+openmohaa/launcher/libs/libfreetype.so.6  |  686 KB  |  program, aarch64  |  a39e6397fa61b68c
+openmohaa/launcher/libs/liblove-11.5.so  |  4.0 MB  |  program, aarch64  |  a50c83729cb0e1c4
+openmohaa/launcher/libs/libluajit-5.1.so.2  |  419 KB  |  program, aarch64  |  b4b29431056a11fb
+openmohaa/launcher/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+openmohaa/launcher/libs/libpng16.so.16  |  206 KB  |  program, aarch64  |  aabc860f6ef05c53
+openmohaa/launcher/splash/boat.png  |  19 KB  |  png  |  51f41b783c74ab9a
+openmohaa/launcher/splash/handy-andy.otf  |  26 KB  |  otf  |  1eb45880f719846d
+openmohaa/launcher/splash/heart.png  |  4 KB  |  png  |  f5b862276b6cb823
+openmohaa/launcher/splash/logo-mask.png  |  21 KB  |  png  |  e35033ae8c685f8a
+openmohaa/launcher/splash/logo.png  |  7 KB  |  png  |  636313ce104f8de6
+openmohaa/licenses/COPYING.OpenMoHAA  |  15 KB  |  openmohaa  |  fac9da110d1433f4
+openmohaa/licenses/LICENSE.gl4es  |  1 KB  |  gl4es  |  69a3049c77abd886
+openmohaa/love  |  10 KB  |  program, aarch64  |  c6c64453ed6163c8
+openmohaa/tools/innoextract  |  515 KB  |  program, aarch64  |  a0b03d8e4985b67b
+openmohaa/tools/libs.aarch64/libboost_filesystem.so.1.67.0  |  102 KB  |  program, aarch64  |  f606fe792dfb8c59
+openmohaa/tools/libs.aarch64/libboost_iostreams.so.1.67.0  |  106 KB  |  program, aarch64  |  ec88b6ef206de5ae
+openmohaa/tools/libs.aarch64/libboost_program_options.so.1.67.0  |  518 KB  |  program, aarch64  |  00a5d1004c969d74
+openmohaa/tools/libs.aarch64/libboost_system.so.1.67.0  |  18 KB  |  program, aarch64  |  2c8d73a0a645fed9
+openmohaa/tools/libs.aarch64/liblzma.so.5  |  142 KB  |  program, aarch64  |  39295b2a71893ae0

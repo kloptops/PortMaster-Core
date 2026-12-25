@@ -1,0 +1,42 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+sorr/bgdi  |  553 KB  |  program, armhf  |  47773b00e1c6b3a5
+sorr/libs/libFLAC.so.8  |  133 KB  |  program, armhf  |  9d7b57d0ad233b7c
+sorr/libs/libSDL2_mixer-2.0.so.0  |  91 KB  |  program, armhf  |  bd105dbca13475d1
+sorr/libs/libXau.so.6  |  9 KB  |  program, armhf  |  18f7d5355b078c12
+sorr/libs/libXdmcp.so.6  |  13 KB  |  program, armhf  |  f810c74d45b6bc4a
+sorr/libs/libasyncns.so.0  |  17 KB  |  program, armhf  |  f73fd145b7b536fe
+sorr/libs/libbsd.so.0  |  74 KB  |  program, armhf  |  b96442769f5cc2d0
+sorr/libs/libfluidsynth.so.1  |  228 KB  |  program, armhf  |  9b7028a888f0ae7a
+sorr/libs/libgcrypt.so.20  |  653 KB  |  program, armhf  |  19753c465094a71d
+sorr/libs/libglib-2.0.so.0  |  854 KB  |  program, armhf  |  cc1b0947e76e3824
+sorr/libs/libgpg-error.so.0  |  82 KB  |  program, armhf  |  bab87280a0a04c93
+sorr/libs/libjack.so.0  |  175 KB  |  program, armhf  |  28a8f65cc5f19801
+sorr/libs/liblz4.so.1  |  130 KB  |  program, armhf  |  b35f9428d6e8604b
+sorr/libs/liblzma.so.5  |  102 KB  |  program, armhf  |  fe54c58670c8b77f
+sorr/libs/libmodplug.so.1  |  198 KB  |  program, armhf  |  56bbb9d45dc2e763
+sorr/libs/libmpg123.so.0  |  198 KB  |  program, armhf  |  04f07beaeaf4cee9
+sorr/libs/libnsl.so.1  |  54 KB  |  program, armhf  |  f885b3a06257e3a2
+sorr/libs/libogg.so.0  |  25 KB  |  program, armhf  |  3dd2a3a7de8ef3fe
+sorr/libs/libopus.so.0  |  257 KB  |  program, armhf  |  eace14edb0422fdb
+sorr/libs/libopusfile.so.0  |  33 KB  |  program, armhf  |  bd390b5a6c2e91db
+sorr/libs/libpcre.so.3  |  305 KB  |  program, armhf  |  91b603153e8883e0
+sorr/libs/libpulse-simple.so.0  |  13 KB  |  program, armhf  |  bbcd3c9294dc37cd
+sorr/libs/libpulse.so.0  |  214 KB  |  program, armhf  |  606f804a80e4ac4d
+sorr/libs/libpulsecommon-13.0.so  |  334 KB  |  program, armhf  |  6a0ceb34e9a6d2dd
+sorr/libs/libreadline.so.8  |  181 KB  |  program, armhf  |  073a2a78b0b68c61
+sorr/libs/libsndfile.so.1  |  331 KB  |  program, armhf  |  c1bf81250a8ebf9e
+sorr/libs/libsystemd.so.0  |  439 KB  |  program, armhf  |  4d0c6e21e9c02fab
+sorr/libs/libtinfo.so.6  |  114 KB  |  program, armhf  |  948d83617c2b51a6
+sorr/libs/libtre.so.5  |  38 KB  |  program, armhf  |  372e986e7df27563
+sorr/libs/libtre.so.5.0.0  |  38 KB  |  program, armhf  |  372e986e7df27563
+sorr/libs/libvorbis.so.0  |  129 KB  |  program, armhf  |  e98d98a10d3e6d40
+sorr/libs/libvorbisenc.so.2  |  517 KB  |  program, armhf  |  0b4f2b772ba6b7f0
+sorr/libs/libvorbisfile.so.3  |  25 KB  |  program, armhf  |  7a12021ffdc1b340
+sorr/libs/libwrap.so.0  |  26 KB  |  program, armhf  |  f7c1d391c6f038dc
+sorr/libs/libxcb.so.1  |  130 KB  |  program, armhf  |  657b4ec70e085a32
+sorr/libs/libzstd.so.1  |  413 KB  |  program, armhf  |  4503496ece6779e2
+sorr/savegame/savegame-unlock.sor  |  2 KB  |  sor  |  041697daf5fe3ec5
+sorr/savegame/savegame-widescreen.sor  |  2 KB  |  sor  |  f6f74b2cf262c755
+sorr/savegame/savegame.sor  |  2 KB  |  sor  |  deab9ccfe4f29b81
+sorr/savegame/savestate.sor  |  508 bytes  |  sor  |  d817f27514f24ddb
+sorr/savegame/trophies.sor  |  112 bytes  |  sor  |  b5fdab78d8947eac

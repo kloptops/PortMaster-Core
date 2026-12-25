@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+freeserf/FreeSerf  |  1.6 MB  |  program, aarch64  |  58874fc1ccdfb08b
+freeserf/libs/libzstd.so.1  |  578 KB  |  program, aarch64  |  2b6c1b1fedc02c64

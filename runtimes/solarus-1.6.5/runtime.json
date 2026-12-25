@@ -1,0 +1,7 @@
+{
+  "name": "Solarus 1.6.5",
+  "default": "aarch64",
+  "arch": [
+    "aarch64"
+  ]
+}

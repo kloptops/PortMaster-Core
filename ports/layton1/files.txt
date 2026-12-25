@@ -1,0 +1,4 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+layton1/laytonloader  |  22.6 MB  |  program, aarch64  |  1b89d92ee202190b
+layton1/libs.aarch64/libbsd.so.0  |  86 KB  |  program, aarch64  |  db1a155fe53084c1
+layton1/libs.aarch64/libmd.so.0  |  42 KB  |  program, aarch64  |  852d6d5ee1fe6f37

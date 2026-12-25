@@ -1,0 +1,14 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+megazeux/assets/ascii.chr  |  4 KB  |  chr  |  657ca6588b6bf729
+megazeux/assets/blank.chr  |  4 KB  |  chr  |  b7ac52b3d6eefd91
+megazeux/assets/default.chr  |  4 KB  |  chr  |  e808056574863687
+megazeux/assets/edit.chr  |  4 KB  |  chr  |  5b49ac8cd7f542ab
+megazeux/assets/gamecontrollerdb.LICENSE  |  908 bytes  |  license  |  3a27a9c2bc0a3010
+megazeux/assets/gamecontrollerdb.txt  |  238 KB  |  txt  |  db586d725c92a14c
+megazeux/assets/help.fil  |  660 KB  |  fil  |  29f31e237ff876d4
+megazeux/assets/smzx.chr  |  4 KB  |  chr  |  cbdc39809d6844c0
+megazeux/assets/smzx.pal  |  768 bytes  |  pal  |  60db72c5e0bcac9b
+megazeux/assets/smzx2.chr  |  4 KB  |  chr  |  9ad06aa043037c3b
+megazeux/libs.aarch64/libcore.so  |  3.6 MB  |  program, aarch64  |  28065a673ec03162
+megazeux/libs.aarch64/libeditor.so  |  912 KB  |  program, aarch64  |  9779246a64dc89e8
+megazeux/megazeux.aarch64  |  53 KB  |  program, aarch64  |  8b1fa15b26641fc0

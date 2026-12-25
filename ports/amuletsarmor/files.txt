@@ -1,0 +1,6 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+amuletsarmor/amuletsarmor.aarch64  |  698 KB  |  program, aarch64  |  7dd0e576da6d1463
+amuletsarmor/gamedata.tar.gz  |  78.3 MB  |  archive of 240 files  |  9e112c3f83f42a8b
+amuletsarmor/libs.aarch64/libSDL-1.2.so.0  |  146 KB  |  program, aarch64  |  eb5ef261ce5878a6
+amuletsarmor/libs.aarch64/libSDL2_net-2.0.so.0  |  18 KB  |  program, aarch64  |  0d0f9b7b02ecfb76
+amuletsarmor/libs.aarch64/libomni_osk.so  |  1014 KB  |  program, aarch64  |  57f85891f9786f7e

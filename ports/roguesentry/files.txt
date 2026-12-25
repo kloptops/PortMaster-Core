@@ -1,0 +1,25 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+roguesentry/game.port  |  5.3 MB  |  archive of 6 files  |  e62e9ecf09cb8a08
+roguesentry/game.port > lib/arm64-v8a/libc++_shared.so  |  969 KB  |  program, aarch64  |  01011d4bc0de289a
+roguesentry/game.port > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  ed4b8c8f8e07a9e8
+roguesentry/game.port > lib/arm64-v8a/libyoyo.so  |  6.4 MB  |  program, aarch64  |  d82b3307f7597af4
+roguesentry/game.port > lib/armeabi-v7a/libc++_shared.so  |  587 KB  |  program, armhf  |  7fd089d33cb1ec18
+roguesentry/game.port > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  7afb01694250e59a
+roguesentry/game.port > lib/armeabi-v7a/libyoyo.so  |  5.6 MB  |  program, armhf  |  255c6fa4cfb01b1a
+roguesentry/gmloadernext.aarch64  |  875 KB  |  program, aarch64  |  70ab3acb64bdd7df
+roguesentry/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+roguesentry/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+roguesentry/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+roguesentry/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+roguesentry/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+roguesentry/lib/libzip.so.5  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+roguesentry/splash.png  |  55 KB  |  png  |  b21ae71265d2bbc4
+roguesentry/tools/libs/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+roguesentry/tools/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+roguesentry/tools/libs/libvorbis.so.0  |  162 KB  |  program, aarch64  |  9fa2ef36b894c4fc
+roguesentry/tools/libs/libvorbisenc.so.2  |  638 KB  |  program, aarch64  |  d0584b63037a885a
+roguesentry/tools/oggdec  |  18 KB  |  program, aarch64  |  ede5c9be81eef6c6
+roguesentry/tools/oggenc  |  72 KB  |  program, aarch64  |  77451fde8dd8f7b3
+roguesentry/tools/patch/roguesentryitch.xdelta  |  935 KB  |  xdelta  |  b6b525cfa508fac4
+roguesentry/tools/patch/roguesentrysteam.xdelta  |  935 KB  |  xdelta  |  57fc7f969c2997fd
+roguesentry/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

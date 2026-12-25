@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+alruna/alruna.port  |  12.9 MB  |  archive of 1 file  |  70e06eb34ff484de
+alruna/alruna.port > lib/arm64-v8a/libyoyo.so  |  12.9 MB  |  program, aarch64  |  64521dad8fe65ab6
+alruna/gmloadernext.aarch64  |  875 KB  |  program, aarch64  |  70ab3acb64bdd7df
+alruna/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+alruna/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+alruna/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+alruna/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+alruna/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+alruna/lib/libzip.so.5  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51

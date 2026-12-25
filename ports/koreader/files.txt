@@ -1,0 +1,54 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+koreader/koreader.zip  |  41.1 MB  |  archive of 975 files  |  be706d106d80063e
+koreader/koreader.zip > common/rapidjson.so  |  412 KB  |  program, aarch64  |  58a92cf27e533757
+koreader/koreader.zip > common/mime/mcore.so  |  14 KB  |  program, aarch64  |  997979ab6df271be
+koreader/koreader.zip > common/ssl.so  |  61 KB  |  program, aarch64  |  dbc46c39be9efc21
+koreader/koreader.zip > common/lpeg.so  |  47 KB  |  program, aarch64  |  123ef73b9e13df68
+koreader/koreader.zip > common/socket/score.so  |  61 KB  |  program, aarch64  |  88d0eea55678c42f
+koreader/koreader.zip > libs/libkoreader-nnsvg.so  |  61 KB  |  program, aarch64  |  fa6ee1ed79612c26
+koreader/koreader.zip > libs/libblitbuffer.so  |  178 KB  |  program, aarch64  |  10a6eb121c8cd4e5
+koreader/koreader.zip > libs/libleptonica.so.6  |  2.6 MB  |  program, aarch64  |  72fb116c9e1afc87
+koreader/koreader.zip > libs/libutf8proc.so.3  |  342 KB  |  program, aarch64  |  f45fc599700eae88
+koreader/koreader.zip > libs/libpng16.so.16  |  195 KB  |  program, aarch64  |  bb34bedb521c52e8
+koreader/koreader.zip > libs/libkoreader-djvu.so  |  810 KB  |  program, aarch64  |  19af36ee4925deb4
+koreader/koreader.zip > libs/libz.so.1  |  90 KB  |  program, aarch64  |  fbe1a9c753e35933
+koreader/koreader.zip > libs/libsqlite3.so.0  |  1.3 MB  |  program, aarch64  |  04ae848db67199ce
+koreader/koreader.zip > libs/libczmq.so.4  |  344 KB  |  program, aarch64  |  9858bdc53126de04
+koreader/koreader.zip > libs/liblunasvg.so  |  415 KB  |  program, aarch64  |  5a789444a04e474a
+koreader/koreader.zip > libs/libwebpdemux.so.2  |  18 KB  |  program, aarch64  |  c9975c6b28d139bc
+koreader/koreader.zip > libs/liblodepng.so  |  78 KB  |  program, aarch64  |  6eb0211eef648c12
+koreader/koreader.zip > libs/libarchive.so.13  |  681 KB  |  program, aarch64  |  0b334a6c3d903814
+koreader/koreader.zip > libs/libcrypto.so.56  |  1.7 MB  |  program, aarch64  |  4affcc7e40b4cfcd
+koreader/koreader.zip > libs/libkoreader-xtext.so  |  35 KB  |  program, aarch64  |  e2eab968f1d767dc
+koreader/koreader.zip > libs/libssl.so.59  |  365 KB  |  program, aarch64  |  b676d57d85887f04
+koreader/koreader.zip > libs/libzmq.so.5  |  759 KB  |  program, aarch64  |  ef8a0347b676c366
+koreader/koreader.zip > libs/libgif.so.7  |  38 KB  |  program, aarch64  |  a3a8a0802a9eaaa8
+koreader/koreader.zip > libs/libunibreak.so.6  |  130 KB  |  program, aarch64  |  38a93a24343d17bd
+koreader/koreader.zip > libs/libjpeg.so.8  |  455 KB  |  program, aarch64  |  5ac01cb57429c96f
+koreader/koreader.zip > libs/libharfbuzz.so.0  |  1.0 MB  |  program, aarch64  |  af75018152dead3c
+koreader/koreader.zip > libs/libzstd.so.1  |  556 KB  |  program, aarch64  |  eafed6a0c97f9dc8
+koreader/koreader.zip > libs/libfreetype.so.6  |  651 KB  |  program, aarch64  |  09b261b5637652ee
+koreader/koreader.zip > libs/libsharpyuv.so.0  |  18 KB  |  program, aarch64  |  000596cd9d286946
+koreader/koreader.zip > libs/libkoreader-lfs.so  |  19 KB  |  program, aarch64  |  81db5ae434731ab1
+koreader/koreader.zip > libs/libkoreader-cre.so  |  2.8 MB  |  program, aarch64  |  9e10ac44ee352fba
+koreader/koreader.zip > libs/libturbojpeg.so.0.3.0  |  563 KB  |  program, aarch64  |  a32124ba71a2ae0e
+koreader/koreader.zip > libs/libwebp.so.7  |  311 KB  |  program, aarch64  |  d688329e967a8b2d
+koreader/koreader.zip > libs/libfribidi.so.0  |  114 KB  |  program, aarch64  |  186a5e97fc207650
+koreader/koreader.zip > libs/libk2pdfopt.so.2  |  2.1 MB  |  program, aarch64  |  eadf961cc3c5f189
+koreader/koreader.zip > libs/libtffi_wrap.so  |  34 KB  |  program, aarch64  |  911aa5404ec7e680
+koreader/koreader.zip > libs/libwrap-mupdf.so  |  3.8 MB  |  program, aarch64  |  52c9c60cce87e0fd
+koreader/koreader.zip > plugins/terminal.koplugin/shfm_opener.sh  |  608 bytes  |  script  |  457eee2fea88e397
+koreader/koreader.zip > plugins/terminal.koplugin/shfm  |  32 KB  |  script  |  6dabcb61515e90b7
+koreader/koreader.zip > plugins/terminal.koplugin/profile  |  1 KB  |  script  |  16cf3e8e0033df29
+koreader/koreader.zip > cache/fontlist/fontinfo.dat  |  6 KB  |  archive of 1 file  |  e560021ed44d6abe
+koreader/koreader.zip > cache/fontlist/fontinfo.dat > tmplcgm4qja-fontinfo.dat  |  47 KB  |  dat  |  9e00d1808248cbec
+koreader/koreader.zip > luajit  |  543 KB  |  program, aarch64  |  cfe36b0a00d3f519
+koreader/koreader.zip > reader.lua  |  11 KB  |  script  |  5fb10ff2e7abf1fc
+koreader/koreader.zip > sdcv  |  392 KB  |  program, aarch64  |  5da766653ccdf2d6
+koreader/koreader.zip > tar  |  467 KB  |  program, aarch64  |  d146287cc4bcb22c
+koreader/libcrusty.so  |  36 KB  |  program, aarch64  |  3bba3abc1fb75acc
+koreader/libs/libX11.so.6  |  1.2 MB  |  program, aarch64  |  53e9b754d4c053f8
+koreader/libs/libXau.so.6  |  14 KB  |  program, aarch64  |  eda1406d1eff7c70
+koreader/libs/libXdmcp.so.6  |  22 KB  |  program, aarch64  |  0f32b817e0bcecd7
+koreader/libs/libbsd.so.0  |  86 KB  |  program, aarch64  |  db1a155fe53084c1
+koreader/libs/libxcb.so.1  |  150 KB  |  program, aarch64  |  aa47e6d5cf39fac5

@@ -1,0 +1,22 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+oneshotwme/dlls/OneShotMG.exe.config  |  225 bytes  |  config  |  50cf726aa59ae98e
+oneshotwme/dlls/Steamworks.NET.dll  |  6 KB  |  Windows program  |  e1999752a1dab8f6
+oneshotwme/gl4es/libEGL.so.1  |  26 KB  |  program, aarch64  |  287d8fd88704c242
+oneshotwme/gl4es/libGL.so.1  |  1.2 MB  |  program, aarch64  |  2d4dd48c8255c6fa
+oneshotwme/libs/libfmod.so  |  1.2 MB  |  program, aarch64  |  440556e5948d78dc
+oneshotwme/monomod/0Harmony.dll  |  110 KB  |  Windows program  |  e271d22a7c32bfca
+oneshotwme/monomod/Mono.Cecil.Mdb.dll  |  42 KB  |  Windows program  |  411f8ed8c49738fa
+oneshotwme/monomod/Mono.Cecil.Pdb.dll  |  88 KB  |  Windows program  |  447ede1984bb4acd
+oneshotwme/monomod/Mono.Cecil.Rocks.dll  |  27 KB  |  Windows program  |  2e2623319bdc3629
+oneshotwme/monomod/Mono.Cecil.dll  |  350 KB  |  Windows program  |  f66f97866433e688
+oneshotwme/monomod/MonoMod.Common.dll  |  158 KB  |  Windows program  |  c6aa735d85568966
+oneshotwme/monomod/MonoMod.DebugIL.exe  |  21 KB  |  Windows program  |  1d0e7bd7066641dd
+oneshotwme/monomod/MonoMod.DebugIL.exe.config  |  171 bytes  |  config  |  cd01de75bd5626c1
+oneshotwme/monomod/MonoMod.RuntimeDetour.HookGen.exe  |  24 KB  |  Windows program  |  30b0c504fd5471ef
+oneshotwme/monomod/MonoMod.RuntimeDetour.HookGen.exe.config  |  171 bytes  |  config  |  cd01de75bd5626c1
+oneshotwme/monomod/MonoMod.RuntimeDetour.dll  |  109 KB  |  Windows program  |  007026361014f09e
+oneshotwme/monomod/MonoMod.UnitTest.dll  |  143 KB  |  Windows program  |  a5c12833d64f8d8a
+oneshotwme/monomod/MonoMod.Utils.dll  |  193 KB  |  Windows program  |  1b5bac160abea0e0
+oneshotwme/monomod/MonoMod.exe  |  66 KB  |  Windows program  |  2b4a0ea107d8b749
+oneshotwme/monomod/MonoMod.exe.config  |  171 bytes  |  config  |  cd01de75bd5626c1
+oneshotwme/patches/OneShotMG.OneShotWMEPatches.mm.dll  |  15 KB  |  Windows program  |  053c8a590ad6c079

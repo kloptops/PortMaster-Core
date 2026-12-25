@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+pvz_portable/libs.aarch64/libSDL3.so.0  |  3.4 MB  |  program, aarch64  |  612d504a68acdf25
+pvz_portable/libs.aarch64/libSDL3_mixer.so.0  |  159 KB  |  program, aarch64  |  146a0b1c0d696bf1
+pvz_portable/libs.aarch64/libopenmpt.so.0  |  1.2 MB  |  program, aarch64  |  495f939c1721c016
+pvz_portable/licenses/LICENSE.OpenMPT  |  2 KB  |  openmpt  |  d5f8926bb00dbdb4
+pvz_portable/licenses/LICENSE.PopCap  |  2 KB  |  popcap  |  f1a8b4321d8965a2
+pvz_portable/licenses/LICENSE.PvZPortable  |  34 KB  |  pvzportable  |  c53a65c2fd561c87
+pvz_portable/licenses/LICENSE.SDL3  |  884 bytes  |  sdl3  |  920a41e6e7abee65
+pvz_portable/licenses/LICENSE.miniz  |  1 KB  |  miniz  |  06f6967d5df6fcf3
+pvz_portable/pvz_portable.aarch64  |  4.2 MB  |  program, aarch64  |  5d480dd44ad6af7f

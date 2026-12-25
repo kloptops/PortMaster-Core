@@ -1,0 +1,17 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+descent3/game  |  2.3 MB  |  program, aarch64  |  8b2b6d56c143bdb8
+descent3/gamedata/Player.plt  |  2 KB  |  plt  |  8a60f9a530b3b7f3
+descent3/gamedata/d3-linux.hog  |  9.9 MB  |  hog with a program in it  |  680f6c394c88b019
+descent3/gamedata/netgames/Anarchy.d3m  |  372 KB  |  program, aarch64  |  97954eb2ac6a7315
+descent3/gamedata/netgames/CTF.d3m  |  399 KB  |  program, aarch64  |  61566203d6a20ff9
+descent3/gamedata/netgames/Co-op.d3m  |  364 KB  |  program, aarch64  |  7adc4b8835fe445d
+descent3/gamedata/netgames/Entropy.d3m  |  399 KB  |  program, aarch64  |  ddafb9ba00e0aa29
+descent3/gamedata/netgames/Hoard.d3m  |  381 KB  |  program, aarch64  |  37d4242d0c106b2e
+descent3/gamedata/netgames/Hyper-Anarchy.d3m  |  381 KB  |  program, aarch64  |  5145bca761497ed8
+descent3/gamedata/netgames/Monsterball.d3m  |  390 KB  |  program, aarch64  |  cc196d9316c4b50e
+descent3/gamedata/netgames/Robo-Anarchy.d3m  |  372 KB  |  program, aarch64  |  66f280e528ed0cf8
+descent3/gamedata/netgames/Team Anarchy.d3m  |  372 KB  |  program, aarch64  |  2bafbc7311bb56f9
+descent3/gamedata/online/Direct TCP~IP.d3c  |  31 KB  |  d3c with a program in it  |  3e4806fad0498aed
+descent3/gamedata/online/Parallax Online.d3c  |  477 KB  |  d3c with a program in it  |  85b840bf0d7b8729
+descent3/gl4es.aarch64/libEGL.so.1  |  37 KB  |  program, aarch64  |  73cefe4d472c3aea
+descent3/gl4es.aarch64/libGL.so.1  |  2.0 MB  |  program, aarch64  |  37927976ab5d8fb3

@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+jumpoffthebridge/gamedata/splash.png  |  80 KB  |  png  |  fc12869cf8af4776
+jumpoffthebridge/gmloader  |  294 KB  |  program, armhf  |  044edf0c881e3132
+jumpoffthebridge/jumpoffthebridge.apk  |  4.6 MB  |  archive of 447 files  |  829e87b48afb4933
+jumpoffthebridge/jumpoffthebridge.apk > lib/armeabi-v7a/libc++_shared.so  |  587 KB  |  program, armhf  |  7fd089d33cb1ec18
+jumpoffthebridge/jumpoffthebridge.apk > lib/armeabi-v7a/libyoyo.so  |  7.4 MB  |  program, armhf  |  0f0a6b0442fb9340
+jumpoffthebridge/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+jumpoffthebridge/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+jumpoffthebridge/libs/libssl.so.1.1  |  336 KB  |  program, armhf  |  5bea7a23c514704d
+jumpoffthebridge/libs/libzip.so.4  |  62 KB  |  program, armhf  |  a4a8e57589e9dcab

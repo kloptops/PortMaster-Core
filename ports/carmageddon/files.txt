@@ -1,0 +1,2 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+carmageddon/dethrace  |  2.6 MB  |  program, aarch64  |  784ca82d2598a993

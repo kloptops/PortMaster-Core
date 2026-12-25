@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+8bitbuccaneer/8bitbuccaneer.port  |  12.1 MB  |  archive of 3 files  |  aa4ed0df3b198612
+8bitbuccaneer/8bitbuccaneer.port > lib/arm64-v8a/libyoyo.so  |  5.7 MB  |  program, aarch64  |  c271c3616a336ae1
+8bitbuccaneer/8bitbuccaneer.port > assets/game.droid  |  9.9 MB  |  droid  |  8588b78a130af6c3
+8bitbuccaneer/8bitbuccaneer.port > assets/options.ini  |  97 bytes  |  ini  |  e267293f58d257d2
+8bitbuccaneer/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+8bitbuccaneer/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+8bitbuccaneer/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+8bitbuccaneer/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+8bitbuccaneer/license/LICENSE.8bitbuccaneer.png  |  10 KB  |  png  |  47a8f930fc003d71

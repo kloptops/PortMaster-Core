@@ -1,0 +1,49 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+snowmanstack/libs/libIL.so.1  |  433 KB  |  program, aarch64  |  e216a48aab4ad52f
+snowmanstack/libs/libjbig.so.0  |  53 KB  |  program, aarch64  |  9afaf6ad0b46a0b5
+snowmanstack/libs/liblcms2.so.2  |  345 KB  |  program, aarch64  |  a2fb3248b22c341e
+snowmanstack/libs/liblove.so.0  |  2.3 MB  |  program, aarch64  |  dbd8c9ec2b85fd73
+snowmanstack/libs/liblua5.1.so.0  |  188 KB  |  program, aarch64  |  c494da88404fbd18
+snowmanstack/libs/liblzma.so.5  |  142 KB  |  program, aarch64  |  39295b2a71893ae0
+snowmanstack/libs/libmng.so.2  |  481 KB  |  program, aarch64  |  7e6f93c9b61dc790
+snowmanstack/libs/libmodplug.so.1  |  271 KB  |  program, aarch64  |  e4edbf9ed42132b6
+snowmanstack/libs/libphysfs.so.1  |  150 KB  |  program, aarch64  |  ce5695c3102ab10d
+snowmanstack/libs/libtiff.so.5  |  486 KB  |  program, aarch64  |  c89665680537ebfe
+snowmanstack/libs/libwebp.so.6  |  314 KB  |  program, aarch64  |  d215bc3d2d6450f0
+snowmanstack/libs/libzstd.so.1  |  578 KB  |  program, aarch64  |  2b6c1b1fedc02c64
+snowmanstack/love  |  34 KB  |  program, aarch64  |  d25cb0f546a50305
+snowmanstack/snowman stack.love  |  59 KB  |  archive of 33 files  |  c08ebc577d16a8dd
+snowmanstack/snowman stack.love > conf.lua  |  181 bytes  |  lua  |  30affaa123be39e7
+snowmanstack/snowman stack.love > main.lua  |  11 KB  |  lua  |  f7cfb85f7e981d71
+snowmanstack/snowman stack.love > game.lua  |  30 KB  |  lua  |  885e99c410d4f82a
+snowmanstack/snowman stack.love > menu.lua  |  21 KB  |  lua  |  01b4262081910477
+snowmanstack/snowman stack.love > class.lua  |  1 KB  |  lua  |  6396fb505c06973d
+snowmanstack/snowman stack.love > graphics/gui.png  |  310 bytes  |  png  |  88acae1f783e278e
+snowmanstack/snowman stack.love > graphics/pieces.png  |  1 KB  |  png  |  9119eb636b53655a
+snowmanstack/snowman stack.love > graphics/cursor.png  |  257 bytes  |  png  |  d8dfb87e2c4d356a
+snowmanstack/snowman stack.love > graphics/gone.png  |  453 bytes  |  png  |  938229e882ead91d
+snowmanstack/snowman stack.love > graphics/font.png  |  2 KB  |  png  |  1ed7a84cb1d83d63
+snowmanstack/snowman stack.love > graphics/scorefont.png  |  418 bytes  |  png  |  3b00d613bd17a07b
+snowmanstack/snowman stack.love > graphics/background.png  |  3 KB  |  png  |  1b5bd0f3b6b6408c
+snowmanstack/snowman stack.love > graphics/arrow.png  |  493 bytes  |  png  |  ea9071c31b36b470
+snowmanstack/snowman stack.love > graphics/logo.png  |  4 KB  |  png  |  42feb827e8ecc59e
+snowmanstack/snowman stack.love > graphics/snow.png  |  168 bytes  |  png  |  2d26ae0a9f9af0c3
+snowmanstack/snowman stack.love > graphics/selector.png  |  237 bytes  |  png  |  d82c025cf08cf4b8
+snowmanstack/snowman stack.love > graphics/scroller.png  |  257 bytes  |  png  |  44c1bfdf5c62344f
+snowmanstack/snowman stack.love > graphics/selectorblue.png  |  225 bytes  |  png  |  13277dce9689b365
+snowmanstack/snowman stack.love > icon.png  |  3 KB  |  png  |  b537bd48a706b389
+snowmanstack/snowman stack.love > graphics/alesan.png  |  393 bytes  |  png  |  e2883c6d10e33107
+snowmanstack/snowman stack.love > graphics/changearrow.png  |  223 bytes  |  png  |  0715b656ee37dd4e
+snowmanstack/snowman stack.love > graphics/fastforward.png  |  712 bytes  |  png  |  051282d07753080e
+snowmanstack/snowman stack.love > win.lua  |  1009 bytes  |  lua  |  f38c2ca1f7e2dc8b
+snowmanstack/snowman stack.love > graphics/congratulations.png  |  2 KB  |  png  |  bb7ce68e047bac16
+snowmanstack/snowman stack.love > graphics/snowball.png  |  376 bytes  |  png  |  748a96d16bebc9df
+snowmanstack/snowman stack.love > graphics/star.png  |  297 bytes  |  png  |  528ff053be188955
+snowmanstack/snowman stack.love > graphics/guired.png  |  510 bytes  |  png  |  127e27eceb3d2fed
+snowmanstack/snowman stack.love > graphics/guigreen.png  |  515 bytes  |  png  |  5bbee5282d4f68f1
+snowmanstack/snowman stack.love > graphics/pattern.png  |  503 bytes  |  png  |  c5491094854f618e
+snowmanstack/snowman stack.love > graphics/battletext.png  |  491 bytes  |  png  |  f370607ecb41ad80
+snowmanstack/snowman stack.love > sound/select.ogg  |  5 KB  |  ogg  |  3bb9b521bc783e44
+snowmanstack/snowman stack.love > sound/stack.ogg  |  16 KB  |  ogg  |  7d6fbe186ef1015c
+snowmanstack/snowman stack.love > sound/switch.ogg  |  5 KB  |  ogg  |  54c765dd251e4bac
+snowmanstack/snowmanstack.license.png  |  71 KB  |  png  |  d6157e14b178e5c6

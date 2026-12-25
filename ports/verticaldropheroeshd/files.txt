@@ -1,0 +1,14 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+verticaldropheroeshd/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+verticaldropheroeshd/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+verticaldropheroeshd/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+verticaldropheroeshd/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+verticaldropheroeshd/verticaldropheroeshd.apk  |  9.7 MB  |  archive of 237 files  |  4548fc1904e32de2
+verticaldropheroeshd/verticaldropheroeshd.apk > lib/armeabi/libopenal.so  |  298 KB  |  program, armhf  |  65fff7d7df06b8de
+verticaldropheroeshd/verticaldropheroeshd.apk > lib/armeabi/libyoyo.so  |  4.0 MB  |  program, armhf  |  84f2a19be1e640d4
+verticaldropheroeshd/verticaldropheroeshd.apk > lib/armeabi-v7a/libopenal.so  |  274 KB  |  program, armhf  |  cf46ea7ac4f79371
+verticaldropheroeshd/verticaldropheroeshd.apk > lib/armeabi-v7a/libyoyo.so  |  3.8 MB  |  program, armhf  |  3f7979df2ff74806
+verticaldropheroeshd/verticaldropheroeshd.apk > lib/mips/libopenal.so  |  405 KB  |  program, mips  |  5f6ed3a953e527be
+verticaldropheroeshd/verticaldropheroeshd.apk > lib/mips/libyoyo.so  |  5.8 MB  |  program, mips  |  09611a8953e0a14c
+verticaldropheroeshd/verticaldropheroeshd.apk > lib/x86/libopenal.so  |  298 KB  |  program, x86  |  56fde5b7c5d096f5
+verticaldropheroeshd/verticaldropheroeshd.apk > lib/x86/libyoyo.so  |  5.1 MB  |  program, x86  |  1a466291818a8fb1

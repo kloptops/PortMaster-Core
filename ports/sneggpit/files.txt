@@ -1,0 +1,12 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+sneggpit/arcajs.aarch64  |  661 KB  |  program, aarch64  |  3a56ceb5e736771a
+sneggpit/arcajs.x86_64  |  2.5 MB  |  program, x86_64  |  5bcbe3a1fe4a04cb
+sneggpit/attract.js  |  9 KB  |  js  |  7ca17558282ed442
+sneggpit/seedrandom.min.js  |  3 KB  |  js  |  f475038c59f5ca6e
+sneggpit/snegg_attract.svg  |  17 KB  |  svg  |  cb74e413ef869c77
+sneggpit/snegg_icon.svg  |  15 KB  |  svg  |  7019326658309cfa
+sneggpit/snegg_theme.mp3  |  1.1 MB  |  mp3  |  338ec284971c1ec4
+sneggpit/snegg_tiles.svg  |  13 KB  |  svg  |  a6ff96143e7ef130
+sneggpit/sneggpit.js  |  25 KB  |  js  |  9587d5d6da36fe7f
+sneggpit/ui.js  |  31 KB  |  js  |  f0a4b5fadc7c55b0
+sneggpit/utils.js  |  4 KB  |  js  |  506166c3959aae57

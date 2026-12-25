@@ -1,0 +1,77 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+armagetronad/armagetronad.aarch64  |  2.5 MB  |  program, aarch64  |  106186c92ce1cf34
+armagetronad/conf/.armagetronad/resource/automatic/AATeam/map-0.2.8.0_rc4.dtd  |  2 KB  |  dtd  |  ff53c97a8e0c72a4
+armagetronad/conf/.armagetronad/var/master.srv  |  0 bytes  |  srv  |  e3b0c44298fc1c14
+armagetronad/gl4es.aarch64/libGL.so.1  |  2.0 MB  |  program, aarch64  |  37927976ab5d8fb3
+armagetronad/language/.gitignore  |  10 bytes  |  data  |  321c99cc08202e9d
+armagetronad/language/deutsch.txt  |  193 KB  |  txt  |  25498c61c4423915
+armagetronad/language/english_base.txt  |  175 KB  |  txt  |  0b16b3fa23f16178
+armagetronad/language/french.txt  |  94 KB  |  txt  |  7a9dd991775301e8
+armagetronad/language/polish.txt  |  177 KB  |  txt  |  107fd6153405ba51
+armagetronad/language/polish_transliterated.txt  |  177 KB  |  txt  |  34938f143ecc8e52
+armagetronad/language/portugese.txt  |  21 KB  |  txt  |  043ffa0b10f0124a
+armagetronad/language/spanish.txt  |  121 KB  |  txt  |  3fedbe4f1610ab7a
+armagetronad/libs.aarch64/libFLAC.so.8  |  202 KB  |  program, aarch64  |  fb84a504580e16a6
+armagetronad/libs.aarch64/libGLU.so.1  |  395 KB  |  program, aarch64  |  e05a487fbf7de78d
+armagetronad/libs.aarch64/libSDL-1.2.so.0  |  214 KB  |  program, aarch64  |  30c7029072cfbb3b
+armagetronad/libs.aarch64/libSDL_image-1.2.so.0  |  58 KB  |  program, aarch64  |  6544d8dec161308a
+armagetronad/libs.aarch64/libSDL_mixer-1.2.so.0  |  186 KB  |  program, aarch64  |  c303132c30d36582
+armagetronad/libs.aarch64/libfluidsynth.so.2  |  446 KB  |  program, aarch64  |  b73e010fecf9076b
+armagetronad/libs.aarch64/libinstpatch-1.0.so.2  |  755 KB  |  program, aarch64  |  4f9732032cf53c1a
+armagetronad/libs.aarch64/libjack.so.0  |  292 KB  |  program, aarch64  |  d3d680f11545428b
+armagetronad/libs.aarch64/libjbig.so.0  |  53 KB  |  program, aarch64  |  9afaf6ad0b46a0b5
+armagetronad/libs.aarch64/liblzma.so.5  |  142 KB  |  program, aarch64  |  39295b2a71893ae0
+armagetronad/libs.aarch64/libmad.so.0  |  122 KB  |  program, aarch64  |  bebe6276f539c0c0
+armagetronad/libs.aarch64/libmikmod.so.3  |  243 KB  |  program, aarch64  |  f6d652f2e4bd8907
+armagetronad/libs.aarch64/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+armagetronad/libs.aarch64/libreadline.so.8  |  312 KB  |  program, aarch64  |  170e852880b40c44
+armagetronad/libs.aarch64/libtiff.so.5  |  486 KB  |  program, aarch64  |  c89665680537ebfe
+armagetronad/libs.aarch64/libtinfo.so.6  |  183 KB  |  program, aarch64  |  0f7959c5e83412fd
+armagetronad/libs.aarch64/libwebp.so.6  |  314 KB  |  program, aarch64  |  d215bc3d2d6450f0
+armagetronad/models/cycle_body.mod  |  1 KB  |  mod  |  1b1a06e03729dede
+armagetronad/models/cycle_front.mod  |  2 KB  |  mod  |  b29864c1c0107a7d
+armagetronad/models/cycle_rear.mod  |  2 KB  |  mod  |  07828a166ea6805b
+armagetronad/moviepack/art_read_me.txt  |  1 KB  |  txt  |  38ee05787d5ae75e
+armagetronad/moviepack/bike.png  |  46 KB  |  png  |  0a218db9557c76b4
+armagetronad/moviepack/cycle.ASE  |  67 KB  |  ase  |  99acd941ff81d677
+armagetronad/moviepack/dir_wall.png  |  316 bytes  |  png  |  1e13b817cfbfd860
+armagetronad/moviepack/floor.png  |  633 bytes  |  png  |  85393420790cb69a
+armagetronad/moviepack/floor_a.png  |  113 bytes  |  png  |  6598a76f86f10e21
+armagetronad/moviepack/floor_b.png  |  108 bytes  |  png  |  0ec8609cf48dafd9
+armagetronad/moviepack/rim_wall_a.png  |  45 KB  |  png  |  7eafb9aa55e670a1
+armagetronad/moviepack/rim_wall_b.png  |  44 KB  |  png  |  81f793a421ca7dfc
+armagetronad/moviepack/rim_wall_c.png  |  27 KB  |  png  |  49d427e24d61d19e
+armagetronad/moviepack/rim_wall_d.png  |  46 KB  |  png  |  600a3329dc9fd1ed
+armagetronad/moviepack/title.jpg  |  123 KB  |  jpg  |  1c04d5a5ac9f5bcf
+armagetronad/moviesounds/cycturn.wav  |  44 KB  |  wav  |  ab2c4992ed0854a0
+armagetronad/moviesounds/dietron.wav  |  141 KB  |  wav  |  bb26712154010421
+armagetronad/moviesounds/engine.wav  |  77 KB  |  wav  |  2e776cf7cb0042ea
+armagetronad/moviesounds/extro.wav  |  74 KB  |  wav  |  063689078b74f100
+armagetronad/moviesounds/intro.wav  |  352 KB  |  wav  |  6c01e6df7109bf25
+armagetronad/resource/Makefile.am  |  2 KB  |  am  |  dacd62ed4ffb125c
+armagetronad/resource/proto/AATeam/map-0.2.8.0.dtd  |  2 KB  |  dtd  |  1bc87631aec35439
+armagetronad/resource/proto/AATeam/map-0.2.8.0_rc4.dtd  |  2 KB  |  dtd  |  ff53c97a8e0c72a4
+armagetronad/resource/proto/map-0.1-exp.dtd  |  2 KB  |  dtd  |  3e707db831660347
+armagetronad/resource/proto/map-0.1.dtd  |  1 KB  |  dtd  |  9ac85896f25aae3a
+armagetronad/resource/proto/map-0.2.8_beta3.dtd  |  2 KB  |  dtd  |  1c72bab6ba3f1da3
+armagetronad/resource/proto/map.dtd  |  2 KB  |  dtd  |  1bc87631aec35439
+armagetronad/sound/cyclrun.wav  |  39 KB  |  wav  |  42588d8de3c349c9
+armagetronad/sound/expl.wav  |  12 KB  |  wav  |  6dc9bbce0e2f2d6d
+armagetronad/textures/KGN_logo.png  |  190 KB  |  png  |  91513d94b91a9702
+armagetronad/textures/cycle_body.png  |  9 KB  |  png  |  4c79674a77713afe
+armagetronad/textures/cycle_wheel.png  |  3 KB  |  png  |  fce47455fc91b775
+armagetronad/textures/dir_wall.png  |  4 KB  |  png  |  99166c0f5a29c009
+armagetronad/textures/floor.png  |  454 bytes  |  png  |  62813704eabd831d
+armagetronad/textures/floor_a.png  |  151 bytes  |  png  |  f0c4c6a9cdec6571
+armagetronad/textures/floor_b.png  |  133 bytes  |  png  |  abe35541a451ed3f
+armagetronad/textures/font.png  |  22 KB  |  png  |  7ec7ba9c7ddbc847
+armagetronad/textures/font.xcf  |  31 KB  |  xcf  |  55bcb17fb78f0d8c
+armagetronad/textures/font_extra.png  |  4 KB  |  png  |  4a29bb4a9db98b99
+armagetronad/textures/font_extra.xcf  |  109 KB  |  xcf  |  31598676a7b81078
+armagetronad/textures/font_s.png  |  2 KB  |  png  |  1d0848ec5fb45595
+armagetronad/textures/font_s.xcf  |  21 KB  |  xcf  |  f6926fb815b34583
+armagetronad/textures/icon.png  |  2 KB  |  png  |  3ad42021409b89b2
+armagetronad/textures/rim_wall.png  |  91 KB  |  png  |  83d14bb35f0a2445
+armagetronad/textures/shadow.png  |  451 bytes  |  png  |  d297a74dba85c099
+armagetronad/textures/sky.png  |  40 KB  |  png  |  c50379b6da3ef3e8
+armagetronad/textures/title.jpg  |  78 KB  |  jpg  |  ff1fd27b497833fc

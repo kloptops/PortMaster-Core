@@ -1,0 +1,9 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+fancypants/licenses/LICENSE.ruffle.txt  |  657 KB  |  txt  |  85b540206925d53b
+fancypants/ruffle_sdl  |  15.9 MB  |  program, aarch64  |  5be9e508246ae201
+fancypants/tools/fpa-prep  |  633 KB  |  program, aarch64  |  0f0023f942cda4f6
+fancypants/tools/patch/ClassicPack.xdelta  |  9 KB  |  xdelta  |  9d387ce38ed192f8
+fancypants/tools/patch/FPAWorld1.xdelta  |  693 bytes  |  xdelta  |  781ac1cf387843ba
+fancypants/tools/patch/FPAWorld2.xdelta  |  1017 bytes  |  xdelta  |  207edf35f845bc9f
+fancypants/tools/patch/FPAWorld3.xdelta  |  2 KB  |  xdelta  |  559f6be4e9a6023d
+fancypants/tools/patch/FPAWorld4.xdelta  |  75 KB  |  xdelta  |  dbe44229a702618e

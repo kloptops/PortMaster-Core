@@ -1,0 +1,2 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+gravwell/gravwell.aarch64  |  16.3 MB  |  program, aarch64  |  7d6189174cc3c3cf

@@ -1,0 +1,19 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+ravenshike/gamedata/ravenshike.sav  |  852 bytes  |  sav  |  ecf4ddb51c60504c
+ravenshike/gmloader.aarch64  |  875 KB  |  program, aarch64  |  70ab3acb64bdd7df
+ravenshike/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+ravenshike/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+ravenshike/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+ravenshike/libs/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+ravenshike/libs/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+ravenshike/libs/libzip.so.5  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+ravenshike/ravenshike.port  |  8.2 MB  |  archive of 9 files  |  718bb22a7e8947eb
+ravenshike/ravenshike.port > lib/arm64-v8a/libc++_shared.so  |  969 KB  |  program, aarch64  |  01011d4bc0de289a
+ravenshike/ravenshike.port > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  ed4b8c8f8e07a9e8
+ravenshike/ravenshike.port > lib/arm64-v8a/libyoyo.so  |  6.4 MB  |  program, aarch64  |  d82b3307f7597af4
+ravenshike/ravenshike.port > lib/armeabi-v7a/libc++_shared.so  |  587 KB  |  program, armhf  |  7fd089d33cb1ec18
+ravenshike/ravenshike.port > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  7afb01694250e59a
+ravenshike/ravenshike.port > lib/armeabi-v7a/libyoyo.so  |  5.6 MB  |  program, armhf  |  255c6fa4cfb01b1a
+ravenshike/ravenshike.port > lib/x86_64/libc++_shared.so  |  1015 KB  |  program, x86_64  |  4061e37d076ca6b6
+ravenshike/ravenshike.port > lib/x86_64/liboboe.so  |  258 KB  |  program, x86_64  |  05d1eccc9f03ab1f
+ravenshike/ravenshike.port > lib/x86_64/libyoyo.so  |  6.8 MB  |  program, x86_64  |  7b2da864a457ee33

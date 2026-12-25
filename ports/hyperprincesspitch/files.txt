@@ -1,0 +1,40 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+hyperprincesspitch/gamedata/game.droid  |  17.3 MB  |  droid  |  025297264d33674d
+hyperprincesspitch/gamedata/splash.png  |  415 KB  |  png  |  fbe50ac963c48326
+hyperprincesspitch/gmloader  |  294 KB  |  program, armhf  |  044edf0c881e3132
+hyperprincesspitch/hyperprincesspitch.apk  |  11.1 MB  |  archive of 31 files  |  df507ec69811d686
+hyperprincesspitch/hyperprincesspitch.apk > AndroidManifest.xml  |  5 KB  |  xml  |  0a458605ff289c81
+hyperprincesspitch/hyperprincesspitch.apk > classes.dex  |  1.3 MB  |  dex  |  3299662d6b018a5a
+hyperprincesspitch/hyperprincesspitch.apk > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  ad2c9de9def225d6
+hyperprincesspitch/hyperprincesspitch.apk > META-INF/CERT.RSA  |  1 KB  |  rsa  |  a5dc4eca4bee2470
+hyperprincesspitch/hyperprincesspitch.apk > META-INF/CERT.SF  |  2 KB  |  sf  |  f04a41941454f27b
+hyperprincesspitch/hyperprincesspitch.apk > META-INF/MANIFEST.MF  |  2 KB  |  mf  |  77026b3cf932cb1d
+hyperprincesspitch/hyperprincesspitch.apk > res/drawable/icon.png  |  270 bytes  |  png  |  a7a059c2dc588b91
+hyperprincesspitch/hyperprincesspitch.apk > res/drawable-hdpi-v4/icon.png  |  244 bytes  |  png  |  bc0fbde25dd02b21
+hyperprincesspitch/hyperprincesspitch.apk > res/drawable-ldpi-v4/icon.png  |  217 bytes  |  png  |  fead5739ffdae850
+hyperprincesspitch/hyperprincesspitch.apk > res/drawable-mdpi-v4/icon.png  |  228 bytes  |  png  |  ad7c1a64de63d73f
+hyperprincesspitch/hyperprincesspitch.apk > res/drawable-xhdpi-v4/icon.png  |  270 bytes  |  png  |  a7a059c2dc588b91
+hyperprincesspitch/hyperprincesspitch.apk > res/drawable-xxhdpi-v4/icon.png  |  323 bytes  |  png  |  b1970229a9cd9483
+hyperprincesspitch/hyperprincesspitch.apk > res/drawable-xxxhdpi-v4/icon.png  |  392 bytes  |  png  |  f84356108894afaf
+hyperprincesspitch/hyperprincesspitch.apk > res/layout/download.xml  |  5 KB  |  xml  |  701046ee5b0462b4
+hyperprincesspitch/hyperprincesspitch.apk > res/layout/main.xml  |  808 bytes  |  xml  |  60123ae9873e546a
+hyperprincesspitch/hyperprincesspitch.apk > res/layout/userpasslayout.xml  |  1 KB  |  xml  |  40cf5159d72ed981
+hyperprincesspitch/hyperprincesspitch.apk > res/xml/preferences.xml  |  1 KB  |  xml  |  a4848aed645554c3
+hyperprincesspitch/hyperprincesspitch.apk > resources.arsc  |  5 KB  |  arsc  |  aff1b9d6de11a86d
+hyperprincesspitch/hyperprincesspitch.apk > assets/mus_boss.ogg  |  899 KB  |  ogg  |  bb55da7c96888ba4
+hyperprincesspitch/hyperprincesspitch.apk > assets/mus_ending.ogg  |  440 KB  |  ogg  |  4838ad7e6bf8930a
+hyperprincesspitch/hyperprincesspitch.apk > assets/mus_finalboss.ogg  |  859 KB  |  ogg  |  d50218d85f43ae9d
+hyperprincesspitch/hyperprincesspitch.apk > assets/mus_gameover.ogg  |  207 KB  |  ogg  |  4a9827327d9040de
+hyperprincesspitch/hyperprincesspitch.apk > assets/mus_goddess.ogg  |  194 KB  |  ogg  |  838fa45c07e6bc5a
+hyperprincesspitch/hyperprincesspitch.apk > assets/mus_intro.ogg  |  682 KB  |  ogg  |  d7086005570d52c5
+hyperprincesspitch/hyperprincesspitch.apk > assets/mus_level1.ogg  |  745 KB  |  ogg  |  fe59acbf958a624f
+hyperprincesspitch/hyperprincesspitch.apk > assets/mus_level2.ogg  |  794 KB  |  ogg  |  5431d7371b4650db
+hyperprincesspitch/hyperprincesspitch.apk > assets/mus_level3.ogg  |  709 KB  |  ogg  |  e6cb8d88950e6412
+hyperprincesspitch/hyperprincesspitch.apk > assets/mus_level4.ogg  |  1.4 MB  |  ogg  |  e3e375c5965559e9
+hyperprincesspitch/hyperprincesspitch.apk > assets/mus_level5.ogg  |  733 KB  |  ogg  |  9d7db1f7af4c21e8
+hyperprincesspitch/hyperprincesspitch.apk > assets/mus_results.ogg  |  319 KB  |  ogg  |  352b25d9617aa16b
+hyperprincesspitch/hyperprincesspitch.apk > assets/mus_title.ogg  |  943 KB  |  ogg  |  864bd8735ec25414
+hyperprincesspitch/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+hyperprincesspitch/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+hyperprincesspitch/libs/libssl.so.1.1  |  336 KB  |  program, armhf  |  5bea7a23c514704d
+hyperprincesspitch/libs/libzip.so.4  |  62 KB  |  program, armhf  |  a4a8e57589e9dcab

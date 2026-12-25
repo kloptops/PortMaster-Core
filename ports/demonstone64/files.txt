@@ -1,0 +1,4 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+demonstone64/conf/pulse/cookie  |  256 bytes  |  data  |  454140be80eb6ff9
+demonstone64/gamedata/Demonstone64.pck  |  49.9 MB  |  pck  |  3d7df3a6bc522bcc
+demonstone64/licensefiles/permission.jpg  |  79 KB  |  jpg  |  696121b46160da3b

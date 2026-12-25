@@ -1,0 +1,42 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+deltarune/assets/install/base.port  |  10.8 MB  |  archive of 3 files  |  bdffcf124456607d
+deltarune/assets/install/base.port > assets/splash.png  |  91 KB  |  png  |  749a915eb935d281
+deltarune/assets/install/base.port > lib/arm64-v8a/libc++_shared.so  |  1.7 MB  |  program, aarch64  |  f9992c4ba6b7c5a7
+deltarune/assets/install/base.port > lib/arm64-v8a/libyoyo.so  |  9.0 MB  |  program, aarch64  |  ba74ec8c0634b966
+deltarune/gmloadernext.aarch64  |  1.1 MB  |  program, aarch64  |  ecf600f8d2ce2f23
+deltarune/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+deltarune/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+deltarune/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+deltarune/libs/libgmlvideo-ffmpeg.so  |  4.0 MB  |  program, aarch64  |  9878824b5a252fe3
+deltarune/license/FFmpeg.LICENSE  |  26 KB  |  license  |  b634ab5640e25856
+deltarune/license/FFmpeg.README  |  627 bytes  |  readme  |  24f61b47c6a91891
+deltarune/license/FMOD_SDL.LICENSE  |  1 KB  |  license  |  4a3ff92fe5404e20
+deltarune/license/SDL_kitchensink.LICENSE  |  1 KB  |  license  |  28f0dd8a3d44e559
+deltarune/license/bionic.LICENSE  |  11 KB  |  license  |  51c76f796b6f621d
+deltarune/license/gmloader-next.LICENSE  |  17 KB  |  license  |  5d05a329bdd65bc1
+deltarune/license/libcrypto.LICENSE  |  10 KB  |  license  |  7d5450cb2d142651
+deltarune/tools/ffmpeg  |  7.1 MB  |  program, aarch64  |  a545547edf4d2305
+deltarune/tools/gml/chapter1_windows/obj_gamecontroller_Other_75.gml  |  4 KB  |  gml  |  63d78dc38c19277c
+deltarune/tools/gml/chapter1_windows/obj_gamecontroller_Step_1.gml  |  4 KB  |  gml  |  da68db6a9b4d61fa
+deltarune/tools/gml/chapter2_windows/obj_gamecontroller_Other_75.gml  |  4 KB  |  gml  |  63d78dc38c19277c
+deltarune/tools/gml/chapter2_windows/obj_gamecontroller_Step_1.gml  |  4 KB  |  gml  |  da68db6a9b4d61fa
+deltarune/tools/gml/chapter3_windows/obj_bg_palette_swap_Create_0.gml  |  3 KB  |  gml  |  88431fa23268dc77
+deltarune/tools/gml/chapter3_windows/obj_dw_blacksmoke_Draw_0.gml  |  3 KB  |  gml  |  6a1bfcc021097312
+deltarune/tools/gml/chapter3_windows/obj_gamecontroller_Other_75.gml  |  4 KB  |  gml  |  63d78dc38c19277c
+deltarune/tools/gml/chapter3_windows/obj_gamecontroller_Step_1.gml  |  4 KB  |  gml  |  da68db6a9b4d61fa
+deltarune/tools/gml/chapter4_windows/obj_bg_palette_swap_Create_0.gml  |  4 KB  |  gml  |  0f9e55a45b536095
+deltarune/tools/gml/chapter4_windows/obj_dw_church_glowtile_Step_0.gml  |  2 KB  |  gml  |  2d8def34cbfcd553
+deltarune/tools/gml/chapter4_windows/obj_gamecontroller_Other_75.gml  |  4 KB  |  gml  |  63d78dc38c19277c
+deltarune/tools/gml/chapter4_windows/obj_gamecontroller_Step_1.gml  |  4 KB  |  gml  |  da68db6a9b4d61fa
+deltarune/tools/gml/chapter4_windows/obj_lw_rain_effect_Draw_0.gml  |  1 KB  |  gml  |  64d66d74296c6bea
+deltarune/tools/gml/chapter4_windows/obj_lw_raindrop_Draw_0.gml  |  132 bytes  |  gml  |  6dce5a28258526f0
+deltarune/tools/gml/chapter4_windows/obj_overworld_knight_sword1_Draw_0.gml  |  239 bytes  |  gml  |  116e27d80b3807b9
+deltarune/tools/gml/chapter5_windows/obj_flowery_towery_Draw_0.gml  |  6 KB  |  gml  |  b894a197e7a18af9
+deltarune/tools/gml/chapter5_windows/obj_flowery_towery_Step_0.gml  |  5 KB  |  gml  |  20636547019baa21
+deltarune/tools/gml/chapter5_windows/obj_gamecontroller_Other_75.gml  |  4 KB  |  gml  |  4b510441d6869cbe
+deltarune/tools/gml/chapter5_windows/obj_gamecontroller_Step_1.gml  |  4 KB  |  gml  |  da68db6a9b4d61fa
+deltarune/tools/gml/chapter5_windows/obj_parallax_cliffs_Draw_0.gml  |  731 bytes  |  gml  |  a44ae907c1dc41c8
+deltarune/tools/gml/chapter5_windows/obj_parallax_cliffs_moving_layers_Create_0.gml  |  2 KB  |  gml  |  d35748783360a763
+deltarune/tools/gml/chapter5_windows/scr_parallax_cliffs_helper.gml  |  1 KB  |  gml  |  5d79a7e2cd1e7463
+deltarune/tools/gml/chapter5_windows/scr_retro_pal_swapper.gml  |  6 KB  |  gml  |  dbff6709f84878eb
+deltarune/tools/gmtoolkit.aarch64  |  18.5 MB  |  program, aarch64  |  8bbae132e2a366d5

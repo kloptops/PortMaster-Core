@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+PigeonAscent/Pigeon16-9.zip  |  45.1 MB  |  program, x86_64  |  55f6d49d15c55b46
+PigeonAscent/pigeon4-3.zip  |  45.1 MB  |  program, x86_64  |  955322f024123b33

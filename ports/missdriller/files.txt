@@ -1,0 +1,100 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+missdriller/drill  |  193 KB  |  program, aarch64  |  c18e8093b8bbf99f
+missdriller/engrave16.bmp  |  65 KB  |  bmp  |  4bfcb2d8074bb772
+missdriller/engrave8.bmp  |  8 KB  |  bmp  |  1e86f1a74b90b132
+missdriller/icon.png  |  2 KB  |  png  |  95626ae3e2af97db
+missdriller/libs/libFLAC.so.8  |  310 KB  |  program, aarch64  |  37f0fabec02bf23c
+missdriller/libs/libSDL-1.2.so.0  |  210 KB  |  program, aarch64  |  189b30cfbb9d33b8
+missdriller/libs/libSDL_mixer-1.2.so.0  |  190 KB  |  program, aarch64  |  2a1108dd714c7ca0
+missdriller/libs/libfluidsynth.so.1  |  378 KB  |  program, aarch64  |  3c9ce0a3a8a740ca
+missdriller/libs/libjack.so.0  |  292 KB  |  program, aarch64  |  66bd63a54c1c07e4
+missdriller/libs/libmad.so.0  |  122 KB  |  program, aarch64  |  49b3eaa47de1c555
+missdriller/libs/libmikmod.so.3  |  239 KB  |  program, aarch64  |  e896df38571bbd16
+missdriller/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+missdriller/libs/libopus.so.0  |  310 KB  |  program, aarch64  |  4c4e877b2b39f975
+missdriller/libs/libreadline.so.7  |  290 KB  |  program, aarch64  |  13b39df52c87fb9e
+missdriller/libs/libtinfo.so.6  |  183 KB  |  program, aarch64  |  b509b40b7de377c9
+missdriller/missdriller-readme.txt  |  3 KB  |  txt  |  281347ff1cbf0f6d
+missdriller/susumi/player.txt  |  1 KB  |  txt  |  e2e72716936cbcda
+missdriller/susumi/susumi_down.bmp  |  4 KB  |  bmp  |  15b01048c97d0e3d
+missdriller/susumi/susumi_down_drill1.bmp  |  4 KB  |  bmp  |  0db044563bf267ab
+missdriller/susumi/susumi_down_drill2.bmp  |  4 KB  |  bmp  |  e4791b42dd047511
+missdriller/susumi/susumi_fall1.bmp  |  4 KB  |  bmp  |  fd4995343d11be15
+missdriller/susumi/susumi_fall2.bmp  |  4 KB  |  bmp  |  53224636503cda8c
+missdriller/susumi/susumi_left.bmp  |  4 KB  |  bmp  |  3688a56f35b56c4d
+missdriller/susumi/susumi_left_drill1.bmp  |  4 KB  |  bmp  |  085d39dae0fcc808
+missdriller/susumi/susumi_left_drill2.bmp  |  4 KB  |  bmp  |  14986c9902140edd
+missdriller/susumi/susumi_left_escape.bmp  |  4 KB  |  bmp  |  579835e07f8e16bb
+missdriller/susumi/susumi_left_evade.bmp  |  4 KB  |  bmp  |  990e64d6d980808e
+missdriller/susumi/susumi_left_walk2.bmp  |  4 KB  |  bmp  |  1b359357a2885670
+missdriller/susumi/susumi_left_walk3.bmp  |  4 KB  |  bmp  |  e3d1bf99ba6754a6
+missdriller/susumi/susumi_right.bmp  |  4 KB  |  bmp  |  a776dee2a9f06426
+missdriller/susumi/susumi_right_drill1.bmp  |  4 KB  |  bmp  |  49a4fabd6ba86789
+missdriller/susumi/susumi_right_drill2.bmp  |  4 KB  |  bmp  |  b495b4c7f5342b51
+missdriller/susumi/susumi_right_escape.bmp  |  4 KB  |  bmp  |  8e8b273ff2e83546
+missdriller/susumi/susumi_right_evade.bmp  |  4 KB  |  bmp  |  02cf1590aa75664a
+missdriller/susumi/susumi_right_walk2.bmp  |  4 KB  |  bmp  |  36c8121d9eaee12f
+missdriller/susumi/susumi_right_walk3.bmp  |  4 KB  |  bmp  |  0e5dc5334b8a7db9
+missdriller/susumi/susumi_stump1.bmp  |  4 KB  |  bmp  |  01898b38c3fd5518
+missdriller/susumi/susumi_stump2.bmp  |  4 KB  |  bmp  |  23ca6b96f39efb9b
+missdriller/susumi/susumi_up.bmp  |  4 KB  |  bmp  |  4308e22631b9c37f
+missdriller/susumi/susumi_up_drill1.bmp  |  4 KB  |  bmp  |  70b6a60355487040
+missdriller/susumi/susumi_up_drill2.bmp  |  4 KB  |  bmp  |  3cc77f1a61fb6dfd
+missdriller/system/bmp/air.bmp  |  2 KB  |  bmp  |  4b45eac9debd0abd
+missdriller/system/bmp/airbar.bmp  |  2 KB  |  bmp  |  535f8b754ecc26c0
+missdriller/system/bmp/airminus.bmp  |  7 KB  |  bmp  |  da94808a13dcc675
+missdriller/system/bmp/airshort.bmp  |  17 KB  |  bmp  |  77e3116d4823db14
+missdriller/system/bmp/blockA.bmp  |  2 KB  |  bmp  |  79a980531236335f
+missdriller/system/bmp/blockB.bmp  |  2 KB  |  bmp  |  8c51f31a720eb4d6
+missdriller/system/bmp/blockC.bmp  |  2 KB  |  bmp  |  31e5a825746d4b08
+missdriller/system/bmp/blockD.bmp  |  2 KB  |  bmp  |  dfa7863443d37540
+missdriller/system/bmp/blockE.bmp  |  2 KB  |  bmp  |  1a0eaa0bd3fb46d4
+missdriller/system/bmp/blockX.bmp  |  2 KB  |  bmp  |  fe1f3e189722a1f9
+missdriller/system/bmp/blockX1.bmp  |  2 KB  |  bmp  |  09700e0feba83810
+missdriller/system/bmp/blockX2.bmp  |  2 KB  |  bmp  |  d9b75330fb44ca16
+missdriller/system/bmp/blockX4.bmp  |  2 KB  |  bmp  |  3b3910c1980b452b
+missdriller/system/bmp/blueblock.bmp  |  27 KB  |  bmp  |  1faab8a11ab6729a
+missdriller/system/bmp/clear.bmp  |  12 KB  |  bmp  |  de762a35d7f9f8de
+missdriller/system/bmp/clear100.bmp  |  44 KB  |  bmp  |  7ce1b0111509953a
+missdriller/system/bmp/clear200.bmp  |  44 KB  |  bmp  |  1093b87ad7fff90d
+missdriller/system/bmp/clear300.bmp  |  44 KB  |  bmp  |  6557f5206c24bb35
+missdriller/system/bmp/clear400.bmp  |  44 KB  |  bmp  |  7f2b0ff71f74d7cc
+missdriller/system/bmp/clear500.bmp  |  44 KB  |  bmp  |  ea67942137227533
+missdriller/system/bmp/clear600.bmp  |  44 KB  |  bmp  |  458fd8bff62df193
+missdriller/system/bmp/clear700.bmp  |  44 KB  |  bmp  |  753bd4f4036b776f
+missdriller/system/bmp/clear800.bmp  |  44 KB  |  bmp  |  1782484d7126d2a1
+missdriller/system/bmp/clear900.bmp  |  44 KB  |  bmp  |  0b750c84c94cc7aa
+missdriller/system/bmp/clearblock.bmp  |  27 KB  |  bmp  |  514e9c6ba0a666f4
+missdriller/system/bmp/cleargoal.bmp  |  44 KB  |  bmp  |  e6a84e056512f104
+missdriller/system/bmp/dead.bmp  |  2 KB  |  bmp  |  dba01fdadb08e6c7
+missdriller/system/bmp/down.bmp  |  2 KB  |  bmp  |  4ec3e67ee308b8c4
+missdriller/system/bmp/fasttime.bmp  |  225 KB  |  bmp  |  a473f79a29c14478
+missdriller/system/bmp/gameover.bmp  |  12 KB  |  bmp  |  9081304df5d7b450
+missdriller/system/bmp/greenblock.bmp  |  27 KB  |  bmp  |  634f4e0d3081ebd7
+missdriller/system/bmp/highscore.bmp  |  225 KB  |  bmp  |  de623a68be7323dc
+missdriller/system/bmp/highscoremark.bmp  |  225 KB  |  bmp  |  4ea0e64b6dcfea97
+missdriller/system/bmp/hosi1.bmp  |  2 KB  |  bmp  |  967f55b06b9519b1
+missdriller/system/bmp/hosi2.bmp  |  2 KB  |  bmp  |  cd546a2c85b3b10c
+missdriller/system/bmp/hosi3.bmp  |  2 KB  |  bmp  |  0e4604743426ac9d
+missdriller/system/bmp/hosi4.bmp  |  2 KB  |  bmp  |  ecca234c85b39d33
+missdriller/system/bmp/hosi5.bmp  |  2 KB  |  bmp  |  bc3d080b4c8b3e79
+missdriller/system/bmp/left.bmp  |  2 KB  |  bmp  |  65ca74a1c8249bb8
+missdriller/system/bmp/lowpanel.bmp  |  15 KB  |  bmp  |  02d84a42aceaf96a
+missdriller/system/bmp/mainback.bmp  |  15 KB  |  bmp  |  17c8d8ba3952a6ea
+missdriller/system/bmp/panel.bmp  |  73 KB  |  bmp  |  b8aacee6ec8086b6
+missdriller/system/bmp/pause.bmp  |  18 KB  |  bmp  |  89aaddd904418d08
+missdriller/system/bmp/quit.bmp  |  11 KB  |  bmp  |  04f01d88807f880a
+missdriller/system/bmp/redblock.bmp  |  27 KB  |  bmp  |  a9832605602d7616
+missdriller/system/bmp/right.bmp  |  2 KB  |  bmp  |  219dbfc67a95258f
+missdriller/system/bmp/showhigh.bmp  |  11 KB  |  bmp  |  a2b6fe940636879b
+missdriller/system/bmp/startgame.bmp  |  11 KB  |  bmp  |  fb77877329a7517e
+missdriller/system/bmp/tileback.bmp  |  48 KB  |  bmp  |  25a4e80005320ded
+missdriller/system/bmp/tileback2.bmp  |  48 KB  |  bmp  |  25a4e80005320ded
+missdriller/system/bmp/timeattack.bmp  |  11 KB  |  bmp  |  8a7477a0fb7077ab
+missdriller/system/bmp/title.bmp  |  300 KB  |  bmp  |  35096a05a431e301
+missdriller/system/bmp/up.bmp  |  2 KB  |  bmp  |  2235cbc27c18c74d
+missdriller/system/bmp/yellowblock.bmp  |  27 KB  |  bmp  |  b1817b68d44e2545
+missdriller/system/wav/click03.wav  |  16 KB  |  wav  |  08b7d508e86e941a
+missdriller/system/wav/click05.wav  |  1 KB  |  wav  |  18ed4681ae6fcb98
+missdriller/system/wav/fire01.wav  |  3 KB  |  wav  |  7bff470fd98e7349
+missdriller/system/wav/laser02.wav  |  17 KB  |  wav  |  7714d2f8a70bf4c3

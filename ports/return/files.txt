@@ -1,0 +1,15 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+return/game.port  |  4.3 MB  |  archive of 1 file  |  d6c66badacaabe6b
+return/game.port > lib/arm64-v8a/libyoyo.so  |  12.6 MB  |  program, aarch64  |  e425da168eb40cfb
+return/gmloadernext.aarch64  |  940 KB  |  program, aarch64  |  11d6ed6a951fe973
+return/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+return/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+return/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+return/tools/libs/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+return/tools/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+return/tools/libs/libvorbis.so.0  |  162 KB  |  program, aarch64  |  9fa2ef36b894c4fc
+return/tools/libs/libvorbisenc.so.2  |  638 KB  |  program, aarch64  |  d0584b63037a885a
+return/tools/oggdec  |  18 KB  |  program, aarch64  |  ede5c9be81eef6c6
+return/tools/oggenc  |  72 KB  |  program, aarch64  |  77451fde8dd8f7b3
+return/tools/return.xdelta  |  4.8 MB  |  xdelta  |  917c8e1c63b6cccf
+return/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

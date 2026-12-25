@@ -1,0 +1,14 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+youdiedbanry/game.port  |  4.6 MB  |  archive of 4 files  |  c8a193687742c0cd
+youdiedbanry/game.port > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  1d3551513b78695a
+youdiedbanry/game.port > lib/arm64-v8a/libyoyo.so  |  5.9 MB  |  program, aarch64  |  8aa7a48cf3e2ac2a
+youdiedbanry/game.port > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  27e29db36ef5010c
+youdiedbanry/game.port > lib/armeabi-v7a/libyoyo.so  |  5.3 MB  |  program, armhf  |  bfc1d8f11580e6ae
+youdiedbanry/gmloadernext.aarch64  |  940 KB  |  program, aarch64  |  11d6ed6a951fe973
+youdiedbanry/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+youdiedbanry/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+youdiedbanry/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+youdiedbanry/splash.png  |  88 KB  |  png  |  d5cd55a6f82d15b5
+youdiedbanry/tools/patch/itch.xdelta  |  86 KB  |  xdelta  |  987a6d88662bce3a
+youdiedbanry/tools/patch/steam.xdelta  |  132 KB  |  xdelta  |  c8a48eadba02e404
+youdiedbanry/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

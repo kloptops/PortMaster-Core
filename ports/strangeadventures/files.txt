@@ -1,0 +1,6 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+strangeadventures/libs/libphysfs.so.1  |  154 KB  |  program, aarch64  |  0435494a1742a293
+strangeadventures/mods/eelfarm/graphics/combtbg2.pcx  |  57 KB  |  pcx  |  f5d6ab0447630dbf
+strangeadventures/mods/flakgun/graphics/weapons/frame019.tga  |  5 KB  |  tga  |  bdc25836f3110fe8
+strangeadventures/saisdata.zip  |  7.8 MB  |  archive of 180 files  |  77b19168463b6a55
+strangeadventures/strange  |  342 KB  |  program, aarch64  |  fcc316ee88ed99e0

@@ -1,0 +1,8 @@
+{
+  "name": "Adventure Game Studio 3.6",
+  "default": "aarch64",
+  "arch": [
+    "aarch64",
+    "x86_64"
+  ]
+}

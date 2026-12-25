@@ -1,0 +1,19 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+barhop/barhop.port  |  16.7 MB  |  archive of 9 files  |  0847856dc397b001
+barhop/barhop.port > assets/game.droid  |  5.0 MB  |  droid  |  60f42b049a919f24
+barhop/barhop.port > assets/options.ini  |  40 bytes  |  ini  |  d2b6d2ed327bcec3
+barhop/barhop.port > assets/place game files here  |  0 bytes  |  data  |  e3b0c44298fc1c14
+barhop/barhop.port > lib/arm64-v8a/libc++_shared.so  |  969 KB  |  program, aarch64  |  01011d4bc0de289a
+barhop/barhop.port > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  ed4b8c8f8e07a9e8
+barhop/barhop.port > lib/arm64-v8a/libyoyo.so  |  8.2 MB  |  program, aarch64  |  3986a31066b51538
+barhop/barhop.port > lib/armeabi-v7a/libc++_shared.so  |  587 KB  |  program, armhf  |  7fd089d33cb1ec18
+barhop/barhop.port > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  7afb01694250e59a
+barhop/barhop.port > lib/armeabi-v7a/libyoyo.so  |  7.1 MB  |  program, armhf  |  4fa948f2804af1ca
+barhop/gmloadernext.aarch64  |  823 KB  |  program, aarch64  |  436e242761117651
+barhop/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+barhop/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+barhop/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+barhop/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+barhop/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+barhop/lib/libzip.so.4  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+barhop/licences/LICENSE.barhop.png  |  80 KB  |  png  |  5c9b35e961e92e6f

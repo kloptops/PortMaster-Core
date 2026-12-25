@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+drivenout/drivenout.port  |  2.3 MB  |  archive of 2 files  |  bbe48c4b9332003e
+drivenout/drivenout.port > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  1d3551513b78695a
+drivenout/drivenout.port > lib/arm64-v8a/libyoyo.so  |  5.9 MB  |  program, aarch64  |  8aa7a48cf3e2ac2a
+drivenout/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+drivenout/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+drivenout/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+drivenout/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+drivenout/tools/patch.xdelta  |  82 KB  |  xdelta  |  991de45f652b2bc4
+drivenout/tools/patchdemo.xdelta  |  56 KB  |  xdelta  |  17a282c0ce42111a

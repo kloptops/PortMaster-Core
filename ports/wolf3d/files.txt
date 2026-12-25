@@ -1,0 +1,151 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+wolf3d/data/AUDIOHED.SDM  |  1 KB  |  sdm  |  47f3236be1544f51
+wolf3d/data/AUDIOHED.WL1  |  1 KB  |  wl1  |  39351624ae6f8eef
+wolf3d/data/AUDIOT.SDM  |  91 KB  |  sdm  |  410cfca99bd4b17a
+wolf3d/data/AUDIOT.WL1  |  130 KB  |  wl1  |  1e2c9ae30398a14c
+wolf3d/data/CONFIG.SDM  |  522 bytes  |  sdm  |  df5658a3a971d237
+wolf3d/data/GAMEMAPS.SDM  |  5 KB  |  sdm  |  93d6ae6ce7c9b9cb
+wolf3d/data/GAMEMAPS.WL1  |  27 KB  |  wl1  |  a6a6654b342f2c02
+wolf3d/data/MAPHEAD.SDM  |  402 bytes  |  sdm  |  4df9b8f9999a7542
+wolf3d/data/MAPHEAD.WL1  |  402 bytes  |  wl1  |  3458f661c9b875bc
+wolf3d/data/VGADICT.SDM  |  1 KB  |  sdm  |  a80aa6ad40521142
+wolf3d/data/VGADICT.WL1  |  1 KB  |  wl1  |  59878fec65f033b0
+wolf3d/data/VGAGRAPH.SDM  |  299 KB  |  sdm  |  718d69c4ff992b37
+wolf3d/data/VGAGRAPH.WL1  |  319 KB  |  wl1  |  d5176f843c534151
+wolf3d/data/VGAHEAD.SDM  |  402 bytes  |  sdm  |  776252326c47d823
+wolf3d/data/VGAHEAD.WL1  |  471 bytes  |  wl1  |  f4cc800dc8444373
+wolf3d/data/VSWAP.SDM  |  714 KB  |  sdm  |  2312bcadc05bbcbf
+wolf3d/data/VSWAP.WL1  |  726 KB  |  wl1  |  698f217257e2cbb9
+wolf3d/engines/ecwolf  |  2.2 MB  |  program, aarch64  |  91c8531a1896727f
+wolf3d/engines/ecwolf.pk3  |  175 KB  |  archive of 99 files  |  81e0fa99256bd3ba
+wolf3d/engines/ecwolf.pk3 > actors/blake/blakeammo.txt  |  919 bytes  |  txt  |  39369c3cd3615ea1
+wolf3d/engines/ecwolf.pk3 > actors/blake/blakebarriers.txt  |  2 KB  |  txt  |  8dc654623750a30f
+wolf3d/engines/ecwolf.pk3 > actors/blake/blakebonus.txt  |  1 KB  |  txt  |  4665c4d1a77c94db
+wolf3d/engines/ecwolf.pk3 > actors/blake/blakedecorations.txt  |  8 KB  |  txt  |  a9b4ab6c174d9d20
+wolf3d/engines/ecwolf.pk3 > actors/blake/blakedetonator.txt  |  630 bytes  |  txt  |  b4cc5164cea94b26
+wolf3d/engines/ecwolf.pk3 > actors/blake/blakehealth.txt  |  840 bytes  |  txt  |  7bf9cf5e37110ade
+wolf3d/engines/ecwolf.pk3 > actors/blake/blakekeys.txt  |  300 bytes  |  txt  |  81b7d1227b45b257
+wolf3d/engines/ecwolf.pk3 > actors/blake/blakemonsters.txt  |  29 KB  |  txt  |  514aea3c90015f4d
+wolf3d/engines/ecwolf.pk3 > actors/blake/blakeooze.txt  |  826 bytes  |  txt  |  9593a74f914157f5
+wolf3d/engines/ecwolf.pk3 > actors/blake/blakeplayer.txt  |  459 bytes  |  txt  |  cfa5774a1e522a03
+wolf3d/engines/ecwolf.pk3 > actors/blake/blakeweapons.txt  |  4 KB  |  txt  |  d997bcdfd80bb2be
+wolf3d/engines/ecwolf.pk3 > actors/deathcam.txt  |  341 bytes  |  txt  |  d8c154d94dab5bce
+wolf3d/engines/ecwolf.pk3 > actors/native.txt  |  6 KB  |  txt  |  aa81ca03a3353588
+wolf3d/engines/ecwolf.pk3 > actors/noah/noahammo.txt  |  763 bytes  |  txt  |  f7501deda72df046
+wolf3d/engines/ecwolf.pk3 > actors/noah/noahanimals.txt  |  11 KB  |  txt  |  ed13ce136a7438e8
+wolf3d/engines/ecwolf.pk3 > actors/noah/noahbonus.txt  |  2 KB  |  txt  |  2ffaa4549567ac0e
+wolf3d/engines/ecwolf.pk3 > actors/noah/noahdecorations.txt  |  2 KB  |  txt  |  4b8f3677e9d560c5
+wolf3d/engines/ecwolf.pk3 > actors/noah/noahhealth.txt  |  578 bytes  |  txt  |  05c31a8723f000f4
+wolf3d/engines/ecwolf.pk3 > actors/noah/noahkeys.txt  |  293 bytes  |  txt  |  7bb57deba32e70d0
+wolf3d/engines/ecwolf.pk3 > actors/noah/noahplayer.txt  |  430 bytes  |  txt  |  bf49615a2e8d9848
+wolf3d/engines/ecwolf.pk3 > actors/noah/noahweapons.txt  |  3 KB  |  txt  |  f4e2ea6f5776a46d
+wolf3d/engines/ecwolf.pk3 > actors/patrolpoint.txt  |  32 bytes  |  txt  |  7ac5444f22a27dc6
+wolf3d/engines/ecwolf.pk3 > actors/wolf/angelofdeath.txt  |  3 KB  |  txt  |  ff87e4509c848e22
+wolf3d/engines/ecwolf.pk3 > actors/wolf/decorations.txt  |  6 KB  |  txt  |  5bb4a692e9a65cd3
+wolf3d/engines/ecwolf.pk3 > actors/wolf/hitler.txt  |  3 KB  |  txt  |  ba6a5ab7e883ade3
+wolf3d/engines/ecwolf.pk3 > actors/wolf/macintosh.txt  |  12 KB  |  txt  |  fcdc2f1c40405fdb
+wolf3d/engines/ecwolf.pk3 > actors/wolf/rocket.txt  |  1 KB  |  txt  |  296cf4ea6445f8f9
+wolf3d/engines/ecwolf.pk3 > actors/wolf/spearbosses.txt  |  6 KB  |  txt  |  4c135eafd5676fe4
+wolf3d/engines/ecwolf.pk3 > actors/wolf/spearofdestiny.txt  |  838 bytes  |  txt  |  77543cf017e4959b
+wolf3d/engines/ecwolf.pk3 > actors/wolf/wolfammo.txt  |  485 bytes  |  txt  |  b31359294f71dc9c
+wolf3d/engines/ecwolf.pk3 > actors/wolf/wolfbonus.txt  |  901 bytes  |  txt  |  88b5e9ff8f08bba6
+wolf3d/engines/ecwolf.pk3 > actors/wolf/wolfbosses.txt  |  4 KB  |  txt  |  b333cc14e49d8d29
+wolf3d/engines/ecwolf.pk3 > actors/wolf/wolfghosts.txt  |  1 KB  |  txt  |  7095fa9ab1f763d4
+wolf3d/engines/ecwolf.pk3 > actors/wolf/wolfguards.txt  |  9 KB  |  txt  |  87683ddfe5913eab
+wolf3d/engines/ecwolf.pk3 > actors/wolf/wolfhealth.txt  |  2 KB  |  txt  |  2a5f9d7aae12e0cd
+wolf3d/engines/ecwolf.pk3 > actors/wolf/wolfkeys.txt  |  445 bytes  |  txt  |  9f37deacad9c78f3
+wolf3d/engines/ecwolf.pk3 > actors/wolf/wolfplayer.txt  |  1 KB  |  txt  |  ed156449af6d849e
+wolf3d/engines/ecwolf.pk3 > actors/wolf/wolfweapons.txt  |  3 KB  |  txt  |  ea98c78a2df74d36
+wolf3d/engines/ecwolf.pk3 > colormaps/blakcmap.lmp  |  16 KB  |  lmp  |  f92b6cf8413c5756
+wolf3d/engines/ecwolf.pk3 > graphics/idlogo.png  |  278 bytes  |  png  |  5254a94f77c9defe
+wolf3d/engines/ecwolf.pk3 > graphics/joystick.png  |  946 bytes  |  png  |  92670b27022dbdc9
+wolf3d/engines/ecwolf.pk3 > graphics/keyboard.png  |  568 bytes  |  png  |  48c5ab9609c1cdf2
+wolf3d/engines/ecwolf.pk3 > graphics/sodsgnon.png  |  11 KB  |  png  |  57369bcbad3d9c40
+wolf3d/engines/ecwolf.pk3 > graphics/spearad.png  |  8 KB  |  png  |  ec9ccd05532c21b8
+wolf3d/engines/ecwolf.pk3 > graphics/stleddg.png  |  90 bytes  |  png  |  f3ae731a12ae9f4e
+wolf3d/engines/ecwolf.pk3 > graphics/stleddr.png  |  90 bytes  |  png  |  b1b7360710982482
+wolf3d/engines/ecwolf.pk3 > graphics/stleddy.png  |  90 bytes  |  png  |  f8b8918399d64fa1
+wolf3d/engines/ecwolf.pk3 > graphics/stledlg.png  |  90 bytes  |  png  |  5dd1233ba7ab561e
+wolf3d/engines/ecwolf.pk3 > graphics/stledlr.png  |  90 bytes  |  png  |  f8a4f2f6d2991399
+wolf3d/engines/ecwolf.pk3 > graphics/stledly.png  |  90 bytes  |  png  |  192d8803ce645f3d
+wolf3d/engines/ecwolf.pk3 > graphics/weappic.png  |  234 bytes  |  png  |  69306766cec514f2
+wolf3d/engines/ecwolf.pk3 > graphics/wlfsgnon.png  |  9 KB  |  png  |  716e574ef411a8b6
+wolf3d/engines/ecwolf.pk3 > graphics/wolflogo.png  |  190 bytes  |  png  |  9ce28a51201aa10d
+wolf3d/engines/ecwolf.pk3 > mapinfo/challenge.txt  |  4 KB  |  txt  |  5048d966b450fb43
+wolf3d/engines/ecwolf.pk3 > mapinfo/danger.txt  |  4 KB  |  txt  |  a619acc1930b7f1d
+wolf3d/engines/ecwolf.pk3 > mapinfo/macwolf3d.txt  |  694 bytes  |  txt  |  cb0035deb515a983
+wolf3d/engines/ecwolf.pk3 > mapinfo/noah.txt  |  10 KB  |  txt  |  57a09d54e4bff11f
+wolf3d/engines/ecwolf.pk3 > mapinfo/planet.txt  |  6 KB  |  txt  |  e34e5fea5cf8612a
+wolf3d/engines/ecwolf.pk3 > mapinfo/rott.txt  |  2 KB  |  txt  |  603e6dd1729640b7
+wolf3d/engines/ecwolf.pk3 > mapinfo/spear.txt  |  7 KB  |  txt  |  f0c739b46bcb1705
+wolf3d/engines/ecwolf.pk3 > mapinfo/speardemo.txt  |  268 bytes  |  txt  |  30643518066e1d79
+wolf3d/engines/ecwolf.pk3 > mapinfo/wolf3d.txt  |  9 KB  |  txt  |  7980b4d79ba0e671
+wolf3d/engines/ecwolf.pk3 > mapinfo/wolfcommon.txt  |  2 KB  |  txt  |  e8196b445c985c87
+wolf3d/engines/ecwolf.pk3 > sprites/unkna0.png  |  222 bytes  |  png  |  d378487a509004fd
+wolf3d/engines/ecwolf.pk3 > textures/-noflat-.png  |  96 bytes  |  png  |  a9c1e206cd00c8c1
+wolf3d/engines/ecwolf.pk3 > xlat/challenge.txt  |  8 KB  |  txt  |  18bb5eb7edc7cf8e
+wolf3d/engines/ecwolf.pk3 > xlat/danger.txt  |  14 KB  |  txt  |  fa3ea5036b3801d8
+wolf3d/engines/ecwolf.pk3 > xlat/macwolf3d.txt  |  4 KB  |  txt  |  74e8539db1a98288
+wolf3d/engines/ecwolf.pk3 > xlat/noah.txt  |  22 KB  |  txt  |  6b4fd515b272fb3c
+wolf3d/engines/ecwolf.pk3 > xlat/planet.txt  |  30 KB  |  txt  |  b92e03c443735992
+wolf3d/engines/ecwolf.pk3 > xlat/rott.txt  |  16 KB  |  txt  |  e580e6beaf2d0def
+wolf3d/engines/ecwolf.pk3 > xlat/spear.txt  |  2 KB  |  txt  |  55fd0c083e2a0648
+wolf3d/engines/ecwolf.pk3 > xlat/wolf3d.txt  |  16 KB  |  txt  |  60cfedab77408bb8
+wolf3d/engines/ecwolf.pk3 > animdefs.txt  |  2 KB  |  txt  |  3bbfab4ed00b6f53
+wolf3d/engines/ecwolf.pk3 > blakepal.lmp  |  768 bytes  |  lmp  |  9777348eb0ecdfce
+wolf3d/engines/ecwolf.pk3 > bs6map.txt  |  27 KB  |  txt  |  5714753ec2b7c347
+wolf3d/engines/ecwolf.pk3 > confont.lmp  |  10 KB  |  lmp  |  f8812ae417387b67
+wolf3d/engines/ecwolf.pk3 > decorate.txt  |  1 KB  |  txt  |  405a90ec97501cbb
+wolf3d/engines/ecwolf.pk3 > fontdefs.txt  |  338 bytes  |  txt  |  ab019c1c7891e86c
+wolf3d/engines/ecwolf.pk3 > iwadinfo.txt  |  4 KB  |  txt  |  3dad270f00bd904c
+wolf3d/engines/ecwolf.pk3 > language.enu  |  33 KB  |  enu  |  b0886c2f8446fe83
+wolf3d/engines/ecwolf.pk3 > language.spa  |  3 KB  |  spa  |  d02bda99d2ae68a0
+wolf3d/engines/ecwolf.pk3 > lockdefs.txt  |  642 bytes  |  txt  |  ac73ff6f42131ffa
+wolf3d/engines/ecwolf.pk3 > n3dmap.txt  |  9 KB  |  txt  |  e5493fecf1d5a3cb
+wolf3d/engines/ecwolf.pk3 > noahpal.lmp  |  768 bytes  |  lmp  |  4715a2bf3cea3d55
+wolf3d/engines/ecwolf.pk3 > noahquiz.txt  |  55 KB  |  txt  |  542b4233f4565b84
+wolf3d/engines/ecwolf.pk3 > sd2map.txt  |  10 KB  |  txt  |  ae95de1c855e86da
+wolf3d/engines/ecwolf.pk3 > sd3map.txt  |  10 KB  |  txt  |  b7e2cadc4084e2f1
+wolf3d/engines/ecwolf.pk3 > sdmmap.txt  |  14 KB  |  txt  |  ba9ec2cd10b2090d
+wolf3d/engines/ecwolf.pk3 > sndinfo.txt  |  24 KB  |  txt  |  1ca3809947c43e1d
+wolf3d/engines/ecwolf.pk3 > sndseq.txt  |  836 bytes  |  txt  |  6b15acef9b8c2040
+wolf3d/engines/ecwolf.pk3 > sodmap.txt  |  14 KB  |  txt  |  12bcd0460b9035ba
+wolf3d/engines/ecwolf.pk3 > spearpal.lmp  |  768 bytes  |  lmp  |  2db884684f959a32
+wolf3d/engines/ecwolf.pk3 > textcolors.txt  |  4 KB  |  txt  |  ccce4d2d17fdd94c
+wolf3d/engines/ecwolf.pk3 > textures.txt  |  4 KB  |  txt  |  bdd53bb0bbb49e3c
+wolf3d/engines/ecwolf.pk3 > vsimap.txt  |  33 KB  |  txt  |  25f260987dad28a0
+wolf3d/engines/ecwolf.pk3 > wl1map.txt  |  14 KB  |  txt  |  d72dc07c5cdb3840
+wolf3d/engines/ecwolf.pk3 > wl6map.txt  |  13 KB  |  txt  |  2a0ef43fe454f402
+wolf3d/engines/ecwolf.pk3 > wolfpal.lmp  |  768 bytes  |  lmp  |  0f687643015ad723
+wolf3d/engines/lzwolf  |  4.1 MB  |  program, aarch64  |  56e7e1e5fc4db632
+wolf3d/engines/lzwolf.pk3  |  245 KB  |  archive of 114 files  |  f9c3f445c5216cf7
+wolf3d/launcher/assets/audio/fx/enter.ogg  |  10 KB  |  ogg  |  56abf0164df3f9e6
+wolf3d/launcher/assets/audio/fx/toggle.ogg  |  8 KB  |  ogg  |  78aaaa0400e90c4e
+wolf3d/launcher/assets/audio/music/menu.ogg  |  197 KB  |  ogg  |  720bce4623271b4b
+wolf3d/launcher/assets/font/Proxima Nova Regular Italic.otf  |  93 KB  |  otf  |  3930b63f1ad11d9d
+wolf3d/launcher/assets/wolfbg.png  |  151 KB  |  png  |  78580baa18b72256
+wolf3d/launcher/splash/boat.png  |  19 KB  |  png  |  51f41b783c74ab9a
+wolf3d/launcher/splash/handy-andy.otf  |  26 KB  |  otf  |  1eb45880f719846d
+wolf3d/launcher/splash/heart.png  |  4 KB  |  png  |  f5b862276b6cb823
+wolf3d/launcher/splash/logo-mask.png  |  21 KB  |  png  |  e35033ae8c685f8a
+wolf3d/launcher/splash/logo.png  |  7 KB  |  png  |  636313ce104f8de6
+wolf3d/libs/libSDL2_ttf-2.0.so.0  |  30 KB  |  program, aarch64  |  c83b538d4e0ea2e2
+wolf3d/libs/libfreetype.so.6  |  686 KB  |  program, aarch64  |  a39e6397fa61b68c
+wolf3d/libs/libjpeg.so.62  |  264 KB  |  program, aarch64  |  55baac1c1f5a6ad9
+wolf3d/libs/liblove-11.5.so  |  4.0 MB  |  program, aarch64  |  a50c83729cb0e1c4
+wolf3d/libs/libluajit-5.1.so.2  |  419 KB  |  program, aarch64  |  b4b29431056a11fb
+wolf3d/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+wolf3d/libs/libpng16.so.16  |  206 KB  |  program, aarch64  |  aabc860f6ef05c53
+wolf3d/libs/libz.so.1  |  102 KB  |  program, aarch64  |  981be324472bdf35
+wolf3d/love  |  48 KB  |  program, aarch64  |  9971158e40a1d60e
+wolf3d/mods/breathing_fix.pk3  |  3 KB  |  archive of 1 file  |  b5468f36ec2c07af
+wolf3d/mods/breathing_fix.pk3 > GRAPHICS/L_GUY1.png  |  3 KB  |  png  |  155f17d5407b89c9
+wolf3d/wolffiles/Addons/Return to Danger.wolf  |  59 bytes  |  wolf  |  b10078f1255f190f
+wolf3d/wolffiles/Addons/Ultimate Challenge.wolf  |  59 bytes  |  wolf  |  ed83603037dc4a21
+wolf3d/wolffiles/Mods/Spear of Destiny HD.wolf  |  79 bytes  |  wolf  |  5b79ad8a3c0d5f45
+wolf3d/wolffiles/Mods/Wolfenstein 3D HD.wolf  |  82 bytes  |  wolf  |  290ad678e3d50cc8
+wolf3d/wolffiles/Spear of Destiny Demo.wolf  |  45 bytes  |  wolf  |  420e34ec3e971b62
+wolf3d/wolffiles/Spear of Destiny.wolf  |  45 bytes  |  wolf  |  eb49b624c429e0e1
+wolf3d/wolffiles/Super Noah's Ark 3D.wolf  |  33 bytes  |  wolf  |  50c53bc7c858d567
+wolf3d/wolffiles/Wolfenstein 3D Demo.wolf  |  45 bytes  |  wolf  |  c1dfce65d71b6800
+wolf3d/wolffiles/Wolfenstein 3D.wolf  |  45 bytes  |  wolf  |  e14f0ecacddab369

@@ -1,0 +1,11 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+theimpossiblegame/box86/box86  |  6.3 MB  |  program, armhf  |  71d01ff3e1a46e03
+theimpossiblegame/box86/x86/libgcc_s.so.1  |  118 KB  |  program, x86  |  831401b5fa28ede7
+theimpossiblegame/box86/x86/libgobject-2.0.so.0  |  15 KB  |  program, x86  |  81caaa426dd5d369
+theimpossiblegame/box86/x86/libgtk-x11-2.0.so.0  |  16 KB  |  program, x86  |  e60c0ae1437d4427
+theimpossiblegame/box86/x86/libstdc++.so.6  |  1.8 MB  |  program, x86  |  7ec040c789127219
+theimpossiblegame/box86/x86/libsteam_api.so  |  17 KB  |  program, x86  |  8df189fe93377322
+theimpossiblegame/gl4es/libGL.so.1  |  1.0 MB  |  program, armhf  |  532360b73a820f8c
+theimpossiblegame/stubs/gobject_stub.c  |  361 bytes  |  c  |  cafb7fc4764db90a
+theimpossiblegame/stubs/gtk_stub.c  |  355 bytes  |  c  |  531df105e1ae080f
+theimpossiblegame/stubs/steam_stub.c  |  6 KB  |  c  |  e49449008ec46326

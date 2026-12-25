@@ -1,0 +1,79 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+lierolibre/data/FILE_ID.DIZ  |  380 bytes  |  diz  |  c61e1f434729e5dd
+lierolibre/data/LIERO.CHR  |  34 KB  |  chr  |  b2652f271b2d1269
+lierolibre/data/LIERO.DAT  |  155 bytes  |  dat  |  0f6d3e30baedd08f
+lierolibre/data/LIERO.OPT  |  7 bytes  |  opt  |  4eeed207b9487e9c
+lierolibre/data/LIERO.SND  |  493 KB  |  snd  |  15a48966662274da
+lierolibre/data/LIERO.TXT  |  26 KB  |  txt  |  3c782ac5652f8ee8
+lierolibre/data/LIEROENG.TXT  |  25 KB  |  txt  |  1572e42c4fd50543
+lierolibre/data/NAMES.DAT  |  358 bytes  |  dat  |  072f985271da1c48
+lierolibre/data/graphics/gfx1.xpm  |  35 KB  |  xpm  |  0f6a615bef3f11c3
+lierolibre/data/graphics/gfx2.xpm  |  18 KB  |  xpm  |  80f376648a487f8f
+lierolibre/data/graphics/gfx3.xpm  |  1 KB  |  xpm  |  40bf137bfe20ce27
+lierolibre/data/liero.cfg  |  156 KB  |  cfg  |  f95028489baa764f
+lierolibre/data/lierocfg.txt  |  162 KB  |  txt  |  7b103601f9669dc9
+lierolibre/data/lierolibre.desktop  |  166 bytes  |  desktop  |  82ab476d4f67d2d0
+lierolibre/data/lierolibre.svg  |  5 KB  |  svg  |  9393b73594e1782b
+lierolibre/data/lierolibre.xpm  |  385 bytes  |  xpm  |  3bbf5801a98c4f3d
+lierolibre/data/sounds/ALIVE.wav  |  22 KB  |  wav  |  7ad30dc4210d2ed7
+lierolibre/data/sounds/BAZOOKA.wav  |  28 KB  |  wav  |  72968e4243e91e87
+lierolibre/data/sounds/BEGIN.wav  |  54 KB  |  wav  |  d0e804d7d2e3c1f2
+lierolibre/data/sounds/BLASTER.wav  |  24 KB  |  wav  |  5cf300700b5428d6
+lierolibre/data/sounds/BOING.wav  |  5 KB  |  wav  |  1b0493a34cd39d26
+lierolibre/data/sounds/BUMP.wav  |  3 KB  |  wav  |  32132921a2d8a73b
+lierolibre/data/sounds/BURNER.wav  |  9 KB  |  wav  |  020ab6bfa9e81c9c
+lierolibre/data/sounds/DEATH1.wav  |  33 KB  |  wav  |  50305f23f8d2d82b
+lierolibre/data/sounds/DEATH2.wav  |  27 KB  |  wav  |  e9084c904df62838
+lierolibre/data/sounds/DEATH3.wav  |  48 KB  |  wav  |  ef5adfecdce03dd7
+lierolibre/data/sounds/DIRT.wav  |  5 KB  |  wav  |  602fc7e26ac0a5fa
+lierolibre/data/sounds/DROPSHEL.wav  |  18 KB  |  wav  |  2d017782db8caeb7
+lierolibre/data/sounds/EXP2.wav  |  20 KB  |  wav  |  ab10ac61895d0d66
+lierolibre/data/sounds/EXP3.wav  |  24 KB  |  wav  |  37a3cb57ac91c9da
+lierolibre/data/sounds/EXP3A.wav  |  3 KB  |  wav  |  52ba18dcfa123c7a
+lierolibre/data/sounds/EXP3B.wav  |  3 KB  |  wav  |  fff9faec34e170b1
+lierolibre/data/sounds/EXP4.wav  |  20 KB  |  wav  |  cf92b43b1081eff0
+lierolibre/data/sounds/EXP5.wav  |  33 KB  |  wav  |  611d8897d2b69245
+lierolibre/data/sounds/HURT1.wav  |  14 KB  |  wav  |  f4ec3c6db2c88267
+lierolibre/data/sounds/HURT2.wav  |  11 KB  |  wav  |  ca6ea12f2cd0bae4
+lierolibre/data/sounds/HURT3.wav  |  7 KB  |  wav  |  d8f9abbd17abc3d3
+lierolibre/data/sounds/LARPA.wav  |  14 KB  |  wav  |  82550c01bccec6d2
+lierolibre/data/sounds/MOVEDOWN.wav  |  2 KB  |  wav  |  88a2a2cc24e47277
+lierolibre/data/sounds/MOVEUP.wav  |  3 KB  |  wav  |  cbfa8c16edd985a4
+lierolibre/data/sounds/RELOADED.wav  |  9 KB  |  wav  |  886451d5080135a0
+lierolibre/data/sounds/RIFLE.wav  |  19 KB  |  wav  |  91172e75beb28a89
+lierolibre/data/sounds/SELECT.wav  |  4 KB  |  wav  |  382a1091aa062533
+lierolibre/data/sounds/SHOT.wav  |  1 KB  |  wav  |  114daa770ad5319b
+lierolibre/data/sounds/SHOTGUN.wav  |  19 KB  |  wav  |  2fe7c5049f56d36a
+lierolibre/data/sounds/THROW.wav  |  8 KB  |  wav  |  e856a6efddc67fe9
+lierolibre/libs.aarch64/libFLAC.so.8  |  202 KB  |  program, aarch64  |  fb84a504580e16a6
+lierolibre/libs.aarch64/libSDL-1.2.so.0  |  214 KB  |  program, aarch64  |  30c7029072cfbb3b
+lierolibre/libs.aarch64/libSDL_image-1.2.so.0  |  58 KB  |  program, aarch64  |  6544d8dec161308a
+lierolibre/libs.aarch64/libSDL_mixer-1.2.so.0  |  186 KB  |  program, aarch64  |  c303132c30d36582
+lierolibre/libs.aarch64/libSDL_sound-1.0.so.1  |  1.3 MB  |  program, aarch64  |  49e9c4fb0d428c25
+lierolibre/libs.aarch64/libboost_program_options.so.1.71.0  |  526 KB  |  program, aarch64  |  876dd9dca3ef0332
+lierolibre/libs.aarch64/libboost_regex.so.1.71.0  |  924 KB  |  program, aarch64  |  a809072735467083
+lierolibre/libs.aarch64/libconfig++.so.9  |  87 KB  |  program, aarch64  |  c6d38d68f927b2ad
+lierolibre/libs.aarch64/libfluidsynth.so.2  |  446 KB  |  program, aarch64  |  b73e010fecf9076b
+lierolibre/libs.aarch64/libicui18n.so.66  |  2.9 MB  |  program, aarch64  |  24d75bbe59d4c8f0
+lierolibre/libs.aarch64/libicuuc.so.66  |  1.9 MB  |  program, aarch64  |  712d28f7e05d429b
+lierolibre/libs.aarch64/libinstpatch-1.0.so.2  |  755 KB  |  program, aarch64  |  4f9732032cf53c1a
+lierolibre/libs.aarch64/libjack.so.0  |  292 KB  |  program, aarch64  |  d3d680f11545428b
+lierolibre/libs.aarch64/libjbig.so.0  |  53 KB  |  program, aarch64  |  9afaf6ad0b46a0b5
+lierolibre/libs.aarch64/liblua5.1.so.0  |  188 KB  |  program, aarch64  |  c494da88404fbd18
+lierolibre/libs.aarch64/liblzma.so.5  |  142 KB  |  program, aarch64  |  39295b2a71893ae0
+lierolibre/libs.aarch64/libmad.so.0  |  122 KB  |  program, aarch64  |  bebe6276f539c0c0
+lierolibre/libs.aarch64/libmikmod.so.3  |  243 KB  |  program, aarch64  |  f6d652f2e4bd8907
+lierolibre/libs.aarch64/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+lierolibre/libs.aarch64/libreadline.so.8  |  312 KB  |  program, aarch64  |  170e852880b40c44
+lierolibre/libs.aarch64/libsigc-2.0.so.0  |  22 KB  |  program, aarch64  |  105ca23d8866efa2
+lierolibre/libs.aarch64/libtiff.so.5  |  486 KB  |  program, aarch64  |  c89665680537ebfe
+lierolibre/libs.aarch64/libtinfo.so.6  |  183 KB  |  program, aarch64  |  0f7959c5e83412fd
+lierolibre/libs.aarch64/libwebp.so.6  |  314 KB  |  program, aarch64  |  d215bc3d2d6450f0
+lierolibre/libs.aarch64/libwx_baseu-3.0.so.0  |  2.4 MB  |  program, aarch64  |  caad73ea9c4fe4d4
+lierolibre/lierolibre  |  15.7 MB  |  program, aarch64  |  7cbf4bd18bc173db
+lierolibre/savedata/.lierolibre/LIERO.DAT  |  253 bytes  |  dat  |  5e01d21e49294d68
+lierolibre/savedata/.lierolibre/LIERO.OPT  |  6 bytes  |  opt  |  a2162cd127d651ff
+lierolibre/savedata/.lierolibre/ROCKBASE.LEV  |  172 KB  |  lev  |  4be3f2d13c8d63d9
+lierolibre/savedata/.lierolibre/liero.cfg  |  156 KB  |  cfg  |  f95028489baa764f
+lierolibre/savedata/.lierolibre/phobos.lev  |  172 KB  |  lev  |  7638c2f16cbbe79b
+lierolibre/savedata/.lierolibre/scity.lev  |  172 KB  |  lev  |  a04655d8787702a7

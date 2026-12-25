@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+raptorsprint/assets/fonts/Nunito-ExtraBold.ttf  |  122 KB  |  ttf  |  c5776505c7b3df3c
+raptorsprint/raptorsprint.aarch64  |  1.5 MB  |  program, aarch64  |  752423a570498b2f

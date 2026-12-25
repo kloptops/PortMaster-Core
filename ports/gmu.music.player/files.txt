@@ -1,0 +1,69 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+gmu-music-player/anbernic.keymap  |  1 KB  |  keymap  |  0c24890bf213492f
+gmu-music-player/decoders/flac.so  |  20 KB  |  program, aarch64  |  204c99e876f2d43e
+gmu-music-player/decoders/modplug.so  |  15 KB  |  program, aarch64  |  e53b22a3a1127ccc
+gmu-music-player/decoders/mpg123.so  |  24 KB  |  program, aarch64  |  de5e09121069a8f6
+gmu-music-player/decoders/openmpt.so  |  19 KB  |  program, aarch64  |  737c4e998a52d6fc
+gmu-music-player/decoders/opus.so  |  20 KB  |  program, aarch64  |  49f4ac9b84699f9e
+gmu-music-player/decoders/speex.so  |  20 KB  |  program, aarch64  |  c45411049ef43aa7
+gmu-music-player/decoders/vorbis.so  |  15 KB  |  program, aarch64  |  034054466a781250
+gmu-music-player/default.keymap  |  1 KB  |  keymap  |  d430af125a13da57
+gmu-music-player/frontends/gmuhttp.so  |  93 KB  |  program, aarch64  |  1de2d3ea6bdb5309
+gmu-music-player/frontends/log.so  |  29 KB  |  program, aarch64  |  0115041d219cfedc
+gmu-music-player/frontends/notify.so  |  24 KB  |  program, aarch64  |  6af027a3d1b58731
+gmu-music-player/frontends/sdl.so  |  156 KB  |  program, aarch64  |  9a18f8a86832cb4f
+gmu-music-player/gmu.bin  |  222 KB  |  program, aarch64  |  3a071543571ba632
+gmu-music-player/gmu.bmp  |  594 bytes  |  bmp  |  5e71b3286ddc807b
+gmu-music-player/gmu.png  |  752 bytes  |  png  |  ada282c14d1a6009
+gmu-music-player/htdocs/bg.png  |  4 KB  |  png  |  9495971024a9f9d2
+gmu-music-player/htdocs/gmu.html  |  4 KB  |  html  |  fe32344c097ac657
+gmu-music-player/htdocs/gmu.png  |  752 bytes  |  png  |  ada282c14d1a6009
+gmu-music-player/htdocs/icon_next.png  |  294 bytes  |  png  |  80e4aa0bdb511404
+gmu-music-player/htdocs/icon_pause.png  |  220 bytes  |  png  |  e5ed8c8d427b7c1e
+gmu-music-player/htdocs/icon_play.png  |  304 bytes  |  png  |  aee1dd70400ef7ea
+gmu-music-player/htdocs/icon_prev.png  |  305 bytes  |  png  |  2be4a50cb1b1809a
+gmu-music-player/htdocs/icon_stop.png  |  215 bytes  |  png  |  ef92d285939126a7
+gmu-music-player/htdocs/script.js  |  23 KB  |  js  |  397abd4bd8da392a
+gmu-music-player/htdocs/style.css  |  4 KB  |  css  |  05ce200486de91a8
+gmu-music-player/libs/libFLAC.so.8  |  202 KB  |  program, aarch64  |  fb84a504580e16a6
+gmu-music-player/libs/libmodplug.so.1  |  271 KB  |  program, aarch64  |  e4edbf9ed42132b6
+gmu-music-player/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+gmu-music-player/libs/libopenmpt.so.0  |  1.4 MB  |  program, aarch64  |  9cb35cd9d963b7a0
+gmu-music-player/libs/libvorbisidec.so.1  |  110 KB  |  program, aarch64  |  4295aab69459ab43
+gmu-music-player/themes/default-modern-large/arrow-down.png  |  397 bytes  |  png  |  2b6771aa020a5f03
+gmu-music-player/themes/default-modern-large/arrow-up.png  |  394 bytes  |  png  |  7bd742d3628aa8ad
+gmu-music-player/themes/default-modern-large/display-tl.png  |  211 bytes  |  png  |  1081fae9b89baefe
+gmu-music-player/themes/default-modern-large/display-tm.png  |  194 bytes  |  png  |  3bc9c064e168ca65
+gmu-music-player/themes/default-modern-large/display-tr.png  |  211 bytes  |  png  |  914fe7965001dc08
+gmu-music-player/themes/default-modern-large/footer-tl.png  |  211 bytes  |  png  |  755dc45a045b40b9
+gmu-music-player/themes/default-modern-large/footer-tm.png  |  204 bytes  |  png  |  2c9810f81c84529c
+gmu-music-player/themes/default-modern-large/footer-tr.png  |  214 bytes  |  png  |  4110c122f75c7744
+gmu-music-player/themes/default-modern-large/letters_large_blue.png  |  3 KB  |  png  |  dadef5ace1245f93
+gmu-music-player/themes/default-modern-large/letters_large_white.png  |  3 KB  |  png  |  2147af3576ef76e2
+gmu-music-player/themes/default-modern-large/letters_lcd.png  |  1 KB  |  png  |  50a38f62c526aa63
+gmu-music-player/themes/default-modern-large/letters_lcd_1.png  |  1 KB  |  png  |  bc409d4d266d2053
+gmu-music-player/themes/default-modern-large/letters_lcd_2.png  |  1 KB  |  png  |  866152abebd32174
+gmu-music-player/themes/default-modern-large/letters_lcd_black.png  |  2 KB  |  png  |  61b54e5dfe978816
+gmu-music-player/themes/default-modern-large/lvmiddle.png  |  173 bytes  |  png  |  ee6f897321ef8fdd
+gmu-music-player/themes/default-modern-large/symbols.png  |  409 bytes  |  png  |  2141b1a865b04efe
+gmu-music-player/themes/default-modern-large/textarea-m.png  |  4 KB  |  png  |  9495971024a9f9d2
+gmu-music-player/themes/default-modern/arrow-down.png  |  397 bytes  |  png  |  2b6771aa020a5f03
+gmu-music-player/themes/default-modern/arrow-up.png  |  394 bytes  |  png  |  7bd742d3628aa8ad
+gmu-music-player/themes/default-modern/display-tl.png  |  211 bytes  |  png  |  1081fae9b89baefe
+gmu-music-player/themes/default-modern/display-tm.png  |  194 bytes  |  png  |  3bc9c064e168ca65
+gmu-music-player/themes/default-modern/display-tr.png  |  211 bytes  |  png  |  914fe7965001dc08
+gmu-music-player/themes/default-modern/footer-tl.png  |  203 bytes  |  png  |  e26808877d9d4e2c
+gmu-music-player/themes/default-modern/footer-tm.png  |  194 bytes  |  png  |  92bf44aad0b44453
+gmu-music-player/themes/default-modern/footer-tr.png  |  203 bytes  |  png  |  a499ab1b82401f9a
+gmu-music-player/themes/default-modern/letters_lcd.png  |  1 KB  |  png  |  50a38f62c526aa63
+gmu-music-player/themes/default-modern/letters_lcd_1.png  |  1 KB  |  png  |  bc409d4d266d2053
+gmu-music-player/themes/default-modern/letters_lcd_2.png  |  1 KB  |  png  |  866152abebd32174
+gmu-music-player/themes/default-modern/letters_lcd_black.png  |  2 KB  |  png  |  61b54e5dfe978816
+gmu-music-player/themes/default-modern/letters_small_1.png  |  3 KB  |  png  |  ec92db7db2eb7520
+gmu-music-player/themes/default-modern/letters_small_black.png  |  2 KB  |  png  |  c3479c19f8c3a0aa
+gmu-music-player/themes/default-modern/letters_small_blue.png  |  1 KB  |  png  |  e7de349eb65f58f7
+gmu-music-player/themes/default-modern/letters_small_orange.png  |  5 KB  |  png  |  1514ff65229ebc52
+gmu-music-player/themes/default-modern/letters_small_white.png  |  1 KB  |  png  |  f681134b7ae010ff
+gmu-music-player/themes/default-modern/lvmiddle.png  |  173 bytes  |  png  |  ee6f897321ef8fdd
+gmu-music-player/themes/default-modern/symbols.png  |  409 bytes  |  png  |  2141b1a865b04efe
+gmu-music-player/themes/default-modern/textarea-m.png  |  4 KB  |  png  |  9495971024a9f9d2

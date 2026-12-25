@@ -1,0 +1,29 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+minidoom/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+minidoom/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+minidoom/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+minidoom/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+minidoom/minidoom.apk  |  7.1 MB  |  archive of 22 files  |  ef2df023860c5a85
+minidoom/minidoom.apk > AndroidManifest.xml  |  6 KB  |  xml  |  1c221f7ffd94995c
+minidoom/minidoom.apk > assets/splash.png  |  51 KB  |  png  |  13279283516f84c6
+minidoom/minidoom.apk > assets/u_boss.ogg  |  1.6 MB  |  ogg  |  e3e7b759a339c28a
+minidoom/minidoom.apk > assets/u_hangar.ogg  |  1.1 MB  |  ogg  |  13227bbf29040e19
+minidoom/minidoom.apk > assets/u_menu.ogg  |  378 KB  |  ogg  |  f68c5bf005bb40c4
+minidoom/minidoom.apk > assets/u_music2.ogg  |  1.3 MB  |  ogg  |  60052f163c2e88e7
+minidoom/minidoom.apk > classes.dex  |  1.3 MB  |  dex  |  6144da2192b8032c
+minidoom/minidoom.apk > lib/armeabi-v7a/libopenal.so  |  282 KB  |  program, armhf  |  1be397415ad16652
+minidoom/minidoom.apk > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  0301111c209d2840
+minidoom/minidoom.apk > res/drawable/icon.png  |  1 KB  |  png  |  dd94aa5babc2a4fe
+minidoom/minidoom.apk > res/drawable-hdpi-v4/icon.png  |  1 KB  |  png  |  7295c94d0acc9980
+minidoom/minidoom.apk > res/drawable-ldpi-v4/icon.png  |  734 bytes  |  png  |  d93c4b3e45137797
+minidoom/minidoom.apk > res/drawable-mdpi-v4/icon.png  |  903 bytes  |  png  |  c2d97acdce5582b6
+minidoom/minidoom.apk > res/drawable-xhdpi-v4/icon.png  |  1 KB  |  png  |  dd94aa5babc2a4fe
+minidoom/minidoom.apk > res/drawable-xhdpi-v4/ouya_icon.png  |  529 KB  |  png  |  8bafa3768f7ec10c
+minidoom/minidoom.apk > res/drawable-xxhdpi-v4/icon.png  |  1 KB  |  png  |  a80c850b34da4ec7
+minidoom/minidoom.apk > res/drawable-xxxhdpi-v4/icon.png  |  2 KB  |  png  |  58e74eec90e8a8ed
+minidoom/minidoom.apk > res/layout/download.xml  |  5 KB  |  xml  |  27b100fcc60af09a
+minidoom/minidoom.apk > res/layout/main.xml  |  804 bytes  |  xml  |  d7524423ddc73630
+minidoom/minidoom.apk > res/layout/userpasslayout.xml  |  1 KB  |  xml  |  c97c054caab08750
+minidoom/minidoom.apk > res/xml/preferences.xml  |  1 KB  |  xml  |  a98f7dc40be7cd0c
+minidoom/minidoom.apk > resources.arsc  |  5 KB  |  arsc  |  374c2b1a276fc4b3
+minidoom/patch/7zzs  |  1.9 MB  |  program, armhf  |  85a88142d3fc50c3

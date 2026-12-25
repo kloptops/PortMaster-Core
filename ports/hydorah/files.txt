@@ -1,0 +1,12 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+Hydorah/HydorahWrapper.apk  |  3.9 MB  |  archive of 485 files  |  dc7b16c45251885c
+Hydorah/HydorahWrapper.apk > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  27e29db36ef5010c
+Hydorah/HydorahWrapper.apk > lib/armeabi-v7a/libyoyo.so  |  5.3 MB  |  program, armhf  |  36d62a0e8e09029a
+Hydorah/gamedata/HYDORAH_STEAM.xdelta  |  152 KB  |  xdelta  |  39432f7dac32c183
+Hydorah/gamedata/splash.png  |  129 KB  |  png  |  84487efcffe619e0
+Hydorah/gamedata/super_hydorah_steam.sav  |  8 KB  |  sav  |  511fe43140d45b1c
+Hydorah/gmloader  |  531 KB  |  program, armhf  |  62ca723f346e10c1
+Hydorah/lib/liblzma.so.5  |  147 KB  |  program, aarch64  |  1693b36bda61f60a
+Hydorah/lib/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+Hydorah/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+Hydorah/xdelta3  |  135 KB  |  program, aarch64  |  821a2b5989360435

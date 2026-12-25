@@ -1,0 +1,404 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+openmw/assets/DejaVuSansMono.ttf  |  327 KB  |  ttf  |  67fa085e9e72a756
+openmw/bin.aarch64/astcenc-neon  |  7.9 MB  |  program, aarch64  |  5e28602c1058d99f
+openmw/bin.aarch64/bsatool  |  356 KB  |  program, aarch64  |  c5ee4c76a1815839
+openmw/bin.aarch64/delta_plugin  |  7.9 MB  |  program, aarch64  |  b4675dbfadddf232
+openmw/bin.aarch64/gm  |  1.9 MB  |  program, aarch64  |  7081a544ae592a02
+openmw/bin.aarch64/innoextract  |  1.5 MB  |  program, aarch64  |  83380ac1069f81dc
+openmw/bin.aarch64/kram  |  2.2 MB  |  program, aarch64  |  19215583381e1a53
+openmw/bin.aarch64/minimg  |  161 KB  |  program, aarch64  |  dab0a57bac2295c0
+openmw/bin.aarch64/openmw-navmeshtool  |  4.5 MB  |  program, aarch64  |  d0c1e3859541cca9
+openmw/bin.aarch64/openmw_esmm  |  2.7 MB  |  program, aarch64  |  f33a32790819eae0
+openmw/bin.aarch64/plox  |  7.7 MB  |  program, aarch64  |  b3a02dfca6bfbf2a
+openmw/bin.aarch64/s3lightfixes  |  5.2 MB  |  program, aarch64  |  697fcefd87adda72
+openmw/bin.x86_64/bsatool  |  568 KB  |  program, x86_64  |  c2ddae2ace786942
+openmw/bin.x86_64/innoextract  |  1.6 MB  |  program, x86_64  |  e40659d7b6d0fb99
+openmw/bin.x86_64/openmw-navmeshtool  |  5.5 MB  |  program, x86_64  |  6f9785af34781bf3
+openmw/bin.x86_64/openmw_esmm  |  2.0 MB  |  program, x86_64  |  a2670b33f6e6d6df
+openmw/blank_cursor.bmp  |  2 KB  |  bmp  |  02933ac71995b83d
+openmw/bsatool.aarch64  |  9.2 MB  |  program, aarch64  |  707b6562d796957a
+openmw/bsatool.x86_64  |  568 KB  |  program, x86_64  |  c2ddae2ace786942
+openmw/cursor.bmp  |  2 KB  |  bmp  |  1853229d3499f1f7
+openmw/defaults.aarch64.bin  |  61 KB  |  bin  |  7981ec4dc3e8417e
+openmw/defaults.x86_64.bin  |  61 KB  |  bin  |  5420d7d3fe29a129
+openmw/gl4es.aarch64/libEGL.so.1  |  36 KB  |  program, aarch64  |  572811ba20d06e0f
+openmw/gl4es.aarch64/libGL.so.1  |  2.1 MB  |  program, aarch64  |  90a0699055ceff29
+openmw/innoextract.aarch64  |  1.5 MB  |  program, aarch64  |  83380ac1069f81dc
+openmw/innoextract.x86_64  |  1.6 MB  |  program, x86_64  |  e40659d7b6d0fb99
+openmw/libcrusty.so  |  54 KB  |  program, aarch64  |  ff5b13803ff8cc81
+openmw/libs.ROCKNIX/libavcodec.so.58  |  11.0 MB  |  program, aarch64  |  db07bc3a681006dc
+openmw/libs.ROCKNIX/libavformat.so.58  |  2.3 MB  |  program, aarch64  |  6b23e00b221a1baf
+openmw/libs.ROCKNIX/libavutil.so.56  |  499 KB  |  program, aarch64  |  75e8d36b6791abff
+openmw/libs.ROCKNIX/libbsd.so.0  |  76 KB  |  program, aarch64  |  9b55a5c433a7e6b6
+openmw/libs.ROCKNIX/libcrypto.so.1.1  |  2.5 MB  |  program, aarch64  |  78631d40d94cffcf
+openmw/libs.ROCKNIX/liblzma.so.5  |  175 KB  |  program, aarch64  |  ff323cadd9b1e144
+openmw/libs.ROCKNIX/libmd.so.0  |  47 KB  |  program, aarch64  |  87ceafdd4af1e212
+openmw/libs.ROCKNIX/libmodplug.so.1  |  250 KB  |  program, aarch64  |  026b2287c9d68f92
+openmw/libs.ROCKNIX/libmp3lame.so.0  |  271 KB  |  program, aarch64  |  35fa7db1c95cc938
+openmw/libs.ROCKNIX/libopus.so.0  |  326 KB  |  program, aarch64  |  013e0c7c92a47acd
+openmw/libs.ROCKNIX/libssl.so.1.1  |  548 KB  |  program, aarch64  |  8133319cccfc8ab7
+openmw/libs.ROCKNIX/libswresample.so.3  |  86 KB  |  program, aarch64  |  426ca7fe13878794
+openmw/libs.ROCKNIX/libswscale.so.5  |  406 KB  |  program, aarch64  |  1b94200a794d1077
+openmw/libs.ROCKNIX/libtheoradec.so.1  |  74 KB  |  program, aarch64  |  fa670304d5602d38
+openmw/libs.ROCKNIX/libtheoraenc.so.1  |  182 KB  |  program, aarch64  |  790313c4c0577645
+openmw/libs.ROCKNIX/libvpx.so.8  |  1.3 MB  |  program, aarch64  |  e8d0c1d1df50eb56
+openmw/libs.aarch64/libBulletCollision-float64.so.3.05  |  882 KB  |  program, aarch64  |  ce55813111f397c2
+openmw/libs.aarch64/libBulletCollision.so.3.17  |  1.2 MB  |  program, aarch64  |  42aaf68325ab17a0
+openmw/libs.aarch64/libLinearMath-float64.so.3.05  |  133 KB  |  program, aarch64  |  60d6a2ccb395da0c
+openmw/libs.aarch64/libLinearMath.so.3.17  |  189 KB  |  program, aarch64  |  4d198a0fec17670e
+openmw/libs.aarch64/libMyGUIEngine.so.3.4.3  |  1.8 MB  |  program, aarch64  |  3b614a16121321f2
+openmw/libs.aarch64/libOpenThreads.so.21  |  35 KB  |  program, aarch64  |  5844a2a072683cf3
+openmw/libs.aarch64/libX11.so.6  |  1.2 MB  |  program, aarch64  |  8d89625009085517
+openmw/libs.aarch64/libXau.so.6  |  14 KB  |  program, aarch64  |  d43657a20d5b1b77
+openmw/libs.aarch64/libXdmcp.so.6  |  22 KB  |  program, aarch64  |  cff589ca553d3391
+openmw/libs.aarch64/libXext.so.6  |  80 KB  |  program, aarch64  |  dc8ba51df716b102
+openmw/libs.aarch64/libXinerama.so.1  |  10 KB  |  program, aarch64  |  97b084d108672f06
+openmw/libs.aarch64/libXrandr.so.2  |  38 KB  |  program, aarch64  |  9c2da0e02b1dc934
+openmw/libs.aarch64/libXrender.so.1  |  34 KB  |  program, aarch64  |  7af329737a4f29b1
+openmw/libs.aarch64/libatomic.so.1  |  34 KB  |  program, aarch64  |  43bbd1594d394c83
+openmw/libs.aarch64/libboost_filesystem.so.1.74.0  |  126 KB  |  program, aarch64  |  33a7a696f5633d57
+openmw/libs.aarch64/libboost_iostreams.so.1.74.0  |  90 KB  |  program, aarch64  |  01301e722062c33d
+openmw/libs.aarch64/libboost_program_options.so.1.74.0  |  402 KB  |  program, aarch64  |  e2aab796535225ad
+openmw/libs.aarch64/libbsd.so.0  |  78 KB  |  program, aarch64  |  e159310b4adfdc2c
+openmw/libs.aarch64/libcollada-dom2.5-dp.so.0  |  7.7 MB  |  program, aarch64  |  70c985e456dee148
+openmw/libs.aarch64/libfmt.so.7  |  215 KB  |  program, aarch64  |  e274f9cd5f24c623
+openmw/libs.aarch64/libicudata.so.67  |  27.1 MB  |  program, aarch64  |  b03777a3f948c603
+openmw/libs.aarch64/libicui18n.so.67  |  3.0 MB  |  program, aarch64  |  b7bd63ad62c08fb7
+openmw/libs.aarch64/libicuuc.so.67  |  1.9 MB  |  program, aarch64  |  46307ab80ca35e65
+openmw/libs.aarch64/libjpeg.so.62  |  254 KB  |  program, aarch64  |  a76a32e334255d33
+openmw/libs.aarch64/libluajit-5.1.so.2  |  528 KB  |  program, aarch64  |  a15b9f5326c9c4b9
+openmw/libs.aarch64/liblz4.so.1  |  122 KB  |  program, aarch64  |  b4fd83b09ccda56a
+openmw/libs.aarch64/liblzma.so.5  |  151 KB  |  program, aarch64  |  8cd9f1ee1383c5a0
+openmw/libs.aarch64/libmd.so.0  |  46 KB  |  program, aarch64  |  1845530f6dbe9f4f
+openmw/libs.aarch64/libminizip.so.1  |  42 KB  |  program, aarch64  |  a73185852954a875
+openmw/libs.aarch64/libosg.so.162  |  3.5 MB  |  program, aarch64  |  a26a91986effeec8
+openmw/libs.aarch64/libosgAnimation.so.162  |  902 KB  |  program, aarch64  |  1ab748c6af7ad941
+openmw/libs.aarch64/libosgDB.so.162  |  1.4 MB  |  program, aarch64  |  988324f46bdf034f
+openmw/libs.aarch64/libosgFX.so.162  |  240 KB  |  program, aarch64  |  acbf1f95000094cf
+openmw/libs.aarch64/libosgGA.so.162  |  912 KB  |  program, aarch64  |  19463a51c36ebabf
+openmw/libs.aarch64/libosgManipulator.so.162  |  308 KB  |  program, aarch64  |  d81af8eadab037bb
+openmw/libs.aarch64/libosgParticle.so.162  |  380 KB  |  program, aarch64  |  bf76c631d33528ef
+openmw/libs.aarch64/libosgPresentation.so.162  |  754 KB  |  program, aarch64  |  5eabe0250452e606
+openmw/libs.aarch64/libosgShadow.so.162  |  618 KB  |  program, aarch64  |  fd938f779593063e
+openmw/libs.aarch64/libosgSim.so.162  |  606 KB  |  program, aarch64  |  f0c788026eb77964
+openmw/libs.aarch64/libosgTerrain.so.162  |  389 KB  |  program, aarch64  |  7fb476ab4f8cd35a
+openmw/libs.aarch64/libosgText.so.162  |  410 KB  |  program, aarch64  |  899ebb517bc75a0a
+openmw/libs.aarch64/libosgUI.so.162  |  364 KB  |  program, aarch64  |  4824a0b256c249c3
+openmw/libs.aarch64/libosgUtil.so.162  |  2.1 MB  |  program, aarch64  |  07348765a601d289
+openmw/libs.aarch64/libosgViewer.so.162  |  1.1 MB  |  program, aarch64  |  73cb806336dfd463
+openmw/libs.aarch64/libosgVolume.so.162  |  565 KB  |  program, aarch64  |  577472b644dc42de
+openmw/libs.aarch64/libosgWidget.so.162  |  529 KB  |  program, aarch64  |  e354b68fd517d549
+openmw/libs.aarch64/libosgrd.so.162  |  3.1 MB  |  program, aarch64  |  e37ef43a9623387f
+openmw/libs.aarch64/liburiparser.so.1  |  94 KB  |  program, aarch64  |  074537fae0778be3
+openmw/libs.aarch64/libxcb.so.1  |  159 KB  |  program, aarch64  |  3c5c95e54c143bfa
+openmw/libs.aarch64/libyaml-cpp.so.0.6  |  320 KB  |  program, aarch64  |  2dd8f4b5af447799
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_3dc.so  |  71 KB  |  program, aarch64  |  f5cfffd05bb2560f
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_3ds.so  |  325 KB  |  program, aarch64  |  cbacbfa1f5d0c8d6
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_ac.so  |  188 KB  |  program, aarch64  |  2189241779b1d7d6
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_astc.so  |  47 KB  |  program, aarch64  |  31b1a797e4f5ea48
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_bmp.so  |  38 KB  |  program, aarch64  |  d902c317f95f69dc
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_bsp.so  |  245 KB  |  program, aarch64  |  9fd212faf68ff4df
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_bvh.so  |  111 KB  |  program, aarch64  |  6c883351d3df9567
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_cfg.so  |  140 KB  |  program, aarch64  |  330a6760be576d79
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_curl.so  |  75 KB  |  program, aarch64  |  b815d485d3611bcd
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_dds.so  |  55 KB  |  program, aarch64  |  28e88d8752128560
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_deprecated_osg.so  |  695 KB  |  program, aarch64  |  95cb9498c903c7ae
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_deprecated_osganimation.so  |  215 KB  |  program, aarch64  |  645c0e2796d47b7c
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_deprecated_osgfx.so  |  30 KB  |  program, aarch64  |  d5f17b789efa2eea
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_deprecated_osgparticle.so  |  191 KB  |  program, aarch64  |  d1dd393eb2303e69
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_deprecated_osgshadow.so  |  14 KB  |  program, aarch64  |  4c5fe22ddee9aa60
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_deprecated_osgsim.so  |  79 KB  |  program, aarch64  |  15e3f294f780f3ee
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_deprecated_osgterrain.so  |  59 KB  |  program, aarch64  |  b43f316c55ff90ea
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_deprecated_osgtext.so  |  38 KB  |  program, aarch64  |  a20b9f4e6ed1f75d
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_deprecated_osgviewer.so  |  27 KB  |  program, aarch64  |  54a6ad3953d25f82
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_deprecated_osgvolume.so  |  51 KB  |  program, aarch64  |  6141ef04fc5eff17
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_deprecated_osgwidget.so  |  59 KB  |  program, aarch64  |  2f5f64c32f78038b
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_dot.so  |  79 KB  |  program, aarch64  |  8eba7e89d3f20216
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_dxf.so  |  258 KB  |  program, aarch64  |  e40c40b7ba3eca55
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_freetype.so  |  79 KB  |  program, aarch64  |  37cb38332f6a6d1a
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_gles.so  |  1.2 MB  |  program, aarch64  |  42d1bf87c13d65b7
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_glsl.so  |  39 KB  |  program, aarch64  |  9e1ecb103d4864df
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_gz.so  |  51 KB  |  program, aarch64  |  6501815e7e757a16
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_hdr.so  |  43 KB  |  program, aarch64  |  b64517f502159748
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_ive.so  |  714 KB  |  program, aarch64  |  8f74dd6d75a1dc85
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_jpeg.so  |  51 KB  |  program, aarch64  |  fd5f96c3fa074ee0
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_ktx.so  |  39 KB  |  program, aarch64  |  2ea6afe0902ea156
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_logo.so  |  75 KB  |  program, aarch64  |  43d59abb762b134e
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_lua.so  |  646 KB  |  program, aarch64  |  c0be3896fe60c7ab
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_lwo.so  |  344 KB  |  program, aarch64  |  9670cc2624e342ae
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_lws.so  |  75 KB  |  program, aarch64  |  9164cc0cc1d64478
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_md2.so  |  65 KB  |  program, aarch64  |  9f88ce6a7ad860db
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_mdl.so  |  107 KB  |  program, aarch64  |  c69caaba9cd82824
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_normals.so  |  95 KB  |  program, aarch64  |  c8961bfac0f138e7
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_obj.so  |  248 KB  |  program, aarch64  |  f4a8bc1d8f4adc74
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_openflight.so  |  619 KB  |  program, aarch64  |  909fad6b5c32cfce
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_osc.so  |  280 KB  |  program, aarch64  |  1185bc616575096f
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_osg.so  |  176 KB  |  program, aarch64  |  0c1ae9684897e532
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_osga.so  |  91 KB  |  program, aarch64  |  0effb5fc2c2c742a
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_osgjs.so  |  441 KB  |  program, aarch64  |  c2480aeff38b9130
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_osgshadow.so  |  30 KB  |  program, aarch64  |  f1b83a2d33266c9b
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_osgterrain.so  |  35 KB  |  program, aarch64  |  8b2832c8abfc609f
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_osgtgz.so  |  30 KB  |  program, aarch64  |  44f2a7879ffec465
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_osgviewer.so  |  35 KB  |  program, aarch64  |  4f11a469f3f06dd5
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_p3d.so  |  272 KB  |  program, aarch64  |  824e19222331c3a4
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_pic.so  |  30 KB  |  program, aarch64  |  088e9a621a2e8f76
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_ply.so  |  108 KB  |  program, aarch64  |  5eae880ee6659a63
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_png.so  |  43 KB  |  program, aarch64  |  7d03016b8eb82f5f
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_pnm.so  |  39 KB  |  program, aarch64  |  72f6725c46fb3288
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_pov.so  |  127 KB  |  program, aarch64  |  e31ecf1060d1033c
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_pvr.so  |  34 KB  |  program, aarch64  |  d5da6485c0e01b18
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_revisions.so  |  39 KB  |  program, aarch64  |  55a99498eacba54b
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_rgb.so  |  39 KB  |  program, aarch64  |  0ea1f0a5351a73b6
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_rot.so  |  30 KB  |  program, aarch64  |  bd439dcf16d43533
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_scale.so  |  30 KB  |  program, aarch64  |  466ae2397c446bed
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_sdl.so  |  43 KB  |  program, aarch64  |  0188598a82dc0b2f
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_serializers_osg.so  |  3.3 MB  |  program, aarch64  |  97da7b2558f754c7
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_serializers_osganimation.so  |  992 KB  |  program, aarch64  |  303efbfb41452722
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_serializers_osgfx.so  |  130 KB  |  program, aarch64  |  b7171b9b3e34e065
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_serializers_osgga.so  |  147 KB  |  program, aarch64  |  e7a8d89b87b345f0
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_serializers_osgmanipulator.so  |  147 KB  |  program, aarch64  |  48d357402a4242d3
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_serializers_osgparticle.so  |  539 KB  |  program, aarch64  |  ba17f749bc97135c
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_serializers_osgshadow.so  |  263 KB  |  program, aarch64  |  fafd0d20447b6434
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_serializers_osgsim.so  |  407 KB  |  program, aarch64  |  fe8a9394d5d5bc7b
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_serializers_osgterrain.so  |  243 KB  |  program, aarch64  |  8a6a34482c35a7da
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_serializers_osgtext.so  |  183 KB  |  program, aarch64  |  aaf0ce8d482fabb1
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_serializers_osgui.so  |  335 KB  |  program, aarch64  |  6b114b83b1c65f8a
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_serializers_osgutil.so  |  10 KB  |  program, aarch64  |  909d1fe99ce76bb1
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_serializers_osgviewer.so  |  126 KB  |  program, aarch64  |  5ac99600b90b5d72
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_serializers_osgvolume.so  |  299 KB  |  program, aarch64  |  d726f06c9923f51a
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_shp.so  |  160 KB  |  program, aarch64  |  c97bb19e30f87c4c
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_stl.so  |  147 KB  |  program, aarch64  |  8ab56c24db8e072f
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_tf.so  |  39 KB  |  program, aarch64  |  c9e3eaff8c12072e
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_tga.so  |  38 KB  |  program, aarch64  |  50f3de3f1c8b19fa
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_tgz.so  |  34 KB  |  program, aarch64  |  c21e635cb845f2cb
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_trans.so  |  30 KB  |  program, aarch64  |  9e1a8f997b8c6c54
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_trk.so  |  63 KB  |  program, aarch64  |  7fa4007f1220bdc5
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_txf.so  |  43 KB  |  program, aarch64  |  e36bb945fd38efbe
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_txp.so  |  903 KB  |  program, aarch64  |  3692ced95ab5cd20
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_vtf.so  |  43 KB  |  program, aarch64  |  c829c177e3cda663
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_x.so  |  103 KB  |  program, aarch64  |  5a4a5ce27f8f10e3
+openmw/libs.aarch64/osgPlugins-3.6.5/osgdb_zip.so  |  132 KB  |  program, aarch64  |  17065ecdae9d526c
+openmw/libs.dArkOS/libaom.so.0  |  2.3 MB  |  program, aarch64  |  2697e2f843b58dfa
+openmw/libs.dArkOS/libavcodec.so.58  |  11.1 MB  |  program, aarch64  |  4441df7ac3808873
+openmw/libs.dArkOS/libavformat.so.58  |  2.3 MB  |  program, aarch64  |  602de9c5ba55798f
+openmw/libs.dArkOS/libavutil.so.56  |  430 KB  |  program, aarch64  |  4b4e9330fcb4c078
+openmw/libs.dArkOS/libcodec2.so.0.8.1  |  387 KB  |  program, aarch64  |  1440a0626ff7c4ef
+openmw/libs.dArkOS/libssh-gcrypt.so.4  |  506 KB  |  program, aarch64  |  9f6edda9dc79fa42
+openmw/libs.dArkOS/libswresample.so.3  |  90 KB  |  program, aarch64  |  a54a4f0dc00e5ca6
+openmw/libs.dArkOS/libswscale.so.5  |  422 KB  |  program, aarch64  |  46fcbce55a4006b8
+openmw/libs.dArkOS/libvpx.so.5  |  1.6 MB  |  program, aarch64  |  999c9107af56245e
+openmw/libs.dArkOS/libwavpack.so.1  |  146 KB  |  program, aarch64  |  ef59ea69882ad6b4
+openmw/libs.dArkOS/libwebp.so.6  |  319 KB  |  program, aarch64  |  98b4b128ca21e92b
+openmw/libs.dArkOS/libx264.so.155  |  1.3 MB  |  program, aarch64  |  cbf5d014be9740e5
+openmw/libs.dArkOS/libx265.so.165  |  2.5 MB  |  program, aarch64  |  ed5a1a1a78ee85b3
+openmw/libs.knulli/libopenal.so.1  |  764 KB  |  program, aarch64  |  694af794fc02de4f
+openmw/libs.knulli/libsqlite3.so.0  |  1.2 MB  |  program, aarch64  |  bc7999fab58b7eef
+openmw/libs.x86_64/libBulletCollision.so.3.25  |  1.1 MB  |  program, x86_64  |  830e430468fc53d7
+openmw/libs.x86_64/libDebugUtils.so.1  |  82 KB  |  program, x86_64  |  55f54db4d38e510a
+openmw/libs.x86_64/libDetour.so.1  |  103 KB  |  program, x86_64  |  574de773cdd3e111
+openmw/libs.x86_64/libLinearMath.so.3.25  |  190 KB  |  program, x86_64  |  7450d96ddeb53732
+openmw/libs.x86_64/libMyGUIEngine.so.3.4.3  |  2.4 MB  |  program, x86_64  |  8b4cbcbcbd51fcd2
+openmw/libs.x86_64/libOpenThreads.so.21  |  35 KB  |  program, x86_64  |  1c4048b3ac1fdd72
+openmw/libs.x86_64/libRecast.so.1  |  150 KB  |  program, x86_64  |  3b2acd839b004907
+openmw/libs.x86_64/libSDL2-2.0.so.0  |  3.0 MB  |  program, x86_64  |  43af5454b0471105
+openmw/libs.x86_64/libavcodec.so.58  |  13.0 MB  |  program, x86_64  |  1f5d48572bce2a2c
+openmw/libs.x86_64/libavformat.so.58  |  2.3 MB  |  program, x86_64  |  e84b83bf46c73f1e
+openmw/libs.x86_64/libavutil.so.56  |  443 KB  |  program, x86_64  |  232583f4c19abb89
+openmw/libs.x86_64/libboost_iostreams.so.1.81.0  |  90 KB  |  program, x86_64  |  c4d09b506cfbaed5
+openmw/libs.x86_64/libboost_program_options.so.1.81.0  |  418 KB  |  program, x86_64  |  c2a2464015dca746
+openmw/libs.x86_64/libbrotlicommon.so.1  |  134 KB  |  program, x86_64  |  d0dd623a89c3cd7c
+openmw/libs.x86_64/libbrotlidec.so.1  |  46 KB  |  program, x86_64  |  928b2613f2d3d73f
+openmw/libs.x86_64/libbz2.so.1.0  |  73 KB  |  program, x86_64  |  e4f501c8bd22390e
+openmw/libs.x86_64/libexpat.so.1  |  190 KB  |  program, x86_64  |  91308a7b13f2d71a
+openmw/libs.x86_64/libfontconfig.so.1  |  299 KB  |  program, x86_64  |  eba9fe8895df08cb
+openmw/libs.x86_64/libfreetype.so.6  |  802 KB  |  program, x86_64  |  385a9c39e8d7f71f
+openmw/libs.x86_64/libgomp.so.1  |  284 KB  |  program, x86_64  |  65f4e0ef2a3c435c
+openmw/libs.x86_64/libicudata.so.72  |  29.8 MB  |  program, x86_64  |  b9574df8f21b3849
+openmw/libs.x86_64/libicui18n.so.72  |  3.2 MB  |  program, x86_64  |  f5aeecb98673108a
+openmw/libs.x86_64/libicuuc.so.72  |  2.0 MB  |  program, x86_64  |  1b87b33099db47a3
+openmw/libs.x86_64/libluajit-5.1.so.2  |  556 KB  |  program, x86_64  |  7eaf2d308e33ca60
+openmw/libs.x86_64/liblz4.so.1  |  146 KB  |  program, x86_64  |  0f0ce52208a22570
+openmw/libs.x86_64/liblzma.so.5  |  186 KB  |  program, x86_64  |  ab16801d2741fd99
+openmw/libs.x86_64/libmp3lame.so.0  |  290 KB  |  program, x86_64  |  33aec7029d42a903
+openmw/libs.x86_64/libogg.so.0  |  38 KB  |  program, x86_64  |  e694b4995fcb1e33
+openmw/libs.x86_64/libopenal.so.1  |  968 KB  |  program, x86_64  |  6f58b35aa2ccce04
+openmw/libs.x86_64/libopus.so.0  |  374 KB  |  program, x86_64  |  b9b1c55e42d607ec
+openmw/libs.x86_64/libosg.so.162  |  3.8 MB  |  program, x86_64  |  12e977a8abdd7bf7
+openmw/libs.x86_64/libosgAnimation.so.162  |  921 KB  |  program, x86_64  |  27c26c52efefae6a
+openmw/libs.x86_64/libosgDB.so.162  |  1.4 MB  |  program, x86_64  |  da070d6fe3aad933
+openmw/libs.x86_64/libosgFX.so.162  |  244 KB  |  program, x86_64  |  3f09f176bced6034
+openmw/libs.x86_64/libosgGA.so.162  |  928 KB  |  program, x86_64  |  26f20607ecb6d8f2
+openmw/libs.x86_64/libosgParticle.so.162  |  408 KB  |  program, x86_64  |  f63530be0e8aa73b
+openmw/libs.x86_64/libosgShadow.so.162  |  657 KB  |  program, x86_64  |  ae75e2c771979bd6
+openmw/libs.x86_64/libosgSim.so.162  |  658 KB  |  program, x86_64  |  e806d5d633fa2ee2
+openmw/libs.x86_64/libosgText.so.162  |  454 KB  |  program, x86_64  |  9c3881906013f4a2
+openmw/libs.x86_64/libosgUtil.so.162  |  2.2 MB  |  program, x86_64  |  d3aa82cdde96732c
+openmw/libs.x86_64/libosgViewer.so.162  |  1.3 MB  |  program, x86_64  |  4f3c2764cff8431f
+openmw/libs.x86_64/libosgWidget.so.162  |  545 KB  |  program, x86_64  |  f91eb78c0ea89007
+openmw/libs.x86_64/libpng16.so.16  |  214 KB  |  program, x86_64  |  6f34e8ab44889b11
+openmw/libs.x86_64/libsqlite3.so.0  |  1.4 MB  |  program, x86_64  |  6f5d85b52db2c90b
+openmw/libs.x86_64/libswresample.so.3  |  118 KB  |  program, x86_64  |  e2704b28c06c87a4
+openmw/libs.x86_64/libswscale.so.5  |  518 KB  |  program, x86_64  |  60afd3bafedbac4d
+openmw/libs.x86_64/libvorbis.so.0  |  174 KB  |  program, x86_64  |  efe5d67767878529
+openmw/libs.x86_64/libvorbisenc.so.2  |  678 KB  |  program, x86_64  |  39121c4b0e7864c7
+openmw/libs.x86_64/libvpx.so.7  |  3.0 MB  |  program, x86_64  |  e8280a92bdb1a1db
+openmw/libs.x86_64/libyaml-cpp.so.0.7  |  324 KB  |  program, x86_64  |  5304502b90c821cf
+openmw/libs.x86_64/libzstd.so.1  |  746 KB  |  program, x86_64  |  37412b7ac11063c2
+openmw/libs.x86_64/osgPlugins-3.6.5/osgdb_bmp.so  |  42 KB  |  program, x86_64  |  8d4a2e5533642c54
+openmw/libs.x86_64/osgPlugins-3.6.5/osgdb_dae.so  |  1.1 MB  |  program, x86_64  |  580f80aaa22edd8b
+openmw/libs.x86_64/osgPlugins-3.6.5/osgdb_dds.so  |  63 KB  |  program, x86_64  |  c92c087efcbcfc32
+openmw/libs.x86_64/osgPlugins-3.6.5/osgdb_freetype.so  |  79 KB  |  program, x86_64  |  f209ff52c70220c9
+openmw/libs.x86_64/osgPlugins-3.6.5/osgdb_glsl.so  |  46 KB  |  program, x86_64  |  67602b5c5cb2dc51
+openmw/libs.x86_64/osgPlugins-3.6.5/osgdb_jpeg.so  |  51 KB  |  program, x86_64  |  dadbb1b3b8de219e
+openmw/libs.x86_64/osgPlugins-3.6.5/osgdb_osg.so  |  179 KB  |  program, x86_64  |  e231f5ecd7a7091a
+openmw/libs.x86_64/osgPlugins-3.6.5/osgdb_png.so  |  51 KB  |  program, x86_64  |  c042f607c4e90b7f
+openmw/libs.x86_64/osgPlugins-3.6.5/osgdb_serializers_osg.so  |  3.3 MB  |  program, x86_64  |  382ccfc1b02457af
+openmw/libs.x86_64/osgPlugins-3.6.5/osgdb_tga.so  |  42 KB  |  program, x86_64  |  70fe1023cfa9d121
+openmw/openmw-navmeshtool.aarch64  |  14.3 MB  |  program, aarch64  |  78c591cbd085a8cf
+openmw/openmw-navmeshtool.x86_64  |  5.5 MB  |  program, x86_64  |  6f9785af34781bf3
+openmw/openmw.aarch64  |  29.2 MB  |  program, aarch64  |  e257b95f06ddc6a8
+openmw/openmw.x86_64  |  45.6 MB  |  program, x86_64  |  9dd484af994abe08
+openmw/resources.OpenGL.tar.bz2  |  7 KB  |  archive of 23 files  |  acbb1811087fd5c1
+openmw/resources.OpenGL.tar.bz2 > resources/shaders/compatibility/bs/default.frag  |  3 KB  |  frag  |  c98715706ea08549
+openmw/resources.OpenGL.tar.bz2 > resources/shaders/compatibility/bs/default.vert  |  2 KB  |  vert  |  c363a31d925bcfb4
+openmw/resources.OpenGL.tar.bz2 > resources/shaders/compatibility/bs/nolighting.frag  |  2 KB  |  frag  |  eb7079ba8ee3e2f6
+openmw/resources.OpenGL.tar.bz2 > resources/shaders/compatibility/bs/nolighting.vert  |  2 KB  |  vert  |  38056ba64523fd55
+openmw/resources.OpenGL.tar.bz2 > resources/shaders/compatibility/debug.frag  |  428 bytes  |  frag  |  e25a5e0026c13b72
+openmw/resources.OpenGL.tar.bz2 > resources/shaders/compatibility/debug.vert  |  700 bytes  |  vert  |  2ed2bbedbd14b3b9
+openmw/resources.OpenGL.tar.bz2 > resources/shaders/compatibility/depthclipped.vert  |  463 bytes  |  vert  |  a7da7ff7ae02aa33
+openmw/resources.OpenGL.tar.bz2 > resources/shaders/compatibility/fog.glsl  |  1 KB  |  glsl  |  b961703615d02875
+openmw/resources.OpenGL.tar.bz2 > resources/shaders/compatibility/fullscreen_tri.frag  |  126 bytes  |  frag  |  84c8b10272cf93a3
+openmw/resources.OpenGL.tar.bz2 > resources/shaders/compatibility/fullscreen_tri.vert  |  220 bytes  |  vert  |  29f6d0be98dd8271
+openmw/resources.OpenGL.tar.bz2 > resources/shaders/compatibility/groundcover.vert  |  5 KB  |  vert  |  86f950f35df49c53
+openmw/resources.OpenGL.tar.bz2 > resources/shaders/compatibility/objects.frag  |  7 KB  |  frag  |  dd2a1495e8d76fff
+openmw/resources.OpenGL.tar.bz2 > resources/shaders/compatibility/objects.vert  |  4 KB  |  vert  |  013fa08058f0871e
+openmw/resources.OpenGL.tar.bz2 > resources/shaders/compatibility/shadowcasting.vert  |  947 bytes  |  vert  |  773e974cadfa9cd2
+openmw/resources.OpenGL.tar.bz2 > resources/shaders/compatibility/sky.vert  |  389 bytes  |  vert  |  64909a05469fc7ed
+openmw/resources.OpenGL.tar.bz2 > resources/shaders/compatibility/terrain.vert  |  2 KB  |  vert  |  67f10804f409cc63
+openmw/resources.OpenGL.tar.bz2 > resources/shaders/compatibility/water.vert  |  723 bytes  |  vert  |  08337cb0f1f9fdb6
+openmw/resources.OpenGL.tar.bz2 > resources/shaders/lib/core/fragment.glsl  |  778 bytes  |  glsl  |  c958806a15f5baa4
+openmw/resources.OpenGL.tar.bz2 > resources/shaders/lib/core/fragment.h.glsl  |  480 bytes  |  glsl  |  f849ec41e4b15a4e
+openmw/resources.OpenGL.tar.bz2 > resources/shaders/lib/core/fragment_multiview.glsl  |  1 KB  |  glsl  |  58b5721b95bb8526
+openmw/resources.OpenGL.tar.bz2 > resources/shaders/lib/core/vertex.glsl  |  295 bytes  |  glsl  |  37f24f05474263b9
+openmw/resources.OpenGL.tar.bz2 > resources/shaders/lib/core/vertex.h.glsl  |  195 bytes  |  glsl  |  299727263ce2be14
+openmw/resources.OpenGL.tar.bz2 > resources/shaders/lib/core/vertex_multiview.glsl  |  529 bytes  |  glsl  |  ab0403506e419071
+openmw/resources/defaultfilters  |  11 KB  |  data  |  1f2863a8d0a7f42e
+openmw/resources/lua_api/coroutine.doclua  |  4 KB  |  doclua  |  3e42dfeb3b8944b2
+openmw/resources/lua_api/global.doclua  |  13 KB  |  doclua  |  0fd409012452f3a7
+openmw/resources/lua_api/math.doclua  |  7 KB  |  doclua  |  f3dc8077ee1cffe8
+openmw/resources/lua_api/string.doclua  |  12 KB  |  doclua  |  b10285ffbcc729aa
+openmw/resources/lua_api/table.doclua  |  3 KB  |  doclua  |  6a521659265990bd
+openmw/resources/openmw.png  |  60 KB  |  png  |  087671117b1e7dc5
+openmw/resources/shaders/core/ripples_blobber.comp  |  988 bytes  |  comp  |  79171fc03d4c7855
+openmw/resources/shaders/core/ripples_simulate.comp  |  889 bytes  |  comp  |  23b61263d4e901e5
+openmw/resources/vfs-mw/builtin.omwscripts  |  2 KB  |  omwscripts  |  9a80c832963685f9
+openmw/resources/vfs/builtin.omwscripts  |  1 KB  |  omwscripts  |  4c3ad9105a4ec19f
+openmw/resources/vfs/fonts/DejaVuLGCSansMono.omwfont  |  636 bytes  |  omwfont  |  a6e38fd982d1647a
+openmw/resources/vfs/fonts/DejaVuLGCSansMono.ttf  |  279 KB  |  ttf  |  723793c9925d8012
+openmw/resources/vfs/fonts/DemonicLetters.omwfont  |  541 bytes  |  omwfont  |  bea355870f73ea76
+openmw/resources/vfs/fonts/DemonicLetters.ttf  |  21 KB  |  ttf  |  2b2c1a637bc5ad20
+openmw/resources/vfs/fonts/MysticCards.omwfont  |  968 bytes  |  omwfont  |  7aac626fa9eb2a5d
+openmw/resources/vfs/fonts/MysticCards.ttf  |  32 KB  |  ttf  |  7e9025faddb1f4eb
+openmw/resources/vfs/mygui/core.skin  |  671 bytes  |  skin  |  14e3b0db994da67a
+openmw/resources/vfs/mygui/openmw_alchemy_window.layout  |  4 KB  |  layout  |  651da2cf10ba02d1
+openmw/resources/vfs/mygui/openmw_book.layout  |  3 KB  |  layout  |  bd69bbf84bb14517
+openmw/resources/vfs/mygui/openmw_chargen_birth.layout  |  1 KB  |  layout  |  c7415f654b31fdd2
+openmw/resources/vfs/mygui/openmw_chargen_class.layout  |  5 KB  |  layout  |  b93271fa480c0579
+openmw/resources/vfs/mygui/openmw_chargen_class_description.layout  |  877 bytes  |  layout  |  f157709190a50ba2
+openmw/resources/vfs/mygui/openmw_chargen_create_class.layout  |  5 KB  |  layout  |  15610451cf8d53f2
+openmw/resources/vfs/mygui/openmw_chargen_generate_class_result.layout  |  2 KB  |  layout  |  cd0a376705d89e86
+openmw/resources/vfs/mygui/openmw_chargen_race.layout  |  4 KB  |  layout  |  d91171138b68059d
+openmw/resources/vfs/mygui/openmw_chargen_review.layout  |  4 KB  |  layout  |  3de9047873ff0293
+openmw/resources/vfs/mygui/openmw_chargen_select_attribute.layout  |  1 KB  |  layout  |  5ca25488b576e77f
+openmw/resources/vfs/mygui/openmw_chargen_select_skill.layout  |  2 KB  |  layout  |  3209c15e3f69eff9
+openmw/resources/vfs/mygui/openmw_chargen_select_specialization.layout  |  2 KB  |  layout  |  3ab841ed08f4407f
+openmw/resources/vfs/mygui/openmw_companion_window.layout  |  1 KB  |  layout  |  ed7c983a99c0631d
+openmw/resources/vfs/mygui/openmw_confirmation_dialog.layout  |  1 KB  |  layout  |  485728dc5615e17f
+openmw/resources/vfs/mygui/openmw_console.layout  |  2 KB  |  layout  |  9027f215232f83ea
+openmw/resources/vfs/mygui/openmw_container_window.layout  |  1 KB  |  layout  |  ce9e7e2b4fc94a31
+openmw/resources/vfs/mygui/openmw_controllerbuttons.layout  |  13 KB  |  layout  |  10f02b89bc3d0037
+openmw/resources/vfs/mygui/openmw_count_window.layout  |  2 KB  |  layout  |  8ead2489811b1c5e
+openmw/resources/vfs/mygui/openmw_debug_window.layout  |  635 bytes  |  layout  |  e77afbbda613f1f5
+openmw/resources/vfs/mygui/openmw_dialogue_window.layout  |  1 KB  |  layout  |  5d81575ffdf08764
+openmw/resources/vfs/mygui/openmw_edit_effect.layout  |  6 KB  |  layout  |  5c7c856bd467be8e
+openmw/resources/vfs/mygui/openmw_edit_note.layout  |  1 KB  |  layout  |  403b00a484895858
+openmw/resources/vfs/mygui/openmw_enchanting_dialog.layout  |  8 KB  |  layout  |  cb4277f1570446f3
+openmw/resources/vfs/mygui/openmw_hud.layout  |  7 KB  |  layout  |  7e64e638f533410a
+openmw/resources/vfs/mygui/openmw_infobox.layout  |  684 bytes  |  layout  |  e0137995d0a038a5
+openmw/resources/vfs/mygui/openmw_interactive_messagebox.layout  |  813 bytes  |  layout  |  405805f7832ff82f
+openmw/resources/vfs/mygui/openmw_interactive_messagebox_notransp.layout  |  821 bytes  |  layout  |  e2c180abe61837dc
+openmw/resources/vfs/mygui/openmw_inventory_tabs.layout  |  3 KB  |  layout  |  4844337d806ffacb
+openmw/resources/vfs/mygui/openmw_inventory_window.layout  |  4 KB  |  layout  |  87ae3addd2a89d57
+openmw/resources/vfs/mygui/openmw_itemselection_dialog.layout  |  670 bytes  |  layout  |  7f366154e75286ab
+openmw/resources/vfs/mygui/openmw_jail_screen.layout  |  574 bytes  |  layout  |  7e12c9e8ca34dbfa
+openmw/resources/vfs/mygui/openmw_journal.layout  |  5 KB  |  layout  |  ad73bda56f09be24
+openmw/resources/vfs/mygui/openmw_levelup_dialog.layout  |  2 KB  |  layout  |  62fbe790bef03d6a
+openmw/resources/vfs/mygui/openmw_loading_screen.layout  |  928 bytes  |  layout  |  f9af9525375f6ae5
+openmw/resources/vfs/mygui/openmw_magicselection_dialog.layout  |  764 bytes  |  layout  |  1d1b8e85a761612a
+openmw/resources/vfs/mygui/openmw_mainmenu.layout  |  606 bytes  |  layout  |  6964c5da13d2b651
+openmw/resources/vfs/mygui/openmw_map_window.layout  |  2 KB  |  layout  |  69104c3141020bc5
+openmw/resources/vfs/mygui/openmw_merchantrepair.layout  |  1 KB  |  layout  |  d1a48ed192567599
+openmw/resources/vfs/mygui/openmw_messagebox.layout  |  728 bytes  |  layout  |  8947e79860013e0e
+openmw/resources/vfs/mygui/openmw_persuasion_dialog.layout  |  2 KB  |  layout  |  133799efa518c170
+openmw/resources/vfs/mygui/openmw_postprocessor_hud.layout  |  6 KB  |  layout  |  514459d8d79c725c
+openmw/resources/vfs/mygui/openmw_quickkeys_menu.layout  |  2 KB  |  layout  |  d76f62a56c12b30e
+openmw/resources/vfs/mygui/openmw_quickkeys_menu_assign.layout  |  1 KB  |  layout  |  27455f6a4ee662a4
+openmw/resources/vfs/mygui/openmw_recharge_dialog.layout  |  1 KB  |  layout  |  f6165095e962404c
+openmw/resources/vfs/mygui/openmw_repair.layout  |  2 KB  |  layout  |  0d438b074a41030b
+openmw/resources/vfs/mygui/openmw_savegame_dialog.layout  |  3 KB  |  layout  |  850dd4fe6e8d58c6
+openmw/resources/vfs/mygui/openmw_screen_fader.layout  |  255 bytes  |  layout  |  b52b35a4620cc1bc
+openmw/resources/vfs/mygui/openmw_screen_fader_hit.layout  |  254 bytes  |  layout  |  2441d52dade302cb
+openmw/resources/vfs/mygui/openmw_scroll.layout  |  1 KB  |  layout  |  2f1c8be76490c31b
+openmw/resources/vfs/mygui/openmw_settings_window.layout  |  56 KB  |  layout  |  a9f7b19fdb933bfd
+openmw/resources/vfs/mygui/openmw_spell_buying_window.layout  |  1 KB  |  layout  |  7f2118b15916b3a5
+openmw/resources/vfs/mygui/openmw_spell_window.layout  |  1 KB  |  layout  |  c685f8af61925edc
+openmw/resources/vfs/mygui/openmw_spellcreation_dialog.layout  |  5 KB  |  layout  |  3637e5b4a8076c81
+openmw/resources/vfs/mygui/openmw_stats_window.layout  |  8 KB  |  layout  |  631e64583e5342a1
+openmw/resources/vfs/mygui/openmw_text_input.layout  |  779 bytes  |  layout  |  ff9c2cb31f7e6525
+openmw/resources/vfs/mygui/openmw_tooltips.layout  |  16 KB  |  layout  |  ca09d67c7f90104a
+openmw/resources/vfs/mygui/openmw_trade_window.layout  |  5 KB  |  layout  |  5fe9c5f120fdd0f1
+openmw/resources/vfs/mygui/openmw_trainingwindow.layout  |  1 KB  |  layout  |  a7d1b2315bc5c4ed
+openmw/resources/vfs/mygui/openmw_travel_window.layout  |  1 KB  |  layout  |  0ef4d000c5dde413
+openmw/resources/vfs/mygui/openmw_wait_dialog.layout  |  2 KB  |  layout  |  f95b4c85093d165d
+openmw/resources/vfs/mygui/openmw_wait_dialog_progressbar.layout  |  515 bytes  |  layout  |  2789ddd8921bbb01
+openmw/resources/vfs/shaders/adjustments.omwfx  |  828 bytes  |  omwfx  |  5e65150806d21742
+openmw/resources/vfs/shaders/bloomlinear.omwfx  |  6 KB  |  omwfx  |  31ca5ae4331a2af7
+openmw/resources/vfs/shaders/debug.omwfx  |  1 KB  |  omwfx  |  2fae544ee4b68f66
+openmw/resources/vfs/shaders/internal_distortion.omwfx  |  615 bytes  |  omwfx  |  b5c552e4d5818db3
+openmw/resources/vfs/textures/omw/water_nm.png  |  24 KB  |  png  |  c76723e6cb55496e
+openmw/resources/vfs/textures/omw_map_color_palette.dds  |  896 bytes  |  dds  |  9f307a480b378b62
+openmw/resources/vfs/textures/omw_menu_icon_active.dds  |  5 KB  |  dds  |  4f664f9fdbdbf0bf
+openmw/resources/vfs/textures/omw_menu_scroll_center_h.dds  |  640 bytes  |  dds  |  56a7914780082f41
+openmw/resources/vfs/textures/omw_menu_scroll_center_v.dds  |  640 bytes  |  dds  |  df0440f63ed3da40
+openmw/resources/vfs/textures/omw_menu_scroll_down.dds  |  1 KB  |  dds  |  a643cc089fb455ca
+openmw/resources/vfs/textures/omw_menu_scroll_left.dds  |  1 KB  |  dds  |  7e4161bddbc66aea
+openmw/resources/vfs/textures/omw_menu_scroll_right.dds  |  1 KB  |  dds  |  f1598fda7a3491d0
+openmw/resources/vfs/textures/omw_menu_scroll_up.dds  |  1 KB  |  dds  |  f6fc4c6161ddd41f
+openmw/resources/vfs/textures/omw_psx_button_circle.dds  |  21 KB  |  dds  |  9e97659bacc9e17e
+openmw/resources/vfs/textures/omw_psx_button_dpad.dds  |  21 KB  |  dds  |  47e9fba16f43e4e5
+openmw/resources/vfs/textures/omw_psx_button_square.dds  |  21 KB  |  dds  |  f83e057b726d4d12
+openmw/resources/vfs/textures/omw_psx_button_triangle.dds  |  21 KB  |  dds  |  7fcfff6e9c8caf91
+openmw/resources/vfs/textures/omw_psx_button_x.dds  |  21 KB  |  dds  |  f66cc2c81f04a153
+openmw/resources/vfs/textures/omw_steam_button_a.dds  |  21 KB  |  dds  |  99694766765660fc
+openmw/resources/vfs/textures/omw_steam_button_b.dds  |  21 KB  |  dds  |  0cad679e67e7c0f3
+openmw/resources/vfs/textures/omw_steam_button_dpad.dds  |  21 KB  |  dds  |  8d333f15fc01173b
+openmw/resources/vfs/textures/omw_steam_button_l1.dds  |  21 KB  |  dds  |  77e7208b60cb9904
+openmw/resources/vfs/textures/omw_steam_button_l2.dds  |  21 KB  |  dds  |  2015e59345c41594
+openmw/resources/vfs/textures/omw_steam_button_l3.dds  |  21 KB  |  dds  |  949bf21b56dc50fa
+openmw/resources/vfs/textures/omw_steam_button_lstick.dds  |  21 KB  |  dds  |  9e504a4dbec4238a
+openmw/resources/vfs/textures/omw_steam_button_menu.dds  |  21 KB  |  dds  |  5ff89d7302b16ed1
+openmw/resources/vfs/textures/omw_steam_button_r1.dds  |  21 KB  |  dds  |  47eae3971e331227
+openmw/resources/vfs/textures/omw_steam_button_r2.dds  |  21 KB  |  dds  |  567b991efcdb95f7
+openmw/resources/vfs/textures/omw_steam_button_r3.dds  |  21 KB  |  dds  |  414f173703a53227
+openmw/resources/vfs/textures/omw_steam_button_rstick.dds  |  21 KB  |  dds  |  d9c7cf431df9e6d4
+openmw/resources/vfs/textures/omw_steam_button_view.dds  |  21 KB  |  dds  |  71db3f9954c24941
+openmw/resources/vfs/textures/omw_steam_button_x.dds  |  21 KB  |  dds  |  8badc4600e731238
+openmw/resources/vfs/textures/omw_steam_button_y.dds  |  21 KB  |  dds  |  85fc5b446dd2ea10
+openmw/resources/vfs/textures/omw_switch_button_l.dds  |  21 KB  |  dds  |  1ade0639d428726b
+openmw/resources/vfs/textures/omw_switch_button_r.dds  |  21 KB  |  dds  |  bfac00cbe1fc62f5
+openmw/resources/vfs/textures/omw_switch_button_zl.dds  |  21 KB  |  dds  |  3bdf6b502fee7a14
+openmw/resources/vfs/textures/omw_switch_button_zr.dds  |  21 KB  |  dds  |  ea7e9d9d497752a2
+openmw/resources/vfs/textures/omw_xbox_button_lb.dds  |  21 KB  |  dds  |  9e1bb8c494fff46d
+openmw/resources/vfs/textures/omw_xbox_button_lt.dds  |  21 KB  |  dds  |  8aa182f7396907f9
+openmw/resources/vfs/textures/omw_xbox_button_rb.dds  |  21 KB  |  dds  |  6fb9aefb21dc654e
+openmw/resources/vfs/textures/omw_xbox_button_rt.dds  |  21 KB  |  dds  |  706d297684213a25

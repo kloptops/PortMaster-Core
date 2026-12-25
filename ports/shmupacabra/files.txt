@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+shmupacabra/gamedata.tar.gz  |  32.8 MB  |  archive of 152 files  |  5a67809d02ab8846
+shmupacabra/gl4es.aarch64/libGL.so.1  |  5.4 MB  |  program, aarch64  |  b7f5905b8c2fdb63
+shmupacabra/libs.aarch64/libSDL-1.2.so.0  |  231 KB  |  program, aarch64  |  b20a3606c5240654
+shmupacabra/libs.aarch64/libSDL_image-1.2.so.0  |  77 KB  |  program, aarch64  |  bbc59254e2dea8da
+shmupacabra/libs.aarch64/libSDL_mixer-1.2.so.0  |  256 KB  |  program, aarch64  |  ee4dd3f8b835226f
+shmupacabra/libs.aarch64/libogg.so.0  |  30 KB  |  program, aarch64  |  9fd67c9e20376f87
+shmupacabra/libs.aarch64/libvorbis.so.0  |  162 KB  |  program, aarch64  |  30b2626064d1c8ad
+shmupacabra/libs.aarch64/libvorbisfile.so.3  |  34 KB  |  program, aarch64  |  308608cfc71dee5b
+shmupacabra/shmupacabra.aarch64  |  902 KB  |  program, aarch64  |  1fcb11cc53af5ff1

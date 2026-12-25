@@ -1,0 +1,12 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+macchasworld/LICENSE.macchasworld.png  |  94 KB  |  png  |  43ba1df1b9b8ccb1
+macchasworld/assets/data.win  |  17.5 MB  |  win  |  b67ae967654c4ba0
+macchasworld/game.port  |  13.4 MB  |  archive of 1 file  |  04cb14d7afe80fd0
+macchasworld/game.port > lib/arm64-v8a/libyoyo.so  |  13.4 MB  |  program, aarch64  |  02259ba3574564d9
+macchasworld/gmloadernext.aarch64  |  940 KB  |  program, aarch64  |  1e8a2ea70f133d22
+macchasworld/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+macchasworld/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+macchasworld/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+macchasworld/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+macchasworld/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+macchasworld/lib/libzip.so.5  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51

@@ -1,0 +1,20 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+moonleap/game.port  |  10.7 MB  |  archive of 2 files  |  ddf1afa7d17b4aac
+moonleap/game.port > lib/arm64-v8a/libc++_shared.so  |  1.7 MB  |  program, aarch64  |  f9992c4ba6b7c5a7
+moonleap/game.port > lib/arm64-v8a/libyoyo.so  |  9.0 MB  |  program, aarch64  |  ba74ec8c0634b966
+moonleap/gmloadernext.aarch64  |  875 KB  |  program, aarch64  |  70ab3acb64bdd7df
+moonleap/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+moonleap/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+moonleap/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+moonleap/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+moonleap/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+moonleap/lib/libzip.so.5  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+moonleap/splash.png  |  105 KB  |  png  |  7b957231fbe6c9bc
+moonleap/tools/libs/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+moonleap/tools/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+moonleap/tools/libs/libvorbis.so.0  |  162 KB  |  program, aarch64  |  9fa2ef36b894c4fc
+moonleap/tools/libs/libvorbisenc.so.2  |  638 KB  |  program, aarch64  |  d0584b63037a885a
+moonleap/tools/oggdec  |  18 KB  |  program, aarch64  |  ede5c9be81eef6c6
+moonleap/tools/oggenc  |  72 KB  |  program, aarch64  |  77451fde8dd8f7b3
+moonleap/tools/patch/moonleap.xdelta  |  1.6 MB  |  xdelta  |  e54afccb0f8a760f
+moonleap/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

@@ -1,0 +1,13 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+undergrave/gmloader.aarch64  |  875 KB  |  program, aarch64  |  70ab3acb64bdd7df
+undergrave/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+undergrave/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+undergrave/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+undergrave/libs/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+undergrave/libs/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+undergrave/libs/libzip.so.5  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+undergrave/undergrave.port  |  6.7 MB  |  archive of 4 files  |  5c278a60cb12bfb1
+undergrave/undergrave.port > lib/arm64-v8a/libc++_shared.so  |  1003 KB  |  program, aarch64  |  dfdbbc6d633d7d77
+undergrave/undergrave.port > lib/arm64-v8a/libyoyo.so  |  8.7 MB  |  program, aarch64  |  637273a79d9b50b0
+undergrave/undergrave.port > lib/armeabi-v7a/libc++_shared.so  |  596 KB  |  program, armhf  |  4d48066957347b44
+undergrave/undergrave.port > lib/armeabi-v7a/libyoyo.so  |  7.5 MB  |  program, armhf  |  4060407466f6d73b

@@ -1,0 +1,5 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+olduvai/fonts/FreckleFace-Regular.ttf  |  118 KB  |  ttf  |  54b61a9f5bac3eb3
+olduvai/fonts/NotoSans-Regular.ttf  |  569 KB  |  ttf  |  3be6b371cef19ed6
+olduvai/olduvai.aarch64  |  2.3 MB  |  program, aarch64  |  d7b4d90210f63379
+olduvai/olduvai.armhf  |  2.0 MB  |  program, armhf  |  c6da5d88b49329ae

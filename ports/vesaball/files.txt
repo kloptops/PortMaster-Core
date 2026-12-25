@@ -1,0 +1,4 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+vesaball/gamedata.tar.gz  |  2.5 MB  |  archive of 109 files  |  09e520e94ffc90d3
+vesaball/patches/vesaball-portmaster.patch  |  164 KB  |  patch  |  6187151dce77b6dc
+vesaball/vesaball.aarch64  |  62 KB  |  program, aarch64  |  967386ce25efbb5c

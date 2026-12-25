@@ -1,0 +1,11 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+riskofrain/gmloadernext.armhf  |  651 KB  |  program, armhf  |  04b0bedfbead328e
+riskofrain/lib/armeabi-v7a/libc++_shared.so  |  4.4 MB  |  Android program, armhf  |  fddd7e9c8363b412
+riskofrain/lib/armeabi-v7a/libcompiler_rt.so  |  44 KB  |  Android program, armhf  |  314b10937bcc5fca
+riskofrain/lib/armeabi-v7a/libm.so  |  134 KB  |  Android program, armhf  |  b3dd7ee7173e3bf7
+riskofrain/libs.armhf/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+riskofrain/libs.armhf/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+riskofrain/patch/riskofrain.xdelta  |  901 KB  |  xdelta  |  64db271ece888946
+riskofrain/riskofrain.port  |  1.9 MB  |  archive of 1 file  |  f1905df0b26e745a
+riskofrain/riskofrain.port > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  ad2c9de9def225d6
+riskofrain/tools/text_viewer  |  759 KB  |  program, aarch64  |  43c3fa91d54441be

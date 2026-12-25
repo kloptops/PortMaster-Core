@@ -1,0 +1,4 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+minesofmoria/minesofmoria.aarch64  |  520 KB  |  program, aarch64  |  3d5dbd6022dbff41
+minesofmoria/minesofmoria.armhf  |  575 KB  |  program, armhf  |  ebcbe0b3ffd9ec0b
+minesofmoria/minesofmoria.x86_64  |  548 KB  |  program, x86_64  |  5d4977e79eb04cb3

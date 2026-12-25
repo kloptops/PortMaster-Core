@@ -1,0 +1,16 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+tsunderswap/game.apk  |  8.5 MB  |  archive of 2 files  |  f0b4ff85c1919489
+tsunderswap/game.apk > lib/arm64-v8a/libyoyo.so  |  12.6 MB  |  program, aarch64  |  e425da168eb40cfb
+tsunderswap/game.apk > lib/armeabi-v7a/libyoyo.so  |  11.1 MB  |  program, armhf  |  30a3505452797d52
+tsunderswap/gmloadernext.aarch64  |  875 KB  |  program, aarch64  |  70ab3acb64bdd7df
+tsunderswap/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+tsunderswap/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+tsunderswap/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+tsunderswap/lib/armeabi-v7a/libc++_shared.so  |  4.4 MB  |  Android program, armhf  |  fddd7e9c8363b412
+tsunderswap/lib/armeabi-v7a/libcompiler_rt.so  |  44 KB  |  Android program, armhf  |  314b10937bcc5fca
+tsunderswap/lib/armeabi-v7a/libm.so  |  134 KB  |  Android program, armhf  |  b3dd7ee7173e3bf7
+tsunderswap/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+tsunderswap/lib/libopenal.so.1  |  716 KB  |  program, aarch64  |  8f7842c6ca2316b1
+tsunderswap/lib/libzip.so.5  |  99 KB  |  program, aarch64  |  5f10f33e2bfb2e4c
+tsunderswap/splash.png  |  566 bytes  |  png  |  264b0d1db60555df
+tsunderswap/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

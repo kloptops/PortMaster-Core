@@ -1,0 +1,17 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+nothing/assets/images/charmap-cellphone_black.bmp  |  24 KB  |  bmp  |  1e570281e25fcd2d
+nothing/assets/images/charmap-cellphone_white_0.bmp  |  24 KB  |  bmp  |  ca287afa292fe11a
+nothing/assets/images/charmap-futuristic_black_0.bmp  |  24 KB  |  bmp  |  2675f942b7594ed6
+nothing/assets/images/charmap-oldschool.bmp  |  24 KB  |  bmp  |  b1552c666b921424
+nothing/assets/images/cursor-resize-diag1.bmp  |  2 KB  |  bmp  |  ed2d2a632396958e
+nothing/assets/images/cursor-resize-diag2.bmp  |  2 KB  |  bmp  |  c450e4a487a3608e
+nothing/assets/images/cursor-resize-horis.bmp  |  2 KB  |  bmp  |  7794e4c993f385f5
+nothing/assets/images/cursor-resize-vert.bmp  |  2 KB  |  bmp  |  6ea34365cd9b61bd
+nothing/assets/images/cursor.bmp  |  3 KB  |  bmp  |  2217b4edee9357c1
+nothing/assets/sounds/dev/click.wav  |  2 KB  |  wav  |  d5712a8963eb3e1e
+nothing/assets/sounds/dev/ding.wav  |  17 KB  |  wav  |  20fc59d9f846bc32
+nothing/assets/sounds/dev/save.wav  |  22 KB  |  wav  |  a8a7028f9fe989cd
+nothing/assets/sounds/nothing.wav  |  984 KB  |  wav  |  92befa88d59c442f
+nothing/assets/sounds/something.wav  |  638 KB  |  wav  |  ff8c28a80414fa58
+nothing/nothing  |  1.2 MB  |  program, aarch64  |  378555c78d8f56fc
+nothing/nothing.screenshot.png  |  12 KB  |  png  |  f132fef02a373808

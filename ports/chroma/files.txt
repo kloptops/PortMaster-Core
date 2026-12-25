@@ -1,0 +1,12 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+chroma/chroma  |  765 KB  |  program, aarch64  |  665bd0f698aeeb88
+chroma/data.tar.gz  |  2.5 MB  |  archive of 1390 files  |  05ecdc7107eaf4b8
+chroma/data.tar.gz > share/chroma/resources/make-base-marble.pl  |  2 KB  |  script  |  ba2e3d6acc13f637
+chroma/data.tar.gz > share/chroma/resources/make-wall-marble.pl  |  2 KB  |  script  |  a9147498cd870fee
+chroma/data.tar.gz > share/chroma/resources/crush.pl  |  1 KB  |  script  |  8cdb972460b9a386
+chroma/data.tar.gz > share/chroma/resources/convert2chroma.pl  |  119 KB  |  script  |  4dc545c471e9fecd
+chroma/data.tar.gz > share/chroma/resources/make-pieces-marble.pl  |  6 KB  |  script  |  b6cccaca5cc5a779
+chroma/data.tar.gz > share/chroma/resources/make-pieces-zen.pl  |  4 KB  |  script  |  7ee6240820af5273
+chroma/data.tar.gz > share/chroma/resources/make-pieces-neon.pl  |  7 KB  |  script  |  c9d11ddc455db928
+chroma/libs.aarch64/libSDL-1.2.so.0  |  191 KB  |  program, aarch64  |  988845fe3aae88aa
+chroma/libs.aarch64/libSDL_image-1.2.so.0  |  270 KB  |  program, aarch64  |  8399de48b24b1d19

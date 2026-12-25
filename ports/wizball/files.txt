@@ -1,0 +1,6 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+wizball/data.zip  |  43.0 MB  |  archive of 146 files  |  f3c7f463f854caf9
+wizball/licenses/gptokeyb.LICENSE  |  18 KB  |  license  |  9273c6b2c55be95f
+wizball/licenses/physfs.LICENSE  |  898 bytes  |  license  |  111b286674ab4720
+wizball/licenses/wizball.LICENSE  |  1 KB  |  license  |  d6b4386f6cac9e17
+wizball/wizball.aarch64  |  1.1 MB  |  program, aarch64  |  6df13dd0358daa46

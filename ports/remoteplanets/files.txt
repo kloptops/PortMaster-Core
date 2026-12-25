@@ -1,0 +1,13 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+remoteplanets/game.port  |  6.7 MB  |  archive of 4 files  |  552521fd87b63c36
+remoteplanets/game.port > lib/arm64-v8a/libc++_shared.so  |  1003 KB  |  program, aarch64  |  dfdbbc6d633d7d77
+remoteplanets/game.port > lib/arm64-v8a/libyoyo.so  |  8.7 MB  |  program, aarch64  |  46c42206c42fe490
+remoteplanets/game.port > lib/armeabi-v7a/libc++_shared.so  |  587 KB  |  program, armhf  |  7fd089d33cb1ec18
+remoteplanets/game.port > lib/armeabi-v7a/libyoyo.so  |  7.4 MB  |  program, armhf  |  0f0a6b0442fb9340
+remoteplanets/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+remoteplanets/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+remoteplanets/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+remoteplanets/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+remoteplanets/splash.png  |  49 KB  |  png  |  1865671d0f7f2d23
+remoteplanets/tools/remoteplanets.xdelta  |  85 KB  |  xdelta  |  72eb841e3bf40c35
+remoteplanets/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

@@ -1,0 +1,78 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+angrydd/gamedata.tar.gz  |  5.5 MB  |  archive of 234 files  |  561fe371cbfc5f53
+angrydd/gamedata.tar.gz > ai.py  |  11 KB  |  script  |  01e5a6b0dd43083b
+angrydd/gamedata.tar.gz > angrydd.py  |  8 KB  |  script  |  6b547233c7525ef1
+angrydd/gamedata.tar.gz > boxes.py  |  17 KB  |  script  |  3ca16b03accdc229
+angrydd/gamedata.tar.gz > characters.py  |  8 KB  |  script  |  9c8162d2a4428613
+angrydd/gamedata.tar.gz > charselect.py  |  6 KB  |  script  |  f1e5952b70dab8d1
+angrydd/gamedata.tar.gz > config.py  |  5 KB  |  script  |  91369512b42e7d72
+angrydd/gamedata.tar.gz > constants.py  |  2 KB  |  script  |  cd7dcedba5a6c88f
+angrydd/gamedata.tar.gz > dirstore.py  |  16 KB  |  script  |  0a4a8f0e58ae974a
+angrydd/gamedata.tar.gz > events.py  |  7 KB  |  script  |  824b5cfadd3bffc8
+angrydd/gamedata.tar.gz > game.py  |  54 KB  |  script  |  ac513944d7114a68
+angrydd/gamedata.tar.gz > howtoplay.py  |  10 KB  |  script  |  665fc5d0bad0d0e6
+angrydd/gamedata.tar.gz > load.py  |  4 KB  |  script  |  c1e7f060dadf2f4b
+angrydd/gamedata.tar.gz > menu.py  |  8 KB  |  script  |  bce156b4686ccf34
+angrydd/gamedata.tar.gz > pygame_ext.py  |  3 KB  |  script  |  c560b4e35ce930ab
+angrydd/gamedata.tar.gz > pylib/pygame/_camera.cpython-311-aarch64-linux-gnu.so  |  39 KB  |  program, aarch64  |  8be28cdbab97b184
+angrydd/gamedata.tar.gz > pylib/pygame/ftfont.py  |  6 KB  |  script  |  c09783bf387d5d3d
+angrydd/gamedata.tar.gz > pylib/pygame/mixer.cpython-311-aarch64-linux-gnu.so  |  45 KB  |  program, aarch64  |  20f348e60cc002fa
+angrydd/gamedata.tar.gz > pylib/pygame/__init__.py  |  9 KB  |  script  |  71f93c9924fa6335
+angrydd/gamedata.tar.gz > pylib/pygame/colordict.py  |  25 KB  |  script  |  c52fa6c13c5ab685
+angrydd/gamedata.tar.gz > pylib/pygame/math.cpython-311-aarch64-linux-gnu.so  |  85 KB  |  program, aarch64  |  4f6ea9dfa4392c72
+angrydd/gamedata.tar.gz > pylib/pygame/_freetype.cpython-311-aarch64-linux-gnu.so  |  93 KB  |  program, aarch64  |  0e17cbc00c16cd28
+angrydd/gamedata.tar.gz > pylib/pygame/scrap.cpython-311-aarch64-linux-gnu.so  |  14 KB  |  program, aarch64  |  33c0d6bb85eb0cab
+angrydd/gamedata.tar.gz > pylib/pygame/sprite.py  |  61 KB  |  script  |  51a6ace5b9f66bce
+angrydd/gamedata.tar.gz > pylib/pygame/mask.cpython-311-aarch64-linux-gnu.so  |  52 KB  |  program, aarch64  |  900746773aaebfe1
+angrydd/gamedata.tar.gz > pylib/pygame/newbuffer.cpython-311-aarch64-linux-gnu.so  |  24 KB  |  program, aarch64  |  82bf8a6bc3a5c593
+angrydd/gamedata.tar.gz > pylib/pygame/surflock.cpython-311-aarch64-linux-gnu.so  |  10 KB  |  program, aarch64  |  deed5aa78d7f8e6e
+angrydd/gamedata.tar.gz > pylib/pygame/base.cpython-311-aarch64-linux-gnu.so  |  31 KB  |  program, aarch64  |  d8c94567b4edbc6d
+angrydd/gamedata.tar.gz > pylib/pygame/event.cpython-311-aarch64-linux-gnu.so  |  52 KB  |  program, aarch64  |  5079d64bad71ede6
+angrydd/gamedata.tar.gz > pylib/pygame/_camera_vidcapture.py  |  3 KB  |  script  |  99b3c59d3534e76d
+angrydd/gamedata.tar.gz > pylib/pygame/pixelarray.cpython-311-aarch64-linux-gnu.so  |  48 KB  |  program, aarch64  |  3de21a15d98b1cf1
+angrydd/gamedata.tar.gz > pylib/pygame/rwobject.cpython-311-aarch64-linux-gnu.so  |  18 KB  |  program, aarch64  |  a7ba87f5a7acccad
+angrydd/gamedata.tar.gz > pylib/pygame/gfxdraw.cpython-311-aarch64-linux-gnu.so  |  67 KB  |  program, aarch64  |  d2917f223b4363bd
+angrydd/gamedata.tar.gz > pylib/pygame/imageext.cpython-311-aarch64-linux-gnu.so  |  18 KB  |  program, aarch64  |  1af0c61b81986a18
+angrydd/gamedata.tar.gz > pylib/pygame/surface.cpython-311-aarch64-linux-gnu.so  |  229 KB  |  program, aarch64  |  a99b25c880deb5fa
+angrydd/gamedata.tar.gz > pylib/pygame/time.cpython-311-aarch64-linux-gnu.so  |  19 KB  |  program, aarch64  |  794a72a4bb2394ad
+angrydd/gamedata.tar.gz > pylib/pygame/locals.py  |  1 KB  |  script  |  20edbf0fe7776791
+angrydd/gamedata.tar.gz > pylib/pygame/color.cpython-311-aarch64-linux-gnu.so  |  36 KB  |  program, aarch64  |  91aa638362c76a98
+angrydd/gamedata.tar.gz > pylib/pygame/rect.cpython-311-aarch64-linux-gnu.so  |  53 KB  |  program, aarch64  |  fa2f75e6f1c9ac73
+angrydd/gamedata.tar.gz > pylib/pygame/draw_py.py  |  18 KB  |  script  |  304fba3c227b4d1b
+angrydd/gamedata.tar.gz > pylib/pygame/pkgdata.py  |  2 KB  |  script  |  4533e03fcb8468f2
+angrydd/gamedata.tar.gz > pylib/pygame/pixelcopy.cpython-311-aarch64-linux-gnu.so  |  26 KB  |  program, aarch64  |  e747b2f3505b431f
+angrydd/gamedata.tar.gz > pylib/pygame/constants.cpython-311-aarch64-linux-gnu.so  |  54 KB  |  program, aarch64  |  2d8241558467c1a2
+angrydd/gamedata.tar.gz > pylib/pygame/threads/__init__.py  |  8 KB  |  script  |  9a438b9befb51b9e
+angrydd/gamedata.tar.gz > pylib/pygame/font.cpython-311-aarch64-linux-gnu.so  |  28 KB  |  program, aarch64  |  6bd0bc62da19ab93
+angrydd/gamedata.tar.gz > pylib/pygame/bufferproxy.cpython-311-aarch64-linux-gnu.so  |  19 KB  |  program, aarch64  |  f259bc739f82d42a
+angrydd/gamedata.tar.gz > pylib/pygame/_sdl2/mixer.cpython-311-aarch64-linux-gnu.so  |  160 KB  |  program, aarch64  |  ea5445c982a25ce4
+angrydd/gamedata.tar.gz > pylib/pygame/_sdl2/__init__.py  |  248 bytes  |  script  |  8264a1ddc5f2c47a
+angrydd/gamedata.tar.gz > pylib/pygame/_sdl2/sdl2.cpython-311-aarch64-linux-gnu.so  |  44 KB  |  program, aarch64  |  7b45bc14670b1078
+angrydd/gamedata.tar.gz > pylib/pygame/_sdl2/controller.cpython-311-aarch64-linux-gnu.so  |  110 KB  |  program, aarch64  |  30cdd439a33201d7
+angrydd/gamedata.tar.gz > pylib/pygame/_sdl2/audio.cpython-311-aarch64-linux-gnu.so  |  185 KB  |  program, aarch64  |  4c7b39dffc510d69
+angrydd/gamedata.tar.gz > pylib/pygame/_sdl2/video.cpython-311-aarch64-linux-gnu.so  |  260 KB  |  program, aarch64  |  1f5286f6d747b784
+angrydd/gamedata.tar.gz > pylib/pygame/_sdl2/touch.cpython-311-aarch64-linux-gnu.so  |  10 KB  |  program, aarch64  |  76285abcae38dc4e
+angrydd/gamedata.tar.gz > pylib/pygame/_sprite.cpython-311-aarch64-linux-gnu.so  |  354 KB  |  program, aarch64  |  4f957e23c6b6a07e
+angrydd/gamedata.tar.gz > pylib/pygame/midi.py  |  24 KB  |  script  |  1849901579c27259
+angrydd/gamedata.tar.gz > pylib/pygame/cursors.py  |  18 KB  |  script  |  9300e1547fcb785c
+angrydd/gamedata.tar.gz > pylib/pygame/sndarray.py  |  4 KB  |  script  |  8493139d00446ce0
+angrydd/gamedata.tar.gz > pylib/pygame/fastevent.py  |  2 KB  |  script  |  34e5465f7780bd01
+angrydd/gamedata.tar.gz > pylib/pygame/freetype.py  |  2 KB  |  script  |  3b22dc8ca9595f28
+angrydd/gamedata.tar.gz > pylib/pygame/version.py  |  2 KB  |  script  |  a5523c1c6aa21771
+angrydd/gamedata.tar.gz > pylib/pygame/sysfont.py  |  15 KB  |  script  |  f3ea7d5eaa0f3f5e
+angrydd/gamedata.tar.gz > pylib/pygame/_camera_opencv.py  |  5 KB  |  script  |  0e23ebc57888194c
+angrydd/gamedata.tar.gz > pylib/pygame/mouse.cpython-311-aarch64-linux-gnu.so  |  19 KB  |  program, aarch64  |  1615b95f46531004
+angrydd/gamedata.tar.gz > pylib/pygame/draw.cpython-311-aarch64-linux-gnu.so  |  47 KB  |  program, aarch64  |  59df102b71cdb3be
+angrydd/gamedata.tar.gz > pylib/pygame/image.cpython-311-aarch64-linux-gnu.so  |  31 KB  |  program, aarch64  |  74a9cfcd5b791f2d
+angrydd/gamedata.tar.gz > pylib/pygame/macosx.py  |  329 bytes  |  script  |  1896265caba5a7d5
+angrydd/gamedata.tar.gz > pylib/pygame/display.cpython-311-aarch64-linux-gnu.so  |  53 KB  |  program, aarch64  |  1d707a0bb4858eba
+angrydd/gamedata.tar.gz > pylib/pygame/mixer_music.cpython-311-aarch64-linux-gnu.so  |  23 KB  |  program, aarch64  |  f2801fcab39150f0
+angrydd/gamedata.tar.gz > pylib/pygame/surfarray.py  |  14 KB  |  script  |  c6529956aca82fc0
+angrydd/gamedata.tar.gz > pylib/pygame/camera.py  |  6 KB  |  script  |  32496c5b5063eef1
+angrydd/gamedata.tar.gz > pylib/pygame/key.cpython-311-aarch64-linux-gnu.so  |  23 KB  |  program, aarch64  |  0da139aa80d8c836
+angrydd/gamedata.tar.gz > pylib/pygame/transform.cpython-311-aarch64-linux-gnu.so  |  59 KB  |  program, aarch64  |  d092fb781220893e
+angrydd/gamedata.tar.gz > pylib/pygame/joystick.cpython-311-aarch64-linux-gnu.so  |  24 KB  |  program, aarch64  |  cf3809bb30332f21
+angrydd/gamedata.tar.gz > textfx.py  |  4 KB  |  script  |  6343d237cb852472
+angrydd/gamedata.tar.gz > unlocker.py  |  3 KB  |  script  |  36ef5320e03d7f58
+angrydd/gamedata.tar.gz > util.py  |  1 KB  |  script  |  d8660544c5da00ea
+angrydd/gamedata.tar.gz > wipes.py  |  3 KB  |  script  |  ccc077add6df6733

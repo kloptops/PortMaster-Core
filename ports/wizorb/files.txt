@@ -1,0 +1,24 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+wizorb/dlls/DotNetZip.dll  |  461 KB  |  Windows program  |  8e9c0362e9bfb3c4
+wizorb/dlls/FNA.dll  |  814 KB  |  Windows program  |  1360b1c4c74277ba
+wizorb/dlls/FNA.dll.config  |  637 bytes  |  config  |  f9c22a8fa140d5ea
+wizorb/dlls/FNA.dll.so  |  2.0 MB  |  program, aarch64  |  148742267b9135e1
+wizorb/dlls/OpenAL-CS.dll  |  19 KB  |  Windows program  |  e40a040556a01982
+wizorb/dlls/OpenAL-CS.dll.config  |  268 bytes  |  config  |  3ecbe28b6f770ff8
+wizorb/dlls/SDL2-CS.dll  |  142 KB  |  Windows program  |  b4dbe403f811462d
+wizorb/dlls/SDL2-CS.dll.config  |  1 KB  |  config  |  bf214a501150b341
+wizorb/dlls/SDL2-CS.dll.so  |  155 KB  |  program, aarch64  |  499a15970a3ef9ba
+wizorb/libs/libFAudio.so.0  |  276 KB  |  program, aarch64  |  70cd8a690f99201e
+wizorb/libs/libFNA3D.so.0  |  637 KB  |  program, aarch64  |  988085a3d27763f5
+wizorb/libs/libtheorafile.so  |  328 KB  |  program, aarch64  |  6ec294240a10d3aa
+wizorb/licenses/fna.LICENSE  |  3 KB  |  license  |  956883a4e1fb2402
+wizorb/licenses/libogg.LICENSE  |  1 KB  |  license  |  4556caac1f48b1de
+wizorb/licenses/libtheora.LICENSE  |  1 KB  |  license  |  93cc9628ee8d9d99
+wizorb/licenses/libvorbis.LICENSE  |  1 KB  |  license  |  45a08be0c9721d6f
+wizorb/licenses/lzxdecoder.LICENSE  |  1 KB  |  license  |  7a53e82fccc27ee1
+wizorb/licenses/mono.LICENSE  |  72 KB  |  license  |  844242559dbdb96c
+wizorb/licenses/monoxna.LICENSE  |  1 KB  |  license  |  96fd21a0b6a9c3cd
+wizorb/licenses/theorafile.LICENSE  |  1 KB  |  license  |  93ff5e4252976322
+wizorb/patch/parisenginesteam.xdelta  |  51 KB  |  xdelta  |  39ef1854150442c4
+wizorb/patch/wizorbhumble.xdelta  |  109 KB  |  xdelta  |  c269a5664c77af28
+wizorb/patch/wizorbsteam.xdelta  |  110 KB  |  xdelta  |  558e191e991d6a60

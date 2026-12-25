@@ -1,0 +1,17 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+dunelegacy/GFXHD.PAK  |  572 KB  |  pak  |  235e282feaf30c74
+dunelegacy/LEGACY.PAK  |  271 KB  |  pak  |  f168c6cfe68816e7
+dunelegacy/OPENSD2.PAK  |  343 KB  |  pak  |  93263014823a39df
+dunelegacy/dunelegacy.ini.1  |  644 bytes  |  1  |  6899acd39dad2f2e
+dunelegacy/dunelegacy.ini.2  |  782 bytes  |  2  |  46cd44f7db4077e7
+dunelegacy/licenses/COPYING.dunelegacy  |  18 KB  |  dunelegacy  |  ab15fd526bd8dd18
+dunelegacy/licenses/LICENSE.sim_cursor  |  884 bytes  |  sim_cursor  |  9928507f684c1965
+dunelegacy/locale/English.en.po  |  2 KB  |  po  |  fc4ac9b6fc05476e
+dunelegacy/locale/French.fr.po  |  78 KB  |  po  |  fdb3b994ecd562b4
+dunelegacy/locale/German.de.po  |  82 KB  |  po  |  c60aee5dfa834308
+dunelegacy/locale/Spanish.es.po  |  117 KB  |  po  |  1651762d028f191f
+dunelegacy/locale/dunelegacy.pot  |  65 KB  |  pot  |  39875ca4116bd346
+dunelegacy/maps/multiplayer/4P - 128x128 - Hungry Hippos.ini  |  139 KB  |  ini  |  6f826b4551c1860b
+dunelegacy/maps/multiplayer/4P - 128x128 - Worm Investation.ini  |  112 KB  |  ini  |  c71b5e400dbe489b
+dunelegacy/sim-cursor/dunelegacy  |  4.0 MB  |  program, aarch64  |  8b92cec0b1563869
+dunelegacy/vanilla/dunelegacy  |  4.0 MB  |  program, aarch64  |  d5105099bc4c540d

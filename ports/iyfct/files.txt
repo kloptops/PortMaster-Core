@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+iyfct/gamedata/gfx/imgfont.png  |  653 bytes  |  png  |  e2d13b738fc243de
+iyfct/gamedata/gfx/splash.png  |  614 bytes  |  png  |  2d85d645a8968326
+iyfct/gamedata/gfx/sprites.png  |  839 bytes  |  png  |  dd61d98db268b5f4
+iyfct/gamedata/gfx/terrain.png  |  2 KB  |  png  |  71b4bf55e235eedb
+iyfct/gamedata/gfx/trains.png  |  996 bytes  |  png  |  a5a80cf50ae04ec4
+iyfct/gamedata/sfx/bgm.ogg  |  1.6 MB  |  ogg  |  236f059bbbfe00c5
+iyfct/gamedata/sfx/coffee.wav  |  18 KB  |  wav  |  73cca8c7d78fa527
+iyfct/gamedata/sfx/hit.wav  |  38 KB  |  wav  |  8f91cc93ef155b41
+iyfct/gamedata/sfx/select.wav  |  12 KB  |  wav  |  25962e3c480be198

@@ -1,0 +1,20 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+nightofelchupacabra/gmloadernext.aarch64  |  823 KB  |  program, aarch64  |  436e242761117651
+nightofelchupacabra/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+nightofelchupacabra/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+nightofelchupacabra/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+nightofelchupacabra/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+nightofelchupacabra/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+nightofelchupacabra/lib/libzip.so.4  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+nightofelchupacabra/license/LICENSE.redscreensoft.png  |  234 KB  |  png  |  facbfd77fbdbd929
+nightofelchupacabra/nightofelchupacabra.port  |  9.4 MB  |  archive of 7 files  |  1d8298c67c576147
+nightofelchupacabra/nightofelchupacabra.port > assets/game.droid  |  543 KB  |  droid  |  d62bd4956db92397
+nightofelchupacabra/nightofelchupacabra.port > assets/msGame.ogg  |  673 KB  |  ogg  |  1fb08f26c7822cec
+nightofelchupacabra/nightofelchupacabra.port > assets/msIntro.ogg  |  804 KB  |  ogg  |  9c1881b5f2b1962a
+nightofelchupacabra/nightofelchupacabra.port > assets/msMenu.ogg  |  428 KB  |  ogg  |  8388963b5397c733
+nightofelchupacabra/nightofelchupacabra.port > assets/splash.png  |  44 KB  |  png  |  8f28261c4993c172
+nightofelchupacabra/nightofelchupacabra.port > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  1d3551513b78695a
+nightofelchupacabra/nightofelchupacabra.port > lib/arm64-v8a/libyoyo.so  |  5.9 MB  |  program, aarch64  |  8aa7a48cf3e2ac2a
+nightofelchupacabra/saves/data.dat  |  27 bytes  |  dat  |  5b731245a46f062e
+nightofelchupacabra/splash.png  |  57 KB  |  png  |  6123629878a2d1cd
+nightofelchupacabra/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

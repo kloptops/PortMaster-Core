@@ -1,0 +1,5 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+HFTSR/Hunt.pck  |  31.1 MB  |  pck  |  6538ed15b2eb2792
+HFTSR/Hunt.xdelta  |  354 bytes  |  xdelta  |  61626b0ea1f925a2
+HFTSR/lib/liblzma.so.5  |  147 KB  |  program, aarch64  |  1693b36bda61f60a
+HFTSR/xdelta3  |  135 KB  |  program, aarch64  |  821a2b5989360435

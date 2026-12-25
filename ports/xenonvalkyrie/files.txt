@@ -1,0 +1,22 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+xenonvalkyrie/gamedata/splash.png  |  200 KB  |  png  |  032685c6b8ec11f4
+xenonvalkyrie/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+xenonvalkyrie/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+xenonvalkyrie/libs/libcrypto.so.1.1  |  1.7 MB  |  program, armhf  |  beb539437ad90e6c
+xenonvalkyrie/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+xenonvalkyrie/xenonvalkyrie.apk  |  15.2 MB  |  archive of 1134 files  |  89274c3dddeac9c8
+xenonvalkyrie/xenonvalkyrie.apk > lib/armeabi-v7a/libadcolony.so  |  69 KB  |  program, armhf  |  ebf75224b1585c4e
+xenonvalkyrie/xenonvalkyrie.apk > lib/armeabi-v7a/libjs.so  |  914 KB  |  program, armhf  |  5eb5b2609d7f5402
+xenonvalkyrie/xenonvalkyrie.apk > lib/armeabi-v7a/libopenal.so  |  282 KB  |  program, armhf  |  1be397415ad16652
+xenonvalkyrie/xenonvalkyrie.apk > lib/armeabi-v7a/libyoyo.so  |  4.2 MB  |  program, armhf  |  9f3d582c2fe67a25
+xenonvalkyrie/xenonvalkyrie.apk > lib/armeabi/libadcolony.so  |  77 KB  |  program, armhf  |  e0084e9902bc1eb5
+xenonvalkyrie/xenonvalkyrie.apk > lib/armeabi/libjs.so  |  1018 KB  |  program, armhf  |  7c6e96eae32f64c1
+xenonvalkyrie/xenonvalkyrie.apk > lib/armeabi/libopenal.so  |  306 KB  |  program, armhf  |  65c4c4a14b567793
+xenonvalkyrie/xenonvalkyrie.apk > lib/armeabi/libyoyo.so  |  4.4 MB  |  program, armhf  |  ed0148015ba36c38
+xenonvalkyrie/xenonvalkyrie.apk > lib/mips/libopenal.so  |  405 KB  |  program, mips  |  5a534ddb6c87bf9d
+xenonvalkyrie/xenonvalkyrie.apk > lib/mips/libyoyo.so  |  6.1 MB  |  program, mips  |  84b1e4ce9520c012
+xenonvalkyrie/xenonvalkyrie.apk > lib/x86/libadcolony.so  |  97 KB  |  program, x86  |  b87f58f62b96ae42
+xenonvalkyrie/xenonvalkyrie.apk > lib/x86/libjs.so  |  1.5 MB  |  program, x86  |  2e5e877e34c6a02b
+xenonvalkyrie/xenonvalkyrie.apk > lib/x86/libopenal.so  |  310 KB  |  program, x86  |  13d4439cbd77fc44
+xenonvalkyrie/xenonvalkyrie.apk > lib/x86/libyoyo.so  |  5.4 MB  |  program, x86  |  d67dd858a4ea43e8
+xenonvalkyrie/xenonvalkyrie.screenshot.png  |  46 KB  |  png  |  34a506595cbf3bf4

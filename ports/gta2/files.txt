@@ -1,0 +1,8 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+gta2/gta2-lan.aarch64  |  2.2 MB  |  program, aarch64  |  9d07d0eca35a7ef8
+gta2/gta2-online.aarch64  |  2.7 MB  |  program, aarch64  |  44422a93f38fb09a
+gta2/gta2.aarch64  |  1.5 MB  |  program, aarch64  |  f32e7dacef974df0
+gta2/tools/iss_extract  |  14 KB  |  program, aarch64  |  9dc89aea6eae13d2
+gta2/tools/libunshield.so.1  |  51 KB  |  program, aarch64  |  0c6436ad9554ac75
+gta2/tools/libz.so.1  |  102 KB  |  program, aarch64  |  8cd4dd1e893bc671
+gta2/tools/unshield  |  28 KB  |  program, aarch64  |  ed5079e6f9fadb83

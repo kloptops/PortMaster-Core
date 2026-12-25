@@ -1,0 +1,91 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+asylum/Ego/Backfile  |  428 bytes  |  data  |  f7d7ca33dfacd94a
+asylum/Ego/Brain  |  18 KB  |  data  |  ae6c48465e016d67
+asylum/Ego/FSPAliens  |  3 KB  |  data  |  bb3f400c3e5351d8
+asylum/Ego/FSPBlocks  |  26 KB  |  data  |  82571fa32d2b98c2
+asylum/Ego/Music1  |  6 KB  |  data  |  a177bf0736844b48
+asylum/Ego/Music2  |  5 KB  |  data  |  16adbc4c3da78a87
+asylum/Ego/Neurons/Backfile  |  429 bytes  |  data  |  f3a8b8deadbc8cb1
+asylum/Ego/Neurons/Cell1  |  347 bytes  |  data  |  5012abaf49ece3a3
+asylum/Ego/Neurons/Cell2  |  1 KB  |  data  |  2a3f8c35f5c109ac
+asylum/Ego/Neurons/Cell3  |  250 bytes  |  data  |  b82d21d865bf7f47
+asylum/Ego/Neurons/Cell4  |  375 bytes  |  data  |  c69b157758f96c97
+asylum/Ego/Neurons/Cell5  |  410 bytes  |  data  |  53fc8803e3ffe003
+asylum/Ego/Neurons/Cell6  |  3 KB  |  data  |  94ed40783477a7d2
+asylum/Ego/Neurons/Cell7  |  373 bytes  |  data  |  b0964249c8b3a4c6
+asylum/Ego/Neurons/Cell8  |  850 bytes  |  data  |  98d6069fa425857d
+asylum/Id/Backfile  |  296 bytes  |  data  |  747eb1c65cabe5ee
+asylum/Id/Brain  |  18 KB  |  data  |  31b4465a207680ec
+asylum/Id/FSPAliens  |  4 KB  |  data  |  998dcadea38b363d
+asylum/Id/FSPBlocks  |  23 KB  |  data  |  bbba2ca90f3098ec
+asylum/Id/Music1  |  6 KB  |  data  |  6a58567b21f2053b
+asylum/Id/Music2  |  12 KB  |  data  |  4899abba529f652b
+asylum/Id/Neurons/Backfile  |  144 bytes  |  data  |  79b8414b4d6712f3
+asylum/Id/Neurons/Cell1  |  3 KB  |  data  |  ffa751f35693ddad
+asylum/Id/Neurons/Cell2  |  3 KB  |  data  |  72fe1f332a433867
+asylum/Id/Neurons/Cell3  |  2 KB  |  data  |  010bf7064fbb1001
+asylum/Id/Neurons/Cell4  |  2 KB  |  data  |  c0e4b10ff10ece50
+asylum/Id/Neurons/Cell5  |  2 KB  |  data  |  8e7e1f0e0d3b8f3e
+asylum/Id/Neurons/Cell6  |  2 KB  |  data  |  e40ca5d85426061a
+asylum/Id/Neurons/Cell7  |  3 KB  |  data  |  0ba58fd7e58d0995
+asylum/Id/Neurons/Cell8  |  3 KB  |  data  |  3cd2826840c3217b
+asylum/Psyche/Backfile  |  626 bytes  |  data  |  5d1e8351878847f1
+asylum/Psyche/Brain  |  18 KB  |  data  |  afb80b4a16586cf4
+asylum/Psyche/FSPAliens  |  4 KB  |  data  |  ba3b75f7e8b5774a
+asylum/Psyche/FSPBlocks  |  28 KB  |  data  |  65be70533cab8c5a
+asylum/Psyche/Music1  |  11 KB  |  data  |  a9417659eb07a290
+asylum/Psyche/Music2  |  8 KB  |  data  |  9b33a2313e90aa8a
+asylum/Psyche/Neurons/Backfile  |  553 bytes  |  data  |  d6bc275ec70b023c
+asylum/Psyche/Neurons/Cell1  |  3 KB  |  data  |  b9d520c19cd3ee31
+asylum/Psyche/Neurons/Cell2  |  3 KB  |  data  |  f86e2a6b0a1da340
+asylum/Psyche/Neurons/Cell3  |  3 KB  |  data  |  6058f14efe6d1cb0
+asylum/Psyche/Neurons/Cell4  |  3 KB  |  data  |  fc79531441fd2fac
+asylum/Psyche/Neurons/Cell5  |  3 KB  |  data  |  35765b52fbc5f8c9
+asylum/Psyche/Neurons/Cell6  |  4 KB  |  data  |  5ec35c9933627fc4
+asylum/Psyche/Neurons/Cell7  |  2 KB  |  data  |  2c07f189881d0983
+asylum/Psyche/Neurons/Cell8  |  3 KB  |  data  |  b8c555883bbb29e5
+asylum/Resources/Backfile  |  2 KB  |  data  |  56f718c544b1f40b
+asylum/Resources/Boardfile  |  9 KB  |  data  |  5707ef8f5479b58d
+asylum/Resources/ChatScreen  |  19 KB  |  data  |  54cf9df56180606f
+asylum/Resources/FSPBloke  |  28 KB  |  data  |  53424f6da7967fda
+asylum/Resources/FSPChars  |  28 KB  |  data  |  25f105307f8cc89b
+asylum/Resources/FSPExplo  |  28 KB  |  data  |  8c91ae24b8810b6e
+asylum/Resources/GameScreen  |  18 KB  |  data  |  3cc7332a6948f193
+asylum/Resources/Music1  |  7 KB  |  data  |  4fc29da720095d82
+asylum/Resources/Music2  |  3 KB  |  data  |  dfb27b7c3f67f8bf
+asylum/Voices/AtomExplo  |  16 KB  |  data  |  44a5dec5d1bc5b68
+asylum/Voices/BassDrum  |  2 KB  |  data  |  7d95bf291cef51db
+asylum/Voices/BassHollow  |  4 KB  |  data  |  96c0a74665c910b5
+asylum/Voices/BigZap  |  4 KB  |  data  |  4bf5f36e0501e825
+asylum/Voices/Bonus  |  2 KB  |  data  |  03ba4281df301d68
+asylum/Voices/Cannon  |  2 KB  |  data  |  208ac66cc9828f33
+asylum/Voices/Cymbal  |  5 KB  |  data  |  ced0b4774658c4ce
+asylum/Voices/Dome  |  4 KB  |  data  |  2006b01a2ef8d33f
+asylum/Voices/Explo  |  8 KB  |  data  |  2f7a8bff0652cb95
+asylum/Voices/Hiss  |  8 KB  |  data  |  a5c171a3bcddc2e3
+asylum/Voices/Jump  |  8 KB  |  data  |  206a4b51be641eac
+asylum/Voices/NasalBass  |  4 KB  |  data  |  42b354d5f61b98a9
+asylum/Voices/NasalStr  |  4 KB  |  data  |  e1e39c68b37ae172
+asylum/Voices/Organ  |  8 KB  |  data  |  331807f0a9f16c87
+asylum/Voices/Plink  |  4 KB  |  data  |  7b8b5aa085522ce7
+asylum/Voices/PlinkHard  |  2 KB  |  data  |  901bc18a16730fe2
+asylum/Voices/Raver  |  4 KB  |  data  |  89974e5d39564e2a
+asylum/Voices/Rocket  |  4 KB  |  data  |  3035370e3508f099
+asylum/Voices/SmallZap  |  4 KB  |  data  |  fc6be81b820c02b8
+asylum/Voices/Snare  |  3 KB  |  data  |  87e3e0ad5c59acb9
+asylum/Voices/Stunned  |  8 KB  |  data  |  0c6a2f6769cdbd4d
+asylum/asylum  |  186 KB  |  program, aarch64  |  df050896b997131d
+asylum/asylum.LICENSE  |  34 KB  |  license  |  8ceb4b9ee5adedde
+asylum/gl4es.aarch64/libGL.so.1  |  2.0 MB  |  program, aarch64  |  37927976ab5d8fb3
+asylum/libs.aarch64/libFLAC.so.8  |  202 KB  |  program, aarch64  |  fb84a504580e16a6
+asylum/libs.aarch64/libGLU.so.1  |  395 KB  |  program, aarch64  |  e05a487fbf7de78d
+asylum/libs.aarch64/libSDL-1.2.so.0  |  214 KB  |  program, aarch64  |  30c7029072cfbb3b
+asylum/libs.aarch64/libSDL_mixer-1.2.so.0  |  186 KB  |  program, aarch64  |  c303132c30d36582
+asylum/libs.aarch64/libfluidsynth.so.2  |  446 KB  |  program, aarch64  |  b73e010fecf9076b
+asylum/libs.aarch64/libinstpatch-1.0.so.2  |  755 KB  |  program, aarch64  |  4f9732032cf53c1a
+asylum/libs.aarch64/libjack.so.0  |  292 KB  |  program, aarch64  |  d3d680f11545428b
+asylum/libs.aarch64/libmad.so.0  |  122 KB  |  program, aarch64  |  bebe6276f539c0c0
+asylum/libs.aarch64/libmikmod.so.3  |  243 KB  |  program, aarch64  |  f6d652f2e4bd8907
+asylum/libs.aarch64/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+asylum/libs.aarch64/libreadline.so.8  |  312 KB  |  program, aarch64  |  170e852880b40c44
+asylum/libs.aarch64/libtinfo.so.6  |  183 KB  |  program, aarch64  |  0f7959c5e83412fd

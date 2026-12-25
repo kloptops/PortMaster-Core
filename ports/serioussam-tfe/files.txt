@@ -1,0 +1,103 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+sstfe/Bin/libEntities.so  |  2.5 MB  |  program, armhf  |  86ee53e5e310cd45
+sstfe/Bin/libGame.so  |  273 KB  |  program, armhf  |  0a91d0520ec9bf74
+sstfe/Bin/libShaders.so  |  40 KB  |  program, armhf  |  0871791470e116fc
+sstfe/Bin/libamp11lib.so  |  99 KB  |  program, armhf  |  bea38eba3fe055d7
+sstfe/Bin/libs/libFLAC.so  |  133 KB  |  program, armhf  |  9d7b57d0ad233b7c
+sstfe/Bin/libs/libFLAC.so.8  |  133 KB  |  program, armhf  |  9d7b57d0ad233b7c
+sstfe/Bin/libs/libFLAC.so.8.3.0  |  133 KB  |  program, armhf  |  9d7b57d0ad233b7c
+sstfe/Bin/libs/libogg.so  |  25 KB  |  program, armhf  |  3dd2a3a7de8ef3fe
+sstfe/Bin/libs/libogg.so.0  |  25 KB  |  program, armhf  |  3dd2a3a7de8ef3fe
+sstfe/Bin/libs/libogg.so.0.8.4  |  25 KB  |  program, armhf  |  3dd2a3a7de8ef3fe
+sstfe/Bin/libs/libvorbis.so  |  129 KB  |  program, armhf  |  e98d98a10d3e6d40
+sstfe/Bin/libs/libvorbis.so.0  |  129 KB  |  program, armhf  |  e98d98a10d3e6d40
+sstfe/Bin/libs/libvorbis.so.0.4.8  |  129 KB  |  program, armhf  |  e98d98a10d3e6d40
+sstfe/Bin/libs/libvorbisenc.so  |  517 KB  |  program, armhf  |  0b4f2b772ba6b7f0
+sstfe/Bin/libs/libvorbisenc.so.2  |  517 KB  |  program, armhf  |  0b4f2b772ba6b7f0
+sstfe/Bin/libs/libvorbisenc.so.2.0.11  |  517 KB  |  program, armhf  |  0b4f2b772ba6b7f0
+sstfe/Bin/libs/libvorbisfile.so  |  25 KB  |  program, armhf  |  7a12021ffdc1b340
+sstfe/Bin/libs/libvorbisfile.so.3  |  25 KB  |  program, armhf  |  7a12021ffdc1b340
+sstfe/Bin/libs/libvorbisfile.so.3.3.7  |  25 KB  |  program, armhf  |  7a12021ffdc1b340
+sstfe/Bin/libs/libvorbisidec.so  |  18 bytes  |  so  |  6d4e0690df9f3f0e
+sstfe/Bin/libs/libvorbisidec.so.1  |  108 KB  |  program, armhf  |  4221e8896033e6cc
+sstfe/Bin/libs/libz.so.1  |  105 KB  |  program, armhf  |  95634faf17b8cdaf
+sstfe/Bin/ssam-tfe  |  2.8 MB  |  program, armhf  |  88903de9d4dd5267
+sstfe/Controls/00-Default.ctl  |  5 KB  |  ctl  |  2fa25cb7df1d390c
+sstfe/Controls/00-Default.des  |  63 bytes  |  des  |  6ad5bf2dda4e8561
+sstfe/Controls/01-Keyboard.ctl  |  5 KB  |  ctl  |  032097e9e1810c04
+sstfe/Controls/01-Keyboard.des  |  43 bytes  |  des  |  97c48c6a1ee9516d
+sstfe/Controls/02-PantherXL.ctl  |  5 KB  |  ctl  |  3e3762f5cdc27c8d
+sstfe/Controls/02-PantherXL.des  |  45 bytes  |  des  |  95d3be29ac2d0ce8
+sstfe/Controls/03-Wingman Extreme.ctl  |  5 KB  |  ctl  |  7dd92d35e2c19a76
+sstfe/Controls/03-Wingman Extreme.des  |  56 bytes  |  des  |  cdffb3933b46c3bb
+sstfe/Controls/04-Wingman GamePad.ctl  |  5 KB  |  ctl  |  4d648dad53400613
+sstfe/Controls/04-Wingman GamePad.des  |  71 bytes  |  des  |  248348688cc9b671
+sstfe/Controls/05-2nd Mouse.ctl  |  5 KB  |  ctl  |  fc9c82c7d0f025b7
+sstfe/Controls/05-2nd Mouse.des  |  57 bytes  |  des  |  da9166a1728262d1
+sstfe/Controls/10-DEN.ctl  |  5 KB  |  ctl  |  de72baeab85f1077
+sstfe/Controls/10-DEN.des  |  48 bytes  |  des  |  ea755ba53e4e45a8
+sstfe/Controls/Controls0.ctl  |  5 KB  |  ctl  |  cab6f6d83b71cbe0
+sstfe/Controls/Controls1.ctl  |  5 KB  |  ctl  |  8a6c2b9bef2de2ed
+sstfe/Controls/Controls2.ctl  |  5 KB  |  ctl  |  8a6c2b9bef2de2ed
+sstfe/Controls/Controls3.ctl  |  5 KB  |  ctl  |  8a6c2b9bef2de2ed
+sstfe/Controls/Controls4.ctl  |  5 KB  |  ctl  |  8a6c2b9bef2de2ed
+sstfe/Controls/Controls5.ctl  |  5 KB  |  ctl  |  8a6c2b9bef2de2ed
+sstfe/Controls/Controls6.ctl  |  5 KB  |  ctl  |  8a6c2b9bef2de2ed
+sstfe/Controls/Controls7.ctl  |  5 KB  |  ctl  |  8a6c2b9bef2de2ed
+sstfe/Controls/System/Common.ctl  |  3 KB  |  ctl  |  e99388267fcb4a23
+sstfe/Data/Default.ifr  |  92 KB  |  ifr  |  71a1ab736d47750b
+sstfe/Data/Defaults/WorldEditor.reg  |  6 KB  |  reg  |  d41bc9e7213747e9
+sstfe/Data/Logitech.ifr  |  86 KB  |  ifr  |  af9c8936ca57cdec
+sstfe/Data/NoCRC.lst  |  60 bytes  |  lst  |  7eb393d5ad836589
+sstfe/Data/SeriousSam.gms  |  709 bytes  |  gms  |  20406eb5a6bcbef9
+sstfe/Data/Var/DefaultPlayer.var  |  11 bytes  |  var  |  b7a616f40a6b9aad
+sstfe/Data/Var/Sam_Version.var  |  6 bytes  |  var  |  4d96de4d273d88b3
+sstfe/Demos/auto-demo0001.dem  |  1.0 MB  |  dem  |  326cd80649e385cc
+sstfe/Demos/auto-demo0001.des  |  23 bytes  |  des  |  ee02dba02351c2e8
+sstfe/Demos/auto-demo0001Tbn.tex  |  48 KB  |  tex  |  db1b22851b8f2edb
+sstfe/Demos/auto-demo0002.dem  |  522 KB  |  dem  |  e910b90dfa12aea4
+sstfe/Demos/auto-demo0002.des  |  5 bytes  |  des  |  544a557f0c84d74c
+sstfe/Demos/auto-demo0002Tbn.tex  |  48 KB  |  tex  |  50f3715ea7588ae1
+sstfe/Demos/auto-demo0003.dem  |  643 KB  |  dem  |  6d16a3545898da59
+sstfe/Demos/auto-demo0003.des  |  17 bytes  |  des  |  990b9e0afd09719c
+sstfe/Demos/auto-demo0003Tbn.tex  |  48 KB  |  tex  |  87ebb5297aee07ee
+sstfe/Demos/auto-demoMP0001.dem  |  1.6 MB  |  dem  |  2b03d9d63d875ad1
+sstfe/Demos/auto-demoMP0001.des  |  17 bytes  |  des  |  3f4419e320ac3071
+sstfe/Demos/auto-demoMP0001Tbn.tex  |  48 KB  |  tex  |  d5e62dac6d1d7216
+sstfe/Demos/auto-demoMP0002.dem  |  3.7 MB  |  dem  |  0b90ede2ef29dd7e
+sstfe/Demos/auto-demoMP0002.des  |  28 bytes  |  des  |  16ac5f10243393eb
+sstfe/Demos/auto-demoMP0002Tbn.tex  |  48 KB  |  tex  |  cd924c5a85ba124c
+sstfe/Help/seriouseditorcontext.hlk  |  40 bytes  |  hlk  |  cc06359d4d930958
+sstfe/Mods/SeriousSam.des  |  32 bytes  |  des  |  78f887acd35a2866
+sstfe/Mods/SeriousSam/BaseBrowseInclude.lst  |  3 bytes  |  lst  |  45549a9ffd9963f8
+sstfe/Mods/SeriousSam/BaseWriteInclude.lst  |  3 bytes  |  lst  |  45549a9ffd9963f8
+sstfe/Mods/SeriousSamTbn.tex  |  48 KB  |  tex  |  7b00f09526b09645
+sstfe/Mods/XPLUS.des  |  22 bytes  |  des  |  f98870bdc30dfb10
+sstfe/Mods/XPLUSTbn.tex  |  1.0 MB  |  tex  |  2fe021d493774df8
+sstfe/SE1_10b.gro  |  2.7 MB  |  archive of 105 files  |  4760cda33dc6d927
+sstfe/SE1_minimum.gro  |  3.9 MB  |  archive of 133 files  |  4b68cef6c2d5044c
+sstfe/Scripts/CustomOptions/GFX-AdvancedRendering.des  |  70 bytes  |  des  |  aaedfdd90b6f50a4
+sstfe/Scripts/CustomOptions/HUD-Options.des  |  58 bytes  |  des  |  cddb0520df4e097b
+sstfe/Scripts/CustomOptions/NET-PredictionOptions.des  |  76 bytes  |  des  |  03e8dc101e1d4dce
+sstfe/Scripts/GLSettings/GLSettings.lst  |  4 KB  |  lst  |  2fc555a40bdc3f00
+sstfe/Scripts/NetSettings/128k-DSL.des  |  42 bytes  |  des  |  5bc97319cb6b9ce4
+sstfe/Scripts/NetSettings/1mb-Cable.des  |  49 bytes  |  des  |  0c90d2b8398eb7c4
+sstfe/Scripts/NetSettings/256k-DSL.des  |  43 bytes  |  des  |  06ccfcff650b78b4
+sstfe/Scripts/NetSettings/2mb-Cable.des  |  52 bytes  |  des  |  e0df2c363042b891
+sstfe/Scripts/NetSettings/33.6k-Dialup.des  |  70 bytes  |  des  |  dc1e5a26598c5f70
+sstfe/Scripts/NetSettings/3mb-Cable.des  |  56 bytes  |  des  |  4e723ea32dfb6bcc
+sstfe/Scripts/NetSettings/512k-DSL.des  |  46 bytes  |  des  |  9bdda18417126581
+sstfe/Scripts/NetSettings/56-normal.des  |  83 bytes  |  des  |  e2139075719d6f7e
+sstfe/Scripts/NetSettings/56k-Dialup.des  |  34 bytes  |  des  |  e4d907514ef1d620
+sstfe/Scripts/NetSettings/56k-quality.des  |  94 bytes  |  des  |  6fbcef1ef43b5483
+sstfe/Scripts/NetSettings/5mb-Fiber.des  |  59 bytes  |  des  |  30f1e762cfbee46f
+sstfe/Scripts/NetSettings/64k-ISDN.des  |  36 bytes  |  des  |  8ac7d2519a3416b1
+sstfe/Scripts/NetSettings/768k-DSL.des  |  49 bytes  |  des  |  fa828e703f2747ac
+sstfe/Scripts/NetSettings/DSLCable.des  |  63 bytes  |  des  |  65c0ec944d42dae2
+sstfe/Scripts/NetSettings/ISDN.des  |  30 bytes  |  des  |  0b86af5027bdcc6a
+sstfe/Scripts/NetSettings/LAN.des  |  40 bytes  |  des  |  fae3c5c310cf5f7f
+sstfe/Scripts/NetSettings/OldModem.des  |  62 bytes  |  des  |  89dcca2da0e51cf1
+sstfe/VirtualTrees/BasicVirtualTree.vrt  |  5 KB  |  vrt  |  3643d29be8e37b5b
+sstfe/gl4es/libEGL.so.1  |  18 KB  |  program, armhf  |  376a9d9c6ef2ceb5
+sstfe/gl4es/libGL.so.1  |  1.4 MB  |  program, armhf  |  086d0a598051488a
+sstfe/serioussam.png  |  16 KB  |  png  |  e12fdccc0ffbbd64

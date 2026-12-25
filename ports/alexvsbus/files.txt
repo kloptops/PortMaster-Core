@@ -1,0 +1,19 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+alexvsbus/alexvsbus.aarch64  |  911 KB  |  program, aarch64  |  98a8a16149ef41a3
+alexvsbus/assets/bgm1.xm  |  23 KB  |  xm  |  4832db7e6d6ec107
+alexvsbus/assets/bgm2.xm  |  23 KB  |  xm  |  d45d03f8ec62d3f2
+alexvsbus/assets/bgm3.xm  |  22 KB  |  xm  |  9594dbdb4902a5e6
+alexvsbus/assets/bgmtitle.xm  |  25 KB  |  xm  |  ca4eb388daad4199
+alexvsbus/assets/coin.wav  |  17 KB  |  wav  |  dca5780c5d70e908
+alexvsbus/assets/crate.wav  |  22 KB  |  wav  |  96a1fc65b1ad4b76
+alexvsbus/assets/error.wav  |  86 KB  |  wav  |  49d6f06773605800
+alexvsbus/assets/fall.wav  |  65 KB  |  wav  |  915275f8e3f17dcc
+alexvsbus/assets/gfx.png  |  25 KB  |  png  |  348caf729254876f
+alexvsbus/assets/hit.wav  |  22 KB  |  wav  |  723a53f254f2afe7
+alexvsbus/assets/hole.wav  |  22 KB  |  wav  |  91efbbeeaa7d7d9f
+alexvsbus/assets/respawn.wav  |  22 KB  |  wav  |  18a6fa157ff56bf2
+alexvsbus/assets/score.wav  |  22 KB  |  wav  |  6aea92790e2edb26
+alexvsbus/assets/select.wav  |  22 KB  |  wav  |  3cf6fa059c84c500
+alexvsbus/assets/slip.wav  |  22 KB  |  wav  |  684e1b02e9851963
+alexvsbus/assets/spring.wav  |  43 KB  |  wav  |  7af36447e9a75e38
+alexvsbus/assets/time.wav  |  22 KB  |  wav  |  b03679d874c1c491

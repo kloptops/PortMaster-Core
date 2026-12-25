@@ -1,0 +1,9 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+Exhumed/conf/pcexhumed/grpfiles.cache  |  42 bytes  |  cache  |  acff9ae41ad6076a
+Exhumed/conf/pcexhumed/pcexhumed.cfg.1analog  |  5 KB  |  1analog  |  4ae96f47885e7923
+Exhumed/conf/pcexhumed/pcexhumed.cfg.2analog  |  5 KB  |  2analog  |  c87b50d46f4e0033
+Exhumed/lib/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+Exhumed/lib/libatomic.so.1  |  30 KB  |  program, aarch64  |  c20e32ba1b22f3ed
+Exhumed/lib/libogg.so.0  |  30 KB  |  program, aarch64  |  44490dd63c36d867
+Exhumed/pcexhumed  |  1.3 MB  |  program, aarch64  |  aecf5e1acc4121ee
+Exhumed/place your STUFF.DAT DEMO.VCR and BOOT.MOV files here  |  635 bytes  |  mov files here  |  dfba7c428339afc8

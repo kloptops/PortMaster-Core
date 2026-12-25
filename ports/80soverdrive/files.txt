@@ -1,0 +1,21 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+80soverdrive/gl4es/libEGL.so.1  |  26 KB  |  program, aarch64  |  287d8fd88704c242
+80soverdrive/gl4es/libGL.so.1  |  1.2 MB  |  program, aarch64  |  2d4dd48c8255c6fa
+80soverdrive/libs/libfmod.so  |  1.2 MB  |  program, aarch64  |  da0af80dbd4055e3
+80soverdrive/libs/libfmod.so.13.6  |  1.2 MB  |  program, aarch64  |  da0af80dbd4055e3
+80soverdrive/libs/libfmodstudio.so  |  1.2 MB  |  program, aarch64  |  bc3f3364ef15e273
+80soverdrive/libs/libfmodstudio.so.13.6  |  1.2 MB  |  program, aarch64  |  bc3f3364ef15e273
+80soverdrive/licenses/fmod_sdl.LICENSE  |  1 KB  |  license  |  2c30ca2e12c75707
+80soverdrive/licenses/gl4es.LICENSE  |  1 KB  |  license  |  69a3049c77abd886
+80soverdrive/licenses/mono.LICENSE  |  72 KB  |  license  |  844242559dbdb96c
+80soverdrive/patch/ChaiFoxes.FMODAudio.Desktop.dll.config  |  324 bytes  |  config  |  b4a1aa0f57cc0c32
+80soverdrive/patch/MonoGame.Framework.dll.config  |  683 bytes  |  config  |  025b0cc0b10c5428
+80soverdrive/patch/OverdriveFmodHelper.dll  |  6 KB  |  Windows program  |  d2d3551bafd6d03b
+80soverdrive/patch/chaifoxes.xdelta  |  40 KB  |  xdelta  |  844ff7bfd4c2042d
+80soverdrive/patch/exe.xdelta  |  179 KB  |  xdelta  |  5fa70f828300d92d
+80soverdrive/patch/patches/FmodHeaderPatcher.cs  |  3 KB  |  cs  |  65a645aa49084a54
+80soverdrive/patch/patches/OverdriveFmodHelper.cs  |  4 KB  |  cs  |  6a99deed707d0bea
+80soverdrive/patch/patches/OverdriveSteamPatcher.cs  |  9 KB  |  cs  |  e59ed5356b572f0d
+80soverdrive/patch/patches/PatchPad.cs  |  4 KB  |  cs  |  629da62861933f3b
+80soverdrive/patch/patches/ResizablePatcher.cs  |  4 KB  |  cs  |  01d4f9aa26b61a6d
+80soverdrive/patch/patchscript.bash  |  2 KB  |  script  |  406fe3985456d571

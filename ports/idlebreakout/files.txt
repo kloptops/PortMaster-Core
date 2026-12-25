@@ -1,0 +1,15 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+idlebreakout/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+idlebreakout/idlebreakout.port  |  2.2 MB  |  archive of 1 file  |  8aaaefabafe064c8
+idlebreakout/idlebreakout.port > lib/arm64-v8a/libyoyo.so  |  5.7 MB  |  program, aarch64  |  c271c3616a336ae1
+idlebreakout/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+idlebreakout/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+idlebreakout/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+idlebreakout/lib/arm64-v8a/libstdc++.so  |  5 KB  |  Android program, aarch64  |  b734556400c11b18
+idlebreakout/libs/findlib  |  13 KB  |  program, aarch64  |  4021f5209d44efac
+idlebreakout/libs/libX11.so.6  |  1.2 MB  |  program, aarch64  |  53e9b754d4c053f8
+idlebreakout/libs/libXau.so.6  |  14 KB  |  program, aarch64  |  eda1406d1eff7c70
+idlebreakout/libs/libXdmcp.so.6  |  22 KB  |  program, aarch64  |  0f32b817e0bcecd7
+idlebreakout/libs/libbsd.so.0  |  86 KB  |  program, aarch64  |  db1a155fe53084c1
+idlebreakout/libs/libxcb.so.1  |  150 KB  |  program, aarch64  |  aa47e6d5cf39fac5
+idlebreakout/libs/sdl_cursor.so  |  30 KB  |  program, aarch64  |  685cfbb5ae6e7e67

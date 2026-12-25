@@ -1,0 +1,16 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+carniforest/carniforest.port  |  7.4 MB  |  archive of 6 files  |  3623efc766eabcb0
+carniforest/carniforest.port > lib/arm64-v8a/libc++_shared.so  |  969 KB  |  program, aarch64  |  ef50b47c713cf777
+carniforest/carniforest.port > lib/arm64-v8a/libyoyo.so  |  8.5 MB  |  program, aarch64  |  766bbe50308fc621
+carniforest/carniforest.port > lib/armeabi-v7a/libc++_shared.so  |  587 KB  |  program, armhf  |  7fd089d33cb1ec18
+carniforest/carniforest.port > lib/armeabi-v7a/libyoyo.so  |  7.4 MB  |  program, armhf  |  0f0a6b0442fb9340
+carniforest/carniforest.port > assets/game.droid  |  852 KB  |  droid  |  a198e019c1938b75
+carniforest/carniforest.port > assets/options.ini  |  40 bytes  |  ini  |  d2b6d2ed327bcec3
+carniforest/gmloadernext.aarch64  |  930 KB  |  program, aarch64  |  5ccdd662626f4fab
+carniforest/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+carniforest/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+carniforest/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+carniforest/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+carniforest/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+carniforest/lib/libzip.so.4  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+carniforest/licences/LICENSE.CARNIFOREST.png  |  115 KB  |  png  |  3ff00cf99d189eee

@@ -1,0 +1,14 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+russiansubwaydogs/assets/splash.png  |  197 KB  |  png  |  4be1f8457af1cae8
+russiansubwaydogs/game.port  |  6.7 MB  |  archive of 4 files  |  552521fd87b63c36
+russiansubwaydogs/game.port > lib/arm64-v8a/libc++_shared.so  |  1003 KB  |  program, aarch64  |  dfdbbc6d633d7d77
+russiansubwaydogs/game.port > lib/arm64-v8a/libyoyo.so  |  8.7 MB  |  program, aarch64  |  46c42206c42fe490
+russiansubwaydogs/game.port > lib/armeabi-v7a/libc++_shared.so  |  587 KB  |  program, armhf  |  7fd089d33cb1ec18
+russiansubwaydogs/game.port > lib/armeabi-v7a/libyoyo.so  |  7.4 MB  |  program, armhf  |  0f0a6b0442fb9340
+russiansubwaydogs/gmloadernext.aarch64  |  1.1 MB  |  program, aarch64  |  419b9c51bb75c6e1
+russiansubwaydogs/lib/arm64-v8a/libc++_shared.so  |  969 KB  |  Android program, aarch64  |  bf739ae1887a36fe
+russiansubwaydogs/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  15061410fde09bd4
+russiansubwaydogs/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4d2025dfc1297c89
+russiansubwaydogs/lib/arm64-v8a/libstdc++.so  |  5 KB  |  Android program, aarch64  |  b734556400c11b18
+russiansubwaydogs/lib/libgmlvideo-ffmpeg.so  |  4.0 MB  |  program, aarch64  |  1c1d205d8a9ce35c
+russiansubwaydogs/tools/gmtoolkit.aarch64  |  3.1 MB  |  program, aarch64  |  1cf5e9d33cee04fc

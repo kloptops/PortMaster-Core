@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+hode/gamedata/heartofdarknessdoscdexample.png  |  68 KB  |  png  |  872b3c321645f018
+hode/hode  |  593 KB  |  program, aarch64  |  ade22a221f3e48c4

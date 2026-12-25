@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+Megaman/data.pck.gz  |  83.6 MB  |  archive of 1 file  |  190a2fffd61380b3
+Megaman/data.pck.gz > data.pck  |  97.6 MB  |  pck  |  8e957575958cc9ef

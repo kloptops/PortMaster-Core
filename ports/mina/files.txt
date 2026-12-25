@@ -1,0 +1,13 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+mina/bin/machismo  |  691 KB  |  program, aarch64  |  c9c325bf82301574
+mina/libs/libatomic.so.1  |  69 KB  |  program, aarch64  |  62c6faf127660953
+mina/libs/libc++.so.1  |  1.4 MB  |  program, aarch64  |  486088a508de7142
+mina/libs/libc++abi.so.1  |  357 KB  |  program, aarch64  |  652ced6202c7fbea
+mina/libs/libgothic_patches.so  |  4.1 MB  |  program, aarch64  |  8cb36f7668699e77
+mina/libs/libsystem_shim.so  |  128 KB  |  program, aarch64  |  5ddd0ddf5089ee09
+mina/patch/corpus.version  |  2 bytes  |  version  |  f0b5c2c2211c8d67
+mina/patch/patch.bash  |  12 KB  |  script  |  27849abbdfd4fa84
+mina/splash.png  |  65 KB  |  png  |  7b8a8360c663c01b
+mina/tools/airlift  |  11.6 MB  |  program, aarch64  |  77236e3d231eb65b
+mina/tools/cpio  |  158 KB  |  program, aarch64  |  06f0006a390ec6d7
+mina/tools/ycd_extract  |  14 KB  |  program, aarch64  |  38c7c035da92a8d0

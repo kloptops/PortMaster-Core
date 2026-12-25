@@ -1,0 +1,15 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+mazemice/conf/godot/app_userdata/Maze Mice/Settings.1024x768  |  3 KB  |  1024x768  |  0808b771958b00ef
+mazemice/conf/godot/app_userdata/Maze Mice/Settings.1152x864  |  3 KB  |  1152x864  |  84f4de25716a6533
+mazemice/conf/godot/app_userdata/Maze Mice/Settings.1280x720  |  3 KB  |  1280x720  |  cfbe41aa736211cb
+mazemice/conf/godot/app_userdata/Maze Mice/Settings.1280x800  |  3 KB  |  1280x800  |  a1840b8797e2fe19
+mazemice/conf/godot/app_userdata/Maze Mice/Settings.1280x960  |  3 KB  |  1280x960  |  96b6ef5d900e7f8a
+mazemice/conf/godot/app_userdata/Maze Mice/Settings.1920x1080  |  3 KB  |  1920x1080  |  a398f7f86f88caa0
+mazemice/conf/godot/app_userdata/Maze Mice/Settings.1920x1152  |  3 KB  |  1920x1152  |  b080464dbfbff391
+mazemice/conf/godot/app_userdata/Maze Mice/Settings.480x320  |  3 KB  |  480x320  |  e5e7799035ebdecb
+mazemice/conf/godot/app_userdata/Maze Mice/Settings.640x480  |  3 KB  |  640x480  |  8eade8e7d671d9e5
+mazemice/conf/godot/app_userdata/Maze Mice/Settings.720x480  |  3 KB  |  720x480  |  bbc59aa75e8592da
+mazemice/conf/godot/app_userdata/Maze Mice/Settings.720x720  |  3 KB  |  720x720  |  c22372a846d76cb6
+mazemice/conf/godot/app_userdata/Maze Mice/Settings.800x600  |  3 KB  |  800x600  |  6b4caeb5b8c91d83
+mazemice/conf/godot/app_userdata/Maze Mice/Settings.854x480  |  3 KB  |  854x480  |  8225055d854c7b88
+mazemice/conf/godot/app_userdata/Maze Mice/Settings.960x544  |  3 KB  |  960x544  |  494d408f7960fe40

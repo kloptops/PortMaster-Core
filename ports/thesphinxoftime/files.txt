@@ -1,0 +1,11 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+thesphinxoftime/ags.aarch64  |  4.0 MB  |  program, aarch64  |  06cc6ef78f2cb0e2
+thesphinxoftime/gamedata/Sphinx.ags  |  18.0 MB  |  ags  |  2bff9712dcc6b6e8
+thesphinxoftime/libs.aarch64/libSDL2_sound.so.2  |  824 KB  |  program, aarch64  |  b9a9e41bec5a492e
+thesphinxoftime/libs.aarch64/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+thesphinxoftime/libs.aarch64/libtheora.so.0  |  262 KB  |  program, aarch64  |  7597d73a0e718073
+thesphinxoftime/license/ags.LICENSE  |  9 KB  |  license  |  1d19d625ba031d11
+thesphinxoftime/license/libogg.LICENSE  |  1 KB  |  license  |  89ce280bcfcec3f2
+thesphinxoftime/license/libsdl2.LICENSE  |  938 bytes  |  license  |  3bd5e694b23f0ab3
+thesphinxoftime/license/libtheora.LICENSE  |  1 KB  |  license  |  dd80d2d8e7a8dc71
+thesphinxoftime/license/thesphinxoftime.LICENSE.png  |  79 KB  |  png  |  541d05ee9dbe2afe

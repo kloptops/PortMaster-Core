@@ -1,0 +1,11 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+maldita.castilla/gamedata/game.droid  |  47.1 MB  |  droid  |  30821c816eb623af
+maldita.castilla/gamedata/readme.txt  |  743 bytes  |  txt  |  899d543057cba14f
+maldita.castilla/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+maldita.castilla/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+maldita.castilla/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+maldita.castilla/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+maldita.castilla/malditacastilla.apk  |  2.1 MB  |  archive of 3 files  |  b40d646b6d25b34e
+maldita.castilla/malditacastilla.apk > assets/splash.png  |  459 KB  |  png  |  4408666852fa43ea
+maldita.castilla/malditacastilla.apk > lib/armeabi-v7a/libopenal.so  |  274 KB  |  program, armhf  |  cf46ea7ac4f79371
+maldita.castilla/malditacastilla.apk > lib/armeabi-v7a/libyoyo.so  |  3.8 MB  |  program, armhf  |  3f7979df2ff74806

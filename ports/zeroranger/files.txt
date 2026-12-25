@@ -1,0 +1,11 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+zeroranger/gmloadernext.aarch64  |  930 KB  |  program, aarch64  |  c5f1224ba40c62d2
+zeroranger/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+zeroranger/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+zeroranger/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+zeroranger/license/bionic.LICENSE  |  11 KB  |  license  |  51c76f796b6f621d
+zeroranger/license/gmloader-next.LICENSE  |  17 KB  |  license  |  5d05a329bdd65bc1
+zeroranger/splash.png  |  14 KB  |  png  |  6a369001e6224d09
+zeroranger/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829
+zeroranger/zeroranger.port  |  5.7 MB  |  archive of 1 file  |  a861d760e15a0a8b
+zeroranger/zeroranger.port > lib/arm64-v8a/libyoyo.so  |  5.7 MB  |  program, aarch64  |  c271c3616a336ae1

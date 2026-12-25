@@ -1,0 +1,4 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+sadgod/7zzs.aarch64  |  1.9 MB  |  program, armhf  |  85a88142d3fc50c3
+sadgod/patch169.xdelta3  |  7 KB  |  xdelta3  |  694aef1199786489
+sadgod/patch43.xdelta3  |  7 KB  |  xdelta3  |  a45ca5c5a0557d99

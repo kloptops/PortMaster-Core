@@ -1,0 +1,32 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+vnds-love/conf/love/VNDS-LOVE/novels/VNDS Tutorial/background/sunset.jpg  |  61 KB  |  jpg  |  511cdfd9e01e13de
+vnds-love/conf/love/VNDS-LOVE/novels/VNDS Tutorial/default.ttf  |  11 KB  |  ttf  |  9e0c70f711489843
+vnds-love/conf/love/VNDS-LOVE/novels/VNDS Tutorial/icon.jpg  |  17 KB  |  jpg  |  89ca8ffdecd32855
+vnds-love/conf/love/VNDS-LOVE/novels/VNDS Tutorial/script/credits.scr  |  120 bytes  |  scr  |  35916c6d5e452996
+vnds-love/conf/love/VNDS-LOVE/novels/VNDS Tutorial/script/main.scr  |  625 bytes  |  scr  |  e62495cc495c1cdb
+vnds-love/conf/love/VNDS-LOVE/novels/VNDS Tutorial/script/main2.scr  |  103 bytes  |  scr  |  c322435dc992bd04
+vnds-love/vnds.love  |  33 KB  |  archive of 24 files  |  0b02b0e69c8c691f
+vnds-love/vnds.love > event.lua  |  699 bytes  |  lua  |  3891010a8fe1dda7
+vnds-love/vnds.love > debugging.lua  |  591 bytes  |  lua  |  e763e9784f6425ec
+vnds-love/vnds.love > input.lua  |  730 bytes  |  lua  |  6f015ef800eee0cb
+vnds-love/vnds.love > listbox.lua  |  3 KB  |  lua  |  41cec1ad72e32d55
+vnds-love/vnds.love > config.lua  |  2 KB  |  lua  |  b71b6adf54aa149f
+vnds-love/vnds.love > images.lua  |  2 KB  |  lua  |  4db56f0c5e851e5b
+vnds-love/vnds.love > choose.lua  |  496 bytes  |  lua  |  dbcd403a06e84314
+vnds-love/vnds.love > util.lua  |  1 KB  |  lua  |  18d102e8e55edad0
+vnds-love/vnds.love > main.lua  |  6 KB  |  lua  |  b7223dd91b13381d
+vnds-love/vnds.love > conf.lua  |  82 bytes  |  lua  |  bd8a0a3b7366b9a9
+vnds-love/vnds.love > script.lua  |  7 KB  |  lua  |  a7283df1ddb8631a
+vnds-love/vnds.love > menu.lua  |  812 bytes  |  lua  |  f6dfb4d22366595c
+vnds-love/vnds.love > audio.lua  |  3 KB  |  lua  |  387b7a2936792668
+vnds-love/vnds.love > save.lua  |  3 KB  |  lua  |  7b8c386e907041d8
+vnds-love/vnds.love > lib/event.lua  |  2 KB  |  lua  |  7b7a07ef8421d03c
+vnds-love/vnds.love > lib/timer.lua  |  5 KB  |  lua  |  6c0a1f59404f7c1e
+vnds-love/vnds.love > lib/profile.lua  |  4 KB  |  lua  |  a4b1df6dc0dbb508
+vnds-love/vnds.love > lib/json.lua  |  9 KB  |  lua  |  0eaccda57fabc033
+vnds-love/vnds.love > lib/underscore.lua  |  10 KB  |  lua  |  73123533508b2de6
+vnds-love/vnds.love > lib/puremagic.lua  |  20 KB  |  lua  |  73044426436a10a4
+vnds-love/vnds.love > lib/LIP.lua  |  3 KB  |  lua  |  15a77e032b0942c8
+vnds-love/vnds.love > lib/pprint.lua  |  15 KB  |  lua  |  e5aa0618d4a2e439
+vnds-love/vnds.love > text/text_color.lua  |  1 KB  |  lua  |  89e7901ad1ea72ca
+vnds-love/vnds.love > text/text.lua  |  5 KB  |  lua  |  c8d9382c2761fced

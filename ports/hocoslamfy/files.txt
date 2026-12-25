@@ -1,0 +1,48 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+hocoslamfy/data/Bamboo.png  |  55 KB  |  png  |  2f55f1097e55ec80
+hocoslamfy/data/Bee.png  |  12 KB  |  png  |  fe4d3d05cf8870e1
+hocoslamfy/data/Clouds1.png  |  6 KB  |  png  |  72a94f6d3b128da2
+hocoslamfy/data/Clouds2.png  |  5 KB  |  png  |  57c97e2d611762a2
+hocoslamfy/data/Clouds3.png  |  5 KB  |  png  |  930c96cae6de2b0c
+hocoslamfy/data/Crash.png  |  4 KB  |  png  |  9d1bfae0f5ed8285
+hocoslamfy/data/GameOverHeader.png  |  7 KB  |  png  |  7ef55b8760c67157
+hocoslamfy/data/Grass1.png  |  4 KB  |  png  |  78f761af86f45039
+hocoslamfy/data/Grass2.png  |  2 KB  |  png  |  d146fe3dd143c550
+hocoslamfy/data/Grass3.png  |  2 KB  |  png  |  561fd87a1e79d0a7
+hocoslamfy/data/Mountains.png  |  6 KB  |  png  |  cad8214ee86a64c9
+hocoslamfy/data/Sky.png  |  5 KB  |  png  |  f880423c35d68ea1
+hocoslamfy/data/TitleHeader1.png  |  7 KB  |  png  |  59e50c584539f210
+hocoslamfy/data/TitleHeader2.png  |  7 KB  |  png  |  9df3d452a66518ca
+hocoslamfy/data/TitleHeader3.png  |  7 KB  |  png  |  11cb2d1165d99d60
+hocoslamfy/data/TitleHeader4.png  |  7 KB  |  png  |  f1c6963a7f39bfd5
+hocoslamfy/data/TitleHeader5.png  |  7 KB  |  png  |  e2f5dae2933047eb
+hocoslamfy/data/TitleHeader6.png  |  8 KB  |  png  |  16aa6778bf3d8f01
+hocoslamfy/data/TitleHeader7.png  |  8 KB  |  png  |  159e491b8bd5b6c9
+hocoslamfy/data/TitleHeader8.png  |  8 KB  |  png  |  a2c7e40dc4dc01e0
+hocoslamfy/data/bgm.wav  |  16.0 MB  |  wav  |  743cf85cd4e02a9b
+hocoslamfy/data/collision.wav  |  36 KB  |  wav  |  f0b9c1361d49a5a3
+hocoslamfy/data/default.gcw0.desktop  |  215 bytes  |  desktop  |  bee51f6b880b53bc
+hocoslamfy/data/fly.wav  |  2 KB  |  wav  |  b41470589d40082c
+hocoslamfy/data/highscore.wav  |  1.3 MB  |  wav  |  d92312fb1a9bf9f6
+hocoslamfy/data/hocoslamfy.png  |  2 KB  |  png  |  66663fa740f496da
+hocoslamfy/data/pass.wav  |  94 KB  |  wav  |  bfc8c41c2e07c5ca
+hocoslamfy/hocoslamfy  |  48 KB  |  program, aarch64  |  64ec39d14456e6f7
+hocoslamfy/libs/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+hocoslamfy/libs/libSDL-1.2.so  |  278 KB  |  program, aarch64  |  a12a090f2219a9e2
+hocoslamfy/libs/libSDL-1.2.so.0  |  278 KB  |  program, aarch64  |  a12a090f2219a9e2
+hocoslamfy/libs/libSDL-1.2.so.1.2.59  |  278 KB  |  program, aarch64  |  a12a090f2219a9e2
+hocoslamfy/libs/libSDL_image-1.2.so.0  |  58 KB  |  program, aarch64  |  6544d8dec161308a
+hocoslamfy/libs/libSDL_mixer-1.2.so.0  |  186 KB  |  program, aarch64  |  c303132c30d36582
+hocoslamfy/libs/libfluidsynth.so.2  |  446 KB  |  program, aarch64  |  b73e010fecf9076b
+hocoslamfy/libs/libinstpatch-1.0.so.2  |  755 KB  |  program, aarch64  |  4f9732032cf53c1a
+hocoslamfy/libs/libjack.so.0  |  292 KB  |  program, aarch64  |  d3d680f11545428b
+hocoslamfy/libs/libjbig.so.0  |  53 KB  |  program, aarch64  |  1ac901d3a8dc3d15
+hocoslamfy/libs/liblzma.so.5  |  142 KB  |  program, aarch64  |  f7cb072a4ae93a60
+hocoslamfy/libs/libmad.so.0  |  122 KB  |  program, aarch64  |  bebe6276f539c0c0
+hocoslamfy/libs/libmikmod.so.3  |  243 KB  |  program, aarch64  |  f6d652f2e4bd8907
+hocoslamfy/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+hocoslamfy/libs/libreadline.so.8  |  312 KB  |  program, aarch64  |  170e852880b40c44
+hocoslamfy/libs/libtiff.so.5  |  482 KB  |  program, aarch64  |  f377321629192ad0
+hocoslamfy/libs/libtinfo.so.6  |  183 KB  |  program, aarch64  |  0f7959c5e83412fd
+hocoslamfy/libs/libwebp.so.6  |  314 KB  |  program, aarch64  |  d215bc3d2d6450f0
+hocoslamfy/libs/libzstd.so.1  |  578 KB  |  program, aarch64  |  2b6c1b1fedc02c64

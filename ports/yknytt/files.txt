@@ -1,0 +1,19 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+yknytt/YKnytt.arm64  |  39.3 MB  |  program, aarch64  |  7ba0dc699c741f1c
+yknytt/YKnytt.pck  |  190.3 MB  |  pck  |  dc12c4ee1350a0f5
+yknytt/data_YKnytt/Mono/etc/mono/2.0/Browsers/Compat.browser  |  2 KB  |  browser  |  8a1082057ac5681d
+yknytt/data_YKnytt/Mono/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx  |  59 KB  |  aspx  |  751861040b69ea63
+yknytt/data_YKnytt/Mono/etc/mono/2.0/machine.config  |  28 KB  |  config  |  e91782a27fa39fc6
+yknytt/data_YKnytt/Mono/etc/mono/2.0/settings.map  |  3 KB  |  map  |  49c6160f9d54af42
+yknytt/data_YKnytt/Mono/etc/mono/2.0/web.config  |  11 KB  |  config  |  3c1a76a5849074b4
+yknytt/data_YKnytt/Mono/etc/mono/4.0/Browsers/Compat.browser  |  2 KB  |  browser  |  8a1082057ac5681d
+yknytt/data_YKnytt/Mono/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx  |  59 KB  |  aspx  |  751861040b69ea63
+yknytt/data_YKnytt/Mono/etc/mono/4.0/machine.config  |  33 KB  |  config  |  e60aec2c5115d65b
+yknytt/data_YKnytt/Mono/etc/mono/4.0/settings.map  |  3 KB  |  map  |  ce1db1ad8a951207
+yknytt/data_YKnytt/Mono/etc/mono/4.0/web.config  |  18 KB  |  config  |  f1a6416eeedd9d04
+yknytt/data_YKnytt/Mono/etc/mono/4.5/Browsers/Compat.browser  |  2 KB  |  browser  |  8a1082057ac5681d
+yknytt/data_YKnytt/Mono/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx  |  59 KB  |  aspx  |  751861040b69ea63
+yknytt/data_YKnytt/Mono/etc/mono/4.5/machine.config  |  33 KB  |  config  |  ee950004b576fb28
+yknytt/data_YKnytt/Mono/etc/mono/4.5/settings.map  |  3 KB  |  map  |  ce1db1ad8a951207
+yknytt/data_YKnytt/Mono/etc/mono/4.5/web.config  |  18 KB  |  config  |  15a2c7a9242bf54d
+yknytt/data_YKnytt/Mono/etc/mono/browscap.ini  |  305 KB  |  ini  |  4ddd50f31fb968f3

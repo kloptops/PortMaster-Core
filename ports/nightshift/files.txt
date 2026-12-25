@@ -1,0 +1,12 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+nightshift/gamedata/splash.png  |  18 KB  |  png  |  dac780a461a9fe85
+nightshift/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+nightshift/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+nightshift/libs/7zzs  |  1.9 MB  |  program, armhf  |  85a88142d3fc50c3
+nightshift/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+nightshift/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+nightshift/nightshift.apk  |  3.8 MB  |  archive of 4 files  |  e83741cad9580407
+nightshift/nightshift.apk > lib/armeabi/libopenal.so  |  306 KB  |  program, armhf  |  65c4c4a14b567793
+nightshift/nightshift.apk > lib/armeabi/libyoyo.so  |  4.8 MB  |  program, armhf  |  66d8ca12447010ff
+nightshift/nightshift.apk > lib/armeabi-v7a/libopenal.so  |  282 KB  |  program, armhf  |  1be397415ad16652
+nightshift/nightshift.apk > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  0301111c209d2840

@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+musudoku/gamedata/assets/fonts/AtkinsonHyperlegible-Bold.ttf  |  54 KB  |  ttf  |  5a3b0c8cc8ca5451
+musudoku/gamedata/assets/fonts/AtkinsonHyperlegible-Regular.ttf  |  53 KB  |  ttf  |  7fb917c89019896d

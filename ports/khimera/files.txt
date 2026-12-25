@@ -1,0 +1,30 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+khimera/gmlnext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+khimera/khimera.port  |  30.6 MB  |  archive of 23 files  |  7b738fb11d7b4552
+khimera/khimera.port > lib/arm64-v8a/libyoyo.so  |  5.7 MB  |  program, aarch64  |  c271c3616a336ae1
+khimera/khimera.port > assets/bgm_town.ogg  |  1.5 MB  |  ogg  |  874f1126ed2c3acb
+khimera/khimera.port > assets/bgm_title.ogg  |  750 KB  |  ogg  |  6cac47fdc8ae596f
+khimera/khimera.port > assets/bgm_sky.ogg  |  2.0 MB  |  ogg  |  bac10ba908b91e41
+khimera/khimera.port > assets/bgm_prologue.ogg  |  97 KB  |  ogg  |  795bb2e25b0248bf
+khimera/khimera.port > assets/bgm_pirateShip.ogg  |  1.3 MB  |  ogg  |  43e6426db408ab23
+khimera/khimera.port > assets/bgm_oil.ogg  |  947 KB  |  ogg  |  322b746aaab4dbeb
+khimera/khimera.port > assets/bgm_mystery.ogg  |  219 KB  |  ogg  |  5a32e3a14391de67
+khimera/khimera.port > assets/bgm_mountain.ogg  |  918 KB  |  ogg  |  10a1a1e117ff45d2
+khimera/khimera.port > assets/bgm_map.ogg  |  205 KB  |  ogg  |  0a43483f7bbf4203
+khimera/khimera.port > assets/bgm_lab.ogg  |  313 KB  |  ogg  |  c72e12d18bf1f224
+khimera/khimera.port > assets/bgm_intro.ogg  |  1.1 MB  |  ogg  |  8ceff8449c78e0e5
+khimera/khimera.port > assets/bgm_victory.ogg  |  41 KB  |  ogg  |  585fd22880a71e9f
+khimera/khimera.port > assets/bgm_halloween.ogg  |  755 KB  |  ogg  |  2fc3f3ea02df0780
+khimera/khimera.port > assets/bgm_finalBoss.ogg  |  1.2 MB  |  ogg  |  7364e9c6cc88a79e
+khimera/khimera.port > assets/bgm_fairy.ogg  |  1.1 MB  |  ogg  |  348172b3ca36d8b9
+khimera/khimera.port > assets/bgm_credits.ogg  |  1.1 MB  |  ogg  |  3428a85a2884ac64
+khimera/khimera.port > assets/bgm_castle.ogg  |  1.3 MB  |  ogg  |  f490b5abccbc8900
+khimera/khimera.port > assets/bgm_halloweenIntro.ogg  |  869 KB  |  ogg  |  11dd0543c0cb8894
+khimera/khimera.port > assets/bgm_boss.ogg  |  457 KB  |  ogg  |  c845b4fc34e0ab35
+khimera/khimera.port > assets/bgm_cakeboy.ogg  |  35 KB  |  ogg  |  e9942071c56fe747
+khimera/khimera.port > assets/game.droid  |  12.2 MB  |  droid  |  949c53fccac70c89
+khimera/khimera.port > assets/options.ini  |  97 bytes  |  ini  |  e267293f58d257d2
+khimera/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+khimera/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+khimera/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+khimera/saves/chimera.dat  |  55 bytes  |  dat  |  36ad22f462b8307d

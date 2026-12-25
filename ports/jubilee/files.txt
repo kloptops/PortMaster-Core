@@ -1,0 +1,22 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+jubilee/game.port  |  4.6 MB  |  archive of 4 files  |  c8a193687742c0cd
+jubilee/game.port > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  1d3551513b78695a
+jubilee/game.port > lib/arm64-v8a/libyoyo.so  |  5.9 MB  |  program, aarch64  |  8aa7a48cf3e2ac2a
+jubilee/game.port > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  27e29db36ef5010c
+jubilee/game.port > lib/armeabi-v7a/libyoyo.so  |  5.3 MB  |  program, armhf  |  bfc1d8f11580e6ae
+jubilee/gmloadernext.aarch64  |  875 KB  |  program, aarch64  |  70ab3acb64bdd7df
+jubilee/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+jubilee/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+jubilee/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+jubilee/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+jubilee/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+jubilee/lib/libzip.so.5  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+jubilee/splash.png  |  134 KB  |  png  |  732030b093aae2d7
+jubilee/tools/libs/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+jubilee/tools/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+jubilee/tools/libs/libvorbis.so.0  |  162 KB  |  program, aarch64  |  9fa2ef36b894c4fc
+jubilee/tools/libs/libvorbisenc.so.2  |  638 KB  |  program, aarch64  |  d0584b63037a885a
+jubilee/tools/oggdec  |  18 KB  |  program, aarch64  |  ede5c9be81eef6c6
+jubilee/tools/oggenc  |  72 KB  |  program, aarch64  |  77451fde8dd8f7b3
+jubilee/tools/patch/jubilee.xdelta  |  1005 KB  |  xdelta  |  e3baec467cea3e5e
+jubilee/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

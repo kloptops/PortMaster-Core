@@ -1,0 +1,35 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+valhalla/gamedata/splash.png  |  486 KB  |  png  |  8a85a66d564df62d
+valhalla/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+valhalla/lib/libcrypto.so.1.1  |  1.7 MB  |  program, armhf  |  beb539437ad90e6c
+valhalla/lib/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+valhalla/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+valhalla/valhallawrapper.apk  |  9.6 MB  |  archive of 28 files  |  8fb4f22dd44e536c
+valhalla/valhallawrapper.apk > META-INF/MANIFEST.MF  |  4 KB  |  mf  |  25561edf0f8171ab
+valhalla/valhallawrapper.apk > META-INF/CERT.SF  |  4 KB  |  sf  |  0e820157c66e2f4f
+valhalla/valhallawrapper.apk > META-INF/CERT.RSA  |  2 KB  |  rsa  |  af4f57fcd8343df7
+valhalla/valhallawrapper.apk > .iconFile  |  66 KB  |  data  |  d2196fcd531fa20d
+valhalla/valhallawrapper.apk > AndroidManifest.xml  |  4 KB  |  xml  |  3e90fe24f299587b
+valhalla/valhallawrapper.apk > classes.dex  |  1.5 MB  |  dex  |  5e523c956ade44b2
+valhalla/valhallawrapper.apk > classes2.dex  |  226 KB  |  dex  |  382fa51355638396
+valhalla/valhallawrapper.apk > cloneSettings.json  |  3 KB  |  json  |  2d8364d1e00b4206
+valhalla/valhallawrapper.apk > lib/armeabi-v7a/libopenal.so  |  282 KB  |  program, armhf  |  d7d012cabb0fc48f
+valhalla/valhallawrapper.apk > lib/armeabi-v7a/libyoyo.so  |  4.5 MB  |  program, armhf  |  c18a6b269aaecd89
+valhalla/valhallawrapper.apk > lib/armeabi/libopenal.so  |  306 KB  |  program, armhf  |  8b7b5e93dbcd926c
+valhalla/valhallawrapper.apk > lib/armeabi/libyoyo.so  |  4.6 MB  |  program, armhf  |  fe1fcdb36a2ba75c
+valhalla/valhallawrapper.apk > lib/mips/libopenal.so  |  405 KB  |  program, mips  |  5a534ddb6c87bf9d
+valhalla/valhallawrapper.apk > lib/mips/libyoyo.so  |  6.7 MB  |  program, mips  |  4d6bae0ef4501b10
+valhalla/valhallawrapper.apk > lib/x86/libopenal.so  |  310 KB  |  program, x86  |  931433197d4717bb
+valhalla/valhallawrapper.apk > lib/x86/libyoyo.so  |  5.9 MB  |  program, x86  |  10a9f8785f09cacb
+valhalla/valhallawrapper.apk > res/drawable-hdpi-v4/icon.png  |  10 KB  |  png  |  2ff9ea1b003b7a27
+valhalla/valhallawrapper.apk > res/drawable-ldpi-v4/icon.png  |  3 KB  |  png  |  eaea45dcd8b7eae2
+valhalla/valhallawrapper.apk > res/drawable-mdpi-v4/icon.png  |  5 KB  |  png  |  349685dca787cdf7
+valhalla/valhallawrapper.apk > res/drawable-xhdpi-v4/icon.png  |  15 KB  |  png  |  4ec0aa435a292930
+valhalla/valhallawrapper.apk > res/drawable-xxhdpi-v4/icon.png  |  29 KB  |  png  |  74f39857d0a1fddb
+valhalla/valhallawrapper.apk > res/drawable-xxxhdpi-v4/icon.png  |  45 KB  |  png  |  8b0ddf8f1888ff8e
+valhalla/valhallawrapper.apk > res/drawable/icon.png  |  15 KB  |  png  |  4ec0aa435a292930
+valhalla/valhallawrapper.apk > res/layout/download.xml  |  5 KB  |  xml  |  bb60424ccfbe0c8d
+valhalla/valhallawrapper.apk > res/layout/main.xml  |  812 bytes  |  xml  |  ad8f2c14ae350e1f
+valhalla/valhallawrapper.apk > res/layout/userpasslayout.xml  |  1 KB  |  xml  |  40cf5159d72ed981
+valhalla/valhallawrapper.apk > res/xml/preferences.xml  |  1 KB  |  xml  |  a4848aed645554c3
+valhalla/valhallawrapper.apk > resources.arsc  |  5 KB  |  arsc  |  1d314b712fafabd4

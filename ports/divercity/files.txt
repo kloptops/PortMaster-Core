@@ -1,0 +1,28 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+divercity/divercity.jar  |  12.7 MB  |  archive of 442 files  |  068072ac1ceb1b29
+divercity/libs.aarch64/libjpeg.so.8  |  295 KB  |  program, aarch64  |  bd56375d246a0e3b
+divercity/scenarios/Praesentation.cty  |  26 KB  |  cty  |  b7a1ec6b93fde4eb
+divercity/scenarios/about.cty  |  26 KB  |  cty  |  659e4e3675147a14
+divercity/scenarios/badnews.cty  |  26 KB  |  cty  |  77cbfc846f1b7c94
+divercity/scenarios/bluebird.cty  |  26 KB  |  cty  |  7da0b406d856c9bb
+divercity/scenarios/bruce.cty  |  26 KB  |  cty  |  b7a71391c6dbf445
+divercity/scenarios/deadwood.cty  |  26 KB  |  cty  |  dc5f603f4cf97586
+divercity/scenarios/finnigan.cty  |  26 KB  |  cty  |  932f7da9fcc8b76b
+divercity/scenarios/freds.cty  |  26 KB  |  cty  |  e9ebaa967b5eea4d
+divercity/scenarios/haight.cty  |  26 KB  |  cty  |  510fcdbd90d1ab86
+divercity/scenarios/happisle.cty  |  26 KB  |  cty  |  84925f4518eccc4f
+divercity/scenarios/joffburg.cty  |  26 KB  |  cty  |  e810f654295ca3ff
+divercity/scenarios/kamakura.cty  |  26 KB  |  cty  |  fe6637e5795f2bbd
+divercity/scenarios/kobe.cty  |  26 KB  |  cty  |  157e5acc9f261715
+divercity/scenarios/kowloon.cty  |  26 KB  |  cty  |  9f583a00b600d5a8
+divercity/scenarios/kyoto.cty  |  26 KB  |  cty  |  1f1cd1f3251ed7c5
+divercity/scenarios/linecity.cty  |  26 KB  |  cty  |  f81648b1015672d1
+divercity/scenarios/med_isle.cty  |  26 KB  |  cty  |  37359ca3cd647275
+divercity/scenarios/ndulls.cty  |  26 KB  |  cty  |  4e3e2f4cf315f14c
+divercity/scenarios/neatmap.cty  |  26 KB  |  cty  |  970644296503ee3c
+divercity/scenarios/radial.cty  |  26 KB  |  cty  |  3ded35f8763d26a6
+divercity/scenarios/senri.cty  |  26 KB  |  cty  |  d21685b5b95e6732
+divercity/scenarios/southpac.cty  |  26 KB  |  cty  |  152375e26e6af0c1
+divercity/scenarios/splats.cty  |  26 KB  |  cty  |  4c1ded455b395cd7
+divercity/scenarios/wetcity.cty  |  26 KB  |  cty  |  0858c04180509d33
+divercity/scenarios/yokohama.cty  |  26 KB  |  cty  |  a2589b99ecf2a1fb

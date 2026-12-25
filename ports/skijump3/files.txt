@@ -1,0 +1,46 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+skijump3/ANIM.SKI  |  25 KB  |  ski  |  300edfed255b2f25
+skijump3/BACK0.PCX  |  181 KB  |  pcx  |  e46741b5628337c7
+skijump3/BACK1.PCX  |  173 KB  |  pcx  |  201e633bb098519f
+skijump3/BACK2.PCX  |  167 KB  |  pcx  |  89050f286bc72c9a
+skijump3/BACK3.PCX  |  189 KB  |  pcx  |  697524125d5a7aa2
+skijump3/BACK4.PCX  |  163 KB  |  pcx  |  776a37c3bcbcbd9d
+skijump3/CONFIG.SKI  |  99 bytes  |  ski  |  b79baec4854f8e71
+skijump3/FRONT1.PCX  |  66 KB  |  pcx  |  bd4925b47530c1b4
+skijump3/FRONT10.PCX  |  88 KB  |  pcx  |  45dd372d27200e3d
+skijump3/FRONT11.PCX  |  93 KB  |  pcx  |  4f0992583983a3cd
+skijump3/FRONT12.PCX  |  89 KB  |  pcx  |  a7907ff46fb4a4d1
+skijump3/FRONT13.PCX  |  64 KB  |  pcx  |  aad2349644d12090
+skijump3/FRONT14.PCX  |  77 KB  |  pcx  |  bb4d9ce5938d2cb4
+skijump3/FRONT15.PCX  |  100 KB  |  pcx  |  2605a60a3ee9832e
+skijump3/FRONT16.PCX  |  59 KB  |  pcx  |  65c67680d405b84c
+skijump3/FRONT17.PCX  |  75 KB  |  pcx  |  62806d548a10cc4b
+skijump3/FRONT18.PCX  |  83 KB  |  pcx  |  4531a5774152b0f1
+skijump3/FRONT19.PCX  |  67 KB  |  pcx  |  6966e80658009a26
+skijump3/FRONT2.PCX  |  67 KB  |  pcx  |  df10695ef1705c12
+skijump3/FRONT20.PCX  |  107 KB  |  pcx  |  9575ec23b919adc8
+skijump3/FRONT3.PCX  |  72 KB  |  pcx  |  45ad0797ab7574a0
+skijump3/FRONT4.PCX  |  70 KB  |  pcx  |  0572ab697a141768
+skijump3/FRONT5.PCX  |  60 KB  |  pcx  |  fbd1b0a09548604e
+skijump3/FRONT6.PCX  |  82 KB  |  pcx  |  318fb36024ebb24e
+skijump3/FRONT7.PCX  |  86 KB  |  pcx  |  38f129c20fe9ea79
+skijump3/FRONT8.PCX  |  91 KB  |  pcx  |  d44a28e451926529
+skijump3/FRONT9.PCX  |  87 KB  |  pcx  |  a93189e4bd243676
+skijump3/GOALS.SKI  |  99 bytes  |  ski  |  741616a7b623a267
+skijump3/HILLBASE.SKI  |  1 KB  |  ski  |  fc3bed5b5bd04b29
+skijump3/HISCORE.SKI  |  3 KB  |  ski  |  825231ff2328216b
+skijump3/LANGBASE.SKI  |  167 KB  |  ski  |  31319247db460326
+skijump3/LOAD.PCX  |  10 KB  |  pcx  |  4178f8ddc7e88022
+skijump3/MAIN.PCX  |  37 KB  |  pcx  |  a5bd26f50091e1ec
+skijump3/MOREHILL.SKI  |  2 bytes  |  ski  |  9a271f2a916b0b6e
+skijump3/NAMES0.SKI  |  1 KB  |  ski  |  93e810de86157065
+skijump3/NAMES1.SKI  |  2 KB  |  ski  |  c2a2b24b9e0b0aa3
+skijump3/NAMES2.SKI  |  1 KB  |  ski  |  472f2e5bbf16ffca
+skijump3/PLAYERS.SKI  |  82 bytes  |  ski  |  153db3e9e65dc6a5
+skijump3/SJ3  |  919 KB  |  program, aarch64  |  0668847698de10c4
+skijump3/libs/libX11.so.6  |  1.2 MB  |  program, aarch64  |  911b1cbb40951c53
+skijump3/libs/libXau.so.6  |  14 KB  |  program, aarch64  |  eda1406d1eff7c70
+skijump3/libs/libXdmcp.so.6  |  22 KB  |  program, aarch64  |  0f32b817e0bcecd7
+skijump3/libs/libbsd.so.0  |  86 KB  |  program, aarch64  |  db1a155fe53084c1
+skijump3/libs/libxcb.so.1  |  154 KB  |  program, aarch64  |  0be8eae2a25b4c6c
+skijump3/log.txt  |  7 KB  |  txt  |  937dbe5fb99733be

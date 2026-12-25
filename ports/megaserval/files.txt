@@ -1,0 +1,36 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+megaserval/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+megaserval/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+megaserval/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+megaserval/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+megaserval/megaserval.port  |  30.8 MB  |  archive of 30 files  |  f88a2379c7bdc6cd
+megaserval/megaserval.port > lib/arm64-v8a/libyoyo.so  |  5.7 MB  |  program, aarch64  |  c271c3616a336ae1
+megaserval/megaserval.port > assets/place all game files here  |  0 bytes  |  data  |  e3b0c44298fc1c14
+megaserval/megaserval.port > assets/bgm_bossBattleIntro.ogg  |  264 KB  |  ogg  |  d2064910de1ab99f
+megaserval/megaserval.port > assets/bgm_bossIntro.ogg  |  61 KB  |  ogg  |  d2f834e618fc6159
+megaserval/megaserval.port > assets/bgm_ceruleanFight.ogg  |  396 KB  |  ogg  |  23251bd75c233b29
+megaserval/megaserval.port > assets/bgm_credits.ogg  |  974 KB  |  ogg  |  f00253601e62db25
+megaserval/megaserval.port > assets/bgm_final.ogg  |  955 KB  |  ogg  |  c15ec0da542c2f1c
+megaserval/megaserval.port > assets/bgm_final2.ogg  |  377 KB  |  ogg  |  a791bec87653eafd
+megaserval/megaserval.port > assets/bgm_finalBoss.ogg  |  735 KB  |  ogg  |  78c4192541319bc5
+megaserval/megaserval.port > assets/bgm_finalCerulean.ogg  |  1.3 MB  |  ogg  |  d235d893667bac95
+megaserval/megaserval.port > assets/bgm_finalClear.ogg  |  88 KB  |  ogg  |  f824380101cd3512
+megaserval/megaserval.port > assets/bgm_gameOver.ogg  |  33 KB  |  ogg  |  f4e2d4d5bb6b8945
+megaserval/megaserval.port > assets/bgm_greyWolf.ogg  |  802 KB  |  ogg  |  0777f4fd0a55f211
+megaserval/megaserval.port > assets/bgm_margay.ogg  |  679 KB  |  ogg  |  a95b93ab9704f366
+megaserval/megaserval.port > assets/bgm_menu.ogg  |  256 KB  |  ogg  |  788480b52eeae1fb
+megaserval/megaserval.port > assets/bgm_rockPython.ogg  |  1.7 MB  |  ogg  |  e7834f459e595599
+megaserval/megaserval.port > assets/bgm_sewerLoop.ogg  |  134 KB  |  ogg  |  a47435935ccf8fb9
+megaserval/megaserval.port > assets/bgm_stageClear.ogg  |  69 KB  |  ogg  |  5272e7b499b006d8
+megaserval/megaserval.port > assets/bgm_stageSelect.ogg  |  440 KB  |  ogg  |  3e513b740168eaa0
+megaserval/megaserval.port > assets/bgm_title.ogg  |  528 KB  |  ogg  |  5dbc14d9260e14cb
+megaserval/megaserval.port > assets/bgm_toki.ogg  |  836 KB  |  ogg  |  90310a79ad3cf342
+megaserval/megaserval.port > assets/bgm_vampireBat.ogg  |  1.7 MB  |  ogg  |  01f85cc15d723cc2
+megaserval/megaserval.port > assets/bgm_weaponGet.ogg  |  623 KB  |  ogg  |  5280d1147303319f
+megaserval/megaserval.port > assets/bgm_windLoop.ogg  |  138 KB  |  ogg  |  7ea1392c446b99b6
+megaserval/megaserval.port > assets/options.ini  |  98 bytes  |  ini  |  2f86e5e199fa5eff
+megaserval/megaserval.port > assets/bgm_birdsDoNothing.ogg  |  908 KB  |  ogg  |  0773871436117ee3
+megaserval/megaserval.port > assets/bgm_blackbuck.ogg  |  885 KB  |  ogg  |  c468aa204c30b64f
+megaserval/megaserval.port > assets/bgm_blackJag.ogg  |  720 KB  |  ogg  |  47f8f67b29f490f7
+megaserval/megaserval.port > assets/bgm_boss.ogg  |  392 KB  |  ogg  |  4966376428c57992
+megaserval/megaserval.port > assets/game.droid  |  12.8 MB  |  droid  |  5a842d01ab6675a6

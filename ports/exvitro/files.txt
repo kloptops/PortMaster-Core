@@ -1,0 +1,11 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+exvitro/exvitro.port  |  4.5 MB  |  archive of 3 files  |  1a000a6ac3237eb4
+exvitro/exvitro.port > lib/arm64-v8a/libc++_shared.so  |  1003 KB  |  program, aarch64  |  28e7a3a306d7fc22
+exvitro/exvitro.port > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  ed4b8c8f8e07a9e8
+exvitro/exvitro.port > lib/arm64-v8a/libyoyo.so  |  12.5 MB  |  program, aarch64  |  19221be43937f4b7
+exvitro/gmlnext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+exvitro/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+exvitro/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+exvitro/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+exvitro/tools/patch.xdelta  |  68 KB  |  xdelta  |  a4c75d6cadfadfe1
+exvitro/tools/patchhe.xdelta  |  69 KB  |  xdelta  |  c61c9ed8a3358349

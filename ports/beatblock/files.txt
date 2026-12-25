@@ -1,0 +1,6 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+beatblock/conf/love/beatblock/savedata/main.sav  |  1 KB  |  sav  |  840b2fd509ab62f0
+beatblock/gamedata/PLACE Beatblock-linux.zip here!  |  0 bytes  |  zip here!  |  e3b0c44298fc1c14
+beatblock/patch/patch  |  182 KB  |  program, aarch64  |  6cd2bb8a5ea2c6ab
+beatblock/patch/patch.diff  |  10 KB  |  diff  |  e047224939a8b6cd
+beatblock/patch/unzip  |  170 KB  |  program, aarch64  |  5df945abff4bd547

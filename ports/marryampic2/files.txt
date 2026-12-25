@@ -1,0 +1,9 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+marryampic2/cards.tar.gz  |  49.6 MB  |  archive of 762 files  |  5f990c3659c1f1d6
+marryampic2/datas/NeonFont.png  |  101 KB  |  png  |  e75d8b40b71c8126
+marryampic2/datas/SmallNeon.png  |  36 KB  |  png  |  b024457864c78667
+marryampic2/libs.aarch64/libSDL-1.2.so.0  |  642 KB  |  program, aarch64  |  2facd0c6000c6b0f
+marryampic2/libs.aarch64/libSDL_image-1.2.so.0  |  217 KB  |  program, aarch64  |  ea7c1fd2d84981b6
+marryampic2/libs.aarch64/libSDL_mixer-1.2.so.0  |  256 KB  |  program, aarch64  |  ee4dd3f8b835226f
+marryampic2/libs.aarch64/libjpeg.so.8  |  295 KB  |  program, aarch64  |  bd56375d246a0e3b
+marryampic2/marryampic2.aarch64  |  119 KB  |  program, aarch64  |  e38e124f91460b5c

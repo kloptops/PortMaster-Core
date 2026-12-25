@@ -1,0 +1,4 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+arcanumce/arcanumce.aarch64  |  2.6 MB  |  program, aarch64  |  36b221e1272cccd7
+arcanumce/libs.aarch64/libSDL3.so.0  |  4.4 MB  |  program, aarch64  |  de3e1a4dbc4206ba
+arcanumce/libs.aarch64/libomni_osk.so  |  1010 KB  |  program, aarch64  |  93a51816b3ebd9ab

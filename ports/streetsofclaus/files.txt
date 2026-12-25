@@ -1,0 +1,18 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+streetsofclaus/gamedata/data.win  |  623 KB  |  win  |  c87a7993921e8e99
+streetsofclaus/gamedata/permissionscreenshot.png  |  234 KB  |  png  |  facbfd77fbdbd929
+streetsofclaus/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+streetsofclaus/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+streetsofclaus/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+streetsofclaus/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+streetsofclaus/streetsofclaus.apk  |  7.9 MB  |  archive of 10 files  |  5e6f04b73ced41a1
+streetsofclaus/streetsofclaus.apk > AndroidManifest.xml  |  15 KB  |  xml  |  d00257a63fefc8cd
+streetsofclaus/streetsofclaus.apk > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  1d3551513b78695a
+streetsofclaus/streetsofclaus.apk > lib/arm64-v8a/libyoyo.so  |  6.5 MB  |  program, aarch64  |  80615f862ed326b7
+streetsofclaus/streetsofclaus.apk > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  27e29db36ef5010c
+streetsofclaus/streetsofclaus.apk > lib/armeabi-v7a/libyoyo.so  |  5.7 MB  |  program, armhf  |  134a45aa26825636
+streetsofclaus/streetsofclaus.apk > assets/msWin.ogg  |  322 KB  |  ogg  |  81ea13796d421a6c
+streetsofclaus/streetsofclaus.apk > assets/msMusic.ogg  |  1008 KB  |  ogg  |  8a3052eb3794f3ca
+streetsofclaus/streetsofclaus.apk > assets/msMenu.ogg  |  257 KB  |  ogg  |  e08a0cac9531e486
+streetsofclaus/streetsofclaus.apk > assets/msHist.ogg  |  785 KB  |  ogg  |  870378bfb6931353
+streetsofclaus/streetsofclaus.apk > assets/msBoss.ogg  |  696 KB  |  ogg  |  3e81d192e888c0c3

@@ -1,0 +1,2 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+dudelingsarcadesportsball/conf/godot/app_userdata/Dudelings/game_settings.dat  |  75 bytes  |  dat  |  bd876cae748b895d

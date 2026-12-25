@@ -1,0 +1,11 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+operius/gamedata/game.droid  |  7.3 MB  |  droid  |  98967778ea315429
+operius/gamedata/splash.png  |  49 KB  |  png  |  e187b209f4eb4ee7
+operius/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+operius/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+operius/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+operius/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+operius/operius.apk  |  4.0 MB  |  archive of 515 files  |  d3fd718a19642438
+operius/operius.apk > lib/armeabi-v7a/libc++_shared.so  |  587 KB  |  program, armhf  |  7fd089d33cb1ec18
+operius/operius.apk > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  7afb01694250e59a
+operius/operius.apk > lib/armeabi-v7a/libyoyo.so  |  5.6 MB  |  program, armhf  |  255c6fa4cfb01b1a

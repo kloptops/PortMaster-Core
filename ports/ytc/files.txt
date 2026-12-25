@@ -1,0 +1,12 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+ytc/data/DejaVuSans.ttf  |  739 KB  |  ttf  |  35226ac1e50d1b60
+ytc/data/fonts/NotoSansCJKjp-Subset.otf  |  1.5 MB  |  otf  |  774536afb8092d4c
+ytc/data/gamecontrollerdb.txt  |  589 KB  |  txt  |  02eea6f9845be40d
+ytc/libs.aarch64/libavcodec.so.60  |  11.0 MB  |  program, aarch64  |  baa3bac4dd8b1e45
+ytc/libs.aarch64/libavfilter.so.9  |  3.5 MB  |  program, aarch64  |  bb708c28c27a6a20
+ytc/libs.aarch64/libavformat.so.60  |  2.4 MB  |  program, aarch64  |  449285956ef3c658
+ytc/libs.aarch64/libavutil.so.58  |  727 KB  |  program, aarch64  |  b9e6b3bb7103020e
+ytc/libs.aarch64/libmpv.so.2  |  1.9 MB  |  program, aarch64  |  1ae5ab4776f87100
+ytc/libs.aarch64/libswresample.so.4  |  86 KB  |  program, aarch64  |  04e2acb18175ca11
+ytc/libs.aarch64/libswscale.so.7  |  366 KB  |  program, aarch64  |  b2e4dd9dfd924b8f
+ytc/ytc.aarch64  |  3.5 MB  |  program, aarch64  |  b14b62d968f429ce

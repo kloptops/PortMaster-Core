@@ -1,0 +1,22 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+roadinvaders/game/audio/bgm_2.mp3  |  2.6 MB  |  mp3  |  dbd910ab1cc0d8d6
+roadinvaders/game/audio/boom_2.wav  |  40 KB  |  wav  |  770147a95512eaa1
+roadinvaders/game/audio/button_press.wav  |  69 KB  |  wav  |  df36ed41cbf408a1
+roadinvaders/game/audio/car_crash.wav  |  91 KB  |  wav  |  e47d318e35ee06a7
+roadinvaders/game/audio/car_reverse_gear.wav  |  1.3 MB  |  wav  |  d9a3173c089abd0c
+roadinvaders/game/audio/cube_collide_2.wav  |  18 KB  |  wav  |  10f94ba5425bfafb
+roadinvaders/game/audio/cube_static.wav  |  11 KB  |  wav  |  7d45ac26223504b1
+roadinvaders/game/audio/incomming.wav  |  36 KB  |  wav  |  0c07fb00f5db21dc
+roadinvaders/game/audio/shift_gear.wav  |  49 KB  |  wav  |  69c33a0971398061
+roadinvaders/game/helper/PICO-8.ttf  |  14 KB  |  ttf  |  619bfb77535cee92
+roadinvaders/game/image/car_gear.png  |  331 bytes  |  png  |  8bd08a0d252be886
+roadinvaders/game/image/car_main_love.png  |  1 KB  |  png  |  9b980f7349e9ef34
+roadinvaders/game/image/cube_sheet_love.png  |  381 bytes  |  png  |  2604247364eb0ca6
+roadinvaders/game/image/icon.ico  |  200 KB  |  ico  |  4f4e48a53876e149
+roadinvaders/game/image/icon.png  |  1 KB  |  png  |  b1cd84c483613a2f
+roadinvaders/game/image/panel_bottom_btn1.png  |  276 bytes  |  png  |  99ffbe56a7aa4e40
+roadinvaders/game/image/panel_bottom_btn2.png  |  271 bytes  |  png  |  531b10f9a73aaa10
+roadinvaders/game/image/rolling_bg.png  |  487 bytes  |  png  |  0f0adc02d95319cb
+roadinvaders/game/image/title_screen.png  |  2 KB  |  png  |  77332c2d34804d3c
+roadinvaders/game/image/tri_sheet_love.png  |  374 bytes  |  png  |  210f6247ebe046e8
+roadinvaders/game/image/warn_line.png  |  205 bytes  |  png  |  16a7914a5fec6bb9

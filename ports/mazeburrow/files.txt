@@ -1,0 +1,14 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+mazeburrow/MazeBurrow_v0_7_LinuxInstaller.zip  |  24.2 MB  |  archive of 1 file  |  2661e0a3d467306c
+mazeburrow/MazeBurrow_v0_7_LinuxInstaller.zip > MazeBurrow_v0_7_LinuxInstaller  |  24.5 MB  |  program, x86  |  2302ed55f7ce76c0
+mazeburrow/gl4es/libEGL.so.1  |  26 KB  |  program, aarch64  |  287d8fd88704c242
+mazeburrow/gl4es/libGL.so.1  |  1.2 MB  |  program, aarch64  |  2d4dd48c8255c6fa
+mazeburrow/libs/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+mazeburrow/licenses/Newtonsoft.Json.LICENSE  |  1 KB  |  license  |  1816b94a8f4e7671
+mazeburrow/licenses/gl4es.LICENSE  |  1 KB  |  license  |  69a3049c77abd886
+mazeburrow/licenses/libopenal.LICENSE  |  23 KB  |  license  |  d808ce217e5b6118
+mazeburrow/licenses/mazeburrow.MPL-2.0.LICENSE  |  16 KB  |  license  |  32ee9dbf6196874f
+mazeburrow/licenses/mono.LICENSE  |  72 KB  |  license  |  844242559dbdb96c
+mazeburrow/patch/MonoGame.Framework.patched.dll  |  1.5 MB  |  Windows program  |  697a263a9097a6d4
+mazeburrow/patch/Newtonsoft.Json.netstandard.dll  |  653 KB  |  Windows program  |  04f79700c4d9291f
+mazeburrow/patch/PuzzleGameGL.patched.dll  |  404 KB  |  Windows program  |  4cae669c8e7f14cc

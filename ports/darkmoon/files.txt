@@ -1,0 +1,25 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+darkmoon/darkmoon.port  |  12.9 MB  |  archive of 1 file  |  705f656fad1e09b1
+darkmoon/darkmoon.port > lib/arm64-v8a/libyoyo.so  |  12.9 MB  |  program, aarch64  |  67c3d40b2626f808
+darkmoon/gamedata/data.win  |  50.2 MB  |  win  |  c6ded9cc62459672
+darkmoon/gamedata/snd_DM_DoorOpen.wav  |  103 KB  |  wav  |  7e7e2262b1916e89
+darkmoon/gamedata/snd_DM_EnemyDeath01.wav  |  134 KB  |  wav  |  d47a91ccbf5b0bc0
+darkmoon/gamedata/snd_DM_Heal.wav  |  313 KB  |  wav  |  2fe9cb2878357adb
+darkmoon/gamedata/snd_DM_KeycardPickUp.wav  |  33 KB  |  wav  |  0c64a616959a5766
+darkmoon/gamedata/snd_DM_O2pickUp.wav  |  104 KB  |  wav  |  e2853ec478125a90
+darkmoon/gamedata/snd_DM_gun2.wav  |  45 KB  |  wav  |  97ea54f2567bbd0b
+darkmoon/gamedata/snd_DM_reload  |  53 KB  |  data  |  aea087b4d10230b0
+darkmoon/gamedata/snd_DM_reload2.wav  |  19 KB  |  wav  |  675747c1bc43b48b
+darkmoon/gmloader.aarch64  |  875 KB  |  program, aarch64  |  70ab3acb64bdd7df
+darkmoon/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+darkmoon/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+darkmoon/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+darkmoon/lib/armeabi-v7a/libc++_shared.so  |  4.4 MB  |  Android program, armhf  |  fddd7e9c8363b412
+darkmoon/lib/armeabi-v7a/libcompiler_rt.so  |  44 KB  |  Android program, armhf  |  314b10937bcc5fca
+darkmoon/lib/armeabi-v7a/libm.so  |  134 KB  |  Android program, armhf  |  b3dd7ee7173e3bf7
+darkmoon/libs/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+darkmoon/libs/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+darkmoon/libs/libzip.so.5  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+darkmoon/licences/LICENSE.darkmoon.png  |  70 KB  |  png  |  c748219de232b536
+darkmoon/splash.png  |  3 KB  |  png  |  000512475dbf06ee
+darkmoon/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

@@ -1,0 +1,12 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+flipofdark/game.port  |  3.5 MB  |  archive of 2 files  |  3bd2b1ec762c7dfb
+flipofdark/game.port > lib/arm64-v8a/libc++_shared.so  |  1003 KB  |  program, aarch64  |  dfdbbc6d633d7d77
+flipofdark/game.port > lib/arm64-v8a/libyoyo.so  |  8.7 MB  |  program, aarch64  |  46c42206c42fe490
+flipofdark/gmloadernext.aarch64  |  930 KB  |  program, aarch64  |  5ccdd662626f4fab
+flipofdark/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+flipofdark/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+flipofdark/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+flipofdark/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+flipofdark/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+flipofdark/lib/libzip.so.4  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+flipofdark/tools/flipofdark.xdelta  |  42 KB  |  xdelta  |  be5601a6624e52d7

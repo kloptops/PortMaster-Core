@@ -1,0 +1,19 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+cursedcastilla/cursedcastilla.port  |  8.7 MB  |  archive of 8 files  |  65a1f01904f2b1c3
+cursedcastilla/cursedcastilla.port > lib/armeabi/libopenal.so  |  306 KB  |  program, armhf  |  65c4c4a14b567793
+cursedcastilla/cursedcastilla.port > lib/armeabi/libyoyo.so  |  4.8 MB  |  program, armhf  |  66d8ca12447010ff
+cursedcastilla/cursedcastilla.port > lib/armeabi-v7a/libopenal.so  |  282 KB  |  program, armhf  |  1be397415ad16652
+cursedcastilla/cursedcastilla.port > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  0301111c209d2840
+cursedcastilla/cursedcastilla.port > lib/mips/libopenal.so  |  405 KB  |  program, mips  |  5a534ddb6c87bf9d
+cursedcastilla/cursedcastilla.port > lib/mips/libyoyo.so  |  6.9 MB  |  program, mips  |  6bdba964416891ec
+cursedcastilla/cursedcastilla.port > lib/x86/libopenal.so  |  310 KB  |  program, x86  |  13d4439cbd77fc44
+cursedcastilla/cursedcastilla.port > lib/x86/libyoyo.so  |  6.1 MB  |  program, x86  |  c96e10289db44c18
+cursedcastilla/gmloader  |  294 KB  |  program, armhf  |  044edf0c881e3132
+cursedcastilla/hacksdl.so  |  54 KB  |  program, armhf  |  5ce03332f54fa103
+cursedcastilla/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+cursedcastilla/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+cursedcastilla/libs/libssl.so.1.1  |  336 KB  |  program, armhf  |  5bea7a23c514704d
+cursedcastilla/libs/libzip.so.4  |  62 KB  |  program, armhf  |  a4a8e57589e9dcab
+cursedcastilla/saves/mcex.sav  |  235 bytes  |  sav  |  0c33514a3801e1a1
+cursedcastilla/saves/splash.png  |  71 KB  |  png  |  44375adf0f99bbaf
+cursedcastilla/tools/patch.xdelta  |  61 KB  |  xdelta  |  daba55226cc154d6

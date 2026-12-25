@@ -1,0 +1,23 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+enigma/data.tar.bz2  |  36.4 MB  |  archive of 4691 files  |  ab83b7d76da11771
+enigma/data.tar.bz2 > data/fonts/mkfonts.sh.bak  |  974 bytes  |  script  |  5892c765fc0ff321
+enigma/enigma  |  3.1 MB  |  program, aarch64  |  21d59dff5ff73f83
+enigma/libs/libcom_err.so.2  |  14 KB  |  program, aarch64  |  6d58b933b9794467
+enigma/libs/libcurl-gnutls.so.4  |  526 KB  |  program, aarch64  |  a3279180ac5a1dc7
+enigma/libs/libgssapi_krb5.so.2  |  291 KB  |  program, aarch64  |  0121f26f068770c7
+enigma/libs/libhogweed.so.4  |  220 KB  |  program, aarch64  |  f09383dcd9363df0
+enigma/libs/libicudata.so.63  |  25.9 MB  |  program, aarch64  |  8898f0bcafb12214
+enigma/libs/libicuuc.so.63  |  1.8 MB  |  program, aarch64  |  97b5f7954f64ee8b
+enigma/libs/libk5crypto.so.3  |  195 KB  |  program, aarch64  |  903943a2024c25b3
+enigma/libs/libkeyutils.so.1  |  18 KB  |  program, aarch64  |  c28d2e6724313ded
+enigma/libs/libkrb5.so.3  |  875 KB  |  program, aarch64  |  1366a09d805126d9
+enigma/libs/libkrb5support.so.0  |  51 KB  |  program, aarch64  |  77a81addeec95727
+enigma/libs/liblber-2.4.so.2  |  62 KB  |  program, aarch64  |  083b9c55bb09c610
+enigma/libs/libldap_r-2.4.so.2  |  319 KB  |  program, aarch64  |  5ea427cbf17ec8ba
+enigma/libs/libnettle.so.6  |  219 KB  |  program, aarch64  |  2a53809fa6a50985
+enigma/libs/libpsl.so.5  |  66 KB  |  program, aarch64  |  ffceef2f16e6d029
+enigma/libs/librtmp.so.1  |  107 KB  |  program, aarch64  |  f74032fadc6bb15b
+enigma/libs/libsasl2.so.2  |  107 KB  |  program, aarch64  |  762ff7f51ecd7b7f
+enigma/libs/libssh2.so.1  |  174 KB  |  program, aarch64  |  ddfbc336520d6584
+enigma/libs/libunistring.so.2  |  1.5 MB  |  program, aarch64  |  de3c6b38a365ffb7
+enigma/libs/libxerces-c-3.2.so  |  3.6 MB  |  program, aarch64  |  b765d25794a2e11f

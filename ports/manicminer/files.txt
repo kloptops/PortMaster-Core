@@ -1,0 +1,4 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+manicminer/manicminer.aarch64  |  144 KB  |  program, aarch64  |  cccfd8a581bf0d38
+manicminer/manicminer.armhf  |  205 KB  |  program, armhf  |  43211bd1af5553b6
+manicminer/manicminer.x86_64  |  136 KB  |  program, x86_64  |  250c2101b2def53e

@@ -1,0 +1,91 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+doomengines/doomfiles/Addons/Legacy of Rust.doom  |  93 bytes  |  doom  |  5c839675348a0ad7
+doomengines/doomfiles/Addons/No Rest for the Living.doom  |  50 bytes  |  doom  |  52cf510a356ac757
+doomengines/doomfiles/Addons/Sigil II.doom  |  74 bytes  |  doom  |  14c10fd51962e813
+doomengines/doomfiles/Addons/Sigil.doom  |  66 bytes  |  doom  |  d6f2cd1eed4ff36d
+doomengines/doomfiles/Addons/The Lost Episodes of Doom.doom  |  66 bytes  |  doom  |  1de953fe4dcbaff8
+doomengines/doomfiles/Addons/The Master Levels.doom  |  93 bytes  |  doom  |  e261f732b4530759
+doomengines/doomfiles/Doom 1 - Shareware.doom  |  32 bytes  |  doom  |  c96f8ad611601bb1
+doomengines/doomfiles/Doom 1 - The Ultimate Doom.doom  |  29 bytes  |  doom  |  27176282b96b7367
+doomengines/doomfiles/Doom 2.doom  |  30 bytes  |  doom  |  439bfa89c35f3e55
+doomengines/doomfiles/Final Doom - TNT Evilution.doom  |  62 bytes  |  doom  |  6e6efd3547a697aa
+doomengines/doomfiles/Final Doom - The Plutonia Experiment.doom  |  67 bytes  |  doom  |  becb5d94d3dc4c9f
+doomengines/doomfiles/Freedoom 1.doom  |  34 bytes  |  doom  |  9ab1d1f6f83b0ec7
+doomengines/doomfiles/Freedoom 2.doom  |  34 bytes  |  doom  |  46c3c6af3225d79a
+doomengines/doomfiles/Heretic.doom  |  63 bytes  |  doom  |  a5b43c217a7c3b20
+doomengines/doomfiles/Hexen - Deathkings of the Dark Citadel.doom  |  79 bytes  |  doom  |  8a857374a20e4b19
+doomengines/doomfiles/Hexen.doom  |  59 bytes  |  doom  |  978161c15f299eea
+doomengines/doomfiles/Mods/Brutal Doom/Brutal Doom 2.doom  |  67 bytes  |  doom  |  cccec8602f1d80d5
+doomengines/doomfiles/Mods/Brutal Doom/Brutal Doom.doom  |  66 bytes  |  doom  |  873d566869983c29
+doomengines/doomfiles/Mods/Brutal Doom/Brutal Plutonia.doom  |  70 bytes  |  doom  |  e4a51405e7b6d539
+doomengines/doomfiles/Mods/Brutal Doom/Brutal TNT Evilution.doom  |  65 bytes  |  doom  |  cd51072d7f2cbdf5
+doomengines/doomfiles/Mods/Call of Doom - Tarkov.doom  |  252 bytes  |  doom  |  3a70092b26ee130e
+doomengines/doomfiles/Mods/Castlevania - Simon's Destiny.doom  |  70 bytes  |  doom  |  5fa9c0eb4d062261
+doomengines/doomfiles/Mods/Doom Fusion.doom  |  51 bytes  |  doom  |  e1130bbe4e6dec22
+doomengines/doomfiles/Mods/Doom64 - Retribution.doom  |  121 bytes  |  doom  |  f5b7d8763509c401
+doomengines/doomfiles/Mods/The Legend of Doom.doom  |  107 bytes  |  doom  |  a16fa59a0634aa36
+doomengines/doomfiles/Strife.doom  |  83 bytes  |  doom  |  28a312438e9534bf
+doomengines/engines/crispy/crispydoom  |  5.0 MB  |  program, aarch64  |  11142c75a6615c8d
+doomengines/engines/crispy/crispyheretic  |  4.4 MB  |  program, aarch64  |  ec249de5128c9452
+doomengines/engines/crispy/crispyhexen  |  5.6 MB  |  program, aarch64  |  5f769d9af7dd1134
+doomengines/engines/crispy/crispystrife  |  4.6 MB  |  program, aarch64  |  08d7274693fa2d41
+doomengines/engines/gzdoom_4.11.3/brightmaps.pk3  |  240 KB  |  archive of 499 files  |  2d13751773b8138f
+doomengines/engines/gzdoom_4.11.3/game_support.pk3  |  2.2 MB  |  archive of 3307 files  |  e1824688be2ae49a
+doomengines/engines/gzdoom_4.11.3/game_widescreen_gfx.pk3  |  5.3 MB  |  archive of 214 files  |  fd3459b9cc692a68
+doomengines/engines/gzdoom_4.11.3/gzdoom  |  11.6 MB  |  program, aarch64  |  048e62e0bff34635
+doomengines/engines/gzdoom_4.11.3/gzdoom.pk3  |  2.4 MB  |  archive of 672 files  |  901cf84defd490b6
+doomengines/engines/gzdoom_4.11.3/lights.pk3  |  23 KB  |  archive of 7 files  |  a4e2e185ecd2a603
+doomengines/engines/gzdoom_4.11.3/lights.pk3 > filter/doom.freedoom/gldefs.txt  |  17 KB  |  txt  |  c2424e08c471f68b
+doomengines/engines/gzdoom_4.11.3/lights.pk3 > filter/doom.id/gldefs.txt  |  19 KB  |  txt  |  798aca4302bab4ca
+doomengines/engines/gzdoom_4.11.3/lights.pk3 > filter/hacx.hacx1/gldefs.txt  |  12 KB  |  txt  |  2400869ab72c8e0b
+doomengines/engines/gzdoom_4.11.3/lights.pk3 > filter/harmony/gldefs.txt  |  4 KB  |  txt  |  31a7657dbc2aef9f
+doomengines/engines/gzdoom_4.11.3/lights.pk3 > filter/heretic/gldefs.txt  |  29 KB  |  txt  |  d689a576b0dfb213
+doomengines/engines/gzdoom_4.11.3/lights.pk3 > filter/hexen/gldefs.txt  |  26 KB  |  txt  |  b7b820168d004436
+doomengines/engines/gzdoom_4.11.3/lights.pk3 > filter/strife/gldefs.txt  |  45 KB  |  txt  |  b5049c62cc242661
+doomengines/engines/gzdoom_4.14.2/brightmaps.pk3  |  240 KB  |  archive of 499 files  |  be746dcca0b6fd3b
+doomengines/engines/gzdoom_4.14.2/game_support.pk3  |  2.3 MB  |  archive of 3308 files  |  6578eb08aefeb5fd
+doomengines/engines/gzdoom_4.14.2/game_widescreen_gfx.pk3  |  5.3 MB  |  archive of 214 files  |  2f79fbe1356a9d4f
+doomengines/engines/gzdoom_4.14.2/gzdoom  |  12.8 MB  |  program, aarch64  |  b2229e021ddeb6e5
+doomengines/engines/gzdoom_4.14.2/gzdoom.pk3  |  3.0 MB  |  archive of 692 files  |  ffab60290a77c122
+doomengines/engines/gzdoom_4.14.2/lights.pk3  |  23 KB  |  archive of 7 files  |  950ec0bcd393c48b
+doomengines/engines/gzdoom_4.14.2/lights.pk3 > filter/doom.freedoom/gldefs.txt  |  18 KB  |  txt  |  96a2aa5f550c4746
+doomengines/engines/gzdoom_4.14.2/lights.pk3 > filter/doom.id/gldefs.txt  |  19 KB  |  txt  |  798aca4302bab4ca
+doomengines/engines/gzdoom_4.14.2/lights.pk3 > filter/hacx.hacx1/gldefs.txt  |  12 KB  |  txt  |  2400869ab72c8e0b
+doomengines/engines/gzdoom_4.14.2/lights.pk3 > filter/harmony/gldefs.txt  |  4 KB  |  txt  |  31a7657dbc2aef9f
+doomengines/engines/gzdoom_4.14.2/lights.pk3 > filter/heretic/gldefs.txt  |  29 KB  |  txt  |  d689a576b0dfb213
+doomengines/engines/gzdoom_4.14.2/lights.pk3 > filter/hexen/gldefs.txt  |  26 KB  |  txt  |  b7b820168d004436
+doomengines/engines/gzdoom_4.14.2/lights.pk3 > filter/strife/gldefs.txt  |  45 KB  |  txt  |  b5049c62cc242661
+doomengines/engines/shared/fm_banks/GENMIDI.GS.wopl  |  116 KB  |  wopl  |  3e90b1e13007fb97
+doomengines/engines/shared/fm_banks/gs-by-papiezak-and-sneakernets.wopn  |  268 KB  |  wopn  |  488327960374b95d
+doomengines/engines/shared/soundfonts/gzdoom.sf2  |  3.1 MB  |  sf2  |  a9058609b07c1f0e
+doomengines/iwads/DOOM19S.WAD  |  4.0 MB  |  wad  |  1d7d43be501e67d9
+doomengines/iwads/FREEDOOM1.WAD  |  27.5 MB  |  wad  |  7323bcc168c5a45f
+doomengines/iwads/FREEDOOM2.WAD  |  27.5 MB  |  wad  |  a8772e0888470325
+doomengines/launcher/assets/audio/fx/enter.ogg  |  10 KB  |  ogg  |  56abf0164df3f9e6
+doomengines/launcher/assets/audio/fx/toggle.ogg  |  8 KB  |  ogg  |  78aaaa0400e90c4e
+doomengines/launcher/assets/audio/music/menu.ogg  |  771 KB  |  ogg  |  01f803ec7966fd8a
+doomengines/launcher/assets/doombg.png  |  171 KB  |  png  |  ba861486c95673ed
+doomengines/launcher/assets/font/Proxima Nova Regular Italic.otf  |  93 KB  |  otf  |  3930b63f1ad11d9d
+doomengines/launcher/splash/boat.png  |  19 KB  |  png  |  51f41b783c74ab9a
+doomengines/launcher/splash/handy-andy.otf  |  26 KB  |  otf  |  1eb45880f719846d
+doomengines/launcher/splash/heart.png  |  4 KB  |  png  |  f5b862276b6cb823
+doomengines/launcher/splash/logo-mask.png  |  21 KB  |  png  |  e35033ae8c685f8a
+doomengines/launcher/splash/logo.png  |  7 KB  |  png  |  636313ce104f8de6
+doomengines/libs/hacksdl.so  |  83 KB  |  program, aarch64  |  c9d5f41917cde877
+doomengines/libs/libfluidsynth.so.1  |  354 KB  |  program, aarch64  |  6c7859578b1638a2
+doomengines/libs/libfluidsynth.so.2  |  446 KB  |  program, aarch64  |  b73e010fecf9076b
+doomengines/libs/libinstpatch-1.0.so.2  |  755 KB  |  program, aarch64  |  4f9732032cf53c1a
+doomengines/libs/libjpeg.so.62  |  264 KB  |  program, aarch64  |  55baac1c1f5a6ad9
+doomengines/libs/libsndfile.so.1  |  464 KB  |  program, aarch64  |  f55589b37f9bec25
+doomengines/libs/libvpx.so.5  |  1.6 MB  |  program, aarch64  |  999c9107af56245e
+doomengines/libs/libz.so.1  |  102 KB  |  program, aarch64  |  981be324472bdf35
+doomengines/libs/libzmusic.so.1  |  3.5 MB  |  program, aarch64  |  ab1865a2ea6c5bbe
+doomengines/libs/libzmusiclite.so.1  |  926 KB  |  program, aarch64  |  6621791552950e89
+doomengines/libs/lovelibs/libSDL2_ttf-2.0.so.0  |  30 KB  |  program, aarch64  |  c83b538d4e0ea2e2
+doomengines/libs/lovelibs/libcairo.so.2  |  1.1 MB  |  program, aarch64  |  1fcb60894f5bf54d
+doomengines/libs/lovelibs/libfreetype.so.6  |  686 KB  |  program, aarch64  |  a39e6397fa61b68c
+doomengines/libs/lovelibs/liblove-11.5.so  |  4.0 MB  |  program, aarch64  |  a50c83729cb0e1c4
+doomengines/libs/lovelibs/libluajit-5.1.so.2  |  419 KB  |  program, aarch64  |  b4b29431056a11fb
+doomengines/libs/lovelibs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+doomengines/libs/lovelibs/libpng16.so.16  |  206 KB  |  program, aarch64  |  aabc860f6ef05c53
+doomengines/love  |  48 KB  |  program, aarch64  |  9971158e40a1d60e

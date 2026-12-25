@@ -1,0 +1,6 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+darkreign/darkreign.aarch64  |  2.9 MB  |  program, aarch64  |  5b4fc7ffb17278fa
+darkreign/libs.aarch64/libanet.so.1  |  209 KB  |  program, aarch64  |  a243623c82c0d7d1
+darkreign/libs.aarch64/libomni_osk.so  |  1.1 MB  |  program, aarch64  |  d806c42218e18ba2
+darkreign/libs.aarch64/libsmacker.so.1  |  30 KB  |  program, aarch64  |  bc67487db84a0d34
+darkreign/patches/build-omniosk.bash  |  2 KB  |  script  |  3a7063263e241ddc

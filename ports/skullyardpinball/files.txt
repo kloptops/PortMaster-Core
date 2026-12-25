@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+skullyardpinball/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+skullyardpinball/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+skullyardpinball/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+skullyardpinball/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+skullyardpinball/license/bionic.LICENSE  |  11 KB  |  license  |  51c76f796b6f621d
+skullyardpinball/license/gmloader-next.LICENSE  |  17 KB  |  license  |  5d05a329bdd65bc1
+skullyardpinball/skullyardpinball.port  |  13.6 MB  |  archive of 1 file  |  fe23da8ea69ea578
+skullyardpinball/skullyardpinball.port > lib/arm64-v8a/libyoyo.so  |  13.6 MB  |  program, aarch64  |  d1ff73752aa82cbf
+skullyardpinball/tools/patch.xdelta  |  11 KB  |  xdelta  |  52c569479e10e231

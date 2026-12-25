@@ -1,0 +1,14 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+belleboomerang/game.apk  |  3.5 MB  |  archive of 4 files  |  7eca3013ae22be51
+belleboomerang/game.apk > assets/portrait_splash.png  |  20 KB  |  png  |  41d4675db796874e
+belleboomerang/game.apk > assets/splash.png  |  91 KB  |  png  |  919c85d25ea65cc8
+belleboomerang/game.apk > lib/arm64-v8a/libc++_shared.so  |  969 KB  |  program, aarch64  |  ef50b47c713cf777
+belleboomerang/game.apk > lib/arm64-v8a/libyoyo.so  |  8.5 MB  |  program, aarch64  |  766bbe50308fc621
+belleboomerang/gmloadernext  |  717 KB  |  program, aarch64  |  ccc476c8cd4ad0c6
+belleboomerang/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+belleboomerang/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+belleboomerang/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+belleboomerang/libs/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+belleboomerang/libs/libopenal.so.1  |  716 KB  |  program, aarch64  |  8f7842c6ca2316b1
+belleboomerang/libs/libzip.so.5  |  99 KB  |  program, aarch64  |  5f10f33e2bfb2e4c
+belleboomerang/patch/steam.xdelta  |  971 KB  |  xdelta  |  ed9cc3ad0319a7ba

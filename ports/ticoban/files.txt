@@ -1,0 +1,37 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+ticoban/ticoban.pyxapp  |  26 KB  |  archive of 33 files  |  73606a04f0d1655c
+ticoban/ticoban.pyxapp > build_pyxapp/.pyxapp_startup_script  |  10 bytes  |  data  |  eec0e466afca9a83
+ticoban/ticoban.pyxapp > build_pyxapp/game/__init__.py  |  19 KB  |  script  |  c8756127a4db1dcf
+ticoban/ticoban.pyxapp > build_pyxapp/game/assets-new.pyxpal  |  111 bytes  |  pyxpal  |  f3b8f124e0bc4b37
+ticoban/ticoban.pyxapp > build_pyxapp/game/assets-new.pyxres  |  990 bytes  |  archive of 1 file  |  b88a1ed4f24fafd0
+ticoban/ticoban.pyxapp > build_pyxapp/game/assets-new.pyxres > pyxel_resource.toml  |  15 KB  |  toml  |  fb3512d9491ac5a9
+ticoban/ticoban.pyxapp > build_pyxapp/game/assets.pyxpal  |  111 bytes  |  pyxpal  |  f3b8f124e0bc4b37
+ticoban/ticoban.pyxapp > build_pyxapp/game/assets.pyxres  |  886 bytes  |  archive of 1 file  |  e4e2222145c38d89
+ticoban/ticoban.pyxapp > build_pyxapp/game/assets.pyxres > pyxel_resource.toml  |  12 KB  |  toml  |  d0e572eb3acef48f
+ticoban/ticoban.pyxapp > build_pyxapp/game/constants.py  |  299 bytes  |  script  |  37dc270ee36ddb65
+ticoban/ticoban.pyxapp > build_pyxapp/game/levels (copia 1)/4REC.txt  |  11 KB  |  txt  |  9cf2a05edd01d6da
+ticoban/ticoban.pyxapp > build_pyxapp/game/levels (copia 1)/AC_Easy.txt  |  4 KB  |  txt  |  ea855cd89fc6467a
+ticoban/ticoban.pyxapp > build_pyxapp/game/levels (copia 1)/AC_Smileys.txt  |  6 KB  |  txt  |  78b8ff2555a40a08
+ticoban/ticoban.pyxapp > build_pyxapp/game/levels (copia 1)/AKK_Informatika.txt  |  6 KB  |  txt  |  343b7f10a562ada6
+ticoban/ticoban.pyxapp > build_pyxapp/game/levels (copia 1)/level1.txt  |  302 bytes  |  txt  |  4e7958763bfeb0ac
+ticoban/ticoban.pyxapp > build_pyxapp/game/levels (copia 1)/oficial.txt  |  3 KB  |  txt  |  086f5fa0524a2fb1
+ticoban/ticoban.pyxapp > build_pyxapp/game/levels (copia 1)/test.sok  |  837 bytes  |  sok  |  04193224abaf0884
+ticoban/ticoban.pyxapp > build_pyxapp/game/levels (copia 1)/test2.sok  |  2 KB  |  sok  |  4d11173df800b47c
+ticoban/ticoban.pyxapp > build_pyxapp/game/levels (copia 1)/test3.sok  |  4 KB  |  sok  |  afc5afb5d6aa9693
+ticoban/ticoban.pyxapp > build_pyxapp/game/levels (copia 1)/test4.sok  |  2 KB  |  sok  |  37bf975a40a01c19
+ticoban/ticoban.pyxapp > build_pyxapp/game/levels.py  |  9 KB  |  script  |  7826b3ae858aaf61
+ticoban/ticoban.pyxapp > build_pyxapp/game/levels/level1.txt  |  302 bytes  |  txt  |  4e7958763bfeb0ac
+ticoban/ticoban.pyxapp > build_pyxapp/game/levels/oficial.txt  |  3 KB  |  txt  |  086f5fa0524a2fb1
+ticoban/ticoban.pyxapp > build_pyxapp/game/player.py  |  2 KB  |  script  |  248dde305b9b253b
+ticoban/ticoban.pyxapp > build_pyxapp/game/pyxel_menu.py  |  6 KB  |  script  |  97989934a3440aab
+ticoban/ticoban.pyxapp > build_pyxapp/game/rock.py  |  1 KB  |  script  |  423c4e1605985b58
+ticoban/ticoban.pyxapp > build_pyxapp/game/saves.py  |  2 KB  |  script  |  75c18508578dd3ad
+ticoban/ticoban.pyxapp > build_pyxapp/game/saves/4REC.json  |  810 bytes  |  json  |  4dbdd69bc8e669c1
+ticoban/ticoban.pyxapp > build_pyxapp/game/saves/AC_Easy.json  |  540 bytes  |  json  |  ca2accfd364c820d
+ticoban/ticoban.pyxapp > build_pyxapp/game/saves/AC_Smileys.json  |  594 bytes  |  json  |  16da421f682ab304
+ticoban/ticoban.pyxapp > build_pyxapp/game/saves/AKK_Informatika.json  |  866 bytes  |  json  |  abb721c5418db3d9
+ticoban/ticoban.pyxapp > build_pyxapp/game/saves/level1.json  |  81 bytes  |  json  |  3506de2edbaecff4
+ticoban/ticoban.pyxapp > build_pyxapp/game/saves/oficial.json  |  554 bytes  |  json  |  7becccbb19861062
+ticoban/ticoban.pyxapp > build_pyxapp/game/saves/savegame2.json  |  164 bytes  |  json  |  8bb8df8cb21b8235
+ticoban/ticoban.pyxapp > build_pyxapp/game/saves/test.json  |  351 bytes  |  json  |  b4c958e4660249ae
+ticoban/ticoban.pyxapp > build_pyxapp/ticoban.py  |  242 bytes  |  script  |  1adee6bfdbe144ab

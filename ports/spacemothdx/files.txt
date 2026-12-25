@@ -1,0 +1,11 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+spacemothdx/gamedata/splash.png  |  32 KB  |  png  |  840e338e0a45a81a
+spacemothdx/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+spacemothdx/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+spacemothdx/libs/7zzs  |  1.9 MB  |  program, armhf  |  85a88142d3fc50c3
+spacemothdx/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+spacemothdx/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+spacemothdx/patch/patch.xdelta  |  23 KB  |  xdelta  |  edbd1b7d6ae04bd9
+spacemothdx/spacemoth.apk  |  1.7 MB  |  archive of 2 files  |  bad703a5aabd57a5
+spacemothdx/spacemoth.apk > lib/armeabi-v7a/libopenal.so  |  282 KB  |  program, armhf  |  1be397415ad16652
+spacemothdx/spacemoth.apk > lib/armeabi-v7a/libyoyo.so  |  3.8 MB  |  program, armhf  |  bd5e83e6f002e4dd

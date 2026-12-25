@@ -1,0 +1,8 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+residual/display.inc  |  2 KB  |  script  |  e80507385a7cdaa5
+residual/libs.aarch64/libjpeg.so.8  |  295 KB  |  program, aarch64  |  bd56375d246a0e3b
+residual/runtime/residual-host.jar  |  9 KB  |  archive of 4 files  |  246682c8579ec30e
+residual/runtime/residual-host.jar > org/portmaster/residual/DisplayLayout.class  |  1 KB  |  class  |  a32241918c0967f1
+residual/runtime/residual-host.jar > org/portmaster/residual/Main$1.class  |  972 bytes  |  class  |  e4e9b5f703471c2d
+residual/runtime/residual-host.jar > org/portmaster/residual/Main.class  |  11 KB  |  class  |  2449ef5daaed2789
+residual/runtime/residual-host.jar > org/portmaster/residual/VerifyGame.class  |  3 KB  |  class  |  6f1d644ff3c64121

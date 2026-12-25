@@ -1,0 +1,12 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+freedink/TimGM6mb.sf2  |  5.7 MB  |  sf2  |  c5378b62028c920c
+freedink/freedink.aarch64  |  344 KB  |  program, aarch64  |  90e510a2bc1813e5
+freedink/gamedata.tar.gz  |  31.1 MB  |  archive of 781 files  |  a8358586ea95f883
+freedink/libs.aarch64/libSDL-1.2.so.0  |  195 KB  |  program, aarch64  |  da68b10406608868
+freedink/licenses/LICENSE-Guichan.txt  |  2 KB  |  txt  |  010f8512a55af493
+freedink/licenses/data-licenses/art_libre-1.3.html  |  17 KB  |  html  |  6a8e9d59856d5254
+freedink/licenses/data-licenses/cc-by-3.0-unported.html  |  24 KB  |  html  |  5bc82b0d879ca231
+freedink/licenses/data-licenses/cc-by-sa-3.0-unported.html  |  27 KB  |  html  |  1bdb6d210afa2aa7
+freedink/licenses/data-licenses/free_art-1.3.html  |  16 KB  |  html  |  19d7a7dd7394524b
+freedink/licenses/data-licenses/oal-1-0-1.txt  |  10 KB  |  txt  |  913db7aa2fe45714
+freedink/minife.aarch64  |  210 KB  |  program, aarch64  |  629679c8d9a09dcc

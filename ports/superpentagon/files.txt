@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+superpentagon/gamedata/Super Pentagon.pck  |  2.6 MB  |  pck  |  fb9c175d0e99a25c
+superpentagon/license/LICENSE.SUPERPENTAGON.png  |  117 KB  |  png  |  414713d1e387d662

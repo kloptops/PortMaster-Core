@@ -1,0 +1,45 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+disccreatures/Game.xdelta  |  341 KB  |  xdelta  |  ae3014b2b5e76e76
+disccreatures/libs.aarch64/libSDL2_image-2.0.so.0  |  123 KB  |  program, aarch64  |  1d2abe0db8aab3b8
+disccreatures/libs.aarch64/libSDL2_sound.so.2  |  820 KB  |  program, aarch64  |  749ee962c202c3c5
+disccreatures/libs.aarch64/libcrypt.so.1  |  194 KB  |  program, aarch64  |  be793443aec05058
+disccreatures/libs.aarch64/libcrypto.so.1.1  |  2.5 MB  |  program, aarch64  |  58b32a5c60f0f1af
+disccreatures/libs.aarch64/libffi.so.7  |  34 KB  |  program, aarch64  |  969970590ccfcc01
+disccreatures/libs.aarch64/libfluidsynth.so.2  |  458 KB  |  program, aarch64  |  d5c943b7a20d24e7
+disccreatures/libs.aarch64/libiconv.so.2  |  1.5 MB  |  program, aarch64  |  5e74be600b9b5eb7
+disccreatures/libs.aarch64/libinstpatch-1.0.so.2  |  799 KB  |  program, aarch64  |  ccc5e4e667364b72
+disccreatures/libs.aarch64/libjack.so.0  |  332 KB  |  program, aarch64  |  d4a544a872e052d1
+disccreatures/libs.aarch64/libjbig.so.0  |  53 KB  |  program, aarch64  |  9afaf6ad0b46a0b5
+disccreatures/libs.aarch64/liblzma.so.5  |  142 KB  |  program, aarch64  |  39295b2a71893ae0
+disccreatures/libs.aarch64/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+disccreatures/libs.aarch64/libphysfs.so.1  |  150 KB  |  program, aarch64  |  ce5695c3102ab10d
+disccreatures/libs.aarch64/libreadline.so.8  |  350 KB  |  program, aarch64  |  613e501af915ad2c
+disccreatures/libs.aarch64/libruby.so.3.1  |  10.0 MB  |  program, aarch64  |  8daca24711d42a58
+disccreatures/libs.aarch64/libssl.so.1.1  |  552 KB  |  program, aarch64  |  278540b39ba74524
+disccreatures/libs.aarch64/libtiff.so.5  |  486 KB  |  program, aarch64  |  d1c4ac58d996f6db
+disccreatures/libs.aarch64/libtinfo.so.6  |  183 KB  |  program, aarch64  |  9fe3a787a1cba140
+disccreatures/libs.aarch64/libuchardet.so.0  |  190 KB  |  program, aarch64  |  65f22c27942cb373
+disccreatures/libs.aarch64/libwebp.so.6  |  318 KB  |  program, aarch64  |  700338d5189a1962
+disccreatures/licenses/7zip.LICENSE  |  4 KB  |  license  |  5970765387db6d99
+disccreatures/licenses/libSDL2_image.LICENSE  |  938 bytes  |  license  |  3bd5e694b23f0ab3
+disccreatures/licenses/libSDL2_sound.LICENSE  |  1 KB  |  license  |  281f6529438f7f5c
+disccreatures/licenses/libcrypt.LICENSE  |  1 KB  |  license  |  82d80993b857f2a8
+disccreatures/licenses/libcrypto.LICENSE  |  18 KB  |  license  |  39db8f9acf036595
+disccreatures/licenses/libffi.LICENSE  |  10 KB  |  license  |  6f1c2dd114847087
+disccreatures/licenses/libfluidsynth.so.LICENSE  |  26 KB  |  license  |  9b872a8a070b8ad3
+disccreatures/licenses/libiconv.LICENSE  |  35 KB  |  license  |  0b383d5a63da644f
+disccreatures/licenses/libinstpatch.LICENSE  |  24 KB  |  license  |  ee539cf8ac824d2b
+disccreatures/licenses/libjack.LICENSE  |  4 KB  |  license  |  96465849634d28ea
+disccreatures/licenses/libjbig.LICENSE  |  2 KB  |  license  |  89ab20c324a19165
+disccreatures/licenses/liblzma.LICENSE  |  3 KB  |  license  |  c4f8e14fafe458d8
+disccreatures/licenses/libogg.LICENSE  |  1 KB  |  license  |  89ce280bcfcec3f2
+disccreatures/licenses/libphysfs.LICENSE  |  910 bytes  |  license  |  a09cc7f343186d30
+disccreatures/licenses/libreadline.LICENSE  |  3 KB  |  license  |  3a3174c995a17c79
+disccreatures/licenses/libruby.LICENSE  |  26 KB  |  license  |  510ccb0ba9b0a9bf
+disccreatures/licenses/libssl.LICENSE  |  6 KB  |  license  |  bd7fb9ce3586c010
+disccreatures/licenses/libtiff.LICENSE  |  1 KB  |  license  |  0780558a8bfba0af
+disccreatures/licenses/libtinfo.LICENSE  |  5 KB  |  license  |  d321c4a3b74b74e7
+disccreatures/licenses/libuchardet.LICENSE  |  70 KB  |  license  |  b7b41e9ad6047e5f
+disccreatures/licenses/libwebp.LICENSE  |  1 KB  |  license  |  5aec868f669e384a
+disccreatures/licenses/mkxp-z-with-https.LICENSE  |  35 KB  |  license  |  5003a0c13db412cd
+disccreatures/mkxp-z.aarch64  |  6.8 MB  |  program, aarch64  |  5836f554b20a352f

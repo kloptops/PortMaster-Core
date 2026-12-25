@@ -1,0 +1,35 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+copter/copter.love  |  4.5 MB  |  archive of 33 files  |  bbd27fbd2806fbb9
+copter/copter.love > main.lua  |  45 KB  |  lua  |  2d6ff68423ee880d
+copter/copter.love > assets/Cyberpunk/back-buildings.png  |  7 KB  |  png  |  7e49a5741a5a527a
+copter/copter.love > assets/Cyberpunk/far-buildings.png  |  7 KB  |  png  |  ebbcd6ce46e23503
+copter/copter.love > assets/Forest/parallax-forest-back-trees.png  |  4 KB  |  png  |  2410e9c1741fc172
+copter/copter.love > assets/Forest/parallax-forest-front-trees.png  |  3 KB  |  png  |  a0e7092164181e6e
+copter/copter.love > assets/Forest/parallax-forest-lights.png  |  2 KB  |  png  |  0854e0828a67d29e
+copter/copter.love > assets/Forest/parallax-forest-middle-trees.png  |  3 KB  |  png  |  f3ebc63f0a92053e
+copter/copter.love > assets/helicopter.png  |  2 KB  |  png  |  ca141450eb16679d
+copter/copter.love > assets/Industrial/skill-desc_0000_foreground.png  |  6 KB  |  png  |  c1d2a4e0885aa816
+copter/copter.love > assets/Industrial/skill-desc_0001_buildings.png  |  2 KB  |  png  |  335e5b31d2c74348
+copter/copter.love > assets/Industrial/skill-desc_0002_far-buildings.png  |  1 KB  |  png  |  cd1ecb998416d598
+copter/copter.love > assets/Industrial/skill-desc_0003_bg.png  |  1 KB  |  png  |  c9db5cd26963fe46
+copter/copter.love > assets/Mountains/parallax-mountain-bg.png  |  2 KB  |  png  |  dbe7e1c6fa0fe6c6
+copter/copter.love > assets/Mountains/parallax-mountain-foreground-trees.png  |  7 KB  |  png  |  27c7d400bce84c0c
+copter/copter.love > assets/Mountains/parallax-mountain-montain-far.png  |  1 KB  |  png  |  b979acfecb271338
+copter/copter.love > assets/Mountains/parallax-mountain-mountains.png  |  5 KB  |  png  |  43ab010e08cda6ec
+copter/copter.love > assets/Mountains/parallax-mountain-trees.png  |  4 KB  |  png  |  1eee173d04338010
+copter/copter.love > assets/Space/parallax-space-backgound.png  |  2 KB  |  png  |  6c3aea1aad1278e1
+copter/copter.love > assets/Space/parallax-space-big-planet.png  |  2 KB  |  png  |  cc269d2804e8a4bb
+copter/copter.love > assets/Space/parallax-space-far-planets.png  |  1 KB  |  png  |  0793ff0f154f4470
+copter/copter.love > assets/Space/parallax-space-ring-planet.png  |  1001 bytes  |  png  |  5353c4346e0054aa
+copter/copter.love > assets/Space/parallax-space-stars.png  |  2 KB  |  png  |  237151018e3c06ce
+copter/copter.love > assets/Urban/buildings-layer.png  |  5 KB  |  png  |  3238fb2ecaada268
+copter/copter.love > assets/Urban/Sky-layer.png  |  2 KB  |  png  |  929a8fcfa27016a8
+copter/copter.love > sound/chopper.mp3  |  29 KB  |  mp3  |  3848874a2b8dcdc0
+copter/copter.love > sound/cyberpunk.mp3  |  611 KB  |  mp3  |  16ca84531df0cfe2
+copter/copter.love > sound/forest.mp3  |  1.7 MB  |  mp3  |  13fa1f978408e727
+copter/copter.love > sound/highscore.mp3  |  61 KB  |  mp3  |  a51bbd271640c11e
+copter/copter.love > sound/industrial.mp3  |  165 KB  |  mp3  |  df599738fe971e11
+copter/copter.love > sound/mountains.mp3  |  1.1 MB  |  mp3  |  0351c00955e847f9
+copter/copter.love > sound/over.mp3  |  128 KB  |  mp3  |  7c0b1fe27e82a5d3
+copter/copter.love > sound/space.mp3  |  335 KB  |  mp3  |  d78698889bf479d6
+copter/copter.love > sound/urban.mp3  |  548 KB  |  mp3  |  fe0c50ab1d7aff1e

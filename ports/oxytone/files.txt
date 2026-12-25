@@ -1,0 +1,23 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+oxytone/gmloadernext.aarch64  |  875 KB  |  program, aarch64  |  70ab3acb64bdd7df
+oxytone/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+oxytone/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+oxytone/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+oxytone/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+oxytone/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+oxytone/lib/libzip.so.5  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+oxytone/oxytone.port  |  13.4 MB  |  archive of 1 file  |  f381c3f329287a10
+oxytone/oxytone.port > lib/arm64-v8a/libyoyo.so  |  13.4 MB  |  program, aarch64  |  2ce20249a300baa6
+oxytone/oxytone109.port  |  17.3 MB  |  archive of 12 files  |  bd1a5b8ce39774ee
+oxytone/oxytone109.port > lib/arm64-v8a/libc++_shared.so  |  1003 KB  |  program, aarch64  |  28e7a3a306d7fc22
+oxytone/oxytone109.port > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  ed4b8c8f8e07a9e8
+oxytone/oxytone109.port > lib/arm64-v8a/libyoyo.so  |  12.5 MB  |  program, aarch64  |  19221be43937f4b7
+oxytone/oxytone109.port > lib/armeabi-v7a/libc++_shared.so  |  596 KB  |  program, armhf  |  b216ebebe5303bbd
+oxytone/oxytone109.port > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  7afb01694250e59a
+oxytone/oxytone109.port > lib/armeabi-v7a/libyoyo.so  |  11.1 MB  |  program, armhf  |  bbba2b4491ad57fe
+oxytone/oxytone109.port > lib/x86/libc++_shared.so  |  961 KB  |  program, x86  |  50eecf85e0f84fae
+oxytone/oxytone109.port > lib/x86/liboboe.so  |  234 KB  |  program, x86  |  a6430c0cd29252cc
+oxytone/oxytone109.port > lib/x86/libyoyo.so  |  8.2 MB  |  program, x86  |  c3dcdc30bad7b51e
+oxytone/oxytone109.port > lib/x86_64/libc++_shared.so  |  1021 KB  |  program, x86_64  |  5db2cfb8e41bb0f7
+oxytone/oxytone109.port > lib/x86_64/liboboe.so  |  258 KB  |  program, x86_64  |  05d1eccc9f03ab1f
+oxytone/oxytone109.port > lib/x86_64/libyoyo.so  |  13.6 MB  |  program, x86_64  |  43dd6d3eb931d8b6

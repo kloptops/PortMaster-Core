@@ -1,0 +1,123 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+doom2d/doom2d-sauce.7z  |  2.1 MB  |  archive of 62 files  |  710f204f868395c8
+doom2d/doom2d-sauce.7z > COPYING  |  18 KB  |  data  |  ab15fd526bd8dd18
+doom2d/doom2d-sauce.7z > INSTALL  |  2 KB  |  data  |  93f6edc8200abc72
+doom2d/doom2d-sauce.7z > README  |  5 KB  |  data  |  07097502c5008a23
+doom2d/doom2d-sauce.7z > doom2d_deb_maker  |  4 KB  |  script  |  ba4aeab2dcad2f44
+doom2d/doom2d-sauce.7z > doom2d_tarball_maker  |  2 KB  |  script  |  e32e50dd740dee5d
+doom2d/doom2d-sauce.7z > src/CMakeLists.txt  |  566 bytes  |  txt  |  90dde28ff86f91e3
+doom2d/doom2d-sauce.7z > src/a8.c  |  7 KB  |  c  |  a3930982d3e7067b
+doom2d/doom2d-sauce.7z > src/anim.c  |  2 KB  |  c  |  b038fd7bd656a3de
+doom2d/doom2d-sauce.7z > src/bmap.c  |  2 KB  |  c  |  941cef30e44611b1
+doom2d/doom2d-sauce.7z > src/bmap.h  |  1 KB  |  h  |  bea96f5dcaed59fb
+doom2d/doom2d-sauce.7z > src/config.c  |  8 KB  |  c  |  711a56657d19d502
+doom2d/doom2d-sauce.7z > src/config.h  |  957 bytes  |  h  |  eedfdab5cbe0a794
+doom2d/doom2d-sauce.7z > src/copy.sh  |  2 KB  |  script  |  397ef74945d8bf1d
+doom2d/doom2d-sauce.7z > src/default.cfg  |  366 bytes  |  cfg  |  195e843f76ba81c3
+doom2d/doom2d-sauce.7z > src/doom2d.wad  |  4.3 MB  |  wad  |  d8643886c5fbd099
+doom2d/doom2d-sauce.7z > src/dots.c  |  5 KB  |  c  |  92b3badf691d17ab
+doom2d/doom2d-sauce.7z > src/dots.h  |  1 KB  |  h  |  b19503094c1bd4ad
+doom2d/doom2d-sauce.7z > src/error.c  |  2 KB  |  c  |  6281c4bdc93b5860
+doom2d/doom2d-sauce.7z > src/error.h  |  931 bytes  |  h  |  197cae6b5ac5d6e9
+doom2d/doom2d-sauce.7z > src/files.c  |  11 KB  |  c  |  f29637bf88044f9b
+doom2d/doom2d-sauce.7z > src/files.h  |  2 KB  |  h  |  3886621b42bf09a3
+doom2d/doom2d-sauce.7z > src/fx.c  |  4 KB  |  c  |  ed79fd5bd6e40196
+doom2d/doom2d-sauce.7z > src/fx.h  |  1 KB  |  h  |  308584ef28a17ca4
+doom2d/doom2d-sauce.7z > src/fx1sin.dat  |  2 KB  |  dat  |  eb081aa3fec33057
+doom2d/doom2d-sauce.7z > src/game.c  |  14 KB  |  c  |  ecb5606f108ca3dd
+doom2d/doom2d-sauce.7z > src/gamma.dat  |  979 bytes  |  dat  |  f4841050867cb0e0
+doom2d/doom2d-sauce.7z > src/glob.h  |  2 KB  |  h  |  8ef6a4b2d92c2bda
+doom2d/doom2d-sauce.7z > src/items.c  |  7 KB  |  c  |  3a958040730ef9a9
+doom2d/doom2d-sauce.7z > src/items.h  |  1 KB  |  h  |  3be4939e258bc661
+doom2d/doom2d-sauce.7z > src/keyb.c  |  2 KB  |  c  |  778d1476a17ac40d
+doom2d/doom2d-sauce.7z > src/keyb.h  |  1 KB  |  h  |  e0cfc195546e8024
+doom2d/doom2d-sauce.7z > src/main.c  |  3 KB  |  c  |  11ead4ff25022e6a
+doom2d/doom2d-sauce.7z > src/map.h  |  6 KB  |  h  |  22f2e316c08c7090
+doom2d/doom2d-sauce.7z > src/megadm.wad  |  3 KB  |  wad  |  189c6c0400a3c62b
+doom2d/doom2d-sauce.7z > src/memory.c  |  2 KB  |  c  |  bd6c0a76cdd58b81
+doom2d/doom2d-sauce.7z > src/memory.h  |  952 bytes  |  h  |  dc2494b2bb861866
+doom2d/doom2d-sauce.7z > src/menu.c  |  17 KB  |  c  |  a36039c23f5f0c35
+doom2d/doom2d-sauce.7z > src/menu.h  |  1 KB  |  h  |  28099906bbe9daf7
+doom2d/doom2d-sauce.7z > src/misc.h  |  2 KB  |  h  |  3306c5c3622b646e
+doom2d/doom2d-sauce.7z > src/miscc.c  |  13 KB  |  c  |  54564e6bfca0808e
+doom2d/doom2d-sauce.7z > src/monster.c  |  30 KB  |  c  |  523f8ff7d80ce6b5
+doom2d/doom2d-sauce.7z > src/monster.h  |  1 KB  |  h  |  bbb6f30ffac4d5bf
+doom2d/doom2d-sauce.7z > src/music.c  |  5 KB  |  c  |  9fadc6b59398d6c7
+doom2d/doom2d-sauce.7z > src/my.c  |  3 KB  |  c  |  c251e8c3923f14b1
+doom2d/doom2d-sauce.7z > src/my.h  |  931 bytes  |  h  |  4a268e8e9dfc4719
+doom2d/doom2d-sauce.7z > src/player.c  |  17 KB  |  c  |  16654db8f0dd841d
+doom2d/doom2d-sauce.7z > src/player.h  |  2 KB  |  h  |  3d52301fda3ed680
+doom2d/doom2d-sauce.7z > src/redraw.c  |  3 KB  |  c  |  62268a9990e224b1
+doom2d/doom2d-sauce.7z > src/smoke.c  |  5 KB  |  c  |  e3f1038f4d69401f
+doom2d/doom2d-sauce.7z > src/smoke.h  |  1 KB  |  h  |  6b768a1699a34385
+doom2d/doom2d-sauce.7z > src/sound.c  |  4 KB  |  c  |  b0afd7f035e9c88b
+doom2d/doom2d-sauce.7z > src/sound.h  |  2 KB  |  h  |  f336a96588f1cc71
+doom2d/doom2d-sauce.7z > src/superdm.wad  |  4 KB  |  wad  |  da9c1a5005232b63
+doom2d/doom2d-sauce.7z > src/switch.c  |  7 KB  |  c  |  39d1d0406899dc21
+doom2d/doom2d-sauce.7z > src/switch.h  |  1 KB  |  h  |  eb053b5c636d3cb6
+doom2d/doom2d-sauce.7z > src/things.h  |  2 KB  |  h  |  b7d32bf99045bfed
+doom2d/doom2d-sauce.7z > src/vga.c  |  8 KB  |  c  |  d1d326344f357b7b
+doom2d/doom2d-sauce.7z > src/vga.h  |  8 KB  |  h  |  308c2b450ab7fcf9
+doom2d/doom2d-sauce.7z > src/view.c  |  7 KB  |  c  |  a076fdb8c674cf24
+doom2d/doom2d-sauce.7z > src/view.h  |  2 KB  |  h  |  5c24f32b5501b1d3
+doom2d/doom2d-sauce.7z > src/weapons.c  |  12 KB  |  c  |  83cc8c730248ff40
+doom2d/doom2d-sauce.7z > src/weapons.h  |  2 KB  |  h  |  edfbf2c0202136d0
+doom2d/doom2d.aarch64  |  208 KB  |  program, aarch64  |  d528967b414799f1
+doom2d/doom2d.wad  |  4.3 MB  |  wad  |  d8643886c5fbd099
+doom2d/doom2d.x86_64  |  201 KB  |  program, x86_64  |  0b9dbe7b33e09df4
+doom2d/fx1sin.dat  |  2 KB  |  dat  |  eb081aa3fec33057
+doom2d/gamma.dat  |  979 bytes  |  dat  |  f4841050867cb0e0
+doom2d/libs.aarch64/libFLAC.so.8  |  202 KB  |  program, aarch64  |  fb84a504580e16a6
+doom2d/libs.aarch64/libSDL-1.2.so.0  |  218 KB  |  program, aarch64  |  fc4fad4f4e6a8748
+doom2d/libs.aarch64/libSDL-1.2.so.1.2.69  |  218 KB  |  program, aarch64  |  fc4fad4f4e6a8748
+doom2d/libs.aarch64/libSDL_mixer-1.2.so.0  |  186 KB  |  program, aarch64  |  746aebd9204b3d9f
+doom2d/libs.aarch64/libfluidsynth.so.1  |  354 KB  |  program, aarch64  |  6c7859578b1638a2
+doom2d/libs.aarch64/libjack.so.0  |  292 KB  |  program, aarch64  |  0aeaa48901523687
+doom2d/libs.aarch64/liblz4.so.1  |  110 KB  |  program, aarch64  |  3b15cb091af2e24f
+doom2d/libs.aarch64/liblzma.so.5  |  142 KB  |  program, aarch64  |  310e963b9e7a0d66
+doom2d/libs.aarch64/libmad.so.0  |  122 KB  |  program, aarch64  |  bebe6276f539c0c0
+doom2d/libs.aarch64/libmikmod.so.3  |  243 KB  |  program, aarch64  |  f6d652f2e4bd8907
+doom2d/libs.aarch64/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+doom2d/libs.aarch64/libreadline.so.8  |  312 KB  |  program, aarch64  |  b033d0310cc8297d
+doom2d/libs.aarch64/libsndfile.so.1  |  464 KB  |  program, aarch64  |  f55589b37f9bec25
+doom2d/libs.aarch64/libtinfo.so.6  |  183 KB  |  program, aarch64  |  c1ed32420c8c7c72
+doom2d/libs.x86_64/libFLAC.so.8  |  474 KB  |  program, x86_64  |  2662af5c1459ef97
+doom2d/libs.x86_64/libSDL-1.2.so.0  |  229 KB  |  program, x86_64  |  778c46cd5309127e
+doom2d/libs.x86_64/libSDL_mixer-1.2.so.0  |  178 KB  |  program, x86_64  |  4ef1488659f6ee4a
+doom2d/libs.x86_64/libfluidsynth.so.1  |  350 KB  |  program, x86_64  |  a056e05b54b87f9e
+doom2d/libs.x86_64/libmad.so.0  |  126 KB  |  program, x86_64  |  ca146e76d119e38d
+doom2d/libs.x86_64/libmikmod.so.3  |  259 KB  |  program, x86_64  |  605368846c83e599
+doom2d/libs.x86_64/libreadline.so.7  |  288 KB  |  program, x86_64  |  f4eee5647a0a9c87
+doom2d/libs.x86_64/libtinfo.so.5  |  167 KB  |  program, x86_64  |  12cffc7274190ca1
+doom2d/megadm.wad  |  3 KB  |  wad  |  189c6c0400a3c62b
+doom2d/music/AJOJ  |  45 KB  |  data  |  ead39819669ef58e
+doom2d/music/ALLRIGHT  |  40 KB  |  data  |  6ba2b1c54793661d
+doom2d/music/AS  |  61 KB  |  data  |  9c3ea67a85009fc4
+doom2d/music/ATAS  |  85 KB  |  data  |  f9dc0c6d1a58532b
+doom2d/music/BEST  |  139 KB  |  data  |  741cd08e127d9b8e
+doom2d/music/BOZH_MUZ  |  51 KB  |  data  |  45becb530acb4e1d
+doom2d/music/BYSTROTA  |  33 KB  |  data  |  33eb6da124e1ae36
+doom2d/music/DUSHEVNAJA  |  56 KB  |  data  |  8ba7da525128aaf8
+doom2d/music/GLAD  |  27 KB  |  data  |  cd9f8675a1b7965f
+doom2d/music/HEHEHE  |  68 KB  |  data  |  40214b46f74a5c0f
+doom2d/music/HOHOHO  |  31 KB  |  data  |  f67856fc5d31cf3a
+doom2d/music/INTERMUS  |  9 KB  |  data  |  483e7ea6e689f112
+doom2d/music/KLASS  |  49 KB  |  data  |  34ecb2aa62314d67
+doom2d/music/KONEC  |  101 KB  |  data  |  bae7e6b6f71ac869
+doom2d/music/MENU  |  36 KB  |  data  |  a7f7f7f13cfcf4f8
+doom2d/music/MOSCHJ  |  91 KB  |  data  |  3d67e65e24a07e58
+doom2d/music/PALATA#6  |  28 KB  |  data  |  b93ddd8b16502273
+doom2d/music/PRIKOL  |  52 KB  |  data  |  e68115a72ba48338
+doom2d/music/PROBA  |  85 KB  |  data  |  ba3e8d2fa03b3f42
+doom2d/music/PROSTOTA  |  37 KB  |  data  |  73ec2846dd214810
+doom2d/music/SOLO  |  61 KB  |  data  |  7d5510475550d6be
+doom2d/music/SPOK  |  36 KB  |  data  |  53d0855d59c92937
+doom2d/music/STRAH  |  49 KB  |  data  |  249d7ae7e5486687
+doom2d/music/SUPER  |  60 KB  |  data  |  2d35eaff71dbcd87
+doom2d/music/S_VYSHAK  |  59 KB  |  data  |  7383c4a8a2e3d80a
+doom2d/music/TISHJ  |  35 KB  |  data  |  46e5e9c8d9f9cd19
+doom2d/music/TY_POBED  |  31 KB  |  data  |  b8c79e8a6a803b19
+doom2d/music/TY_TRUP  |  126 KB  |  data  |  d547a0563b708fd6
+doom2d/music/UZHAS  |  96 KB  |  data  |  a7ed694a91e9e7ee
+doom2d/music/VZBUCHKA  |  44 KB  |  data  |  e49d168cf8916412
+doom2d/superdm.wad  |  4 KB  |  wad  |  da9c1a5005232b63

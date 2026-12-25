@@ -1,0 +1,9 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+trickykeys/TeamBugulon-DistributionAgreement-20240307.png  |  34 KB  |  png  |  e455a1e632c7f6c6
+trickykeys/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+trickykeys/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+trickykeys/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+trickykeys/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+trickykeys/trickykeys.apk  |  19.0 MB  |  archive of 482 files  |  0f2ae777f9a9e291
+trickykeys/trickykeys.apk > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  27e29db36ef5010c
+trickykeys/trickykeys.apk > lib/armeabi-v7a/libyoyo.so  |  5.3 MB  |  program, armhf  |  bfc1d8f11580e6ae

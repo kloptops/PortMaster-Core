@@ -1,0 +1,4 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+endlesssky/endlesssky.aarch64  |  5.4 MB  |  program, aarch64  |  59f4b70bd7a962ac
+endlesssky/gamedata.7z  |  65.2 MB  |  archive of 3879 files  |  4e7030718c2022a5
+endlesssky/licenses/LICENSE.endlesssky-assets.txt  |  180 KB  |  txt  |  4ec4cbf73cdc0ffe

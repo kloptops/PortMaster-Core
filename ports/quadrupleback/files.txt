@@ -1,0 +1,19 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+quadrupleback/data/pixmaps/quadrupleback/apple.xpm  |  2 KB  |  xpm  |  67de97c4d6681879
+quadrupleback/data/pixmaps/quadrupleback/cherry.xpm  |  2 KB  |  xpm  |  cc3d22d2e5631718
+quadrupleback/data/pixmaps/quadrupleback/horseshoe.xpm  |  2 KB  |  xpm  |  8b5077fdde902f70
+quadrupleback/data/pixmaps/quadrupleback/pear.xpm  |  2 KB  |  xpm  |  aa9675d0cd4bfac4
+quadrupleback/data/pixmaps/quadrupleback/quadrupleback.png  |  1 KB  |  png  |  e93fab73d26c0f40
+quadrupleback/data/pixmaps/quadrupleback/skate0.xpm  |  2 KB  |  xpm  |  63b0d23abf31fefd
+quadrupleback/data/pixmaps/quadrupleback/skate1.xpm  |  2 KB  |  xpm  |  0cea0bc38d9472a3
+quadrupleback/data/pixmaps/quadrupleback/skull.xpm  |  2 KB  |  xpm  |  eedafb9209dcd4d7
+quadrupleback/data/pixmaps/quadrupleback/spider0.xpm  |  2 KB  |  xpm  |  4d2973f0d5408617
+quadrupleback/data/pixmaps/quadrupleback/spider1.xpm  |  2 KB  |  xpm  |  ee166f89b10fe782
+quadrupleback/data/pixmaps/quadrupleback/yoyo.xpm  |  2 KB  |  xpm  |  4c2c187b814c8bb6
+quadrupleback/data/quadrupleback/fonts/9x18B.fnt  |  9 KB  |  fnt  |  375379b17d3cd7d4
+quadrupleback/data/sounds/quadrupleback/enemyAppears.wav  |  944 bytes  |  wav  |  a9847b88066d188d
+quadrupleback/data/sounds/quadrupleback/enemyCaptured.wav  |  6 KB  |  wav  |  31abf3b1e6af90e6
+quadrupleback/data/sounds/quadrupleback/enemyTouched.wav  |  43 KB  |  wav  |  3d4d4bc142327088
+quadrupleback/libs.aarch64/libflatzebra-0.2.so.2  |  1.4 MB  |  program, aarch64  |  dde5eb020a956a20
+quadrupleback/pixmaps/flatzebra-0.2/font_13x7.xpm  |  18 KB  |  xpm  |  34650d765e710e93
+quadrupleback/quadrupleback  |  913 KB  |  program, aarch64  |  aedd20426640d854

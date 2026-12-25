@@ -1,0 +1,17 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+hatchwell/game.apk  |  9.7 MB  |  archive of 2 files  |  5cc7c23e7f5b63de
+hatchwell/game.apk > lib/arm64-v8a/libc++_shared.so  |  1003 KB  |  program, aarch64  |  dfdbbc6d633d7d77
+hatchwell/game.apk > lib/arm64-v8a/libyoyo.so  |  8.7 MB  |  program, aarch64  |  46c42206c42fe490
+hatchwell/gmloadernext  |  714 KB  |  program, aarch64  |  2cdd59af73248d3d
+hatchwell/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+hatchwell/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+hatchwell/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+hatchwell/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+hatchwell/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+hatchwell/lib/libzip.so.5  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+hatchwell/patch/hatchwell.xdelta  |  3.4 MB  |  xdelta  |  f5c6478d7d9aa113
+hatchwell/splash.png  |  75 KB  |  png  |  f0563c496e0c7fbd
+hatchwell/tools/oggdec  |  18 KB  |  program, aarch64  |  ede5c9be81eef6c6
+hatchwell/tools/oggenc  |  72 KB  |  program, aarch64  |  77451fde8dd8f7b3
+hatchwell/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829
+hatchwell/tools/xdelta3  |  263 KB  |  program, aarch64  |  74a6cb55ed600b23

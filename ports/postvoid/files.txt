@@ -1,0 +1,23 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+postvoid/gmloadernext.aarch64  |  875 KB  |  program, aarch64  |  70ab3acb64bdd7df
+postvoid/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+postvoid/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+postvoid/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+postvoid/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+postvoid/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+postvoid/lib/libzip.so.5  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+postvoid/postvoid.port  |  6.8 MB  |  archive of 4 files  |  30b31af9d46474ee
+postvoid/postvoid.port > lib/arm64-v8a/libc++_shared.so  |  1003 KB  |  program, aarch64  |  28e7a3a306d7fc22
+postvoid/postvoid.port > lib/arm64-v8a/libyoyo.so  |  9.0 MB  |  program, aarch64  |  5b24a1cadf75df19
+postvoid/postvoid.port > lib/armeabi-v7a/libc++_shared.so  |  596 KB  |  program, armhf  |  b216ebebe5303bbd
+postvoid/postvoid.port > lib/armeabi-v7a/libyoyo.so  |  7.8 MB  |  program, armhf  |  7555f451ffb6f186
+postvoid/splash.png  |  185 KB  |  png  |  af4b4573e24150fa
+postvoid/tools/libs/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+postvoid/tools/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+postvoid/tools/libs/libvorbis.so.0  |  162 KB  |  program, aarch64  |  9fa2ef36b894c4fc
+postvoid/tools/libs/libvorbisenc.so.2  |  638 KB  |  program, aarch64  |  d0584b63037a885a
+postvoid/tools/oggdec  |  18 KB  |  program, aarch64  |  ede5c9be81eef6c6
+postvoid/tools/oggenc  |  72 KB  |  program, aarch64  |  77451fde8dd8f7b3
+postvoid/tools/patch/postvoid.xdelta  |  72 KB  |  xdelta  |  9ce8d883e694f2ae
+postvoid/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829
+postvoid/tools/xdelta3  |  263 KB  |  program, aarch64  |  74a6cb55ed600b23

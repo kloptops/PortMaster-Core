@@ -1,0 +1,84 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+chipndale/chip.apk  |  9.0 MB  |  archive of 21 files  |  97904328860b9459
+chipndale/chip.apk > AndroidManifest.xml  |  5 KB  |  xml  |  0a458605ff289c81
+chipndale/chip.apk > META-INF/CERT.RSA  |  1 KB  |  rsa  |  a5dc4eca4bee2470
+chipndale/chip.apk > META-INF/CERT.SF  |  2 KB  |  sf  |  f04a41941454f27b
+chipndale/chip.apk > META-INF/MANIFEST.MF  |  2 KB  |  mf  |  77026b3cf932cb1d
+chipndale/chip.apk > classes.dex  |  1.3 MB  |  dex  |  3299662d6b018a5a
+chipndale/chip.apk > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  ad2c9de9def225d6
+chipndale/chip.apk > lib/armeabi/libyoyo.so  |  4.7 MB  |  program, armhf  |  d4c6a34c5567b1fa
+chipndale/chip.apk > lib/mips/libyoyo.so  |  6.5 MB  |  program, mips  |  35cde9c9a7e93cc6
+chipndale/chip.apk > lib/x86/libyoyo.so  |  5.8 MB  |  program, x86  |  7fadfdc4c3e21cf8
+chipndale/chip.apk > res/drawable-hdpi-v4/icon.png  |  244 bytes  |  png  |  bc0fbde25dd02b21
+chipndale/chip.apk > res/drawable-ldpi-v4/icon.png  |  217 bytes  |  png  |  fead5739ffdae850
+chipndale/chip.apk > res/drawable-mdpi-v4/icon.png  |  228 bytes  |  png  |  ad7c1a64de63d73f
+chipndale/chip.apk > res/drawable-xhdpi-v4/icon.png  |  270 bytes  |  png  |  a7a059c2dc588b91
+chipndale/chip.apk > res/drawable-xxhdpi-v4/icon.png  |  323 bytes  |  png  |  b1970229a9cd9483
+chipndale/chip.apk > res/drawable-xxxhdpi-v4/icon.png  |  392 bytes  |  png  |  f84356108894afaf
+chipndale/chip.apk > res/drawable/icon.png  |  270 bytes  |  png  |  a7a059c2dc588b91
+chipndale/chip.apk > res/layout/download.xml  |  5 KB  |  xml  |  701046ee5b0462b4
+chipndale/chip.apk > res/layout/main.xml  |  808 bytes  |  xml  |  60123ae9873e546a
+chipndale/chip.apk > res/layout/userpasslayout.xml  |  1 KB  |  xml  |  40cf5159d72ed981
+chipndale/chip.apk > res/xml/preferences.xml  |  1 KB  |  xml  |  a4848aed645554c3
+chipndale/chip.apk > resources.arsc  |  5 KB  |  arsc  |  aff1b9d6de11a86d
+chipndale/gamedata/files/zone_01_p1.png  |  118 KB  |  png  |  1aad83072572ad48
+chipndale/gamedata/files/zone_01_p2.png  |  160 KB  |  png  |  56afb01b81d3d18e
+chipndale/gamedata/files/zone_02_p1.png  |  43 KB  |  png  |  d75b2ab30eaecefb
+chipndale/gamedata/files/zone_02_p2.png  |  24 KB  |  png  |  3027c46c87b89830
+chipndale/gamedata/files/zone_0_boss.png  |  93 KB  |  png  |  e005ea1878418f2c
+chipndale/gamedata/files/zone_a_boss.png  |  83 KB  |  png  |  f85e025c95618700
+chipndale/gamedata/files/zone_a_p1.png  |  309 KB  |  png  |  e4b3a2cbcf34ac9f
+chipndale/gamedata/files/zone_a_p2.png  |  183 KB  |  png  |  acb9bde95561c364
+chipndale/gamedata/files/zone_b1_p1.png  |  255 KB  |  png  |  beac55a687a22983
+chipndale/gamedata/files/zone_b1_p2.png  |  76 KB  |  png  |  5c99707395f62c33
+chipndale/gamedata/files/zone_b2_p1.png  |  89 KB  |  png  |  6b8abb0547421aa2
+chipndale/gamedata/files/zone_b2_p2.png  |  91 KB  |  png  |  945b538f86a475d7
+chipndale/gamedata/files/zone_b3_p1.png  |  275 KB  |  png  |  38a639bc80fc77c6
+chipndale/gamedata/files/zone_b3_p2.png  |  94 KB  |  png  |  e6a8dde262d3305e
+chipndale/gamedata/files/zone_c1_p1.png  |  693 KB  |  png  |  9c1b034ff2eecde4
+chipndale/gamedata/files/zone_c1_p2.png  |  661 KB  |  png  |  b444795627034a63
+chipndale/gamedata/files/zone_c2_p1.png  |  123 KB  |  png  |  6d3a8acaa9126228
+chipndale/gamedata/files/zone_c2_p2.png  |  221 KB  |  png  |  88cac99c847214e3
+chipndale/gamedata/files/zone_d1_p1.png  |  219 KB  |  png  |  e7477c086d3247a5
+chipndale/gamedata/files/zone_d1_p2.png  |  208 KB  |  png  |  f8a0377b86633a71
+chipndale/gamedata/files/zone_d2_p1.png  |  348 KB  |  png  |  b2469849bf9e4753
+chipndale/gamedata/files/zone_d2_p2.png  |  279 KB  |  png  |  e2c5f4ebbddf0ec0
+chipndale/gamedata/files/zone_d3_p1.png  |  353 KB  |  png  |  78c965c20a3d6aa9
+chipndale/gamedata/files/zone_d3_p2.png  |  247 KB  |  png  |  991a3198d0398c54
+chipndale/gamedata/files/zone_d_boss.png  |  48 KB  |  png  |  e737c3df612c2ff4
+chipndale/gamedata/files/zone_e1_p1.png  |  231 KB  |  png  |  be341a0d5d336b89
+chipndale/gamedata/files/zone_e1_p2.png  |  117 KB  |  png  |  b5e2551c311bc3b1
+chipndale/gamedata/files/zone_e2_p1.png  |  244 KB  |  png  |  2a31138899a73870
+chipndale/gamedata/files/zone_e2_p2.png  |  306 KB  |  png  |  e399f33281ef10e9
+chipndale/gamedata/files/zone_e3_p1.png  |  241 KB  |  png  |  967e042b91fc83c5
+chipndale/gamedata/files/zone_e3_p2.png  |  67 KB  |  png  |  d52ed3c58d68072b
+chipndale/gamedata/files/zone_e_boss.png  |  128 KB  |  png  |  3dc99df288c9bd96
+chipndale/gamedata/files/zone_f1_p1.png  |  32 KB  |  png  |  592a288d80214565
+chipndale/gamedata/files/zone_f1_p2.png  |  59 KB  |  png  |  42a11cc081f29edc
+chipndale/gamedata/files/zone_f2.png  |  169 KB  |  png  |  1388aa220096bf61
+chipndale/gamedata/files/zone_g1_p1.png  |  327 KB  |  png  |  0bbb9b4d30793763
+chipndale/gamedata/files/zone_g1_p2.png  |  278 KB  |  png  |  52f583e4cd85d26e
+chipndale/gamedata/files/zone_g2_p1.png  |  268 KB  |  png  |  602fbf5a0c9cb544
+chipndale/gamedata/files/zone_g2_p2.png  |  319 KB  |  png  |  d566f019ca036f72
+chipndale/gamedata/files/zone_g3_p1.png  |  248 KB  |  png  |  e2979101c6859831
+chipndale/gamedata/files/zone_g3_p2.png  |  248 KB  |  png  |  c76d051cc1273c23
+chipndale/gamedata/files/zone_g_boss.png  |  136 KB  |  png  |  e440f634b4bc2ade
+chipndale/gamedata/files/zone_h1_p1.png  |  444 KB  |  png  |  825a296904860b3d
+chipndale/gamedata/files/zone_h1_p2.png  |  574 KB  |  png  |  7a26d2a7a6344475
+chipndale/gamedata/files/zone_h2_p1.png  |  217 KB  |  png  |  935b49070209d5ca
+chipndale/gamedata/files/zone_h2_p2.png  |  184 KB  |  png  |  63b9cd07ed504db4
+chipndale/gamedata/files/zone_i1_p1.png  |  137 KB  |  png  |  d315f57863d45771
+chipndale/gamedata/files/zone_i1_p2.png  |  120 KB  |  png  |  4384e6ed8c236000
+chipndale/gamedata/files/zone_i2_p1.png  |  135 KB  |  png  |  56734250568a9037
+chipndale/gamedata/files/zone_i2_p2.png  |  129 KB  |  png  |  51fd376f27b818c7
+chipndale/gamedata/files/zone_i_boss.png  |  79 KB  |  png  |  fa255f1f1c607bfb
+chipndale/gamedata/files/zone_j1_p1.png  |  37 KB  |  png  |  270c68f37f571b02
+chipndale/gamedata/files/zone_j1_p2.png  |  41 KB  |  png  |  779570a6bec5be59
+chipndale/gamedata/files/zone_j2_p1.png  |  97 KB  |  png  |  fee4b479d80527ad
+chipndale/gamedata/files/zone_j2_p2.png  |  86 KB  |  png  |  0ce950bb6ea13ef6
+chipndale/gamedata/game.droid  |  73.3 MB  |  droid  |  9ab576aba53742c8
+chipndale/gamedata/splash.png  |  2 KB  |  png  |  5d341c41b78e34fa
+chipndale/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+chipndale/lib/libcrypto.so.1.1  |  1.7 MB  |  program, armhf  |  beb539437ad90e6c
+chipndale/lib/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+chipndale/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e

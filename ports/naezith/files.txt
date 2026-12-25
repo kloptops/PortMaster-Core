@@ -1,0 +1,14 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+naezith/box64/box64  |  24.2 MB  |  program, aarch64  |  e70cfdd477c88698
+naezith/box64/box64-x86_64-linux-gnu/libFLAC.so.8  |  242 KB  |  program, x86_64  |  eafe76f5207cf818
+naezith/box64/box64-x86_64-linux-gnu/libbsd.so.0  |  94 KB  |  program, x86_64  |  f660c0d2fba4d82d
+naezith/box64/box64-x86_64-linux-gnu/libgcc_s.so.1  |  175 KB  |  program, x86_64  |  caf944063eb6261b
+naezith/box64/box64-x86_64-linux-gnu/libogg.so.0  |  46 KB  |  program, x86_64  |  ba5dd1accb8fa429
+naezith/box64/box64-x86_64-linux-gnu/libstdc++.so.6  |  2.4 MB  |  program, x86_64  |  5b8ad47cced79a8d
+naezith/box64/box64-x86_64-linux-gnu/libvorbis.so.0  |  178 KB  |  program, x86_64  |  46f60a49454c61bd
+naezith/box64/box64-x86_64-linux-gnu/libvorbisenc.so.2  |  678 KB  |  program, x86_64  |  a22da996b3974471
+naezith/box64/box64-x86_64-linux-gnu/libvorbisfile.so.3  |  38 KB  |  program, x86_64  |  0cb3916ff8ae86fd
+naezith/glxfix/glxfix.c  |  1 KB  |  c  |  fa1b521e775eaccc
+naezith/glxfix/libglxfix.so  |  16 KB  |  program, x86_64  |  694af5bcb2b27b5f
+naezith/steamstub/libsteam_api.so  |  16 KB  |  program, x86_64  |  bc9dba6302b9b5a7
+naezith/steamstub/steamstub.c  |  3 KB  |  c  |  a31ce3941390ca60

@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+monktower/monktower.aarch64  |  5.2 MB  |  program, aarch64  |  4639c8195c1bcc83
+monktower/monktower.armhf  |  5.4 MB  |  program, armhf  |  ced33b15e9978391

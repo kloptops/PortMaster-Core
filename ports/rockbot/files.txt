@@ -1,0 +1,31 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+rockbot/7zzs.aarch64  |  1.9 MB  |  program, armhf  |  85a88142d3fc50c3
+rockbot/7zzs.x86_64  |  3.6 MB  |  program, x86_64  |  c71efffb2beb8da9
+rockbot/conf/.rockbot/config_v204.sav  |  240 bytes  |  sav  |  0c9a28b49373e76d
+rockbot/conf/.rockdroid/config_v205.sav  |  252 bytes  |  sav  |  d32ed735a23e51b4
+rockbot/icon.png  |  22 KB  |  png  |  aaabe5d18bfea8ea
+rockbot/libs.aarch64/libSDL-1.2.so.0  |  218 KB  |  program, aarch64  |  fc4fad4f4e6a8748
+rockbot/libs.aarch64/libSDL-1.2.so.1.2.69  |  218 KB  |  program, aarch64  |  fc4fad4f4e6a8748
+rockbot/libs.aarch64/libSDL_gfx.so.15  |  84 KB  |  program, aarch64  |  08568b2846b1cabb
+rockbot/libs.aarch64/libSDL_image-1.2.so.0  |  270 KB  |  program, aarch64  |  8399de48b24b1d19
+rockbot/libs.aarch64/libSDL_mixer-1.2.so.0  |  327 KB  |  program, aarch64  |  233883bb46576f03
+rockbot/libs.aarch64/libSDL_ttf-2.0.so.0  |  26 KB  |  program, aarch64  |  3ffc118417f42cb7
+rockbot/libs.x86_64/libFLAC.so.8  |  474 KB  |  program, x86_64  |  2662af5c1459ef97
+rockbot/libs.x86_64/libSDL-1.2.so.0  |  229 KB  |  program, x86_64  |  778c46cd5309127e
+rockbot/libs.x86_64/libSDL_gfx.so.15  |  84 KB  |  program, x86_64  |  87af1a76f18f2e56
+rockbot/libs.x86_64/libSDL_image-1.2.so.0  |  62 KB  |  program, x86_64  |  d340f6baf3bd4d3a
+rockbot/libs.x86_64/libSDL_mixer-1.2.so.0  |  186 KB  |  program, x86_64  |  40b4d2dc31725dd3
+rockbot/libs.x86_64/libSDL_ttf-2.0.so.0  |  26 KB  |  program, x86_64  |  2cfaa78743200226
+rockbot/libs.x86_64/libjbig.so.0  |  57 KB  |  program, x86_64  |  73f8fe2191c20035
+rockbot/libs.x86_64/libjpeg.so.8  |  415 KB  |  program, x86_64  |  724b00137a292828
+rockbot/libs.x86_64/libmad.so.0  |  134 KB  |  program, x86_64  |  070a9850f392d344
+rockbot/libs.x86_64/libmikmod.so.3  |  271 KB  |  program, x86_64  |  798144e964a49617
+rockbot/libs.x86_64/libtiff.so.5  |  478 KB  |  program, x86_64  |  bd2fcd1ef0870e61
+rockbot/rockbot.png  |  40 KB  |  png  |  2866933dfca44606
+rockbot/rockbot/gamedata.7z  |  6.7 MB  |  archive of 1299 files  |  62419ef4d7d289b4
+rockbot/rockbot/rockbot.aarch64  |  1020 KB  |  program, aarch64  |  7432e2371ca59968
+rockbot/rockbot/rockbot.x86_64  |  1010 KB  |  program, x86_64  |  b4d2b36747ee460b
+rockbot/rockdroid.png  |  46 KB  |  png  |  8f55828b06f5a4fb
+rockbot/rockdroid/gamedata.7z  |  9.0 MB  |  archive of 1408 files  |  c5020d67d7a40f75
+rockbot/rockdroid/rockbot.aarch64  |  954 KB  |  program, aarch64  |  3273dabb76190c3e
+rockbot/rockdroid/rockbot.x86_64  |  978 KB  |  program, x86_64  |  6ff2e953a9bd4dd6

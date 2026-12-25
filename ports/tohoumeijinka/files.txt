@@ -1,0 +1,66 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+tohoumeijinka/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+tohoumeijinka/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+tohoumeijinka/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+tohoumeijinka/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+tohoumeijinka/saves/options.save  |  124 bytes  |  save  |  4eac87f9e15c4948
+tohoumeijinka/saves/textures/0.pvr  |  4 KB  |  pvr  |  630738dd3ab29196
+tohoumeijinka/saves/textures/1.pvr  |  225 KB  |  pvr  |  d25a4da854b838dc
+tohoumeijinka/saves/textures/10.pvr  |  72 KB  |  pvr  |  c5c1c47b66a6ac6e
+tohoumeijinka/saves/textures/11.pvr  |  72 KB  |  pvr  |  0bd1cde2635c12e3
+tohoumeijinka/saves/textures/12.pvr  |  72 KB  |  pvr  |  60ed2e002d761523
+tohoumeijinka/saves/textures/13.pvr  |  72 KB  |  pvr  |  ac3d2c8ee4763492
+tohoumeijinka/saves/textures/14.pvr  |  72 KB  |  pvr  |  b5526ba81fa6553a
+tohoumeijinka/saves/textures/15.pvr  |  72 KB  |  pvr  |  8f7c1936748b5dfe
+tohoumeijinka/saves/textures/16.pvr  |  72 KB  |  pvr  |  f3f05195737093cb
+tohoumeijinka/saves/textures/17.pvr  |  72 KB  |  pvr  |  fc9f0862e92f95a7
+tohoumeijinka/saves/textures/18.pvr  |  72 KB  |  pvr  |  ffd7395c40c01f1b
+tohoumeijinka/saves/textures/19.pvr  |  72 KB  |  pvr  |  71d0b3507e6219ed
+tohoumeijinka/saves/textures/2.pvr  |  225 KB  |  pvr  |  3091f6cc2b069105
+tohoumeijinka/saves/textures/20.pvr  |  72 KB  |  pvr  |  24a44a961f6d1bc1
+tohoumeijinka/saves/textures/21.pvr  |  72 KB  |  pvr  |  18fed3a03a15750c
+tohoumeijinka/saves/textures/22.pvr  |  72 KB  |  pvr  |  2e5eab9af2149df8
+tohoumeijinka/saves/textures/23.pvr  |  72 KB  |  pvr  |  a7add830beb6fadb
+tohoumeijinka/saves/textures/24.pvr  |  72 KB  |  pvr  |  a54690126a3749ef
+tohoumeijinka/saves/textures/25.pvr  |  72 KB  |  pvr  |  4283a63084a3c3b8
+tohoumeijinka/saves/textures/26.pvr  |  72 KB  |  pvr  |  3ca93ff628fb69cf
+tohoumeijinka/saves/textures/27.pvr  |  72 KB  |  pvr  |  1629acc1b1689fc8
+tohoumeijinka/saves/textures/28.pvr  |  72 KB  |  pvr  |  ec2bdad3aa8b4be8
+tohoumeijinka/saves/textures/29.pvr  |  72 KB  |  pvr  |  7a4d3a095e939ae8
+tohoumeijinka/saves/textures/3.pvr  |  225 KB  |  pvr  |  35d5a8aff1626682
+tohoumeijinka/saves/textures/30.pvr  |  72 KB  |  pvr  |  380dfbc77b46c9d0
+tohoumeijinka/saves/textures/31.pvr  |  72 KB  |  pvr  |  8bfd4c9028d3d089
+tohoumeijinka/saves/textures/32.pvr  |  72 KB  |  pvr  |  4dd612501a045df6
+tohoumeijinka/saves/textures/33.pvr  |  72 KB  |  pvr  |  28624b07bbf8e0bd
+tohoumeijinka/saves/textures/34.pvr  |  72 KB  |  pvr  |  6dee7e036e1c16ea
+tohoumeijinka/saves/textures/35.pvr  |  72 KB  |  pvr  |  a7140e09d0c5b700
+tohoumeijinka/saves/textures/36.pvr  |  71 KB  |  pvr  |  08f90aa804f7b0d5
+tohoumeijinka/saves/textures/37.pvr  |  71 KB  |  pvr  |  01b97e545898e6c7
+tohoumeijinka/saves/textures/38.pvr  |  66 KB  |  pvr  |  741240947e7e3d0f
+tohoumeijinka/saves/textures/39.pvr  |  66 KB  |  pvr  |  b78bbd816daa76f2
+tohoumeijinka/saves/textures/4.pvr  |  103 KB  |  pvr  |  293766abd97b4256
+tohoumeijinka/saves/textures/40.pvr  |  53 KB  |  pvr  |  12e73f7987b1c2cf
+tohoumeijinka/saves/textures/41.pvr  |  52 KB  |  pvr  |  5aff62f41bfa9d61
+tohoumeijinka/saves/textures/42.pvr  |  45 KB  |  pvr  |  f75eec21aceb25e6
+tohoumeijinka/saves/textures/43.pvr  |  42 KB  |  pvr  |  de4a34f6aaf618a7
+tohoumeijinka/saves/textures/44.pvr  |  40 KB  |  pvr  |  29238d6017547d73
+tohoumeijinka/saves/textures/45.pvr  |  40 KB  |  pvr  |  88e277033a6a79d9
+tohoumeijinka/saves/textures/46.pvr  |  36 KB  |  pvr  |  d10f2d49a83e5722
+tohoumeijinka/saves/textures/47.pvr  |  36 KB  |  pvr  |  aee18d7f396fe3b6
+tohoumeijinka/saves/textures/48.pvr  |  34 KB  |  pvr  |  9a03b6089e3630e0
+tohoumeijinka/saves/textures/49.pvr  |  34 KB  |  pvr  |  8fc546836c21eaeb
+tohoumeijinka/saves/textures/5.pvr  |  79 KB  |  pvr  |  e40580dc8d618d94
+tohoumeijinka/saves/textures/50.pvr  |  32 KB  |  pvr  |  aa677197ad5888b2
+tohoumeijinka/saves/textures/51.pvr  |  19 KB  |  pvr  |  6816f2e23e09cb79
+tohoumeijinka/saves/textures/52.pvr  |  1.0 MB  |  pvr  |  cddc159b218db81e
+tohoumeijinka/saves/textures/53.pvr  |  128 KB  |  pvr  |  f513599919af472e
+tohoumeijinka/saves/textures/54.pvr  |  32 KB  |  pvr  |  892bdae281e44094
+tohoumeijinka/saves/textures/55.pvr  |  1.0 MB  |  pvr  |  62bb640a97f31e69
+tohoumeijinka/saves/textures/56.pvr  |  1.0 MB  |  pvr  |  d66a16d8cbfa59b4
+tohoumeijinka/saves/textures/57.pvr  |  1.0 MB  |  pvr  |  8324c09e6c8ff44f
+tohoumeijinka/saves/textures/6.pvr  |  73 KB  |  pvr  |  0e85b6aada28919c
+tohoumeijinka/saves/textures/7.pvr  |  72 KB  |  pvr  |  bbca0e7b787cdb9c
+tohoumeijinka/saves/textures/8.pvr  |  72 KB  |  pvr  |  6e7b24e505bf1d09
+tohoumeijinka/saves/textures/9.pvr  |  72 KB  |  pvr  |  08f0ce13a8b69ddd
+tohoumeijinka/tohoumeijinka.port  |  40.9 MB  |  archive of 141 files  |  ea2449fd4d914066
+tohoumeijinka/tohoumeijinka.port > lib/arm64-v8a/libyoyo.so  |  13.4 MB  |  program, aarch64  |  02259ba3574564d9

@@ -1,0 +1,32 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+littlegptracker/lgpt  |  939 KB  |  program, aarch64  |  81e6805ee95867dc
+littlegptracker/samplelib/Bass/101puls1.wav  |  41 KB  |  wav  |  65d3607d5c20a87b
+littlegptracker/samplelib/Bass/Ab-analog.wav  |  19 KB  |  wav  |  3781a7d35efbe0fb
+littlegptracker/samplelib/Drums/909clap.wav  |  34 KB  |  wav  |  b23dbe583de80370
+littlegptracker/samplelib/Drums/909kick.wav  |  18 KB  |  wav  |  dc97ca3d395c0449
+littlegptracker/samplelib/Drums/909ride.wav  |  82 KB  |  wav  |  9c00224b33a8a546
+littlegptracker/samplelib/Drums/909rimSh.wav  |  4 KB  |  wav  |  2f1e94727e662109
+littlegptracker/samplelib/Drums/AcBD_D1.wav  |  3 KB  |  wav  |  1afacd2293f4b10a
+littlegptracker/samplelib/Lead/28.wav  |  115 KB  |  wav  |  13e595dbd69f443c
+littlegptracker/samplelib/Lead/f.wav  |  93 KB  |  wav  |  a88da75e534c6603
+littlegptracker/samplelib/Loop/LoopTrick_ST.wav  |  170 KB  |  wav  |  97188f9e123728c7
+littlegptracker/samplelib/Oscs/accordion.wav  |  300 bytes  |  wav  |  62a9c2728c6de065
+littlegptracker/samplelib/Oscs/downramp.wav  |  300 bytes  |  wav  |  d97349b482391521
+littlegptracker/samplelib/Oscs/rezobass.wav  |  300 bytes  |  wav  |  90cc18baa9aa9ea8
+littlegptracker/samplelib/Oscs/sawtooth.wav  |  300 bytes  |  wav  |  4ec68cba0057bed3
+littlegptracker/samplelib/Oscs/sinus.wav  |  300 bytes  |  wav  |  70f5eda1a2a3c54b
+littlegptracker/samplelib/Oscs/square.wav  |  300 bytes  |  wav  |  19cdd36e4ef1f739
+littlegptracker/samplelib/Oscs/triangle.wav  |  300 bytes  |  wav  |  5b279cda375b000e
+littlegptracker/samplelib/Oscs/tunedbell.wav  |  300 bytes  |  wav  |  33741c8043b050ae
+littlegptracker/tracks/lgpt10k/lgptsav.dat  |  101 KB  |  dat  |  c5dfd561db4a95bb
+littlegptracker/tracks/lgpt10k/samples/Bassdrum.wav  |  3 KB  |  wav  |  1afacd2293f4b10a
+littlegptracker/tracks/lgpt10k/samples/Hihat.wav  |  5 KB  |  wav  |  7724b2a98121d3a0
+littlegptracker/tracks/lgpt10k/samples/Snaredrum.wav  |  4 KB  |  wav  |  1f64ba182c3aa9d0
+littlegptracker/tracks/lgpt10k/samples/accordion.wav  |  300 bytes  |  wav  |  62a9c2728c6de065
+littlegptracker/tracks/lgpt10k/samples/downramp.wav  |  300 bytes  |  wav  |  d97349b482391521
+littlegptracker/tracks/lgpt10k/samples/rezobass.wav  |  300 bytes  |  wav  |  90cc18baa9aa9ea8
+littlegptracker/tracks/lgpt10k/samples/sawtooth.wav  |  300 bytes  |  wav  |  4ec68cba0057bed3
+littlegptracker/tracks/lgpt10k/samples/sinus.wav  |  300 bytes  |  wav  |  70f5eda1a2a3c54b
+littlegptracker/tracks/lgpt10k/samples/square.wav  |  300 bytes  |  wav  |  19cdd36e4ef1f739
+littlegptracker/tracks/lgpt10k/samples/triangle.wav  |  300 bytes  |  wav  |  5b279cda375b000e
+littlegptracker/tracks/lgpt10k/samples/tunedbell.wav  |  300 bytes  |  wav  |  33741c8043b050ae

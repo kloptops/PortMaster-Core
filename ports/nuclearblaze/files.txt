@@ -1,0 +1,41 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+nuclearblaze/libs.aarch64/crt1.o  |  3 KB  |  program, aarch64  |  a470edfb05ae7d1e
+nuclearblaze/libs.aarch64/crti.o  |  2 KB  |  program, aarch64  |  efc284c8dff70fc0
+nuclearblaze/libs.aarch64/crtn.o  |  1 KB  |  program, aarch64  |  e45f00f9fbd4d969
+nuclearblaze/libs.aarch64/datachannel.hdll  |  4.0 MB  |  program, aarch64  |  5db18f8f1db390ae
+nuclearblaze/libs.aarch64/fmt.hdll  |  89 KB  |  program, aarch64  |  fbedffcd5a9683b9
+nuclearblaze/libs.aarch64/heaps.hdll  |  361 KB  |  program, aarch64  |  769c7c89f880a45b
+nuclearblaze/libs.aarch64/hl  |  152 KB  |  program, aarch64  |  c1905182f297e4cc
+nuclearblaze/libs.aarch64/hxdatachannel.hdll  |  4.0 MB  |  program, aarch64  |  5db18f8f1db390ae
+nuclearblaze/libs.aarch64/libFLAC.so.8  |  206 KB  |  program, aarch64  |  4d09a9553f953293
+nuclearblaze/libs.aarch64/libaot_runtime.a  |  268 KB  |  a  |  d204539f3d55dc1d
+nuclearblaze/libs.aarch64/libc_nonshared.a  |  7 KB  |  a with a program in it  |  bd3e29226059a0b7
+nuclearblaze/libs.aarch64/libgcc_s.so.1  |  78 KB  |  program, aarch64  |  4fe749ef03239678
+nuclearblaze/libs.aarch64/libhl.so.1  |  704 KB  |  program, aarch64  |  19545ac2f4b0a7e7
+nuclearblaze/libs.aarch64/libmbedcrypto.so.3  |  391 KB  |  program, aarch64  |  6d5d53da2a94fc1d
+nuclearblaze/libs.aarch64/libmbedtls.so.12  |  178 KB  |  program, aarch64  |  38640962a2974e54
+nuclearblaze/libs.aarch64/libmbedx509.so.0  |  122 KB  |  program, aarch64  |  b2d76cd64fe0caa1
+nuclearblaze/libs.aarch64/libogg.so.0  |  38 KB  |  program, aarch64  |  00267b9f4cd0e651
+nuclearblaze/libs.aarch64/libturbojpeg.so.0  |  322 KB  |  program, aarch64  |  28ed315f7fe9988a
+nuclearblaze/libs.aarch64/libuv.so.1  |  178 KB  |  program, aarch64  |  690178ba303912fe
+nuclearblaze/libs.aarch64/libvorbis.so.0  |  162 KB  |  program, aarch64  |  7a47392715d2868d
+nuclearblaze/libs.aarch64/libvorbisenc.so.2  |  638 KB  |  program, aarch64  |  8393e8bb008aa47e
+nuclearblaze/libs.aarch64/libvorbisfile.so.3  |  34 KB  |  program, aarch64  |  719c0288d8fc1b55
+nuclearblaze/libs.aarch64/libz.so.1  |  102 KB  |  program, aarch64  |  7fb37d1568085015
+nuclearblaze/libs.aarch64/openal.hdll  |  63 KB  |  program, aarch64  |  802b89fdfa92bea7
+nuclearblaze/libs.aarch64/sdl.hdll  |  103 KB  |  program, aarch64  |  e2a58b58db69e1df
+nuclearblaze/libs.aarch64/sqlite.hdll  |  970 KB  |  program, aarch64  |  cb4907302c5b70c2
+nuclearblaze/libs.aarch64/ssl.hdll  |  28 KB  |  program, aarch64  |  ff6fcd4a6d14a1b9
+nuclearblaze/libs.aarch64/steam.hdll  |  66 KB  |  program, aarch64  |  c581619b4202e77e
+nuclearblaze/libs.aarch64/ui.hdll  |  9 KB  |  program, aarch64  |  dd4e0e68f8e21720
+nuclearblaze/libs.aarch64/uv.hdll  |  16 KB  |  program, aarch64  |  f26f602bfaf1cb1a
+nuclearblaze/patch/patch.bash  |  10 KB  |  script  |  4826217281700540
+nuclearblaze/tools/astcenc-batch  |  1.4 MB  |  program, aarch64  |  71b1fa4cbf30c838
+nuclearblaze/tools/hl-asedecode  |  613 KB  |  program, aarch64  |  27c57bda41e6ecf3
+nuclearblaze/tools/hl-paktool  |  361 KB  |  program, aarch64  |  549889c326cc9b58
+nuclearblaze/tools/hl-substitute  |  1.0 MB  |  program, aarch64  |  475b15a99dc61f11
+nuclearblaze/tools/hl2llvm  |  49.4 MB  |  program, aarch64  |  769278581aae8711
+nuclearblaze/tools/nb-patch-all  |  541 KB  |  program, aarch64  |  53d780efeee392ce
+nuclearblaze/tools/nb_patches.hl  |  89 KB  |  hl  |  eb97bcb303320175
+nuclearblaze/tools/oggdec  |  18 KB  |  program, aarch64  |  e2d733fa6cab6943
+nuclearblaze/tools/oggenc  |  72 KB  |  program, aarch64  |  9423a73a99a0a35c

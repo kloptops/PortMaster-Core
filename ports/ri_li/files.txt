@@ -1,0 +1,78 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+ri_li/Ri_li  |  522 KB  |  program, aarch64  |  ac9fb694e25009dd
+ri_li/Sounds/Makefile.am  |  168 bytes  |  am  |  b850be3e4704ea9b
+ri_li/Sounds/clic.wav  |  12 KB  |  wav  |  4d6a3d17a0f45964
+ri_li/Sounds/crash.wav  |  92 KB  |  wav  |  3d06f263f8596168
+ri_li/Sounds/end.wav  |  158 KB  |  wav  |  45324bc29b7704f8
+ri_li/Sounds/etire.wav  |  44 KB  |  wav  |  51f5f5ec6eb1c660
+ri_li/Sounds/jeu1.xm  |  438 KB  |  xm  |  326c5ad2cdda5a47
+ri_li/Sounds/jeu2.xm  |  1.2 MB  |  xm  |  d1c8a414c64267f1
+ri_li/Sounds/live.wav  |  41 KB  |  wav  |  732d891a910919ae
+ri_li/Sounds/lose.wav  |  53 KB  |  wav  |  c35782a57e0eb322
+ri_li/Sounds/menu.mod  |  151 KB  |  mod  |  2737edfb0cdae0cb
+ri_li/Sounds/reduit.wav  |  48 KB  |  wav  |  eb06397caded1bf3
+ri_li/Sounds/speed.wav  |  26 KB  |  wav  |  3ed8a90a29f43252
+ri_li/Sounds/wagon.wav  |  24 KB  |  wav  |  6dba07ebca700102
+ri_li/data/language.Ar  |  6.8 MB  |  ar  |  d669d5bfaf31fc9e
+ri_li/data/language.Br  |  4.6 MB  |  br  |  16219e2d9b1ba7b2
+ri_li/data/language.Cn  |  5.9 MB  |  cn  |  0b5f26681e2d6ef4
+ri_li/data/language.De  |  5.0 MB  |  de  |  06cfa5410e748486
+ri_li/data/language.Du  |  6.8 MB  |  du  |  5c5e3aa39d6d7f08
+ri_li/data/language.En  |  4.4 MB  |  en  |  aa9df1016228e95f
+ri_li/data/language.Eo  |  5.0 MB  |  eo  |  ef54a7075a606e09
+ri_li/data/language.Es  |  5.1 MB  |  es  |  b165422a2b27ba7a
+ri_li/data/language.Fr  |  5.0 MB  |  fr  |  5b239c02e9353ec8
+ri_li/data/language.Hu  |  5.9 MB  |  hu  |  93f9834406940968
+ri_li/data/language.It  |  8.0 MB  |  it  |  b1bf3cfa5785842d
+ri_li/data/language.Jp  |  5.8 MB  |  jp  |  37aa21f6b1dae369
+ri_li/data/language.Ko  |  3.8 MB  |  ko  |  344f0cc2d22e1833
+ri_li/data/language.Pl  |  6.4 MB  |  script  |  f3b89e842e9a2110
+ri_li/data/language.Po  |  5.4 MB  |  po  |  2927fa72b4d74315
+ri_li/data/language.Ru  |  6.6 MB  |  ru  |  3a3a1afaef8f682f
+ri_li/data/language.Se  |  4.4 MB  |  se  |  4abedd194714bd19
+ri_li/data/language.Sl  |  5.6 MB  |  sl  |  715f088e48ce3397
+ri_li/data/language.Tu  |  4.2 MB  |  tu  |  5ae192a2866c4375
+ri_li/data/language.dat  |  1.5 MB  |  dat  |  9839ae255af926f9
+ri_li/data/levels.dat  |  18 KB  |  dat  |  d88a4a1c3f8bb7ea
+ri_li/data/ri-li.ico  |  4 KB  |  ico  |  30d39713c3a75c36
+ri_li/data/sprites.dat  |  25.8 MB  |  dat  |  65cb3c87b097bbbf
+ri_li/language.Ar  |  6.8 MB  |  ar  |  d669d5bfaf31fc9e
+ri_li/language.Br  |  4.6 MB  |  br  |  16219e2d9b1ba7b2
+ri_li/language.Cn  |  5.9 MB  |  cn  |  0b5f26681e2d6ef4
+ri_li/language.De  |  5.0 MB  |  de  |  06cfa5410e748486
+ri_li/language.Du  |  6.8 MB  |  du  |  5c5e3aa39d6d7f08
+ri_li/language.En  |  4.4 MB  |  en  |  aa9df1016228e95f
+ri_li/language.Eo  |  5.0 MB  |  eo  |  ef54a7075a606e09
+ri_li/language.Es  |  5.1 MB  |  es  |  b165422a2b27ba7a
+ri_li/language.Fr  |  5.0 MB  |  fr  |  5b239c02e9353ec8
+ri_li/language.Hu  |  5.9 MB  |  hu  |  93f9834406940968
+ri_li/language.It  |  8.0 MB  |  it  |  b1bf3cfa5785842d
+ri_li/language.Jp  |  5.8 MB  |  jp  |  37aa21f6b1dae369
+ri_li/language.Ko  |  3.8 MB  |  ko  |  344f0cc2d22e1833
+ri_li/language.Pl  |  6.4 MB  |  script  |  f3b89e842e9a2110
+ri_li/language.Po  |  5.4 MB  |  po  |  2927fa72b4d74315
+ri_li/language.Ru  |  6.6 MB  |  ru  |  3a3a1afaef8f682f
+ri_li/language.Se  |  4.4 MB  |  se  |  4abedd194714bd19
+ri_li/language.Sl  |  5.6 MB  |  sl  |  715f088e48ce3397
+ri_li/language.Tu  |  4.2 MB  |  tu  |  5ae192a2866c4375
+ri_li/language.dat  |  1.5 MB  |  dat  |  9839ae255af926f9
+ri_li/levels.dat  |  18 KB  |  dat  |  d88a4a1c3f8bb7ea
+ri_li/libs/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+ri_li/libs/libSDL-1.2.so.0  |  214 KB  |  program, aarch64  |  b65af4cb1576c0de
+ri_li/libs/libSDL_image-1.2.so.0  |  58 KB  |  program, aarch64  |  6544d8dec161308a
+ri_li/libs/libSDL_mixer-1.2.so.0  |  186 KB  |  program, aarch64  |  c303132c30d36582
+ri_li/libs/libSDL_ttf-2.0.so.0  |  26 KB  |  program, aarch64  |  3ffc118417f42cb7
+ri_li/libs/libfluidsynth.so.2  |  446 KB  |  program, aarch64  |  b73e010fecf9076b
+ri_li/libs/libinstpatch-1.0.so.2  |  755 KB  |  program, aarch64  |  4f9732032cf53c1a
+ri_li/libs/libjack.so.0  |  292 KB  |  program, aarch64  |  d3d680f11545428b
+ri_li/libs/libjbig.so.0  |  53 KB  |  program, aarch64  |  9afaf6ad0b46a0b5
+ri_li/libs/liblzma.so.5  |  142 KB  |  program, aarch64  |  39295b2a71893ae0
+ri_li/libs/libmad.so.0  |  122 KB  |  program, aarch64  |  bebe6276f539c0c0
+ri_li/libs/libmikmod.so.3  |  243 KB  |  program, aarch64  |  f6d652f2e4bd8907
+ri_li/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+ri_li/libs/libreadline.so.8  |  312 KB  |  program, aarch64  |  170e852880b40c44
+ri_li/libs/libtiff.so.5  |  486 KB  |  program, aarch64  |  c89665680537ebfe
+ri_li/libs/libtinfo.so.6  |  183 KB  |  program, aarch64  |  0f7959c5e83412fd
+ri_li/libs/libwebp.so.6  |  314 KB  |  program, aarch64  |  d215bc3d2d6450f0
+ri_li/ri-li.ico  |  4 KB  |  ico  |  30d39713c3a75c36
+ri_li/sprites.dat  |  25.8 MB  |  dat  |  65cb3c87b097bbbf

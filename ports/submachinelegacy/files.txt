@@ -1,0 +1,30 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+submachinelegacy/gmloadernext.aarch64  |  930 KB  |  program, aarch64  |  13bc1e4c1aea1b4f
+submachinelegacy/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+submachinelegacy/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+submachinelegacy/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+submachinelegacy/licenses/flac.LICENSE  |  18 KB  |  license  |  8177f97513213526
+submachinelegacy/licenses/gmloader.LICENSE  |  17 KB  |  license  |  5d05a329bdd65bc1
+submachinelegacy/licenses/gmtools.LICENSE  |  1 KB  |  license  |  15415c930c2d8331
+submachinelegacy/licenses/libc++.LICENSE  |  16 KB  |  license  |  1be52161804d0acf
+submachinelegacy/licenses/libcompiler-rt.LICENSE  |  1 KB  |  license  |  4eb9b6fad176b70b
+submachinelegacy/licenses/libimagequant.LICENSE  |  33 KB  |  license  |  6c131d200c9d3833
+submachinelegacy/licenses/libm.LICENSE  |  14 KB  |  license  |  5f5535fee8ec2ca6
+submachinelegacy/licenses/libogg.LICENSE  |  1 KB  |  license  |  d2ab5758336489da
+submachinelegacy/licenses/libpng16.LICENSE  |  5 KB  |  license  |  11122495d4bb1456
+submachinelegacy/licenses/pngquant.LICENSE  |  35 KB  |  license  |  e4f467f7abf860b4
+submachinelegacy/licenses/vorbis-tools.LICENSE  |  18 KB  |  license  |  32b1062f7da84967
+submachinelegacy/licenses/vorbis.LICENSE  |  1 KB  |  license  |  ec1815db59fcd302
+submachinelegacy/licenses/zlib.LICENSE  |  1002 bytes  |  license  |  0f854f426019c475
+submachinelegacy/submachinelegacy.port  |  13.4 MB  |  archive of 1 file  |  f381c3f329287a10
+submachinelegacy/submachinelegacy.port > lib/arm64-v8a/libyoyo.so  |  13.4 MB  |  program, aarch64  |  2ce20249a300baa6
+submachinelegacy/tools/libs/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+submachinelegacy/tools/libs/libimagequant.so.0  |  54 KB  |  program, aarch64  |  3022607ef409a75f
+submachinelegacy/tools/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+submachinelegacy/tools/libs/libpng16.so.16  |  218 KB  |  program, aarch64  |  cd7fe67ad9102203
+submachinelegacy/tools/libs/libvorbis.so.0  |  162 KB  |  program, aarch64  |  9fa2ef36b894c4fc
+submachinelegacy/tools/libs/libvorbisenc.so.2  |  638 KB  |  program, aarch64  |  d0584b63037a885a
+submachinelegacy/tools/libs/libz.so.1  |  102 KB  |  program, aarch64  |  7fb37d1568085015
+submachinelegacy/tools/oggdec  |  18 KB  |  program, aarch64  |  ede5c9be81eef6c6
+submachinelegacy/tools/oggenc  |  72 KB  |  program, aarch64  |  77451fde8dd8f7b3
+submachinelegacy/tools/pngquant  |  35 KB  |  program, aarch64  |  1ffd2c9c0d2dfc0a

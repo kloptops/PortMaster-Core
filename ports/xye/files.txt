@@ -1,0 +1,75 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+xye/levels/5levels.xye  |  49 KB  |  xye  |  8ff6aaca4d6a2b78
+xye/levels/Mic4.xye  |  35 KB  |  xye  |  39ccc249d18114d5
+xye/levels/Phipps.xye  |  369 KB  |  xye  |  301691fb1f7eedbe
+xye/levels/SuperJustin.xye  |  177 KB  |  xye  |  e129ede648141a1a
+xye/levels/cracked.xye  |  14 KB  |  xye  |  ccda5e685c22f1cb
+xye/levels/levels.xye  |  935 KB  |  xye  |  195ce88adc691034
+xye/levels/logo.xye  |  6 KB  |  xye  |  4e93f569e5c8c73e
+xye/levels/microban.xsb  |  15 KB  |  xsb  |  4233c2bf9eca7acc
+xye/levels/oldtutorials.xye  |  62 KB  |  xye  |  dd8b67ed30fcc3f4
+xye/levels/pxlevels.xye  |  2 KB  |  xye  |  41ecbd207b047728
+xye/levels/sphinx.xye  |  83 KB  |  xye  |  0b6a3a8e5ca4a7e3
+xye/levels/tutorials.xye  |  505 KB  |  xye  |  95677811efd41444
+xye/levels/xyester.xye  |  185 KB  |  xye  |  c2d3cc0ae56562f5
+xye/libs.aarch64/libSDL-1.2.so.0  |  218 KB  |  program, aarch64  |  fc4fad4f4e6a8748
+xye/libs.aarch64/libSDL-1.2.so.1.2.69  |  218 KB  |  program, aarch64  |  fc4fad4f4e6a8748
+xye/libs.aarch64/libSDL_image-1.2.so.0  |  270 KB  |  program, aarch64  |  8399de48b24b1d19
+xye/libs.aarch64/libSDL_ttf-2.0.so.0  |  26 KB  |  program, aarch64  |  3ffc118417f42cb7
+xye/libs.x86_64/libSDL-1.2.so.0  |  229 KB  |  program, x86_64  |  778c46cd5309127e
+xye/libs.x86_64/libSDL_image-1.2.so.0  |  58 KB  |  program, x86_64  |  22f98d875abf8c5f
+xye/libs.x86_64/libSDL_ttf-2.0.so.0  |  26 KB  |  program, x86_64  |  2cfaa78743200226
+xye/libs.x86_64/libjbig.so.0  |  57 KB  |  program, x86_64  |  73f8fe2191c20035
+xye/libs.x86_64/libjpeg.so.8  |  415 KB  |  program, x86_64  |  724b00137a292828
+xye/libs.x86_64/libtiff.so.5  |  478 KB  |  program, x86_64  |  bd2fcd1ef0870e61
+xye/libs.x86_64/libwebp.so.6  |  410 KB  |  program, x86_64  |  f17b7c9020901b0b
+xye/pixmaps/xye.ico  |  361 KB  |  ico  |  7e5c05cc038d6f5e
+xye/pixmaps/xye.png  |  12 KB  |  png  |  179f0579cdebe0ea
+xye/pixmaps/xye.svg  |  9 KB  |  svg  |  b6eee0c94a815f06
+xye/pixmaps/xye.xpm  |  10 KB  |  xpm  |  d08122f3ca448277
+xye/res/DejaVuSans-Bold.ttf  |  471 KB  |  ttf  |  457ac493e065f04e
+xye/res/DejaVuSans.ttf  |  499 KB  |  ttf  |  c89aa471699c0626
+xye/res/XMASKye.png  |  28 KB  |  png  |  6015c62f6d700350
+xye/res/XMASKye_luminosity.png  |  7 KB  |  png  |  c224d64684c41007
+xye/res/XMASKye_luminositycopy.png  |  7 KB  |  png  |  27da255b76a1ec7d
+xye/res/clean40.png  |  214 KB  |  png  |  f9df5d3e260043e6
+xye/res/clean40_luminosity.png  |  16 KB  |  png  |  4fa4a14846eca649
+xye/res/default_icon.png  |  761 bytes  |  png  |  b9e3fb4f3be766ef
+xye/res/detailed.png  |  493 KB  |  png  |  633b915ccf13e2da
+xye/res/detailed20.png  |  192 KB  |  png  |  71a17a322b1c2405
+xye/res/detailed30.png  |  408 KB  |  png  |  3f0153332bb52877
+xye/res/detailed_L.png  |  75 KB  |  png  |  b8233330a01963db
+xye/res/detailed_L20.png  |  33 KB  |  png  |  2dd00072e614261f
+xye/res/detailed_L30.png  |  86 KB  |  png  |  3fa90ef66e642cbe
+xye/res/detailed_icon.png  |  2 KB  |  png  |  c5b416dd4c58ef0a
+xye/res/fon.bmp  |  34 KB  |  bmp  |  65ae01a1113364db
+xye/res/fon_bold.bmp  |  11 KB  |  bmp  |  59984df036c1f2bc
+xye/res/kye.png  |  23 KB  |  png  |  aa6aa9025c38f206
+xye/res/kye.xcf  |  130 KB  |  xcf  |  2e4605e5686fd3f9
+xye/res/kye32.png  |  33 KB  |  png  |  6770d5390522db05
+xye/res/kye32_luminosity.png  |  2 KB  |  png  |  d52544873bc69370
+xye/res/kye_icon.png  |  248 bytes  |  png  |  847c2ab88ab1ad6e
+xye/res/kye_luminosity.png  |  854 bytes  |  png  |  f400ab623a22fa44
+xye/res/xye.png  |  81 KB  |  png  |  50f275ffdf6f4535
+xye/res/xye.xcf  |  339 KB  |  xcf  |  0e35d4cbad10b665
+xye/res/xye_luminosity.png  |  7 KB  |  png  |  e9261afd8673348b
+xye/xye-0.12.2-src.7z  |  2.4 MB  |  archive of 143 files  |  a959fedd9853e2c1
+xye/xye-0.12.2-src.7z > xye-0.12.2/autogen.sh  |  559 bytes  |  script  |  10e8dbf3e0d34450
+xye/xye-0.12.2-src.7z > xye-0.12.2/build-linux.sh  |  68 bytes  |  script  |  a4b0131f7fa3c2a8
+xye/xye-0.12.2-src.7z > xye-0.12.2/build-win32.sh  |  255 bytes  |  script  |  eb364cf420a6f8f6
+xye/xye-0.12.2-src.7z > xye-0.12.2/clean.sh  |  395 bytes  |  script  |  d43b20ea85aefa61
+xye/xye-0.12.2-src.7z > xye-0.12.2/compile  |  7 KB  |  script  |  cf686b3cb1f8f8ff
+xye/xye-0.12.2-src.7z > xye-0.12.2/config.guess  |  43 KB  |  script  |  19c12bb2ca19e687
+xye/xye-0.12.2-src.7z > xye-0.12.2/config.status  |  29 KB  |  script  |  4bae74a9f29edb52
+xye/xye-0.12.2-src.7z > xye-0.12.2/config.sub  |  32 KB  |  script  |  bf64d349e17b5ba5
+xye/xye-0.12.2-src.7z > xye-0.12.2/configure  |  171 KB  |  script  |  3930b39b7da64dd8
+xye/xye-0.12.2-src.7z > xye-0.12.2/cross-configure.sh  |  127 bytes  |  script  |  2bffe5038c851104
+xye/xye-0.12.2-src.7z > xye-0.12.2/cross-make.sh  |  105 bytes  |  script  |  c3c3b8498e9b3c7b
+xye/xye-0.12.2-src.7z > xye-0.12.2/depcomp  |  15 KB  |  script  |  4ae6207da9e8f894
+xye/xye-0.12.2-src.7z > xye-0.12.2/install-sh  |  5 KB  |  script  |  810eb763e74ce800
+xye/xye-0.12.2-src.7z > xye-0.12.2/missing  |  6 KB  |  script  |  015c81c0bc5c5757
+xye/xye-0.12.2-src.7z > xye-0.12.2/mkinstalldirs  |  730 bytes  |  script  |  43dccf549d2b96a1
+xye/xye-0.12.2-src.7z > xye-0.12.2/xye.desktop  |  309 bytes  |  script  |  527cd925a740abcd
+xye/xye.aarch64  |  8.8 MB  |  program, aarch64  |  61d79321fa366581
+xye/xye.png  |  12 KB  |  png  |  179f0579cdebe0ea
+xye/xye.x86_64  |  5.2 MB  |  program, x86_64  |  4e824d8ffe585a77

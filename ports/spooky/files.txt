@@ -1,0 +1,5 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+Spooky/Spooky.xdelta  |  8.2 MB  |  xdelta  |  c8ac280c2aa1becb
+Spooky/SpookyConvertSteam.xdelta  |  12 KB  |  xdelta  |  2f71e706b71af172
+Spooky/lib/liblzma.so.5  |  147 KB  |  program, aarch64  |  1693b36bda61f60a
+Spooky/xdelta3  |  135 KB  |  program, aarch64  |  821a2b5989360435

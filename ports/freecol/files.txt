@@ -1,0 +1,421 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+freecol/FreeCol.jar  |  3.6 MB  |  archive of 1414 files  |  0f5d817ece2eeef6
+freecol/data.tar.gz  |  396.1 MB  |  archive of 2090 files  |  13cd842d254c4026
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/colonialDragoon-attack-left.sza  |  61 KB  |  archive of 8 files  |  31a952104374fd5d
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/colonialDragoon-attack-left.sza > animation.txt  |  252 bytes  |  txt  |  c34c7a55652b8a99
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/colonialDragoon-attack-left.sza > colonialDragoon-attack-1.png  |  8 KB  |  png  |  9a4621ea23736b6f
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/colonialDragoon-attack-left.sza > colonialDragoon-attack-2.png  |  9 KB  |  png  |  4500de16c9489d98
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/colonialDragoon-attack-left.sza > colonialDragoon-attack-3.png  |  9 KB  |  png  |  0b979a076632de5f
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/colonialDragoon-attack-left.sza > colonialDragoon-attack-4.png  |  9 KB  |  png  |  f48bc4784162d82d
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/colonialDragoon-attack-left.sza > colonialDragoon-attack-5.png  |  9 KB  |  png  |  966207ae435233ee
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/colonialDragoon-attack-left.sza > colonialDragoon-attack-6.png  |  9 KB  |  png  |  c46bac918586d980
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/colonialDragoon-attack-left.sza > colonialDragoon-attack-7.png  |  8 KB  |  png  |  2c53fe267916081e
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/colonialDragoon-attack-right.sza  |  60 KB  |  archive of 8 files  |  b952eed03a46154c
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/colonialDragoon-attack-right.sza > animation.txt  |  252 bytes  |  txt  |  c34c7a55652b8a99
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/colonialDragoon-attack-right.sza > colonialDragoon-attack-1.png  |  8 KB  |  png  |  7bb81b3fbe5c8bd5
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/colonialDragoon-attack-right.sza > colonialDragoon-attack-2.png  |  9 KB  |  png  |  2e5d9f5908c67afd
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/colonialDragoon-attack-right.sza > colonialDragoon-attack-3.png  |  9 KB  |  png  |  135de928b628a940
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/colonialDragoon-attack-right.sza > colonialDragoon-attack-4.png  |  9 KB  |  png  |  cd174dd9eb9ad375
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/colonialDragoon-attack-right.sza > colonialDragoon-attack-5.png  |  9 KB  |  png  |  ef726e25a49693a7
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/colonialDragoon-attack-right.sza > colonialDragoon-attack-6.png  |  9 KB  |  png  |  2ede67a160711f63
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/colonialDragoon-attack-right.sza > colonialDragoon-attack-7.png  |  8 KB  |  png  |  a164ff6e8e163fe3
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/dragoon-attack-left.sza  |  61 KB  |  archive of 8 files  |  6b5cea52131ee9a1
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/dragoon-attack-left.sza > animation.txt  |  196 bytes  |  txt  |  4876e50da23af5de
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/dragoon-attack-left.sza > dragoon-attack-1.png  |  8 KB  |  png  |  d7896eba029c9677
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/dragoon-attack-left.sza > dragoon-attack-2.png  |  9 KB  |  png  |  a3f4ef4182c8d2f0
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/dragoon-attack-left.sza > dragoon-attack-3.png  |  9 KB  |  png  |  e639e6d884896fff
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/dragoon-attack-left.sza > dragoon-attack-4.png  |  9 KB  |  png  |  eb0f07aa40db9dc5
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/dragoon-attack-left.sza > dragoon-attack-5.png  |  9 KB  |  png  |  09663c9411b81894
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/dragoon-attack-left.sza > dragoon-attack-6.png  |  9 KB  |  png  |  38dd535d280076df
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/dragoon-attack-left.sza > dragoon-attack-7.png  |  8 KB  |  png  |  425aa355d5b3728a
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/dragoon-attack-right.sza  |  60 KB  |  archive of 8 files  |  9b8a629a7bdc6c32
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/dragoon-attack-right.sza > animation.txt  |  196 bytes  |  txt  |  4876e50da23af5de
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/dragoon-attack-right.sza > dragoon-attack-1.png  |  8 KB  |  png  |  a94a284b67778cb1
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/dragoon-attack-right.sza > dragoon-attack-2.png  |  8 KB  |  png  |  5bf68a69eaa53e5a
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/dragoon-attack-right.sza > dragoon-attack-3.png  |  9 KB  |  png  |  7b1d41b13e93eb8f
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/dragoon-attack-right.sza > dragoon-attack-4.png  |  9 KB  |  png  |  e58359e0d790f28c
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/dragoon-attack-right.sza > dragoon-attack-5.png  |  9 KB  |  png  |  da1f55607d1385e5
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/dragoon-attack-right.sza > dragoon-attack-6.png  |  8 KB  |  png  |  f1c2c492a51dca01
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/dragoon-attack-right.sza > dragoon-attack-7.png  |  8 KB  |  png  |  48c305ec2241d10c
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/veteranDragoon-attack-left.sza  |  61 KB  |  archive of 8 files  |  c13c4e2e54c9b345
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/veteranDragoon-attack-left.sza > animation.txt  |  245 bytes  |  txt  |  29d7f4f986e8985e
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/veteranDragoon-attack-left.sza > veteranDragoon-attack-1.png  |  8 KB  |  png  |  57cfb151feb789ed
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/veteranDragoon-attack-left.sza > veteranDragoon-attack-2.png  |  9 KB  |  png  |  11be83afd99ec096
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/veteranDragoon-attack-left.sza > veteranDragoon-attack-3.png  |  9 KB  |  png  |  f3a5521fc2618b5a
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/veteranDragoon-attack-left.sza > veteranDragoon-attack-4.png  |  9 KB  |  png  |  2e1074a077c213e9
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/veteranDragoon-attack-left.sza > veteranDragoon-attack-5.png  |  9 KB  |  png  |  526b621a2a0982fa
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/veteranDragoon-attack-left.sza > veteranDragoon-attack-6.png  |  9 KB  |  png  |  1748bfe0d8d72d24
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/veteranDragoon-attack-left.sza > veteranDragoon-attack-7.png  |  8 KB  |  png  |  a575d1e0a2f5edde
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/veteranDragoon-attack-right.sza  |  60 KB  |  archive of 8 files  |  279f2651682aef9d
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/veteranDragoon-attack-right.sza > animation.txt  |  245 bytes  |  txt  |  29d7f4f986e8985e
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/veteranDragoon-attack-right.sza > veteranDragoon-attack-1.png  |  8 KB  |  png  |  69b2615e2ea37ce7
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/veteranDragoon-attack-right.sza > veteranDragoon-attack-2.png  |  8 KB  |  png  |  f50eeb429bea3594
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/veteranDragoon-attack-right.sza > veteranDragoon-attack-3.png  |  9 KB  |  png  |  a2593ded6b0c6fd8
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/veteranDragoon-attack-right.sza > veteranDragoon-attack-4.png  |  9 KB  |  png  |  b6e8cdd75758b710
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/veteranDragoon-attack-right.sza > veteranDragoon-attack-5.png  |  9 KB  |  png  |  c71a01425cf9d36b
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/veteranDragoon-attack-right.sza > veteranDragoon-attack-6.png  |  8 KB  |  png  |  888b5033b10e87a5
+freecol/data.tar.gz > data/default/resources/images/units/dragoon/veteranDragoon-attack-right.sza > veteranDragoon-attack-7.png  |  8 KB  |  png  |  c241a43a779b6e6b
+freecol/data.tar.gz > data/default/resources/images/units/ship/frigate-attack.sza  |  144 KB  |  archive of 8 files  |  fa5832b03fff0299
+freecol/data.tar.gz > data/default/resources/images/units/ship/frigate-attack.sza > animation.txt  |  196 bytes  |  txt  |  bc9f37926d7b54ab
+freecol/data.tar.gz > data/default/resources/images/units/ship/frigate-attack.sza > frigate-attack-1.png  |  15 KB  |  png  |  13c438134642049f
+freecol/data.tar.gz > data/default/resources/images/units/ship/frigate-attack.sza > frigate-attack-2.png  |  22 KB  |  png  |  b58dd2496706d464
+freecol/data.tar.gz > data/default/resources/images/units/ship/frigate-attack.sza > frigate-attack-3.png  |  23 KB  |  png  |  03f1cf29c4f22c56
+freecol/data.tar.gz > data/default/resources/images/units/ship/frigate-attack.sza > frigate-attack-4.png  |  23 KB  |  png  |  1a0d14a35ebacb4b
+freecol/data.tar.gz > data/default/resources/images/units/ship/frigate-attack.sza > frigate-attack-5.png  |  22 KB  |  png  |  93df4d44c507fd90
+freecol/data.tar.gz > data/default/resources/images/units/ship/frigate-attack.sza > frigate-attack-6.png  |  22 KB  |  png  |  f748986af0710525
+freecol/data.tar.gz > data/default/resources/images/units/ship/frigate-attack.sza > frigate-attack-7.png  |  15 KB  |  png  |  13c438134642049f
+freecol/data.tar.gz > data/default/resources/images/units/ship/privateer-attack.sza  |  82 KB  |  archive of 8 files  |  77463f9c7e0c19f6
+freecol/data.tar.gz > data/default/resources/images/units/ship/privateer-attack.sza > animation.txt  |  210 bytes  |  txt  |  5849cdc6ca268321
+freecol/data.tar.gz > data/default/resources/images/units/ship/privateer-attack.sza > privateer-attack-1.png  |  9 KB  |  png  |  ff075205c670cd7a
+freecol/data.tar.gz > data/default/resources/images/units/ship/privateer-attack.sza > privateer-attack-2.png  |  10 KB  |  png  |  cee67e581acea35c
+freecol/data.tar.gz > data/default/resources/images/units/ship/privateer-attack.sza > privateer-attack-3.png  |  12 KB  |  png  |  79e87b393d6c76ca
+freecol/data.tar.gz > data/default/resources/images/units/ship/privateer-attack.sza > privateer-attack-4.png  |  13 KB  |  png  |  de9db7a7b8b09116
+freecol/data.tar.gz > data/default/resources/images/units/ship/privateer-attack.sza > privateer-attack-5.png  |  14 KB  |  png  |  74907dc52a84868a
+freecol/data.tar.gz > data/default/resources/images/units/ship/privateer-attack.sza > privateer-attack-6.png  |  14 KB  |  png  |  af75b9a7ad5b72b8
+freecol/data.tar.gz > data/default/resources/images/units/ship/privateer-attack.sza > privateer-attack-7.png  |  9 KB  |  png  |  ff075205c670cd7a
+freecol/data.tar.gz > data/default/resources/images/units/soldier/colonialRegular-attack-left.sza  |  35 KB  |  archive of 8 files  |  78964dc10a744891
+freecol/data.tar.gz > data/default/resources/images/units/soldier/colonialRegular-attack-left.sza > animation.txt  |  252 bytes  |  txt  |  29f9f9e1e46196fd
+freecol/data.tar.gz > data/default/resources/images/units/soldier/colonialRegular-attack-left.sza > colonialRegular-attack-1.png  |  4 KB  |  png  |  5816fe901c230018
+freecol/data.tar.gz > data/default/resources/images/units/soldier/colonialRegular-attack-left.sza > colonialRegular-attack-2.png  |  5 KB  |  png  |  74551c5468465008
+freecol/data.tar.gz > data/default/resources/images/units/soldier/colonialRegular-attack-left.sza > colonialRegular-attack-3.png  |  5 KB  |  png  |  3617c02990497f52
+freecol/data.tar.gz > data/default/resources/images/units/soldier/colonialRegular-attack-left.sza > colonialRegular-attack-4.png  |  5 KB  |  png  |  4e3acb30a284e2fa
+freecol/data.tar.gz > data/default/resources/images/units/soldier/colonialRegular-attack-left.sza > colonialRegular-attack-5.png  |  5 KB  |  png  |  3d49579dd6ff11cc
+freecol/data.tar.gz > data/default/resources/images/units/soldier/colonialRegular-attack-left.sza > colonialRegular-attack-6.png  |  5 KB  |  png  |  da14498fce511e40
+freecol/data.tar.gz > data/default/resources/images/units/soldier/colonialRegular-attack-left.sza > colonialRegular-attack-7.png  |  4 KB  |  png  |  ebab1b0a6a937e74
+freecol/data.tar.gz > data/default/resources/images/units/soldier/colonialRegular-attack-right.sza  |  34 KB  |  archive of 8 files  |  e1d29790069251f5
+freecol/data.tar.gz > data/default/resources/images/units/soldier/colonialRegular-attack-right.sza > animation.txt  |  252 bytes  |  txt  |  29f9f9e1e46196fd
+freecol/data.tar.gz > data/default/resources/images/units/soldier/colonialRegular-attack-right.sza > colonialRegular-attack-1.png  |  4 KB  |  png  |  6e988d889bd9cc4c
+freecol/data.tar.gz > data/default/resources/images/units/soldier/colonialRegular-attack-right.sza > colonialRegular-attack-2.png  |  5 KB  |  png  |  650f96ab7d323266
+freecol/data.tar.gz > data/default/resources/images/units/soldier/colonialRegular-attack-right.sza > colonialRegular-attack-3.png  |  5 KB  |  png  |  e71434b238e6d2ac
+freecol/data.tar.gz > data/default/resources/images/units/soldier/colonialRegular-attack-right.sza > colonialRegular-attack-4.png  |  5 KB  |  png  |  269605ee3a3db74e
+freecol/data.tar.gz > data/default/resources/images/units/soldier/colonialRegular-attack-right.sza > colonialRegular-attack-5.png  |  5 KB  |  png  |  03728974846558a4
+freecol/data.tar.gz > data/default/resources/images/units/soldier/colonialRegular-attack-right.sza > colonialRegular-attack-6.png  |  5 KB  |  png  |  ae18dadc979224be
+freecol/data.tar.gz > data/default/resources/images/units/soldier/colonialRegular-attack-right.sza > colonialRegular-attack-7.png  |  4 KB  |  png  |  665a7f7a775f90dd
+freecol/data.tar.gz > data/default/resources/images/units/soldier/soldier-attack-left.sza  |  33 KB  |  archive of 8 files  |  5d625f2485ee91c9
+freecol/data.tar.gz > data/default/resources/images/units/soldier/soldier-attack-left.sza > animation.txt  |  196 bytes  |  txt  |  267e52bbdb29642e
+freecol/data.tar.gz > data/default/resources/images/units/soldier/soldier-attack-left.sza > soldier-attack-1.png  |  4 KB  |  png  |  d7f3fb70b9981210
+freecol/data.tar.gz > data/default/resources/images/units/soldier/soldier-attack-left.sza > soldier-attack-2.png  |  5 KB  |  png  |  65e14e30d45bcc87
+freecol/data.tar.gz > data/default/resources/images/units/soldier/soldier-attack-left.sza > soldier-attack-3.png  |  5 KB  |  png  |  2f3eb6c4923ec96e
+freecol/data.tar.gz > data/default/resources/images/units/soldier/soldier-attack-left.sza > soldier-attack-4.png  |  5 KB  |  png  |  7394b17f397d115f
+freecol/data.tar.gz > data/default/resources/images/units/soldier/soldier-attack-left.sza > soldier-attack-5.png  |  5 KB  |  png  |  82fecf9e4326a99d
+freecol/data.tar.gz > data/default/resources/images/units/soldier/soldier-attack-left.sza > soldier-attack-6.png  |  5 KB  |  png  |  47766b0a8cf79e6d
+freecol/data.tar.gz > data/default/resources/images/units/soldier/soldier-attack-left.sza > soldier-attack-7.png  |  4 KB  |  png  |  1be4d38918b6fef8
+freecol/data.tar.gz > data/default/resources/images/units/soldier/soldier-attack-right.sza  |  32 KB  |  archive of 8 files  |  8fb8c714e19d82f8
+freecol/data.tar.gz > data/default/resources/images/units/soldier/soldier-attack-right.sza > animation.txt  |  196 bytes  |  txt  |  267e52bbdb29642e
+freecol/data.tar.gz > data/default/resources/images/units/soldier/soldier-attack-right.sza > soldier-attack-1.png  |  4 KB  |  png  |  852d6ac990ee869a
+freecol/data.tar.gz > data/default/resources/images/units/soldier/soldier-attack-right.sza > soldier-attack-2.png  |  5 KB  |  png  |  18c0d24d09f78d1d
+freecol/data.tar.gz > data/default/resources/images/units/soldier/soldier-attack-right.sza > soldier-attack-3.png  |  5 KB  |  png  |  d6ba23184b566521
+freecol/data.tar.gz > data/default/resources/images/units/soldier/soldier-attack-right.sza > soldier-attack-4.png  |  5 KB  |  png  |  3c632399b510da22
+freecol/data.tar.gz > data/default/resources/images/units/soldier/soldier-attack-right.sza > soldier-attack-5.png  |  5 KB  |  png  |  657fc78370db9de1
+freecol/data.tar.gz > data/default/resources/images/units/soldier/soldier-attack-right.sza > soldier-attack-6.png  |  5 KB  |  png  |  c678315414feb518
+freecol/data.tar.gz > data/default/resources/images/units/soldier/soldier-attack-right.sza > soldier-attack-7.png  |  4 KB  |  png  |  06c64aa7af897db1
+freecol/data.tar.gz > data/default/resources/images/units/soldier/veteranSoldier-attack-left.sza  |  33 KB  |  archive of 8 files  |  8fdbc9db6b2ee7e9
+freecol/data.tar.gz > data/default/resources/images/units/soldier/veteranSoldier-attack-left.sza > animation.txt  |  245 bytes  |  txt  |  c131686e3f745e59
+freecol/data.tar.gz > data/default/resources/images/units/soldier/veteranSoldier-attack-left.sza > veteranSoldier-attack-1.png  |  4 KB  |  png  |  d73319ab97481a13
+freecol/data.tar.gz > data/default/resources/images/units/soldier/veteranSoldier-attack-left.sza > veteranSoldier-attack-2.png  |  5 KB  |  png  |  148099a986e6cd62
+freecol/data.tar.gz > data/default/resources/images/units/soldier/veteranSoldier-attack-left.sza > veteranSoldier-attack-3.png  |  5 KB  |  png  |  7700dbf13fe329f8
+freecol/data.tar.gz > data/default/resources/images/units/soldier/veteranSoldier-attack-left.sza > veteranSoldier-attack-4.png  |  5 KB  |  png  |  5ff39982c214ba49
+freecol/data.tar.gz > data/default/resources/images/units/soldier/veteranSoldier-attack-left.sza > veteranSoldier-attack-5.png  |  5 KB  |  png  |  3a3116ddeac1c324
+freecol/data.tar.gz > data/default/resources/images/units/soldier/veteranSoldier-attack-left.sza > veteranSoldier-attack-6.png  |  5 KB  |  png  |  e59cf15c3e92bbeb
+freecol/data.tar.gz > data/default/resources/images/units/soldier/veteranSoldier-attack-left.sza > veteranSoldier-attack-7.png  |  4 KB  |  png  |  667f5d2fd64470c7
+freecol/data.tar.gz > data/default/resources/images/units/soldier/veteranSoldier-attack-right.sza  |  33 KB  |  archive of 8 files  |  3dba27b7954782f6
+freecol/data.tar.gz > data/default/resources/images/units/soldier/veteranSoldier-attack-right.sza > animation.txt  |  245 bytes  |  txt  |  c131686e3f745e59
+freecol/data.tar.gz > data/default/resources/images/units/soldier/veteranSoldier-attack-right.sza > veteranSoldier-attack-1.png  |  4 KB  |  png  |  012f547fc5487f08
+freecol/data.tar.gz > data/default/resources/images/units/soldier/veteranSoldier-attack-right.sza > veteranSoldier-attack-2.png  |  5 KB  |  png  |  6aa42dce4d9dc673
+freecol/data.tar.gz > data/default/resources/images/units/soldier/veteranSoldier-attack-right.sza > veteranSoldier-attack-3.png  |  5 KB  |  png  |  5d556d4b8dddc492
+freecol/data.tar.gz > data/default/resources/images/units/soldier/veteranSoldier-attack-right.sza > veteranSoldier-attack-4.png  |  5 KB  |  png  |  af313d86b287550d
+freecol/data.tar.gz > data/default/resources/images/units/soldier/veteranSoldier-attack-right.sza > veteranSoldier-attack-5.png  |  5 KB  |  png  |  aa7f0b33e10a6431
+freecol/data.tar.gz > data/default/resources/images/units/soldier/veteranSoldier-attack-right.sza > veteranSoldier-attack-6.png  |  5 KB  |  png  |  10c47da5560fb400
+freecol/data.tar.gz > data/default/resources/images/units/soldier/veteranSoldier-attack-right.sza > veteranSoldier-attack-7.png  |  4 KB  |  png  |  bc7c1c1b1149de10
+freecol/data.tar.gz > data/default/resources/images/units/wagon/artillery-attack.sza  |  54 KB  |  archive of 8 files  |  2b08588b684953a5
+freecol/data.tar.gz > data/default/resources/images/units/wagon/artillery-attack.sza > animation.txt  |  210 bytes  |  txt  |  e426b46006133c9b
+freecol/data.tar.gz > data/default/resources/images/units/wagon/artillery-attack.sza > artillery-attack-1.png  |  4 KB  |  png  |  64b9325925315860
+freecol/data.tar.gz > data/default/resources/images/units/wagon/artillery-attack.sza > artillery-attack-2.png  |  4 KB  |  png  |  64b9325925315860
+freecol/data.tar.gz > data/default/resources/images/units/wagon/artillery-attack.sza > artillery-attack-3.png  |  12 KB  |  png  |  f569a4a4656df974
+freecol/data.tar.gz > data/default/resources/images/units/wagon/artillery-attack.sza > artillery-attack-4.png  |  13 KB  |  png  |  cd52bee230d20fc3
+freecol/data.tar.gz > data/default/resources/images/units/wagon/artillery-attack.sza > artillery-attack-5.png  |  13 KB  |  png  |  ca03963285b7370d
+freecol/data.tar.gz > data/default/resources/images/units/wagon/artillery-attack.sza > artillery-attack-6.png  |  4 KB  |  png  |  1c9fecd4d4ef9492
+freecol/data.tar.gz > data/default/resources/images/units/wagon/artillery-attack.sza > artillery-attack-7.png  |  4 KB  |  png  |  1c9fecd4d4ef9492
+freecol/data.tar.gz > data/default/resources/images/units/wagon/damagedArtillery-attack.sza  |  46 KB  |  archive of 8 files  |  065c8e152016ef27
+freecol/data.tar.gz > data/default/resources/images/units/wagon/damagedArtillery-attack.sza > animation.txt  |  259 bytes  |  txt  |  44d85008e1233156
+freecol/data.tar.gz > data/default/resources/images/units/wagon/damagedArtillery-attack.sza > damagedArtillery-attack-1.png  |  3 KB  |  png  |  13abf9510e8665b4
+freecol/data.tar.gz > data/default/resources/images/units/wagon/damagedArtillery-attack.sza > damagedArtillery-attack-2.png  |  3 KB  |  png  |  13abf9510e8665b4
+freecol/data.tar.gz > data/default/resources/images/units/wagon/damagedArtillery-attack.sza > damagedArtillery-attack-3.png  |  11 KB  |  png  |  0164998bf71d1e52
+freecol/data.tar.gz > data/default/resources/images/units/wagon/damagedArtillery-attack.sza > damagedArtillery-attack-4.png  |  11 KB  |  png  |  cb5a756531a07261
+freecol/data.tar.gz > data/default/resources/images/units/wagon/damagedArtillery-attack.sza > damagedArtillery-attack-5.png  |  11 KB  |  png  |  37a1d67d12225900
+freecol/data.tar.gz > data/default/resources/images/units/wagon/damagedArtillery-attack.sza > damagedArtillery-attack-6.png  |  3 KB  |  png  |  623edd439f999514
+freecol/data.tar.gz > data/default/resources/images/units/wagon/damagedArtillery-attack.sza > damagedArtillery-attack-7.png  |  3 KB  |  png  |  623edd439f999514
+freecol/data.tar.gz > data/maps/L_America_JsTheDude.fsm  |  153 KB  |  archive of 3 files  |  069e741c53821b3d
+freecol/data.tar.gz > data/maps/L_America_JsTheDude.fsm > thumbnail.png  |  993 bytes  |  png  |  d31d59c731f06277
+freecol/data.tar.gz > data/maps/L_America_JsTheDude.fsm > savegame.properties  |  62 bytes  |  properties  |  c0bf16c0ba20f227
+freecol/data.tar.gz > data/maps/L_America_JsTheDude.fsm > savegame.xml  |  2.3 MB  |  xml  |  e0ca1c635d037b06
+freecol/data.tar.gz > data/maps/L_America_Mazim.fsm  |  152 KB  |  archive of 3 files  |  c38bc71f6c677186
+freecol/data.tar.gz > data/maps/L_America_Mazim.fsm > thumbnail.png  |  961 bytes  |  png  |  9500b2e392ab95d4
+freecol/data.tar.gz > data/maps/L_America_Mazim.fsm > savegame.properties  |  62 bytes  |  properties  |  1240dce6e8e1a6a0
+freecol/data.tar.gz > data/maps/L_America_Mazim.fsm > savegame.xml  |  2.3 MB  |  xml  |  b5972ef92f856c93
+freecol/data.tar.gz > data/maps/L_Asia_Mazim.fsm  |  135 KB  |  archive of 3 files  |  da69a9f1ab5e9415
+freecol/data.tar.gz > data/maps/L_Asia_Mazim.fsm > thumbnail.png  |  565 bytes  |  png  |  4ee36473842c01b6
+freecol/data.tar.gz > data/maps/L_Asia_Mazim.fsm > savegame.properties  |  62 bytes  |  properties  |  5ba1c8b5421e7086
+freecol/data.tar.gz > data/maps/L_Asia_Mazim.fsm > savegame.xml  |  2.2 MB  |  xml  |  1865ba1b6a67d9ba
+freecol/data.tar.gz > data/maps/L_PacificSouth_Mazim.fsm  |  140 KB  |  archive of 3 files  |  65dc0b51bbb82e8a
+freecol/data.tar.gz > data/maps/L_PacificSouth_Mazim.fsm > thumbnail.png  |  2 KB  |  png  |  fcda168d6bd88c7a
+freecol/data.tar.gz > data/maps/L_PacificSouth_Mazim.fsm > savegame.properties  |  62 bytes  |  properties  |  af7c323c7ea375d8
+freecol/data.tar.gz > data/maps/L_PacificSouth_Mazim.fsm > savegame.xml  |  2.2 MB  |  xml  |  a4d824f01fc42f59
+freecol/data.tar.gz > data/maps/L_TheOldWorld_Mazim.fsm  |  108 KB  |  archive of 3 files  |  1ed4e9c4a3a7a3a7
+freecol/data.tar.gz > data/maps/L_TheOldWorld_Mazim.fsm > thumbnail.png  |  2 KB  |  png  |  68ea814daef2ff69
+freecol/data.tar.gz > data/maps/L_TheOldWorld_Mazim.fsm > savegame.properties  |  62 bytes  |  properties  |  ebdba519827c04a4
+freecol/data.tar.gz > data/maps/L_TheOldWorld_Mazim.fsm > savegame.xml  |  1.4 MB  |  xml  |  1bdbfa1f79dbec6d
+freecol/data.tar.gz > data/maps/M_Africa_Gilolat.fsm  |  92 KB  |  archive of 3 files  |  e724afb0df268002
+freecol/data.tar.gz > data/maps/M_Africa_Gilolat.fsm > thumbnail.png  |  1010 bytes  |  png  |  f9092321950a91c6
+freecol/data.tar.gz > data/maps/M_Africa_Gilolat.fsm > savegame.properties  |  62 bytes  |  properties  |  844d41c386490106
+freecol/data.tar.gz > data/maps/M_Africa_Gilolat.fsm > savegame.xml  |  1.3 MB  |  xml  |  b821a933feebb55d
+freecol/data.tar.gz > data/maps/M_Africa_Mazim.fsm  |  57 KB  |  archive of 3 files  |  19abc066f156e03e
+freecol/data.tar.gz > data/maps/M_Africa_Mazim.fsm > thumbnail.png  |  1 KB  |  png  |  3457ba3b164750d3
+freecol/data.tar.gz > data/maps/M_Africa_Mazim.fsm > savegame.properties  |  62 bytes  |  properties  |  94e704cddda13517
+freecol/data.tar.gz > data/maps/M_Africa_Mazim.fsm > savegame.xml  |  773 KB  |  xml  |  9035e4ea6af00907
+freecol/data.tar.gz > data/maps/M_America_Mazim.fsm  |  91 KB  |  archive of 3 files  |  ca0d4c4db4237a3e
+freecol/data.tar.gz > data/maps/M_America_Mazim.fsm > thumbnail.png  |  2 KB  |  png  |  af938aed2dd468a4
+freecol/data.tar.gz > data/maps/M_America_Mazim.fsm > savegame.properties  |  62 bytes  |  properties  |  90257cb408777e09
+freecol/data.tar.gz > data/maps/M_America_Mazim.fsm > savegame.xml  |  1.4 MB  |  xml  |  57f630ba36b4c188
+freecol/data.tar.gz > data/maps/M_AustraliaOceania_Mazim.fsm  |  63 KB  |  archive of 3 files  |  f93d32ce8eab4b1a
+freecol/data.tar.gz > data/maps/M_AustraliaOceania_Mazim.fsm > thumbnail.png  |  1 KB  |  png  |  a5fb311d705d133e
+freecol/data.tar.gz > data/maps/M_AustraliaOceania_Mazim.fsm > savegame.properties  |  62 bytes  |  properties  |  ab3ef7aca7ca97d9
+freecol/data.tar.gz > data/maps/M_AustraliaOceania_Mazim.fsm > savegame.xml  |  890 KB  |  xml  |  2fdadcb2f2a2ab65
+freecol/data.tar.gz > data/maps/M_CaribbeanIslands_Mazim.fsm  |  84 KB  |  archive of 3 files  |  b7c4348f7e267be7
+freecol/data.tar.gz > data/maps/M_CaribbeanIslands_Mazim.fsm > thumbnail.png  |  1 KB  |  png  |  12962ef5917db403
+freecol/data.tar.gz > data/maps/M_CaribbeanIslands_Mazim.fsm > savegame.properties  |  62 bytes  |  properties  |  67b94f22b0b6222a
+freecol/data.tar.gz > data/maps/M_CaribbeanIslands_Mazim.fsm > savegame.xml  |  1.4 MB  |  xml  |  4489039638d596f0
+freecol/data.tar.gz > data/maps/M_Caribbean_Piotrus.fsm  |  99 KB  |  archive of 3 files  |  de0152d732c40798
+freecol/data.tar.gz > data/maps/M_Caribbean_Piotrus.fsm > thumbnail.png  |  2 KB  |  png  |  3bfc8df6e2f7cd9b
+freecol/data.tar.gz > data/maps/M_Caribbean_Piotrus.fsm > savegame.properties  |  62 bytes  |  properties  |  c5451b15f4f92b0a
+freecol/data.tar.gz > data/maps/M_Caribbean_Piotrus.fsm > savegame.xml  |  1.3 MB  |  xml  |  edbef717d8311302
+freecol/data.tar.gz > data/maps/M_Eurasia_Mazim.fsm  |  87 KB  |  archive of 3 files  |  07948095ff7debf2
+freecol/data.tar.gz > data/maps/M_Eurasia_Mazim.fsm > thumbnail.png  |  3 KB  |  png  |  3e841d413f077d5b
+freecol/data.tar.gz > data/maps/M_Eurasia_Mazim.fsm > savegame.properties  |  62 bytes  |  properties  |  20d90c9a338adb74
+freecol/data.tar.gz > data/maps/M_Eurasia_Mazim.fsm > savegame.xml  |  1.2 MB  |  xml  |  21a666e2d8b3b886
+freecol/data.tar.gz > data/maps/M_NorthAmerica2_Mazim.fsm  |  95 KB  |  archive of 3 files  |  25aab16193049d78
+freecol/data.tar.gz > data/maps/M_NorthAmerica2_Mazim.fsm > thumbnail.png  |  2 KB  |  png  |  d6a85cd573aac6e4
+freecol/data.tar.gz > data/maps/M_NorthAmerica2_Mazim.fsm > savegame.properties  |  62 bytes  |  properties  |  dcd1fac5b0fb28b6
+freecol/data.tar.gz > data/maps/M_NorthAmerica2_Mazim.fsm > savegame.xml  |  1.3 MB  |  xml  |  18543189756981bf
+freecol/data.tar.gz > data/maps/M_NorthAmerica_Mazim.fsm  |  63 KB  |  archive of 3 files  |  dca727752a710be1
+freecol/data.tar.gz > data/maps/M_NorthAmerica_Mazim.fsm > thumbnail.png  |  1 KB  |  png  |  cf10866866151ab1
+freecol/data.tar.gz > data/maps/M_NorthAmerica_Mazim.fsm > savegame.properties  |  62 bytes  |  properties  |  ac2443ca46c4ab84
+freecol/data.tar.gz > data/maps/M_NorthAmerica_Mazim.fsm > savegame.xml  |  792 KB  |  xml  |  073f1c622c5f6ae0
+freecol/data.tar.gz > data/maps/M_SouthAmerica_Mazim.fsm  |  50 KB  |  archive of 3 files  |  fc84611331cc96a4
+freecol/data.tar.gz > data/maps/M_SouthAmerica_Mazim.fsm > thumbnail.png  |  1 KB  |  png  |  9a6900c9cf59e513
+freecol/data.tar.gz > data/maps/M_SouthAmerica_Mazim.fsm > savegame.properties  |  62 bytes  |  properties  |  ae85e2f309b2b5be
+freecol/data.tar.gz > data/maps/M_SouthAmerica_Mazim.fsm > savegame.xml  |  662 KB  |  xml  |  911651c4253d7cc6
+freecol/data.tar.gz > data/maps/S_Arabias_Mazim.fsm  |  70 KB  |  archive of 3 files  |  ea985812846746e4
+freecol/data.tar.gz > data/maps/S_Arabias_Mazim.fsm > thumbnail.png  |  3 KB  |  png  |  e9233073901b6c57
+freecol/data.tar.gz > data/maps/S_Arabias_Mazim.fsm > savegame.properties  |  62 bytes  |  properties  |  190f16c771d98629
+freecol/data.tar.gz > data/maps/S_Arabias_Mazim.fsm > savegame.xml  |  953 KB  |  xml  |  2b1078a5f7146ef1
+freecol/data.tar.gz > data/maps/S_AustraliaOceania_Gilolat.fsm  |  57 KB  |  archive of 3 files  |  56b0c0a71956b73e
+freecol/data.tar.gz > data/maps/S_AustraliaOceania_Gilolat.fsm > thumbnail.png  |  831 bytes  |  png  |  61fcaaad13f27183
+freecol/data.tar.gz > data/maps/S_AustraliaOceania_Gilolat.fsm > savegame.properties  |  62 bytes  |  properties  |  2e718d55bfe7b1e2
+freecol/data.tar.gz > data/maps/S_AustraliaOceania_Gilolat.fsm > savegame.xml  |  820 KB  |  xml  |  f400be254e5c1cea
+freecol/data.tar.gz > data/maps/S_Caribbean_Phil.fsm  |  37 KB  |  archive of 3 files  |  ab62beecd06199a4
+freecol/data.tar.gz > data/maps/S_Caribbean_Phil.fsm > thumbnail.png  |  3 KB  |  png  |  69454d8121e62765
+freecol/data.tar.gz > data/maps/S_Caribbean_Phil.fsm > savegame.properties  |  61 bytes  |  properties  |  5e3afe8142f9ef49
+freecol/data.tar.gz > data/maps/S_Caribbean_Phil.fsm > savegame.xml  |  523 KB  |  xml  |  813cd271bccbc67e
+freecol/data.tar.gz > data/maps/S_FeudalJapan_Mazim.fsm  |  39 KB  |  archive of 3 files  |  0548359dd6115c64
+freecol/data.tar.gz > data/maps/S_FeudalJapan_Mazim.fsm > thumbnail.png  |  1 KB  |  png  |  7acfa951ef9e8515
+freecol/data.tar.gz > data/maps/S_FeudalJapan_Mazim.fsm > savegame.properties  |  62 bytes  |  properties  |  2866d9dd72582638
+freecol/data.tar.gz > data/maps/S_FeudalJapan_Mazim.fsm > savegame.xml  |  622 KB  |  xml  |  51fa6ee536d74335
+freecol/data.tar.gz > data/maps/S_SouthEastAsia_Mazim.fsm  |  62 KB  |  archive of 3 files  |  7e908741453e4be5
+freecol/data.tar.gz > data/maps/S_SouthEastAsia_Mazim.fsm > thumbnail.png  |  2 KB  |  png  |  5b5cca18d155faf8
+freecol/data.tar.gz > data/maps/S_SouthEastAsia_Mazim.fsm > savegame.properties  |  62 bytes  |  properties  |  129e0d24cb749e9c
+freecol/data.tar.gz > data/maps/S_SouthEastAsia_Mazim.fsm > savegame.xml  |  855 KB  |  xml  |  72cec9497e1b06ed
+freecol/data.tar.gz > data/maps/S_USA_Mazim.fsm  |  67 KB  |  archive of 3 files  |  1ce636599357161e
+freecol/data.tar.gz > data/maps/S_USA_Mazim.fsm > thumbnail.png  |  3 KB  |  png  |  75ef1bafdc2b2a7b
+freecol/data.tar.gz > data/maps/S_USA_Mazim.fsm > savegame.properties  |  62 bytes  |  properties  |  1367a29cfb31ae51
+freecol/data.tar.gz > data/maps/S_USA_Mazim.fsm > savegame.xml  |  920 KB  |  xml  |  b8199be0c9828839
+freecol/data.tar.gz > data/maps/XL_GigaEarth_Mazim.fsm  |  236 KB  |  archive of 3 files  |  067e44f93164f697
+freecol/data.tar.gz > data/maps/XL_GigaEarth_Mazim.fsm > thumbnail.png  |  1 KB  |  png  |  b5eb621389c508c1
+freecol/data.tar.gz > data/maps/XL_GigaEarth_Mazim.fsm > savegame.properties  |  63 bytes  |  properties  |  0c86d72c9cd2aabb
+freecol/data.tar.gz > data/maps/XL_GigaEarth_Mazim.fsm > savegame.xml  |  3.1 MB  |  xml  |  ae8ffb4d673d88aa
+freecol/data.tar.gz > data/maps/XXL_HugeWorld_Mazim.fsm  |  432 KB  |  archive of 3 files  |  786665e5efa13d5b
+freecol/data.tar.gz > data/maps/XXL_HugeWorld_Mazim.fsm > thumbnail.png  |  2 KB  |  png  |  200ccaafa5ff7c94
+freecol/data.tar.gz > data/maps/XXL_HugeWorld_Mazim.fsm > savegame.properties  |  63 bytes  |  properties  |  bad065d5a96ed28a
+freecol/data.tar.gz > data/maps/XXL_HugeWorld_Mazim.fsm > savegame.xml  |  6.0 MB  |  xml  |  352aa6de5f61cced
+freecol/freecol.xpm  |  6 KB  |  xpm  |  00775a5b65c16e4e
+freecol/jars/commons-cli-1.4.jar  |  53 KB  |  archive of 32 files  |  fd3c7c9545a9cdb2
+freecol/jars/commons-cli-1.4.jar > META-INF/MANIFEST.MF  |  1 KB  |  mf  |  5b0a48dc1ae54778
+freecol/jars/commons-cli-1.4.jar > META-INF/LICENSE.txt  |  11 KB  |  txt  |  c95bae1d1ce0235e
+freecol/jars/commons-cli-1.4.jar > org/apache/commons/cli/GnuParser.class  |  2 KB  |  class  |  073a7488cf34f26a
+freecol/jars/commons-cli-1.4.jar > org/apache/commons/cli/HelpFormatter$1.class  |  233 bytes  |  class  |  dd67cb95c3a27389
+freecol/jars/commons-cli-1.4.jar > org/apache/commons/cli/MissingArgumentException.class  |  1 KB  |  class  |  6a94b1adbc34fde1
+freecol/jars/commons-cli-1.4.jar > org/apache/commons/cli/Option$Builder.class  |  4 KB  |  class  |  77cb5777bd8f7409
+freecol/jars/commons-cli-1.4.jar > org/apache/commons/cli/Options.class  |  6 KB  |  class  |  4cd9cdb2eebba872
+freecol/jars/commons-cli-1.4.jar > org/apache/commons/cli/PatternOptionBuilder.class  |  3 KB  |  class  |  e99d040e7135e44d
+freecol/jars/commons-cli-1.4.jar > org/apache/commons/cli/Util.class  |  880 bytes  |  class  |  4304faf3ded7327b
+freecol/jars/commons-cli-1.4.jar > META-INF/NOTICE.txt  |  172 bytes  |  txt  |  50cd32044ea2b50b
+freecol/jars/commons-cli-1.4.jar > org/apache/commons/cli/BasicParser.class  |  676 bytes  |  class  |  6c2fbffb92e946bb
+freecol/jars/commons-cli-1.4.jar > org/apache/commons/cli/CommandLineParser.class  |  423 bytes  |  class  |  056bc70035298a96
+freecol/jars/commons-cli-1.4.jar > org/apache/commons/cli/HelpFormatter.class  |  13 KB  |  class  |  af2c565afcb632d6
+freecol/jars/commons-cli-1.4.jar > org/apache/commons/cli/OptionGroup.class  |  3 KB  |  class  |  0eb115d8ea2018b4
+freecol/jars/commons-cli-1.4.jar > org/apache/commons/cli/Parser.class  |  7 KB  |  class  |  0f87e271d02a60d2
+freecol/jars/commons-cli-1.4.jar > org/apache/commons/cli/UnrecognizedOptionException.class  |  766 bytes  |  class  |  d0d88c8843c56fff
+freecol/jars/commons-cli-1.4.jar > org/apache/commons/cli/AlreadySelectedException.class  |  1 KB  |  class  |  cf22443d3a1c2c26
+freecol/jars/commons-cli-1.4.jar > org/apache/commons/cli/CommandLine$Builder.class  |  1 KB  |  class  |  17c183b756561a85
+freecol/jars/commons-cli-1.4.jar > org/apache/commons/cli/CommandLine.class  |  6 KB  |  class  |  9e9a5b349be356f4
+freecol/jars/commons-cli-1.4.jar > org/apache/commons/cli/HelpFormatter$OptionComparator.class  |  1 KB  |  class  |  08900e2632b7d905
+freecol/jars/commons-cli-1.4.jar > org/apache/commons/cli/Option$1.class  |  212 bytes  |  class  |  f57e91093c5800bd
+freecol/jars/commons-cli-1.4.jar > org/apache/commons/cli/OptionValidator.class  |  1 KB  |  class  |  00b06632db1fc783
+freecol/jars/commons-cli-1.4.jar > org/apache/commons/cli/PosixParser.class  |  4 KB  |  class  |  4e81d244ae8c381f
+freecol/jars/commons-cli-1.4.jar > META-INF/maven/commons-cli/commons-cli/pom.xml  |  10 KB  |  xml  |  f589bf30a98dc749
+freecol/jars/commons-cli-1.4.jar > org/apache/commons/cli/AmbiguousOptionException.class  |  2 KB  |  class  |  bdf814f73b88e26e
+freecol/jars/commons-cli-1.4.jar > org/apache/commons/cli/DefaultParser.class  |  9 KB  |  class  |  e780d716c755cdf3
+freecol/jars/commons-cli-1.4.jar > org/apache/commons/cli/MissingOptionException.class  |  2 KB  |  class  |  f7f91d4772fac224
+freecol/jars/commons-cli-1.4.jar > org/apache/commons/cli/Option.class  |  9 KB  |  class  |  f77754e7bf515ee1
+freecol/jars/commons-cli-1.4.jar > org/apache/commons/cli/OptionBuilder.class  |  4 KB  |  class  |  e7e3a6962210cb34
+freecol/jars/commons-cli-1.4.jar > org/apache/commons/cli/ParseException.class  |  444 bytes  |  class  |  0e078c46a19c18fe
+freecol/jars/commons-cli-1.4.jar > org/apache/commons/cli/TypeHandler.class  |  4 KB  |  class  |  cd5e8b3009783dc6
+freecol/jars/commons-cli-1.4.jar > META-INF/maven/commons-cli/commons-cli/pom.properties  |  116 bytes  |  properties  |  9108afb12c04eb36
+freecol/jars/cortado-0.6.0.jar  |  173 KB  |  archive of 166 files  |  4780899041a3561d
+freecol/jars/findbugs-annotations.jar  |  39 KB  |  archive of 52 files  |  c9e8c2ad6bdc08f8
+freecol/jars/findbugs-annotations.jar > META-INF/MANIFEST.MF  |  418 bytes  |  mf  |  f5abf2b05a9875cc
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/CheckForNull.class  |  723 bytes  |  class  |  9ada30fe3c306197
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/CheckReturnValue.class  |  876 bytes  |  class  |  d56411662e6a5c86
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/CleanupObligation.class  |  457 bytes  |  class  |  8d921e24e9ee84a5
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/Confidence.class  |  2 KB  |  class  |  7dedc1b2443cfdba
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/CreatesObligation.class  |  478 bytes  |  class  |  b30d38863ecb73f9
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/DefaultAnnotation.class  |  925 bytes  |  class  |  1d987b778f05486c
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/DefaultAnnotationForFields.class  |  943 bytes  |  class  |  18df9070a7e9fcd2
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/DefaultAnnotationForMethods.class  |  945 bytes  |  class  |  fd26902968b18fb8
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/DefaultAnnotationForParameters.class  |  951 bytes  |  class  |  b48dbe2f5b95c926
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/DesireNoWarning.class  |  718 bytes  |  class  |  3b88e6b98f67f843
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/DesireWarning.class  |  565 bytes  |  class  |  b01c86b88ac976cb
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/DischargesObligation.class  |  465 bytes  |  class  |  384948a4e2f08143
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/ExpectWarning.class  |  565 bytes  |  class  |  0d121ce4ca7c7aae
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/NoWarning.class  |  557 bytes  |  class  |  1bc7e95f3df93434
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/NonNull.class  |  714 bytes  |  class  |  7acd3320112a3ead
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/Nullable.class  |  717 bytes  |  class  |  2dd515565c52921a
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/OverrideMustInvoke.class  |  640 bytes  |  class  |  27117387cd1296f8
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/PossiblyNull.class  |  723 bytes  |  class  |  81d30cde3086e33f
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/Priority.class  |  1 KB  |  class  |  6905233362c2a0ec
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/ReturnValuesAreNonnullByDefault.class  |  583 bytes  |  class  |  5e5062799305bfb5
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/SuppressFBWarnings.class  |  447 bytes  |  class  |  8dabba9df8642d46
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/SuppressWarnings.class  |  681 bytes  |  class  |  e740cd4b119b71fa
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/UnknownNullness.class  |  731 bytes  |  class  |  bc7c432202286a24
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/When.class  |  1 KB  |  class  |  69f717a4a1155dc1
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/package-info.class  |  137 bytes  |  class  |  a7fd58a04e44c2d0
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/CheckForNull.java  |  2 KB  |  java  |  f31877037f56a1ef
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/CheckReturnValue.java  |  2 KB  |  java  |  a14282319ef12d38
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/CleanupObligation.java  |  1 KB  |  java  |  93450ee62f7eb032
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/Confidence.java  |  2 KB  |  java  |  1480e491cc6295f7
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/CreatesObligation.java  |  1 KB  |  java  |  5f8499eaa50c0033
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/DefaultAnnotation.java  |  3 KB  |  java  |  e55b3601fa34ee54
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/DefaultAnnotationForFields.java  |  2 KB  |  java  |  f4d20a3d95aecf2b
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/DefaultAnnotationForMethods.java  |  2 KB  |  java  |  20faf122157a6d3a
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/DefaultAnnotationForParameters.java  |  2 KB  |  java  |  acbe0dbf4133136f
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/DesireNoWarning.java  |  974 bytes  |  java  |  3bfd74f3e2651d4e
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/DesireWarning.java  |  966 bytes  |  java  |  238d548fad20920a
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/DischargesObligation.java  |  1 KB  |  java  |  5e77d5edba5fe04c
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/ExpectWarning.java  |  1000 bytes  |  java  |  9e498615070dec01
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/NoWarning.java  |  981 bytes  |  java  |  cc571fe0cd3a6374
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/NonNull.java  |  2 KB  |  java  |  dd9fe0208f715ed8
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/Nullable.java  |  2 KB  |  java  |  2842b998a8f83dac
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/OverrideMustInvoke.java  |  2 KB  |  java  |  eceb3f581d67318b
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/PossiblyNull.java  |  2 KB  |  java  |  5d65caa5107d9c7d
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/Priority.java  |  1 KB  |  java  |  d5a27164bdb48c5a
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/ReturnValuesAreNonnullByDefault.java  |  2 KB  |  java  |  473952571576e11c
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/SuppressFBWarnings.java  |  2 KB  |  java  |  74b106973055eddb
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/SuppressWarnings.java  |  2 KB  |  java  |  6cf94cf2355a1d77
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/UnknownNullness.java  |  2 KB  |  java  |  e976ae02253b04c9
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/When.java  |  959 bytes  |  java  |  68b43689954a3c16
+freecol/jars/findbugs-annotations.jar > edu/umd/cs/findbugs/annotations/package-info.java  |  1 KB  |  java  |  9a6033d5d2198d73
+freecol/jars/findbugs-annotations.jar > META-INF/maven/com.google.code.findbugs/annotations/pom.properties  |  118 bytes  |  properties  |  614caadce70d3f62
+freecol/jars/jogg-0.0.17.jar  |  9 KB  |  archive of 6 files  |  16c25655d8989854
+freecol/jars/jogg-0.0.17.jar > META-INF/MANIFEST.MF  |  68 bytes  |  mf  |  1d7401abab7c1dcd
+freecol/jars/jogg-0.0.17.jar > com/jcraft/jogg/Buffer.class  |  4 KB  |  class  |  9a00eba324ae6b77
+freecol/jars/jogg-0.0.17.jar > com/jcraft/jogg/Packet.class  |  342 bytes  |  class  |  824a830d1ae78934
+freecol/jars/jogg-0.0.17.jar > com/jcraft/jogg/Page.class  |  2 KB  |  class  |  c08df9efa40881ae
+freecol/jars/jogg-0.0.17.jar > com/jcraft/jogg/StreamState.class  |  5 KB  |  class  |  78f5c52ba9f3c148
+freecol/jars/jogg-0.0.17.jar > com/jcraft/jogg/SyncState.class  |  3 KB  |  class  |  129833c70d0e4b0d
+freecol/jars/jorbis-0.0.17.jar  |  77 KB  |  archive of 44 files  |  3e6233177542120d
+freecol/jars/jorbis-0.0.17.jar > META-INF/MANIFEST.MF  |  68 bytes  |  mf  |  1d7401abab7c1dcd
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/Block.class  |  2 KB  |  class  |  113f335c8af4b843
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/ChainingExample.class  |  2 KB  |  class  |  00c3f9e09e662708
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/CodeBook$DecodeAux.class  |  487 bytes  |  class  |  e7726b0a6d2984cc
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/CodeBook.class  |  6 KB  |  class  |  c3e951b136aa3cc7
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/Comment.class  |  4 KB  |  class  |  4539647607ac2764
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/DecodeExample.class  |  5 KB  |  class  |  c26f7cdb7647e6ce
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/Drft.class  |  23 KB  |  class  |  2f8a412ffc9e351d
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/DspState.class  |  6 KB  |  class  |  960b7c5cf02b69c9
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/Floor0$EchstateFloor0.class  |  474 bytes  |  class  |  daf9c3221cbd12a3
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/Floor0$InfoFloor0.class  |  531 bytes  |  class  |  b09c20dea3fec18b
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/Floor0$LookFloor0.class  |  664 bytes  |  class  |  eeed4eefeace3908
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/Floor0.class  |  6 KB  |  class  |  c81468d1c677012d
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/Floor1$EchstateFloor1.class  |  474 bytes  |  class  |  a8a20fd6027bb1ae
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/Floor1$InfoFloor1.class  |  2 KB  |  class  |  249a9b067862ee39
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/Floor1$LookFloor1.class  |  972 bytes  |  class  |  8f13ee2d49d59d58
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/Floor1$Lsfit_acc.class  |  550 bytes  |  class  |  6093b1033158c4ac
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/Floor1.class  |  10 KB  |  class  |  1f6eae9091cced04
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/FuncFloor.class  |  1 KB  |  class  |  32d3dbfdd58b643f
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/FuncMapping.class  |  801 bytes  |  class  |  7d5620d7a9c6a624
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/FuncResidue.class  |  877 bytes  |  class  |  06cf71a793237f3c
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/FuncTime.class  |  766 bytes  |  class  |  deccfcc479b94e3d
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/Info.class  |  7 KB  |  class  |  f229e26de1fb39a8
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/InfoMode.class  |  295 bytes  |  class  |  5a6fd4597b1aacff
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/JOrbisException.class  |  552 bytes  |  class  |  f979f5db06676153
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/Lookup.class  |  4 KB  |  class  |  960477e54f1c9a25
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/Lpc.class  |  2 KB  |  class  |  1ae3d406e4bcd6a9
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/Lsp.class  |  1 KB  |  class  |  ae9b2134531ba7b0
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/Mapping0$InfoMapping0.class  |  867 bytes  |  class  |  8d7b363b039b44d0
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/Mapping0$LookMapping0.class  |  949 bytes  |  class  |  0704c00ca790faae
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/Mapping0.class  |  6 KB  |  class  |  f85a05eb3c3cf01c
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/Mdct.class  |  3 KB  |  class  |  ebd9e1dafeeb0ed5
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/PsyInfo.class  |  1 KB  |  class  |  9c6cb62db78f6bf5
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/PsyLook.class  |  461 bytes  |  class  |  a64eb745e82a6b02
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/Residue0$InfoResidue0.class  |  743 bytes  |  class  |  0266dd4567443be2
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/Residue0$LookResidue0.class  |  800 bytes  |  class  |  1465ac8c37341844
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/Residue0.class  |  5 KB  |  class  |  590e1d084fe60572
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/Residue1.class  |  515 bytes  |  class  |  805f35e34af3c10f
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/Residue2.class  |  503 bytes  |  class  |  01e808e5042ef224
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/StaticCodeBook.class  |  4 KB  |  class  |  943a79a04789ef93
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/Time0.class  |  807 bytes  |  class  |  daaafb189f88a525
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/Util.class  |  516 bytes  |  class  |  6693921191a9f81e
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/VorbisFile$SeekableInputStream.class  |  2 KB  |  class  |  fc979c336aaa8351
+freecol/jars/jorbis-0.0.17.jar > com/jcraft/jorbis/VorbisFile.class  |  15 KB  |  class  |  475cc08f5dc2716f
+freecol/jars/miglayout-core-5.3.jar  |  104 KB  |  archive of 31 files  |  cf3cb12d94b76c2f
+freecol/jars/miglayout-core-5.3.jar > META-INF/MANIFEST.MF  |  555 bytes  |  mf  |  0e01ead027ae2d11
+freecol/jars/miglayout-core-5.3.jar > net/miginfocom/layout/AC.class  |  7 KB  |  class  |  4016a85c9433e03e
+freecol/jars/miglayout-core-5.3.jar > net/miginfocom/layout/AnimSpec.class  |  1 KB  |  class  |  dee8fab68661061a
+freecol/jars/miglayout-core-5.3.jar > net/miginfocom/layout/BoundSize$1.class  |  1 KB  |  class  |  068eda4ec25889a1
+freecol/jars/miglayout-core-5.3.jar > net/miginfocom/layout/BoundSize.class  |  6 KB  |  class  |  af1d3a6dc4d72ec8
+freecol/jars/miglayout-core-5.3.jar > net/miginfocom/layout/CC.class  |  20 KB  |  class  |  4f99dc5b5a81219f
+freecol/jars/miglayout-core-5.3.jar > net/miginfocom/layout/ComponentWrapper.class  |  2 KB  |  class  |  d99304c7675e99a4
+freecol/jars/miglayout-core-5.3.jar > net/miginfocom/layout/ConstraintParser.class  |  30 KB  |  class  |  f1af59bec6656445
+freecol/jars/miglayout-core-5.3.jar > net/miginfocom/layout/ContainerWrapper.class  |  348 bytes  |  class  |  c7eb1cd69edc60a1
+freecol/jars/miglayout-core-5.3.jar > net/miginfocom/layout/DimConstraint.class  |  7 KB  |  class  |  a2819edb5e8b28cb
+freecol/jars/miglayout-core-5.3.jar > net/miginfocom/layout/Grid$1.class  |  171 bytes  |  class  |  5fc5d3e92609cf6c
+freecol/jars/miglayout-core-5.3.jar > net/miginfocom/layout/Grid$AboveBelow.class  |  536 bytes  |  class  |  d0b76cb7e8f1fb10
+freecol/jars/miglayout-core-5.3.jar > net/miginfocom/layout/Grid$Cell.class  |  2 KB  |  class  |  3bce69ecc54771b7
+freecol/jars/miglayout-core-5.3.jar > net/miginfocom/layout/Grid$CompWrap.class  |  13 KB  |  class  |  aa17681c665133f2
+freecol/jars/miglayout-core-5.3.jar > net/miginfocom/layout/Grid$FlowSizeSpec.class  |  3 KB  |  class  |  bddd45a3df9b407e
+freecol/jars/miglayout-core-5.3.jar > net/miginfocom/layout/Grid$LinkedDimGroup.class  |  5 KB  |  class  |  3ad7bdb3b02aea0e
+freecol/jars/miglayout-core-5.3.jar > net/miginfocom/layout/Grid$WeakCell.class  |  2 KB  |  class  |  c5c92c581c212858
+freecol/jars/miglayout-core-5.3.jar > net/miginfocom/layout/Grid.class  |  60 KB  |  class  |  fc0a4dad306b2458
+freecol/jars/miglayout-core-5.3.jar > net/miginfocom/layout/InCellGapProvider.class  |  253 bytes  |  class  |  ee776382e5050b0e
+freecol/jars/miglayout-core-5.3.jar > net/miginfocom/layout/LayoutCallback.class  |  765 bytes  |  class  |  3c807701fee1c0a0
+freecol/jars/miglayout-core-5.3.jar > net/miginfocom/layout/LayoutUtil$1.class  |  662 bytes  |  class  |  6139c7103470d3f7
+freecol/jars/miglayout-core-5.3.jar > net/miginfocom/layout/LayoutUtil.class  |  13 KB  |  class  |  3773d1287352ad79
+freecol/jars/miglayout-core-5.3.jar > net/miginfocom/layout/LC.class  |  11 KB  |  class  |  355a329b6bdbe129
+freecol/jars/miglayout-core-5.3.jar > net/miginfocom/layout/LinkHandler.class  |  3 KB  |  class  |  d05632a9af8ef18d
+freecol/jars/miglayout-core-5.3.jar > net/miginfocom/layout/PlatformDefaults.class  |  14 KB  |  class  |  de14974bf8b9ccd2
+freecol/jars/miglayout-core-5.3.jar > net/miginfocom/layout/ResizeConstraint.class  |  2 KB  |  class  |  45aac63a3e5a4d02
+freecol/jars/miglayout-core-5.3.jar > net/miginfocom/layout/UnitConverter.class  |  449 bytes  |  class  |  1624cafb9304b9bc
+freecol/jars/miglayout-core-5.3.jar > net/miginfocom/layout/UnitValue$1.class  |  1 KB  |  class  |  d8d3efeef7957a65
+freecol/jars/miglayout-core-5.3.jar > net/miginfocom/layout/UnitValue.class  |  14 KB  |  class  |  2b244beea51d757e
+freecol/jars/miglayout-core-5.3.jar > META-INF/maven/com.miglayout/miglayout-core/pom.xml  |  633 bytes  |  xml  |  8a780b8bb3f25688
+freecol/jars/miglayout-core-5.3.jar > META-INF/maven/com.miglayout/miglayout-core/pom.properties  |  116 bytes  |  properties  |  6c5cb282c208d688
+freecol/jars/miglayout-swing-5.3.jar  |  22 KB  |  archive of 9 files  |  ae384b6802422341
+freecol/jars/miglayout-swing-5.3.jar > META-INF/MANIFEST.MF  |  709 bytes  |  mf  |  e9c22870c67f2086
+freecol/jars/miglayout-swing-5.3.jar > net/miginfocom/swing/MigLayout$1.class  |  1 KB  |  class  |  b9d450efe2cc5cea
+freecol/jars/miglayout-swing-5.3.jar > net/miginfocom/swing/MigLayout$2.class  |  775 bytes  |  class  |  8d7f3677a4aab913
+freecol/jars/miglayout-swing-5.3.jar > net/miginfocom/swing/MigLayout$MyDebugRepaintListener.class  |  2 KB  |  class  |  f5348bf07921f3a9
+freecol/jars/miglayout-swing-5.3.jar > net/miginfocom/swing/MigLayout.class  |  19 KB  |  class  |  b80219d8ea72cc03
+freecol/jars/miglayout-swing-5.3.jar > net/miginfocom/swing/SwingComponentWrapper.class  |  15 KB  |  class  |  a14ded13f637ff57
+freecol/jars/miglayout-swing-5.3.jar > net/miginfocom/swing/SwingContainerWrapper.class  |  2 KB  |  class  |  5237811214e81836
+freecol/jars/miglayout-swing-5.3.jar > META-INF/maven/com.miglayout/miglayout-swing/pom.xml  |  855 bytes  |  xml  |  73f39badee11696d
+freecol/jars/miglayout-swing-5.3.jar > META-INF/maven/com.miglayout/miglayout-swing/pom.properties  |  117 bytes  |  properties  |  76113242a8b3e647

@@ -1,0 +1,9 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+criticalcore2/criticalcore2.port  |  26.3 MB  |  archive of 3 files  |  dfaebd89480666c2
+criticalcore2/criticalcore2.port > lib/arm64-v8a/libyoyo.so  |  13.6 MB  |  program, aarch64  |  b9f7da9010e94084
+criticalcore2/criticalcore2.port > assets/game.droid  |  12.7 MB  |  droid  |  9368b289c138c739
+criticalcore2/criticalcore2.port > assets/options.ini  |  49 bytes  |  ini  |  8c1f70aa3dd6207a
+criticalcore2/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+criticalcore2/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+criticalcore2/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+criticalcore2/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de

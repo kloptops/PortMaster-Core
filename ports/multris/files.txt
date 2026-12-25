@@ -1,0 +1,13 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+multris/AUDIO/complete.wav  |  41 KB  |  wav  |  98a3338925db3e43
+multris/AUDIO/hold.wav  |  6 KB  |  wav  |  234632cd28b965af
+multris/AUDIO/land.wav  |  8 KB  |  wav  |  cd72da1871b9ebc8
+multris/AUDIO/move.wav  |  4 KB  |  wav  |  81328dd81bf8c968
+multris/AUDIO/over.wav  |  212 KB  |  wav  |  4bc32c7cc3ef93eb
+multris/AUDIO/pause.wav  |  25 KB  |  wav  |  03db8f8f9139e6fa
+multris/AUDIO/rotate.wav  |  5 KB  |  wav  |  4611baa16b53ed00
+multris/AUDIO/specs.wav  |  44 bytes  |  wav  |  8b8fbafe86790764
+multris/AUDIO/unlock.wav  |  51 KB  |  wav  |  fc245d032576b4b2
+multris/SPRITES/game_ss.png  |  681 bytes  |  png  |  be98cd3caf3cdf26
+multris/SPRITES/string_ss.png  |  37 KB  |  png  |  d5f49f7da3c36167
+multris/multris  |  436 KB  |  program, aarch64  |  fe7c0f4c34948c0e

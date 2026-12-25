@@ -1,0 +1,87 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+f-zeropocket/fzeropocket.port  |  63.1 MB  |  archive of 78 files  |  d779a35a0abf70b0
+f-zeropocket/fzeropocket.port > assets/ChampData.ini  |  709 bytes  |  ini  |  18f0b89cde5ec090
+f-zeropocket/fzeropocket.port > assets/game.droid  |  1.8 MB  |  droid  |  a468ff425883c594
+f-zeropocket/fzeropocket.port > assets/mscBigBlue.ogg  |  1.0 MB  |  ogg  |  68723220d8926f14
+f-zeropocket/fzeropocket.port > assets/mscBigBlueFinal.ogg  |  500 KB  |  ogg  |  e1ffe1cd9acec3c2
+f-zeropocket/fzeropocket.port > assets/mscCredits.ogg  |  884 KB  |  ogg  |  5827a1d9d6aa69f8
+f-zeropocket/fzeropocket.port > assets/mscDeath.ogg  |  868 KB  |  ogg  |  2a59a824cf776f50
+f-zeropocket/fzeropocket.port > assets/mscFinish.ogg  |  498 KB  |  ogg  |  9627b1f1e8822978
+f-zeropocket/fzeropocket.port > assets/mscFireField.ogg  |  1.2 MB  |  ogg  |  7b851225ef0ad793
+f-zeropocket/fzeropocket.port > assets/mscFireFieldFinal.ogg  |  1.8 MB  |  ogg  |  a8f49cbd6af03139
+f-zeropocket/fzeropocket.port > assets/mscIllusion.ogg  |  985 KB  |  ogg  |  5e8b881c565034bc
+f-zeropocket/fzeropocket.port > assets/mscIllusionFinal.ogg  |  623 KB  |  ogg  |  98b82d9f33ff5bcc
+f-zeropocket/fzeropocket.port > assets/mscIntroduction.ogg  |  58 KB  |  ogg  |  d210e89eb054cb8e
+f-zeropocket/fzeropocket.port > assets/mscLightning.ogg  |  613 KB  |  ogg  |  5862066289ae12fa
+f-zeropocket/fzeropocket.port > assets/mscLightningFinal.ogg  |  2.0 MB  |  ogg  |  e856bc14e4dca540
+f-zeropocket/fzeropocket.port > assets/mscMenu.ogg  |  242 KB  |  ogg  |  b0d61dfc9905db9f
+f-zeropocket/fzeropocket.port > assets/mscMistFlow.ogg  |  454 KB  |  ogg  |  6c4bc435d81df317
+f-zeropocket/fzeropocket.port > assets/mscMistFlowFinal.ogg  |  525 KB  |  ogg  |  8fa2c3fb5b92ba23
+f-zeropocket/fzeropocket.port > assets/mscMuteCity.ogg  |  782 KB  |  ogg  |  9644d9004a433ac9
+f-zeropocket/fzeropocket.port > assets/mscMuteCityFinal.ogg  |  557 KB  |  ogg  |  37e1b6a08ea55eeb
+f-zeropocket/fzeropocket.port > assets/mscRacePresentation.ogg  |  73 KB  |  ogg  |  ac96ee571ed56792
+f-zeropocket/fzeropocket.port > assets/mscRedCanyon.ogg  |  581 KB  |  ogg  |  b0be1fa0e87e28a8
+f-zeropocket/fzeropocket.port > assets/mscRedCanyonFinal.ogg  |  1.0 MB  |  ogg  |  5b196ef2d1acc7e2
+f-zeropocket/fzeropocket.port > assets/mscResults.ogg  |  921 KB  |  ogg  |  df98e21a6a022e0c
+f-zeropocket/fzeropocket.port > assets/mscSandOcean.ogg  |  482 KB  |  ogg  |  b30d866dae104985
+f-zeropocket/fzeropocket.port > assets/mscSandOceanFinal.ogg  |  1.1 MB  |  ogg  |  97f860ffd775529d
+f-zeropocket/fzeropocket.port > assets/mscSilence.ogg  |  571 KB  |  ogg  |  c5f8f98dfebbacfb
+f-zeropocket/fzeropocket.port > assets/mscSilenceFinal.ogg  |  873 KB  |  ogg  |  e59aacc9fc6b7379
+f-zeropocket/fzeropocket.port > assets/mscTitle.ogg  |  303 KB  |  ogg  |  7b5ffec2ae78ccc1
+f-zeropocket/fzeropocket.port > assets/mscWhiteLand.ogg  |  678 KB  |  ogg  |  36515ead6eee4226
+f-zeropocket/fzeropocket.port > assets/mscWhiteLandFinal.ogg  |  430 KB  |  ogg  |  2b2521662f682ded
+f-zeropocket/fzeropocket.port > assets/options.ini  |  97 bytes  |  ini  |  724b03b471a4395a
+f-zeropocket/fzeropocket.port > assets/Tracks/Battleground.trk  |  6 KB  |  trk  |  db407ac457c56d36
+f-zeropocket/fzeropocket.port > assets/Tracks/BlueWave.trk  |  6 KB  |  trk  |  f31bcef245bd0b14
+f-zeropocket/fzeropocket.port > assets/Tracks/BoldnessTrial.trk  |  4 KB  |  trk  |  8f04e2f6ba867503
+f-zeropocket/fzeropocket.port > assets/Tracks/CraterImpact.trk  |  7 KB  |  trk  |  923ad6c023d10d7e
+f-zeropocket/fzeropocket.port > assets/Tracks/DeathValley.trk  |  6 KB  |  trk  |  26fd2cf1cc0fa3fd
+f-zeropocket/fzeropocket.port > assets/Tracks/DryHills.trk  |  6 KB  |  trk  |  780a226c4abc522d
+f-zeropocket/fzeropocket.port > assets/Tracks/Fire&Ice.trk  |  5 KB  |  trk  |  044a10e93da8d7a6
+f-zeropocket/fzeropocket.port > assets/Tracks/FoggySkull.trk  |  4 KB  |  trk  |  ee7fb442aa384944
+f-zeropocket/fzeropocket.port > assets/Tracks/FrostedEars.trk  |  5 KB  |  trk  |  c4c47cd34ef9c459
+f-zeropocket/fzeropocket.port > assets/Tracks/HeadSpinner.trk  |  8 KB  |  trk  |  9b6f394e54c189c3
+f-zeropocket/fzeropocket.port > assets/Tracks/Hourglass.trk  |  8 KB  |  trk  |  20dcc3b8db5d1383
+f-zeropocket/fzeropocket.port > assets/Tracks/IcyTrap.trk  |  4 KB  |  trk  |  b0f93e8700336754
+f-zeropocket/fzeropocket.port > assets/Tracks/MagneticField.trk  |  11 KB  |  trk  |  c35d78116cd8cae7
+f-zeropocket/fzeropocket.port > assets/Tracks/MuteCityI.trk  |  6 KB  |  trk  |  50f737d61be4c1c2
+f-zeropocket/fzeropocket.port > assets/Tracks/SentinelTour.trk  |  6 KB  |  trk  |  020f796047ce8abc
+f-zeropocket/fzeropocket.port > assets/Tracks/SimoomSpiral.trk  |  6 KB  |  trk  |  d9840c4abf2c1112
+f-zeropocket/fzeropocket.port > assets/Tracks/SpaceManta.trk  |  6 KB  |  trk  |  12368d5be8206339
+f-zeropocket/fzeropocket.port > assets/Tracks/SuddenDeath.trk  |  7 KB  |  trk  |  2c47c4ccd4f86508
+f-zeropocket/fzeropocket.port > assets/Tracks/TheMaze.trk  |  9 KB  |  trk  |  5d82834f3d79ea34
+f-zeropocket/fzeropocket.port > assets/Tracks/Tracks@Battleground.trk  |  6 KB  |  trk  |  db407ac457c56d36
+f-zeropocket/fzeropocket.port > assets/Tracks/Tracks@BlueWave.trk  |  6 KB  |  trk  |  f31bcef245bd0b14
+f-zeropocket/fzeropocket.port > assets/Tracks/Tracks@BoldnessTrial.trk  |  4 KB  |  trk  |  8f04e2f6ba867503
+f-zeropocket/fzeropocket.port > assets/Tracks/Tracks@CraterImpact.trk  |  7 KB  |  trk  |  923ad6c023d10d7e
+f-zeropocket/fzeropocket.port > assets/Tracks/Tracks@DeathValley.trk  |  6 KB  |  trk  |  26fd2cf1cc0fa3fd
+f-zeropocket/fzeropocket.port > assets/Tracks/Tracks@DryHills.trk  |  6 KB  |  trk  |  780a226c4abc522d
+f-zeropocket/fzeropocket.port > assets/Tracks/Tracks@Fire&Ice.trk  |  5 KB  |  trk  |  044a10e93da8d7a6
+f-zeropocket/fzeropocket.port > assets/Tracks/Tracks@FoggySkull.trk  |  4 KB  |  trk  |  ee7fb442aa384944
+f-zeropocket/fzeropocket.port > assets/Tracks/Tracks@FrostedEars.trk  |  5 KB  |  trk  |  c4c47cd34ef9c459
+f-zeropocket/fzeropocket.port > assets/Tracks/Tracks@HeadSpinner.trk  |  8 KB  |  trk  |  9b6f394e54c189c3
+f-zeropocket/fzeropocket.port > assets/Tracks/Tracks@Hourglass.trk  |  8 KB  |  trk  |  20dcc3b8db5d1383
+f-zeropocket/fzeropocket.port > assets/Tracks/Tracks@IcyTrap.trk  |  4 KB  |  trk  |  b0f93e8700336754
+f-zeropocket/fzeropocket.port > assets/Tracks/Tracks@MagneticField.trk  |  11 KB  |  trk  |  c35d78116cd8cae7
+f-zeropocket/fzeropocket.port > assets/Tracks/Tracks@MuteCityI.trk  |  6 KB  |  trk  |  50f737d61be4c1c2
+f-zeropocket/fzeropocket.port > assets/Tracks/Tracks@SentinelTour.trk  |  6 KB  |  trk  |  020f796047ce8abc
+f-zeropocket/fzeropocket.port > assets/Tracks/Tracks@SimoomSpiral.trk  |  6 KB  |  trk  |  d9840c4abf2c1112
+f-zeropocket/fzeropocket.port > assets/Tracks/Tracks@SpaceManta.trk  |  6 KB  |  trk  |  12368d5be8206339
+f-zeropocket/fzeropocket.port > assets/Tracks/Tracks@SuddenDeath.trk  |  7 KB  |  trk  |  2c47c4ccd4f86508
+f-zeropocket/fzeropocket.port > assets/Tracks/Tracks@TheMaze.trk  |  9 KB  |  trk  |  5d82834f3d79ea34
+f-zeropocket/fzeropocket.port > assets/Tracks/Tracks@Trampoline.trk  |  10 KB  |  trk  |  8017bd80f1f612c1
+f-zeropocket/fzeropocket.port > assets/Tracks/Trampoline.trk  |  10 KB  |  trk  |  8017bd80f1f612c1
+f-zeropocket/fzeropocket.port > lib/arm64-v8a/libyoyo.so  |  5.7 MB  |  program, aarch64  |  c271c3616a336ae1
+f-zeropocket/fzeropocket.port > lib/armeabi/libyoyo.so  |  4.8 MB  |  program, armhf  |  7df2afc6c1d75201
+f-zeropocket/fzeropocket.port > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  812ef945c69d0045
+f-zeropocket/fzeropocket.port > lib/mips/libyoyo.so  |  6.5 MB  |  program, mips  |  e10ef7260b96a18d
+f-zeropocket/fzeropocket.port > lib/mips64/libyoyo.so  |  7.5 MB  |  program, mips  |  f6f7651354d2e99f
+f-zeropocket/fzeropocket.port > lib/x86/libyoyo.so  |  5.8 MB  |  program, x86  |  0c66f74b5bcb8d75
+f-zeropocket/fzeropocket.port > lib/x86_64/libyoyo.so  |  6.0 MB  |  program, x86_64  |  730cc5673d20412d
+f-zeropocket/gmloadernext.aarch64  |  930 KB  |  program, aarch64  |  5ccdd662626f4fab
+f-zeropocket/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+f-zeropocket/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+f-zeropocket/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+f-zeropocket/license/DistributionPermission.png  |  258 KB  |  png  |  26968fcf5da1db2e
+f-zeropocket/splash.png  |  6 KB  |  png  |  0327535e55975664
+f-zeropocket/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

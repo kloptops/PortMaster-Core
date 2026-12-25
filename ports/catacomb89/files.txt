@@ -1,0 +1,42 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+catacomb89/CGACHARS.CAT  |  25 KB  |  cat  |  2f6c45ba573901ed
+catacomb89/CGAPICS.CAT  |  37 KB  |  cat  |  474f2515922a70fe
+catacomb89/CTLPANEL.BAK  |  46 bytes  |  bak  |  252057dfd70c41a3
+catacomb89/CTLPANEL.CA2  |  46 bytes  |  ca2  |  252057dfd70c41a3
+catacomb89/CTLPANEL.CAT  |  46 bytes  |  cat  |  252057dfd70c41a3
+catacomb89/DEMO1.CAT  |  3 KB  |  cat  |  261454f13f47a279
+catacomb89/EGACHARS.CAT  |  51 KB  |  cat  |  53a029112aa856c6
+catacomb89/EGAPICS.CAT  |  74 KB  |  cat  |  d0584aea535eaabc
+catacomb89/SCORES.CAT  |  50 bytes  |  cat  |  22d40c8b4d8750a1
+catacomb89/catacomb89.aarch64  |  254 KB  |  program, aarch64  |  61c02cde7c50e582
+catacomb89/catacomb89.x86_64  |  341 KB  |  program, x86_64  |  716f08685a9b4f13
+catacomb89/catacomb89sdl-sauce.7z  |  46 KB  |  archive of 19 files  |  914ad94e7a3a3d0f
+catacomb89/catacomb89sdl-sauce.7z > CMake/FindSDL2.cmake  |  7 KB  |  cmake  |  d97b2f6859f2aa81
+catacomb89/catacomb89sdl-sauce.7z > CMakeLists.txt  |  812 bytes  |  txt  |  8e7e368686a4a732
+catacomb89/catacomb89sdl-sauce.7z > COPYING  |  18 KB  |  data  |  8177f97513213526
+catacomb89/catacomb89sdl-sauce.7z > README.md  |  997 bytes  |  md  |  02973c43178e5a65
+catacomb89/catacomb89sdl-sauce.7z > cat_play.c  |  31 KB  |  c  |  cd0b7ded22951f65
+catacomb89/catacomb89sdl-sauce.7z > catacomb.c  |  27 KB  |  c  |  449735266baf71bd
+catacomb89/catacomb89sdl-sauce.7z > catacomb.h  |  3 KB  |  h  |  0e96e603ceaeb39b
+catacomb89/catacomb89sdl-sauce.7z > catasm.c  |  6 KB  |  c  |  eae7eaab4c03e389
+catacomb89/catacomb89sdl-sauce.7z > catdefs.h  |  4 KB  |  h  |  4208c32894f5f63b
+catacomb89/catacomb89sdl-sauce.7z > cated.c  |  9 KB  |  c  |  220ccc0f0f2e6925
+catacomb89/catacomb89sdl-sauce.7z > cpanel.c  |  15 KB  |  c  |  98ae09e0b8c7c51c
+catacomb89/catacomb89sdl-sauce.7z > ngrabca2.h  |  1 KB  |  h  |  6e87c02947356784
+catacomb89/catacomb89sdl-sauce.7z > objects.c  |  9 KB  |  c  |  1db176dbd07de88a
+catacomb89/catacomb89sdl-sauce.7z > oldcat.c  |  28 KB  |  c  |  e36179dc733b7bd4
+catacomb89/catacomb89sdl-sauce.7z > pcrlib.h  |  8 KB  |  h  |  9f9253bd6ecefde2
+catacomb89/catacomb89sdl-sauce.7z > pcrlib_a.c  |  15 KB  |  c  |  8b623eb07f457892
+catacomb89/catacomb89sdl-sauce.7z > pcrlib_c.c  |  33 KB  |  c  |  fc7b07b07255ea43
+catacomb89/catacomb89sdl-sauce.7z > rleasm.c  |  1 KB  |  c  |  a32a2e6751a40219
+catacomb89/catacomb89sdl-sauce.7z > sounds.h  |  1 KB  |  h  |  554f685f5f268d6e
+catacomb89/prereqs.7z  |  55 KB  |  archive of 9 files  |  501553a1a65c56f6
+catacomb89/prereqs.7z > CGACHARS.CAT  |  25 KB  |  cat  |  2f6c45ba573901ed
+catacomb89/prereqs.7z > CGAPICS.CAT  |  37 KB  |  cat  |  474f2515922a70fe
+catacomb89/prereqs.7z > CTLPANEL.BAK  |  46 bytes  |  bak  |  252057dfd70c41a3
+catacomb89/prereqs.7z > CTLPANEL.CA2  |  46 bytes  |  ca2  |  252057dfd70c41a3
+catacomb89/prereqs.7z > CTLPANEL.CAT  |  46 bytes  |  cat  |  252057dfd70c41a3
+catacomb89/prereqs.7z > DEMO1.CAT  |  3 KB  |  cat  |  261454f13f47a279
+catacomb89/prereqs.7z > EGACHARS.CAT  |  51 KB  |  cat  |  53a029112aa856c6
+catacomb89/prereqs.7z > EGAPICS.CAT  |  74 KB  |  cat  |  d0584aea535eaabc
+catacomb89/prereqs.7z > SCORES.CAT  |  50 bytes  |  cat  |  22d40c8b4d8750a1

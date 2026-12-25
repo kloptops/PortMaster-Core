@@ -1,0 +1,13 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+fez/dlls/0Harmony.dll  |  890 KB  |  Windows program  |  6928f117d52c0683
+fez/dlls/FNA.dll  |  806 KB  |  Windows program  |  8f554989880cb174
+fez/dlls/FNA.dll.config  |  321 bytes  |  config  |  e5811cce6f78d68c
+fez/dlls/FezPatches.dll  |  12 KB  |  Windows program  |  d242913e0f16bdeb
+fez/libs/libFAudio.so.0  |  1.1 MB  |  program, aarch64  |  4631c144eae7303a
+fez/libs/libFNA3D.so.0  |  2.8 MB  |  program, aarch64  |  1b5dbeaca0d02549
+fez/libs/libogg.so.0  |  66 KB  |  program, aarch64  |  06cdba8cc8ba4d32
+fez/libs/libvorbis.so.0  |  162 KB  |  program, aarch64  |  7a47392715d2868d
+fez/libs/libvorbisfile.so.3  |  34 KB  |  program, aarch64  |  719c0288d8fc1b55
+fez/src/FezPatches.cs  |  20 KB  |  cs  |  f8b4ff12f30a5d75
+fez/src/fna/added/lib/Vorbisfile-CS/Vorbisfile.cs  |  7 KB  |  cs  |  877e224cce86d56e
+fez/src/fna/added/src/Graphics/IGLDevice.cs  |  1 KB  |  cs  |  44a53676a2e41e16

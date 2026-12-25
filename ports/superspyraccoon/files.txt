@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+superspyraccoon/gamedata/SuperSpyRaccoon.pck goes here  |  0 bytes  |  pck goes here  |  e3b0c44298fc1c14
+superspyraccoon/gamedata/patch.xdelta3  |  255 KB  |  xdelta3  |  22290c7198c3bf04

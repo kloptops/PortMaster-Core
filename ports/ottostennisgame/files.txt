@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+ottostennisgame/LICENSE.ottostennisgame.png  |  26 KB  |  png  |  5e44d3b386ca5fed
+ottostennisgame/Otto's Tennis game.pck  |  6.4 MB  |  pck  |  5e2fe1a1ac877b26

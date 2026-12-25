@@ -1,0 +1,15 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+relichunters/gamedata/fonts/EIGHT-BIT WONDER.TTF  |  14 KB  |  ttf  |  e3e9c64fa912d835
+relichunters/gamedata/fonts/Grand9K Pixel_0.ttf  |  14 KB  |  ttf  |  e3e9c64fa912d835
+relichunters/gamedata/fonts/Heiti_TC.ttf  |  14 KB  |  ttf  |  e3e9c64fa912d835
+relichunters/gamedata/fonts/pf_arma_five.ttf  |  14 KB  |  ttf  |  e3e9c64fa912d835
+relichunters/gamedata/fonts/wendy.ttf  |  14 KB  |  ttf  |  e3e9c64fa912d835
+relichunters/gamedata/splash.png  |  159 KB  |  png  |  18878c576a8a2a60
+relichunters/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+relichunters/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+relichunters/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+relichunters/relichunters.apk  |  6.8 MB  |  archive of 537 files  |  9b76e4fbfdae0bba
+relichunters/relichunters.apk > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  1d3551513b78695a
+relichunters/relichunters.apk > lib/arm64-v8a/libyoyo.so  |  5.9 MB  |  program, aarch64  |  813c7cb51b3dd042
+relichunters/relichunters.apk > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  27e29db36ef5010c
+relichunters/relichunters.apk > lib/armeabi-v7a/libyoyo.so  |  5.3 MB  |  program, armhf  |  36d62a0e8e09029a

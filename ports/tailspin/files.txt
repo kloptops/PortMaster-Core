@@ -1,0 +1,49 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+tailspin/game.apk  |  12.6 MB  |  archive of 11 files  |  2173b09905a30c21
+tailspin/game.apk > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  3508fdf5ee5a9b1e
+tailspin/game.apk > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  ed4b8c8f8e07a9e8
+tailspin/game.apk > lib/arm64-v8a/libyoyo.so  |  6.4 MB  |  program, aarch64  |  371d54e3965f9a50
+tailspin/game.apk > assets/sndUnobtanium.ogg  |  327 KB  |  ogg  |  1e897e3bf6d93bc6
+tailspin/game.apk > assets/sndTeamBugulon.ogg  |  21 KB  |  ogg  |  aed993fff5fc04f1
+tailspin/game.apk > assets/sndFinalscarab.ogg  |  309 KB  |  ogg  |  e4da75d15ae09f36
+tailspin/game.apk > assets/mus_playinwiththeyworm.ogg  |  1.9 MB  |  ogg  |  a7e953db273e38bc
+tailspin/game.apk > assets/mus_killbit.ogg  |  2.1 MB  |  ogg  |  8b812c0b9e4d01fd
+tailspin/game.apk > assets/mus_WayDownUnder.ogg  |  2.4 MB  |  ogg  |  e631aec4364adda8
+tailspin/game.apk > assets/mus_SillyBird.ogg  |  807 KB  |  ogg  |  1405626d7028f7e2
+tailspin/game.apk > assets/mus_DigChamp.ogg  |  2.2 MB  |  ogg  |  5aec47206629bb3f
+tailspin/game.droid  |  705 KB  |  droid  |  081ddead68278c76
+tailspin/gmloadernext  |  717 KB  |  program, aarch64  |  440b6f200e98fc75
+tailspin/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+tailspin/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+tailspin/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+tailspin/libs/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+tailspin/libs/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+tailspin/libs/libzip.so.5  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+tailspin/splash.png  |  94 KB  |  png  |  c5313162f0c2e20a
+tailspin/stages/Belly of the Beast.csv  |  11 KB  |  csv  |  e7c433b1391617a4
+tailspin/stages/Blocks.csv  |  9 KB  |  csv  |  25b698da8164491b
+tailspin/stages/Boioioing.csv  |  8 KB  |  csv  |  1be1c9f744c67f4c
+tailspin/stages/Bottomless Tunnel.csv  |  8 KB  |  csv  |  e462680260e04d10
+tailspin/stages/Creepnest.csv  |  10 KB  |  csv  |  00150b6c5abc3c4b
+tailspin/stages/Dirt Lung.csv  |  7 KB  |  csv  |  f2cf6fc5e8c7b81c
+tailspin/stages/Dirt World.csv  |  8 KB  |  csv  |  1559e82c3cc8a938
+tailspin/stages/Excavation.csv  |  8 KB  |  csv  |  1988dd36cde4eb6a
+tailspin/stages/Found Footage.csv  |  18 KB  |  csv  |  49965ae0cb6073cb
+tailspin/stages/Fungal Fuzzpit.csv  |  11 KB  |  csv  |  cdd7dc6c4f07a865
+tailspin/stages/Funky Fungi.csv  |  7 KB  |  csv  |  1d8dc6166c4ff443
+tailspin/stages/Greedy Guts.csv  |  8 KB  |  csv  |  17a7f850d3115fbc
+tailspin/stages/In Testing.csv  |  8 KB  |  csv  |  63e1550597323e57
+tailspin/stages/Influenza.csv  |  9 KB  |  csv  |  71c6c3f29d3b65de
+tailspin/stages/Intersection.csv  |  8 KB  |  csv  |  0ac1fe5e441c519f
+tailspin/stages/Learn to Fly.csv  |  7 KB  |  csv  |  5d93db559f0069d5
+tailspin/stages/Locksmith.csv  |  8 KB  |  csv  |  e7e95a28196b0369
+tailspin/stages/Mineshaft.csv  |  8 KB  |  csv  |  73f0850e8e5b2c71
+tailspin/stages/Overwhelm.csv  |  8 KB  |  csv  |  e29920ad538cc266
+tailspin/stages/Run Around.csv  |  7 KB  |  csv  |  44a8d965755fe4b6
+tailspin/stages/Scenic Route.csv  |  8 KB  |  csv  |  8fc1f57e10ee2912
+tailspin/stages/The Ropes.csv  |  7 KB  |  csv  |  45ce0a4902208cce
+tailspin/stages/Total Recoil.csv  |  8 KB  |  csv  |  7228ecae10ca7b55
+tailspin/stages/Tower Above Sheol.csv  |  10 KB  |  csv  |  f20b417b7686134b
+tailspin/stages/stage0.csv  |  7 KB  |  csv  |  80c41c69e682bae1
+tailspin/tailspin.license.png  |  128 KB  |  png  |  a8d4f92470c6a7e4
+tailspin/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

@@ -1,0 +1,51 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+pixelwheels/gamefiles/pixelwheels.jar  |  36.0 MB  |  archive of 3202 files  |  0bd4aac698c36ae5
+pixelwheels/gamefiles/pixelwheels.jar > libgdx-box2darm64.so  |  272 KB  |  program, aarch64  |  234259588802e632
+pixelwheels/gamefiles/pixelwheels.jar > libgdx-box2d64.so  |  312 KB  |  program, x86_64  |  73142bb4901fa853
+pixelwheels/gamefiles/pixelwheels.jar > libgdx.so  |  142 KB  |  program, x86  |  a5ea2bb13cc8ccff
+pixelwheels/gamefiles/pixelwheels.jar > linux/x64/org/lwjgl/opengl/liblwjgl_opengl.so  |  354 KB  |  program, x86_64  |  bddba262b1ab91be
+pixelwheels/gamefiles/pixelwheels.jar > linux/x64/org/lwjgl/openal/libopenal.so  |  996 KB  |  program, x86_64  |  4a36ef6c3d4cd564
+pixelwheels/gamefiles/pixelwheels.jar > linux/x64/org/lwjgl/jemalloc/libjemalloc.so  |  355 KB  |  program, x86_64  |  d5af8693d0ef52f8
+pixelwheels/gamefiles/pixelwheels.jar > linux/x64/org/lwjgl/glfw/libglfw.so  |  274 KB  |  program, x86_64  |  f18de0b577f42f5a
+pixelwheels/gamefiles/pixelwheels.jar > linux/x64/org/lwjgl/glfw/libglfw_wayland.so  |  254 KB  |  program, x86_64  |  e9d293f444f2aa2d
+pixelwheels/gamefiles/pixelwheels.jar > linux/x64/org/lwjgl/liblwjgl.so  |  327 KB  |  program, x86_64  |  0d0e9e2f4057310d
+pixelwheels/gamefiles/pixelwheels.jar > linux/arm32/org/lwjgl/opengl/liblwjgl_opengl.so  |  241 KB  |  program, armhf  |  917dc55667c29af5
+pixelwheels/gamefiles/pixelwheels.jar > linux/arm32/org/lwjgl/openal/libopenal.so  |  786 KB  |  program, armhf  |  76458b8eb555d4f5
+pixelwheels/gamefiles/pixelwheels.jar > linux/arm32/org/lwjgl/jemalloc/libjemalloc.so  |  218 KB  |  program, armhf  |  47e7e60907a33e1a
+pixelwheels/gamefiles/pixelwheels.jar > linux/arm32/org/lwjgl/glfw/libglfw.so  |  216 KB  |  program, armhf  |  6cb12d06d76fc7ed
+pixelwheels/gamefiles/pixelwheels.jar > linux/arm32/org/lwjgl/glfw/libglfw_wayland.so  |  200 KB  |  program, armhf  |  bfb53b8290d41380
+pixelwheels/gamefiles/pixelwheels.jar > linux/arm32/org/lwjgl/liblwjgl.so  |  182 KB  |  program, armhf  |  93c099c6d4536d07
+pixelwheels/gamefiles/pixelwheels.jar > linux/arm64/org/lwjgl/opengl/liblwjgl_opengl.so  |  302 KB  |  program, aarch64  |  b266cd67c7324a41
+pixelwheels/gamefiles/pixelwheels.jar > linux/arm64/org/lwjgl/openal/libopenal.so  |  903 KB  |  program, aarch64  |  e4bbc822df58f35a
+pixelwheels/gamefiles/pixelwheels.jar > linux/arm64/org/lwjgl/jemalloc/libjemalloc.so  |  295 KB  |  program, aarch64  |  b2b049b5333698b8
+pixelwheels/gamefiles/pixelwheels.jar > linux/arm64/org/lwjgl/glfw/libglfw.so  |  254 KB  |  program, aarch64  |  688cff089523aa8e
+pixelwheels/gamefiles/pixelwheels.jar > linux/arm64/org/lwjgl/glfw/libglfw_wayland.so  |  238 KB  |  program, aarch64  |  ea9bfb3cc13884be
+pixelwheels/gamefiles/pixelwheels.jar > linux/arm64/org/lwjgl/liblwjgl.so  |  254 KB  |  program, aarch64  |  dd14df060a450683
+pixelwheels/gamefiles/pixelwheels.jar > libgdx-freetype.so  |  802 KB  |  program, x86  |  660d51aa5f166db4
+pixelwheels/gamefiles/pixelwheels.jar > libgdxarm.so  |  86 KB  |  program, armhf  |  c298afb7ac5daa98
+pixelwheels/gamefiles/pixelwheels.jar > libgdx-freetypearm.so  |  479 KB  |  program, armhf  |  3d00487a61d37294
+pixelwheels/gamefiles/pixelwheels.jar > libgdxarm64.so  |  118 KB  |  program, aarch64  |  8ab88504fe2e8208
+pixelwheels/gamefiles/pixelwheels.jar > windows/x86/org/lwjgl/lwjgl.dll  |  320 KB  |  Windows program  |  adfe02a2778593c4
+pixelwheels/gamefiles/pixelwheels.jar > windows/x86/org/lwjgl/opengl/lwjgl_opengl.dll  |  318 KB  |  Windows program  |  d66235e644bae005
+pixelwheels/gamefiles/pixelwheels.jar > windows/x86/org/lwjgl/openal/OpenAL.dll  |  942 KB  |  Windows program  |  69d79cad80d08a37
+pixelwheels/gamefiles/pixelwheels.jar > windows/x86/org/lwjgl/jemalloc/jemalloc.dll  |  194 KB  |  Windows program  |  4706ca9de659d6b1
+pixelwheels/gamefiles/pixelwheels.jar > windows/x86/org/lwjgl/glfw/glfw.dll  |  328 KB  |  Windows program  |  1f3ccc9e58a58309
+pixelwheels/gamefiles/pixelwheels.jar > windows/x64/org/lwjgl/lwjgl.dll  |  380 KB  |  Windows program  |  3fb6bfc26bf0a114
+pixelwheels/gamefiles/pixelwheels.jar > windows/x64/org/lwjgl/opengl/lwjgl_opengl.dll  |  335 KB  |  Windows program  |  21dcb75f19a150af
+pixelwheels/gamefiles/pixelwheels.jar > windows/x64/org/lwjgl/openal/OpenAL.dll  |  1.0 MB  |  Windows program  |  743f12e463b2eb38
+pixelwheels/gamefiles/pixelwheels.jar > windows/x64/org/lwjgl/jemalloc/jemalloc.dll  |  253 KB  |  Windows program  |  ef2a36221cd84aa8
+pixelwheels/gamefiles/pixelwheels.jar > windows/x64/org/lwjgl/glfw/glfw.dll  |  354 KB  |  Windows program  |  45802fd4c61c5ec5
+pixelwheels/gamefiles/pixelwheels.jar > libjamepad64.so  |  1.9 MB  |  program, x86_64  |  eb5a7523bb3484d0
+pixelwheels/gamefiles/pixelwheels.jar > libgdx-freetype64.so  |  788 KB  |  program, x86_64  |  51b2eae6f9031320
+pixelwheels/gamefiles/pixelwheels.jar > libgdx64.so  |  138 KB  |  program, x86_64  |  2fef991cbcec5d2c
+pixelwheels/gamefiles/pixelwheels.jar > libjamepadarm.so  |  719 KB  |  program, armhf  |  17c18b5d28f7b106
+pixelwheels/gamefiles/pixelwheels.jar > libjamepad.so  |  943 KB  |  program, x86  |  5008f9cd9e536a2e
+pixelwheels/gamefiles/pixelwheels.jar > libjamepadarm64.so  |  1.0 MB  |  program, aarch64  |  159d62887e3ec8b9
+pixelwheels/gamefiles/pixelwheels.jar > libgdx-box2d.so  |  315 KB  |  program, x86  |  ee43696bc30ff1b0
+pixelwheels/gamefiles/pixelwheels.jar > libgdx-freetypearm64.so  |  664 KB  |  program, aarch64  |  1b88989f584675d3
+pixelwheels/gamefiles/pixelwheels.jar > libgdx-box2darm.so  |  203 KB  |  program, armhf  |  224bcd2aff970a91
+pixelwheels/licenses/PixelWheels.LICENSE  |  11 KB  |  license  |  cfc7749b96f63bd3
+pixelwheels/licenses/PixelWheels_assets.LICENSE  |  20 KB  |  license  |  33e4ab0c3f8d238c
+pixelwheels/licenses/PixelWheels_gamelogic.LICENSE  |  34 KB  |  license  |  70ba8207af0469e0
+pixelwheels/licenses/R2RPermission.jpg  |  99 KB  |  jpg  |  9df236e7c00bc73a
+pixelwheels/licenses/libGDX.LICENSE  |  10 KB  |  license  |  0d542e0c8804e39a

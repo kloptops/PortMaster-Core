@@ -1,0 +1,5 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+luckbealandlord/gamedata/Luck be a Landlord.pck GOES HERE  |  0 bytes  |  pck goes here  |  e3b0c44298fc1c14
+luckbealandlord/gamedata/Luck be a Landlord.xdelta  |  411 KB  |  xdelta  |  434bcd3ba87a74e4
+luckbealandlord/lib/liblzma.so.5  |  147 KB  |  program, aarch64  |  1693b36bda61f60a
+luckbealandlord/xdelta3  |  135 KB  |  program, aarch64  |  821a2b5989360435

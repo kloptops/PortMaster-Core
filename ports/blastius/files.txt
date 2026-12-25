@@ -1,0 +1,23 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+blastius/blastius.apk  |  11.6 MB  |  archive of 488 files  |  021bb8eac7f88e06
+blastius/blastius.apk > lib/armeabi-v7a/libadcolony.so  |  37 KB  |  program, armhf  |  3bf6d6a7ded460d8
+blastius/blastius.apk > lib/armeabi-v7a/libjs.so  |  914 KB  |  program, armhf  |  5eb5b2609d7f5402
+blastius/blastius.apk > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  ad2c9de9def225d6
+blastius/blastius.apk > lib/armeabi/libadcolony.so  |  45 KB  |  program, armhf  |  c23ccf01dc8b30c3
+blastius/blastius.apk > lib/armeabi/libjs.so  |  1018 KB  |  program, armhf  |  7c6e96eae32f64c1
+blastius/blastius.apk > lib/x86/libadcolony.so  |  49 KB  |  program, x86  |  e833e637fb49b85b
+blastius/blastius.apk > lib/x86/libjs.so  |  1.5 MB  |  program, x86  |  2e5e877e34c6a02b
+blastius/blastius.apk > lib/x86/libyoyo.so  |  5.8 MB  |  program, x86  |  7fadfdc4c3e21cf8
+blastius/blastius.apk > okhttp3/hyprmx/internal/publicsuffix/publicsuffixes.gz  |  33 KB  |  archive of 1 file  |  be8da686d208b34e
+blastius/blastius.apk > okhttp3/hyprmx/internal/publicsuffix/publicsuffixes.gz > tmp2ig89v9r-publicsuffixes  |  92 KB  |  data  |  d818c29ce5a385b1
+blastius/blastius.screenshot.png  |  9 KB  |  png  |  f0a163b743bcd0c9
+blastius/gamedata/splash.png  |  78 KB  |  png  |  59bc9e4a186d7299
+blastius/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+blastius/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+blastius/libs/libcrypto.so.1.1  |  1.7 MB  |  program, armhf  |  beb539437ad90e6c
+blastius/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+blastius/patch.xdelta  |  45 KB  |  xdelta  |  106949da7651d94d
+blastius/utils/lib/liblzma.so.5  |  147 KB  |  program, aarch64  |  1693b36bda61f60a
+blastius/utils/unzip  |  163 KB  |  program, aarch64  |  60209dc99cdfce11
+blastius/utils/xdelta3  |  135 KB  |  program, aarch64  |  821a2b5989360435
+blastius/utils/zip  |  216 KB  |  program, aarch64  |  c486cf0298f01ca2

@@ -1,0 +1,67 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+youhave10s2023/game.port  |  57.9 MB  |  archive of 59 files  |  2bd71d138a2f419e
+youhave10s2023/game.port > lib/arm64-v8a/libyoyo.so  |  5.7 MB  |  program, aarch64  |  c271c3616a336ae1
+youhave10s2023/game.port > lib/armeabi/libyoyo.so  |  4.8 MB  |  program, armhf  |  7df2afc6c1d75201
+youhave10s2023/game.port > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  812ef945c69d0045
+youhave10s2023/game.port > assets/mus_area11.ogg  |  672 KB  |  ogg  |  4c65b978a56be285
+youhave10s2023/game.port > assets/mus_area10.ogg  |  609 KB  |  ogg  |  00b156ec107e4982
+youhave10s2023/game.port > assets/mus_area1RW.ogg  |  858 KB  |  ogg  |  c8c7c2058366a75c
+youhave10s2023/game.port > assets/mus_area24.ogg  |  705 KB  |  ogg  |  a5f0c38f4bcb6637
+youhave10s2023/game.port > assets/mus_area21.ogg  |  815 KB  |  ogg  |  f0d9455a9e4e0beb
+youhave10s2023/game.port > assets/mus_menu.ogg  |  395 KB  |  ogg  |  cc53bc33d701fe68
+youhave10s2023/game.port > assets/mus_area14.ogg  |  809 KB  |  ogg  |  9d8baceda189171a
+youhave10s2023/game.port > assets/gmsched.def  |  129 bytes  |  def  |  d15f602e7194304c
+youhave10s2023/game.port > assets/snd_saved.ogg  |  7 KB  |  ogg  |  a4f9c0978e60618e
+youhave10s2023/game.port > assets/mus_area3.ogg  |  922 KB  |  ogg  |  0e70242a52917107
+youhave10s2023/game.port > assets/mus_area7.ogg  |  900 KB  |  ogg  |  ac0e9b8e58b95d71
+youhave10s2023/game.port > assets/mus_endless.ogg  |  1.5 MB  |  ogg  |  fbb2b05bd030553b
+youhave10s2023/game.port > assets/options.ini  |  97 bytes  |  ini  |  135219faca1bf87b
+youhave10s2023/game.port > assets/snd_laserswap.ogg  |  8 KB  |  ogg  |  c859745472f41829
+youhave10s2023/game.port > assets/snd_motionsensor.ogg  |  16 KB  |  ogg  |  a180116257bec90a
+youhave10s2023/game.port > assets/snd_buttonpoof.ogg  |  6 KB  |  ogg  |  b08a68e4f6c9d1bb
+youhave10s2023/game.port > assets/mus_area13.ogg  |  739 KB  |  ogg  |  f1d8a14a2356b49d
+youhave10s2023/game.port > assets/game.droid  |  25.5 MB  |  droid  |  a7002958d44326f9
+youhave10s2023/game.port > assets/mus_area16.ogg  |  747 KB  |  ogg  |  770b29e3bc478f0f
+youhave10s2023/game.port > assets/mus_area4.ogg  |  830 KB  |  ogg  |  88ac7948082faef5
+youhave10s2023/game.port > assets/mus_area15.ogg  |  792 KB  |  ogg  |  3ee552b64a9c8ecb
+youhave10s2023/game.port > assets/mus_area6.ogg  |  629 KB  |  ogg  |  5d74a0016fa6bc18
+youhave10s2023/game.port > assets/mus_area25.ogg  |  1.3 MB  |  ogg  |  17e4465573f3ea0b
+youhave10s2023/game.port > assets/snd_introWhoosh.ogg  |  15 KB  |  ogg  |  c76b2c544c3af4c0
+youhave10s2023/game.port > assets/mus_timetravel.ogg  |  1.5 MB  |  ogg  |  972d466bc0f5aad2
+youhave10s2023/game.port > assets/mus_area6RW.ogg  |  312 KB  |  ogg  |  2d38e8869d554f45
+youhave10s2023/game.port > assets/mus_area2RW.ogg  |  508 KB  |  ogg  |  a2b1ff66b0e4f3b5
+youhave10s2023/game.port > assets/mus_titlecard.ogg  |  193 KB  |  ogg  |  b1dc641766794a5a
+youhave10s2023/game.port > assets/gmsched.asm  |  2 KB  |  asm  |  2637e8c3544ac1c5
+youhave10s2023/game.port > assets/snd_creditsmin.ogg  |  7 KB  |  ogg  |  42efd9388597871f
+youhave10s2023/game.port > assets/snd_introClick.ogg  |  6 KB  |  ogg  |  d41f890db940c36e
+youhave10s2023/game.port > assets/mus_area9.ogg  |  585 KB  |  ogg  |  994dc9e947245a74
+youhave10s2023/game.port > assets/mus_area5.ogg  |  545 KB  |  ogg  |  ffd7a4b420566f7e
+youhave10s2023/game.port > assets/mus_areaX.ogg  |  954 KB  |  ogg  |  0585a8e4080bc679
+youhave10s2023/game.port > assets/mus_area12.ogg  |  576 KB  |  ogg  |  d7a4e38e79d25005
+youhave10s2023/game.port > assets/mus_endlesssecret.ogg  |  1.5 MB  |  ogg  |  bfa7eee845a07998
+youhave10s2023/game.port > assets/mus_area1.ogg  |  625 KB  |  ogg  |  7cac1324a6eae2ca
+youhave10s2023/game.port > assets/snd_dimensionswap.ogg  |  24 KB  |  ogg  |  97cad7beb6f7ec5b
+youhave10s2023/game.port > assets/snd_creditsswap.ogg  |  12 KB  |  ogg  |  8283afefae1e492d
+youhave10s2023/game.port > assets/mus_area17.ogg  |  738 KB  |  ogg  |  65d1cd5fecb8bb43
+youhave10s2023/game.port > assets/snd_doorshatter.ogg  |  10 KB  |  ogg  |  eb8cf562bba56322
+youhave10s2023/game.port > assets/snd_phaseorbgrab.ogg  |  6 KB  |  ogg  |  e9e91e8fe3e45982
+youhave10s2023/game.port > assets/snd_saveout.ogg  |  7 KB  |  ogg  |  4137e91b1f7a6b03
+youhave10s2023/game.port > assets/snd_savebegin.ogg  |  10 KB  |  ogg  |  dce19d3e10b3a328
+youhave10s2023/game.port > assets/mus_area20.ogg  |  656 KB  |  ogg  |  b058ec38c3418382
+youhave10s2023/game.port > assets/mus_area5RW.ogg  |  1.1 MB  |  ogg  |  338b46e5571e27dc
+youhave10s2023/game.port > assets/mus_area18.ogg  |  494 KB  |  ogg  |  89be9cee9645b323
+youhave10s2023/game.port > assets/mus_area19.ogg  |  886 KB  |  ogg  |  364a9371abc3551e
+youhave10s2023/game.port > assets/mus_area2.ogg  |  607 KB  |  ogg  |  d27fd1c471510c09
+youhave10s2023/game.port > assets/snd_xjackfoxintro.ogg  |  65 KB  |  ogg  |  69f205716c61ab3b
+youhave10s2023/game.port > assets/snd_keypoof.ogg  |  10 KB  |  ogg  |  d86743bf4d5b2276
+youhave10s2023/game.port > assets/mus_area3RW.ogg  |  902 KB  |  ogg  |  d91aa73100115271
+youhave10s2023/game.port > assets/snd_phaseorb.ogg  |  8 KB  |  ogg  |  282f1e364deb4e3b
+youhave10s2023/game.port > assets/mus_area8.ogg  |  614 KB  |  ogg  |  f94a73263c3f68fa
+youhave10s2023/game.port > assets/snd_timetravelorb.ogg  |  9 KB  |  ogg  |  3e63f682fce18915
+youhave10s2023/game.port > assets/snd_introWub.ogg  |  8 KB  |  ogg  |  e8bcf24ea79bbe88
+youhave10s2023/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+youhave10s2023/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+youhave10s2023/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+youhave10s2023/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+youhave10s2023/splash.png  |  78 KB  |  png  |  8247a47fa0c68768
+youhave10s2023/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

@@ -1,0 +1,14 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+glob2/gamedata.tar.gz  |  9.5 MB  |  archive of 1777 files  |  4296cfe4054d8967
+glob2/gamedata.tar.gz > data/gfx/mkmini.perl  |  1 KB  |  script  |  fe29f4bf48b6f183
+glob2/gamedata.tar.gz > data/gfx/doit.sh  |  234 bytes  |  script  |  79113483e7a8b142
+glob2/gl4es.aarch64/libEGL.so.1  |  41 KB  |  program, aarch64  |  ed4a1e05a0717a37
+glob2/gl4es.aarch64/libGL.so.1  |  2.2 MB  |  program, aarch64  |  4b2a7d6b488c4414
+glob2/glob2.aarch64  |  5.5 MB  |  program, aarch64  |  f19b17ab76ed5ff8
+glob2/libs.aarch64/libSDL2_net-2.0.so.0  |  18 KB  |  program, aarch64  |  0d0f9b7b02ecfb76
+glob2/libs.aarch64/libboost_thread.so.1.74.0  |  126 KB  |  program, aarch64  |  68a782826f528338
+glob2/libs.aarch64/libfribidi.so.0  |  106 KB  |  program, aarch64  |  a17f9c383d63b40f
+glob2/libs.aarch64/libogg.so.0  |  30 KB  |  program, aarch64  |  9fd67c9e20376f87
+glob2/libs.aarch64/libspeex.so.1  |  98 KB  |  program, aarch64  |  615c0bc05d9577f4
+glob2/libs.aarch64/libvorbis.so.0  |  162 KB  |  program, aarch64  |  30b2626064d1c8ad
+glob2/libs.aarch64/libvorbisfile.so.3  |  34 KB  |  program, aarch64  |  308608cfc71dee5b

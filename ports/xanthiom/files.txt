@@ -1,0 +1,12 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+xanthiom/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+xanthiom/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+xanthiom/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+xanthiom/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+xanthiom/xanthiom.port  |  10.6 MB  |  archive of 6 files  |  acbefad6b3eb2d0f
+xanthiom/xanthiom.port > lib/arm64-v8a/libc++_shared.so  |  1003 KB  |  program, aarch64  |  28e7a3a306d7fc22
+xanthiom/xanthiom.port > lib/arm64-v8a/libyoyo.so  |  9.0 MB  |  program, aarch64  |  5b24a1cadf75df19
+xanthiom/xanthiom.port > lib/armeabi-v7a/libc++_shared.so  |  596 KB  |  program, armhf  |  b216ebebe5303bbd
+xanthiom/xanthiom.port > lib/armeabi-v7a/libyoyo.so  |  7.8 MB  |  program, armhf  |  7555f451ffb6f186
+xanthiom/xanthiom.port > lib/x86_64/libc++_shared.so  |  1021 KB  |  program, x86_64  |  5db2cfb8e41bb0f7
+xanthiom/xanthiom.port > lib/x86_64/libyoyo.so  |  9.6 MB  |  program, x86_64  |  0f10ecb1e5a9c08e

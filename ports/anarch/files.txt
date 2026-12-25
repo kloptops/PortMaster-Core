@@ -1,0 +1,24 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+anarch/anarch  |  189 KB  |  program, aarch64  |  ceeccbd4b612e1b1
+anarch/libs/libX11.so.6  |  1.2 MB  |  program, aarch64  |  4e3e2e37c1fedf2a
+anarch/libs/libXau.so.6  |  14 KB  |  program, aarch64  |  eda1406d1eff7c70
+anarch/libs/libXcursor.so.1  |  43 KB  |  program, aarch64  |  f61b418069b150a7
+anarch/libs/libXdmcp.so.6  |  22 KB  |  program, aarch64  |  0f32b817e0bcecd7
+anarch/libs/libXext.so.6  |  63 KB  |  program, aarch64  |  f205981e2e44ea47
+anarch/libs/libXfixes.so.3  |  22 KB  |  program, aarch64  |  3d5c8c620dcdc5d2
+anarch/libs/libXi.so.6  |  58 KB  |  program, aarch64  |  e8653aef9b7aae23
+anarch/libs/libXinerama.so.1  |  10 KB  |  program, aarch64  |  97b084d108672f06
+anarch/libs/libXrandr.so.2  |  38 KB  |  program, aarch64  |  9c2da0e02b1dc934
+anarch/libs/libXrender.so.1  |  34 KB  |  program, aarch64  |  412f8d3f5d491407
+anarch/libs/libXss.so.1  |  14 KB  |  program, aarch64  |  9fa00315c7f3652a
+anarch/libs/libXxf86vm.so.1  |  18 KB  |  program, aarch64  |  f517c3a180c85295
+anarch/libs/libbsd.so.0  |  86 KB  |  program, aarch64  |  db1a155fe53084c1
+anarch/libs/libffi.so.6  |  30 KB  |  program, aarch64  |  0bb7bd6e3db2dda8
+anarch/libs/libffi.so.7  |  34 KB  |  program, aarch64  |  f7b659d2801e8045
+anarch/libs/libsndio.so.7.0  |  58 KB  |  program, aarch64  |  102df0dabd2b4246
+anarch/libs/libwayland-client.so.0  |  59 KB  |  program, aarch64  |  2d9a8d70f84e39be
+anarch/libs/libwayland-cursor.so.0  |  30 KB  |  program, aarch64  |  7439b518fd191bcb
+anarch/libs/libwayland-egl.so  |  37.1 MB  |  program, aarch64  |  41de56370681923a
+anarch/libs/libwayland-server.so.0  |  79 KB  |  program, aarch64  |  b0b5d0075dc066d3
+anarch/libs/libxcb.so.1  |  154 KB  |  program, aarch64  |  0be8eae2a25b4c6c
+anarch/libs/libxkbcommon.so.0  |  251 KB  |  program, aarch64  |  3c248d4f23619010

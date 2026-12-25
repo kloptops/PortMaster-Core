@@ -1,0 +1,12 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+cortexcommandos/assets/splash.png  |  63 KB  |  png  |  5fc2e50f80f2f1d3
+cortexcommandos/cortexcommandos.port  |  13.6 MB  |  archive of 1 file  |  fe23da8ea69ea578
+cortexcommandos/cortexcommandos.port > lib/arm64-v8a/libyoyo.so  |  13.6 MB  |  program, aarch64  |  d1ff73752aa82cbf
+cortexcommandos/gmloadernext.aarch64  |  1.1 MB  |  program, aarch64  |  ecf600f8d2ce2f23
+cortexcommandos/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+cortexcommandos/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+cortexcommandos/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+cortexcommandos/license/bionic.LICENSE  |  11 KB  |  license  |  51c76f796b6f621d
+cortexcommandos/license/gmloader-next.LICENSE  |  17 KB  |  license  |  5d05a329bdd65bc1
+cortexcommandos/saves/settings.dat  |  11 bytes  |  dat  |  e15ea977185653fa
+cortexcommandos/tools/gmtoolkit.aarch64  |  3.1 MB  |  program, aarch64  |  132538c512ba977d

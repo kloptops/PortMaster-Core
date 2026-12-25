@@ -1,0 +1,9 @@
+{
+  "name": "Java jdk17.0.10",
+  "default": "aarch64",
+  "arch": [
+    "aarch64",
+    "armhf",
+    "x86_64"
+  ]
+}

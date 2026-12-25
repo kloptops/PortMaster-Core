@@ -1,0 +1,4 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+dragonvshunters/gamedata/__PUT_HERE_dragonvshunters.pyxapp  |  0 bytes  |  pyxapp  |  e3b0c44298fc1c14
+dragonvshunters/libs.aarch64/libcrypto.so.1.1  |  2.5 MB  |  program, aarch64  |  7f78e54add153922
+dragonvshunters/libs.aarch64/libssl.so.1.1  |  552 KB  |  program, aarch64  |  278540b39ba74524

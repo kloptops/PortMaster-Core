@@ -1,0 +1,14 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+la-mulana/box86/box86  |  25.1 MB  |  program, armhf  |  b51d8f83ce5ca312
+la-mulana/box86/x86/libgcc_s.so.1  |  118 KB  |  program, x86  |  831401b5fa28ede7
+la-mulana/box86/x86/libstdc++.so.5  |  739 KB  |  program, x86  |  12b1f05db7543bc3
+la-mulana/box86/x86/libstdc++.so.6  |  1.8 MB  |  program, x86  |  7ec040c789127219
+la-mulana/conf/nigoro/la-mulana/save/lamu.dat  |  1 KB  |  dat  |  35c3714232a4a637
+la-mulana/gamedata/copy_gog_la_mulana_2.0.0.1.sh_here  |  0 bytes  |  sh_here  |  e3b0c44298fc1c14
+la-mulana/gl4es/libEGL.so.1  |  18 KB  |  program, armhf  |  8524c35b458d6323
+la-mulana/gl4es/libGL.so.1  |  1.7 MB  |  program, armhf  |  6b0c60b1f942a9a4
+la-mulana/hacksdl-timing/hacksdl-timing.i386.so  |  78 KB  |  program, x86  |  075fd5a9b65f3189
+la-mulana/licenses/LICENSE.box86  |  1 KB  |  box86  |  56215a2e982c1fde
+la-mulana/licenses/LICENSE.gl4es  |  1 KB  |  gl4es  |  0affbd1bb3bfc6ce
+la-mulana/licenses/LICENSE.gogextract  |  1 KB  |  gogextract  |  4f65cea39f6803d6
+la-mulana/licenses/LICENSE.hacksdl  |  1 KB  |  hacksdl  |  15415c930c2d8331

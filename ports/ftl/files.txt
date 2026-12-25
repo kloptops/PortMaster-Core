@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+ftl/box64  |  24.2 MB  |  program, aarch64  |  266d0aa3bc1e2d59
+ftl/ftlhelm.so  |  972 KB  |  program, x86_64  |  1dd93348981cf440

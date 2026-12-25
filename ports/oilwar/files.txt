@@ -1,0 +1,12 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+oilwar/background.png  |  394 KB  |  png  |  2fb65cd72157dc85
+oilwar/bitmaps.png  |  8 KB  |  png  |  8a9a5571d5f42681
+oilwar/bulletricochet.wav  |  11 KB  |  wav  |  14a31bb58adb2220
+oilwar/explode.wav  |  23 KB  |  wav  |  1502773a68cc8e2d
+oilwar/gasp.wav  |  3 KB  |  wav  |  e87dc0e2da1c1aef
+oilwar/libs.aarch64/libSDL-1.2.so.0  |  191 KB  |  program, aarch64  |  988845fe3aae88aa
+oilwar/libs.aarch64/libSDL_image-1.2.so.0  |  270 KB  |  program, aarch64  |  8399de48b24b1d19
+oilwar/libs.aarch64/libSDL_mixer-1.2.so.0  |  327 KB  |  program, aarch64  |  233883bb46576f03
+oilwar/oilwar  |  460 KB  |  program, aarch64  |  7d1732581e54e3f3
+oilwar/oilwar.scores  |  4 bytes  |  scores  |  f4e244d564cfffa3
+oilwar/singlegunshot.wav  |  5 KB  |  wav  |  947526526b3c162e

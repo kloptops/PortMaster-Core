@@ -1,0 +1,11 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+nonstopspaceprobe/gamedata/splash.png  |  762 KB  |  png  |  1055712018c5cce1
+nonstopspaceprobe/gmloader  |  294 KB  |  program, armhf  |  044edf0c881e3132
+nonstopspaceprobe/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+nonstopspaceprobe/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+nonstopspaceprobe/libs/libssl.so.1.1  |  336 KB  |  program, armhf  |  5bea7a23c514704d
+nonstopspaceprobe/libs/libzip.so.4  |  62 KB  |  program, armhf  |  a4a8e57589e9dcab
+nonstopspaceprobe/nonstopspaceprobe.apk  |  8.5 MB  |  archive of 576 files  |  6950b1243b9e8730
+nonstopspaceprobe/nonstopspaceprobe.apk > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  2e83be42eda730ec
+nonstopspaceprobe/nonstopspaceprobe.apk > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  dba37eaed921f95f
+nonstopspaceprobe/nonstopspaceprobe.apk > lib/armeabi-v7a/libyoyo.so  |  5.7 MB  |  program, armhf  |  1ac19979fa72beed

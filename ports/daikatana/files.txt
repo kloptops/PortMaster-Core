@@ -1,0 +1,42 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+daikatana/daikatana  |  3.8 MB  |  program, aarch64  |  7c2208b431ad5af3
+daikatana/gamedata/aidata.json  |  120 KB  |  json  |  f07e492180700e25
+daikatana/gamedata/maps/e1m1b.ent  |  58 KB  |  ent  |  b71778f7b0bd6bcb
+daikatana/gamedata/maps/e2m1b.ent  |  52 KB  |  ent  |  792a9892e5ec3baa
+daikatana/gamedata/maps/e2m3b.ent  |  56 KB  |  ent  |  35f8c1afc0c77d37
+daikatana/gamedata/maps/e2m5a.ent  |  57 KB  |  ent  |  c39a8a3a3b520ae5
+daikatana/gamedata/maps/e3m6a.ent  |  59 KB  |  ent  |  ff3cfefa18c59060
+daikatana/gamedata/maps/e4dm1.ent  |  23 KB  |  ent  |  5144d70d6dd88c6e
+daikatana/gamedata/maps/e4m4b.ent  |  75 KB  |  ent  |  2c10da3a8ac27785
+daikatana/gamedata/maps/e4m4c.ent  |  110 KB  |  ent  |  ea3e8238594f39a0
+daikatana/gamedata/maps/end.ent  |  17 KB  |  ent  |  b2095f8fee1aa228
+daikatana/gamedata/maps/nodes/e1m4a.nod  |  9 KB  |  nod  |  7a5eb39cad620128
+daikatana/gamedata/maps/nodes/e1m4b.nod  |  12 KB  |  nod  |  3a2f60d10a8c5ec1
+daikatana/gamedata/maps/nodes/e1m4c.nod  |  9 KB  |  nod  |  986f9efc9750f5b8
+daikatana/gamedata/maps/nodes/e1m6b.nod  |  8 KB  |  nod  |  def2ef47b1bfe858
+daikatana/gamedata/maps/nodes/e1m6c.nod  |  8 KB  |  nod  |  f20168e0c17d93aa
+daikatana/gamedata/maps/nodes/e1m7a.nod  |  18 KB  |  nod  |  3b102d2714230aea
+daikatana/gamedata/maps/nodes/e1m7b.nod  |  10 KB  |  nod  |  57bdaa5d8fc9caf8
+daikatana/gamedata/maps/nodes/e2m2c.nod  |  4 KB  |  nod  |  20962b0cb474b653
+daikatana/gamedata/maps/nodes/e2m3b.nod  |  19 KB  |  nod  |  5e73054f4d51d572
+daikatana/gamedata/maps/nodes/e2m4a.nod  |  20 KB  |  nod  |  4dee432329fed183
+daikatana/gamedata/maps/nodes/e2m4b.nod  |  14 KB  |  nod  |  e0489f2959a94582
+daikatana/gamedata/maps/nodes/e2m4c.nod  |  9 KB  |  nod  |  dea107051ca7f4c6
+daikatana/gamedata/maps/nodes/e2m4d.nod  |  19 KB  |  nod  |  5637c42804e84ed2
+daikatana/gamedata/maps/nodes/e2m4e.nod  |  20 KB  |  nod  |  4c56bc24e055fde6
+daikatana/gamedata/maps/nodes/e3m3b.nod  |  16 KB  |  nod  |  f1a58ef74a1ad8db
+daikatana/gamedata/maps/nodes/e4m1a.nod  |  16 KB  |  nod  |  8c6067039124c927
+daikatana/gamedata/maps/nodes/e4m1c.nod  |  6 KB  |  nod  |  8ec70d106ecc1daf
+daikatana/gamedata/maps/nodes/e4m2a.nod  |  20 KB  |  nod  |  79eef6d28e6afd94
+daikatana/gamedata/maps/nodes/e4m3b.nod  |  11 KB  |  nod  |  90e54f1e820a091c
+daikatana/gamedata/maps/nodes/e4m3c.nod  |  14 KB  |  nod  |  afa8d7cc1bebd6fb
+daikatana/gamedata/maps/nodes/e4m6a.nod  |  9 KB  |  nod  |  5c6811163e0048ea
+daikatana/gamedata/maps/nodes/e4m6b.nod  |  8 KB  |  nod  |  abb7e890493c7cdc
+daikatana/gamedata/maps/nodes/e4m6c.nod  |  5 KB  |  nod  |  c62559fe5ef26323
+daikatana/gamedata/music/E3B.mp3  |  3.9 MB  |  mp3  |  041b16788f2194e9
+daikatana/gamedata/music/Katana1.mp3  |  2.3 MB  |  mp3  |  ef56383330ba2e74
+daikatana/gamedata/music/deadly.mp3  |  1.5 MB  |  mp3  |  6c7dcaac572ee45f
+daikatana/gamedata/pak4.pak  |  5.8 MB  |  pak  |  409b5d561ea4e5dc
+daikatana/gl4es.aarch64/libEGL.so.1  |  37 KB  |  program, aarch64  |  73cefe4d472c3aea
+daikatana/gl4es.aarch64/libGL.so.1  |  2.2 MB  |  program, aarch64  |  b2b24ebe56b894e4
+daikatana/libs.aarch64/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02

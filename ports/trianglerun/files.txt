@@ -1,0 +1,2 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+trianglerun/gamedata/trianglerun.pck  |  7.8 MB  |  pck  |  5cf564b974bae08a

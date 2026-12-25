@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+voidpyramid/libs.aarch64/libX11.so.6  |  1.2 MB  |  program, aarch64  |  4e3e2e37c1fedf2a
+voidpyramid/libs.aarch64/libXau.so.6  |  10 KB  |  program, aarch64  |  433de0cc7381b16e
+voidpyramid/libs.aarch64/libXdmcp.so.6  |  22 KB  |  program, aarch64  |  cff589ca553d3391
+voidpyramid/libs.aarch64/libXext.so.6  |  63 KB  |  program, aarch64  |  f205981e2e44ea47
+voidpyramid/libs.aarch64/libXinerama.so.1  |  10 KB  |  program, aarch64  |  6d2b7f2871e33e12
+voidpyramid/libs.aarch64/libbsd.so.0  |  82 KB  |  program, aarch64  |  f7c36bb33b724fe2
+voidpyramid/libs.aarch64/libtinfo.so.6  |  183 KB  |  program, aarch64  |  253a7d8dc1892920
+voidpyramid/libs.aarch64/libxcb.so.1  |  155 KB  |  program, aarch64  |  2211a1981a5ba0fb
+voidpyramid/ohrrpgce-game  |  3.6 MB  |  program, aarch64  |  126527d166472766

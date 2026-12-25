@@ -1,0 +1,22 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+xmoto/gl4es.aarch64/libEGL.so.1  |  37 KB  |  program, aarch64  |  73cefe4d472c3aea
+xmoto/gl4es.aarch64/libGL.so.1  |  2.2 MB  |  program, aarch64  |  b2b24ebe56b894e4
+xmoto/libs.aarch64/libGLU.so.1  |  395 KB  |  program, aarch64  |  e05a487fbf7de78d
+xmoto/libs.aarch64/libjpeg.so.62  |  123 KB  |  program, aarch64  |  ce2da058c83add52
+xmoto/libs.aarch64/liblua5.3.so.0  |  223 KB  |  program, aarch64  |  10d541b774e7511f
+xmoto/libs.aarch64/libxdg-basedir.so.1  |  14 KB  |  program, aarch64  |  4da042efc36743b8
+xmoto/licenses/COPYING.xmoto  |  18 KB  |  xmoto  |  32b1062f7da84967
+xmoto/licenses/LICENSE.gl4es  |  1 KB  |  gl4es  |  69a3049c77abd886
+xmoto/share/xmoto/Textures/Fonts/DejaVuSans.ttf  |  506 KB  |  ttf  |  c99e9026f52f5eb5
+xmoto/share/xmoto/Textures/Fonts/DejaVuSansMono.ttf  |  315 KB  |  ttf  |  6f217175dbba50dc
+xmoto/share/xmoto/Textures/Musics/MadeiraStew.ogg  |  1.3 MB  |  ogg  |  b2a0867a7cfce5c2
+xmoto/share/xmoto/Textures/Musics/batcave.ogg  |  2.8 MB  |  ogg  |  c630e3ae40d9631c
+xmoto/share/xmoto/Textures/Musics/foxrun.ogg  |  1.5 MB  |  ogg  |  7373c7e0eaa470cb
+xmoto/share/xmoto/Textures/Musics/legolodio.ogg  |  1.6 MB  |  ogg  |  730fceae89ea48b8
+xmoto/share/xmoto/Textures/Musics/menu.ogg  |  1.9 MB  |  ogg  |  7aab0897d095a20d
+xmoto/share/xmoto/Textures/Musics/ridealong.ogg  |  1.4 MB  |  ogg  |  670b3bacc72e91f5
+xmoto/share/xmoto/Textures/Musics/speeditup.ogg  |  1.0 MB  |  ogg  |  c862e975f5d23965
+xmoto/share/xmoto/xmoto.bin  |  50.5 MB  |  bin  |  1715c06d0aeca254
+xmoto/share/xmoto/xmoto.bmp  |  257 KB  |  bmp  |  78c69c7a4b68e3bd
+xmoto/share/xmoto/xmoto.ico  |  252 KB  |  ico  |  a981e776325d6cdc
+xmoto/xmoto  |  3.7 MB  |  program, aarch64  |  513af7e062ec5a91

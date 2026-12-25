@@ -1,0 +1,17 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+fallenleaf/fallenleaf.port  |  2.2 MB  |  archive of 1 file  |  16e033fd3e27a006
+fallenleaf/fallenleaf.port > lib/arm64-v8a/libyoyo.so  |  5.7 MB  |  program, aarch64  |  c271c3616a336ae1
+fallenleaf/gmloadernext.aarch64  |  914 KB  |  program, aarch64  |  67aca16eb0c30d58
+fallenleaf/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+fallenleaf/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+fallenleaf/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+fallenleaf/tools/libs/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+fallenleaf/tools/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+fallenleaf/tools/libs/libvorbis.so.0  |  162 KB  |  program, aarch64  |  9fa2ef36b894c4fc
+fallenleaf/tools/libs/libvorbisenc.so.2  |  638 KB  |  program, aarch64  |  d0584b63037a885a
+fallenleaf/tools/oggdec  |  18 KB  |  program, aarch64  |  ede5c9be81eef6c6
+fallenleaf/tools/oggenc  |  72 KB  |  program, aarch64  |  77451fde8dd8f7b3
+fallenleaf/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829
+fallenleaf/tools/splash-1.png  |  66 KB  |  png  |  db451ecd14d69a5b
+fallenleaf/tools/splash-2.png  |  66 KB  |  png  |  0a0aa7c1e09df0c6
+fallenleaf/tools/splash-3.png  |  66 KB  |  png  |  f479d5e9f639e683

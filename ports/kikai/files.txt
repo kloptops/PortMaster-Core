@@ -1,0 +1,39 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+kikai/gamedata/D3DX9_43.dll  |  1.9 MB  |  Windows program  |  0b28546be22c7183
+kikai/gamedata/Kikai.exe  |  4.2 MB  |  Windows program  |  eeb9a13189e89d2e
+kikai/gamedata/bgm_halffeathered.ogg  |  1.9 MB  |  ogg  |  07f249c264811036
+kikai/gamedata/bgm_hyperkey.ogg  |  1.8 MB  |  ogg  |  bbddf88ae69ead42
+kikai/gamedata/bgm_quasikey.ogg  |  1.5 MB  |  ogg  |  dde67d87c92c9c9b
+kikai/gamedata/bgm_starboard.ogg  |  2.4 MB  |  ogg  |  474f2e7bb0e33493
+kikai/gamedata/bgm_static.ogg  |  306 KB  |  ogg  |  6fd8035044995e92
+kikai/gamedata/data.win  |  2.1 MB  |  win  |  e77c2a09b703b032
+kikai/gamedata/snd_cameramove.ogg  |  15 KB  |  ogg  |  89101040f9e2281e
+kikai/gamedata/snd_death.ogg  |  25 KB  |  ogg  |  da6ff860aa12a8b7
+kikai/gamedata/snd_static.ogg  |  30 KB  |  ogg  |  d3a33d4977ba244b
+kikai/gamedata/splash.png  |  28 KB  |  png  |  60f32da92a38d4cf
+kikai/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+kikai/kikai.apk  |  9.0 MB  |  archive of 21 files  |  97904328860b9459
+kikai/kikai.apk > AndroidManifest.xml  |  5 KB  |  xml  |  0a458605ff289c81
+kikai/kikai.apk > META-INF/CERT.RSA  |  1 KB  |  rsa  |  a5dc4eca4bee2470
+kikai/kikai.apk > META-INF/CERT.SF  |  2 KB  |  sf  |  f04a41941454f27b
+kikai/kikai.apk > META-INF/MANIFEST.MF  |  2 KB  |  mf  |  77026b3cf932cb1d
+kikai/kikai.apk > classes.dex  |  1.3 MB  |  dex  |  3299662d6b018a5a
+kikai/kikai.apk > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  ad2c9de9def225d6
+kikai/kikai.apk > lib/armeabi/libyoyo.so  |  4.7 MB  |  program, armhf  |  d4c6a34c5567b1fa
+kikai/kikai.apk > lib/mips/libyoyo.so  |  6.5 MB  |  program, mips  |  35cde9c9a7e93cc6
+kikai/kikai.apk > lib/x86/libyoyo.so  |  5.8 MB  |  program, x86  |  7fadfdc4c3e21cf8
+kikai/kikai.apk > res/drawable-hdpi-v4/icon.png  |  244 bytes  |  png  |  bc0fbde25dd02b21
+kikai/kikai.apk > res/drawable-ldpi-v4/icon.png  |  217 bytes  |  png  |  fead5739ffdae850
+kikai/kikai.apk > res/drawable-mdpi-v4/icon.png  |  228 bytes  |  png  |  ad7c1a64de63d73f
+kikai/kikai.apk > res/drawable-xhdpi-v4/icon.png  |  270 bytes  |  png  |  a7a059c2dc588b91
+kikai/kikai.apk > res/drawable-xxhdpi-v4/icon.png  |  323 bytes  |  png  |  b1970229a9cd9483
+kikai/kikai.apk > res/drawable-xxxhdpi-v4/icon.png  |  392 bytes  |  png  |  f84356108894afaf
+kikai/kikai.apk > res/drawable/icon.png  |  270 bytes  |  png  |  a7a059c2dc588b91
+kikai/kikai.apk > res/layout/download.xml  |  5 KB  |  xml  |  701046ee5b0462b4
+kikai/kikai.apk > res/layout/main.xml  |  808 bytes  |  xml  |  60123ae9873e546a
+kikai/kikai.apk > res/layout/userpasslayout.xml  |  1 KB  |  xml  |  40cf5159d72ed981
+kikai/kikai.apk > res/xml/preferences.xml  |  1 KB  |  xml  |  a4848aed645554c3
+kikai/kikai.apk > resources.arsc  |  5 KB  |  arsc  |  aff1b9d6de11a86d
+kikai/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+kikai/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+kikai/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f

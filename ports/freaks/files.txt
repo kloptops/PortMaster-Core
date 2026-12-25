@@ -1,0 +1,5 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+freaks/fr2002.aarch64  |  47.9 MB  |  program, aarch64  |  f7fd97e8575d9f74
+freaks/licenses/LICENSE.filp  |  1 KB  |  filp  |  e0e03ff770a49383
+freaks/licenses/LICENSE.fr2002  |  1 KB  |  fr2002  |  e0e03ff770a49383
+freaks/licenses/LICENSE.qdgdf  |  1 KB  |  qdgdf  |  e0e03ff770a49383

@@ -1,0 +1,15 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+gunsandguns/gamedata/game.droid  |  1.5 MB  |  droid  |  725ee45483d31ed2
+gunsandguns/gamedata/splash.png  |  28 KB  |  png  |  60f32da92a38d4cf
+gunsandguns/gmloader  |  294 KB  |  program, armhf  |  044edf0c881e3132
+gunsandguns/gunsandguns.apk  |  11.1 MB  |  archive of 579 files  |  5e6511d608ebd1a4
+gunsandguns/gunsandguns.apk > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  3508fdf5ee5a9b1e
+gunsandguns/gunsandguns.apk > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  ed4b8c8f8e07a9e8
+gunsandguns/gunsandguns.apk > lib/arm64-v8a/libyoyo.so  |  6.4 MB  |  program, aarch64  |  371d54e3965f9a50
+gunsandguns/gunsandguns.apk > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  2e83be42eda730ec
+gunsandguns/gunsandguns.apk > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  dba37eaed921f95f
+gunsandguns/gunsandguns.apk > lib/armeabi-v7a/libyoyo.so  |  5.7 MB  |  program, armhf  |  1ac19979fa72beed
+gunsandguns/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+gunsandguns/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+gunsandguns/libs/libssl.so.1.1  |  336 KB  |  program, armhf  |  5bea7a23c514704d
+gunsandguns/libs/libzip.so.4  |  62 KB  |  program, armhf  |  a4a8e57589e9dcab

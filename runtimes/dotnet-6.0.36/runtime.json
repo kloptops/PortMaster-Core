@@ -1,0 +1,7 @@
+{
+  "name": "DotNet 6.0.36",
+  "default": "aarch64",
+  "arch": [
+    "aarch64"
+  ]
+}

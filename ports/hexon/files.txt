@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+hexon/data.tar.gz  |  40.1 MB  |  archive of 351 files  |  91b58725d371e817
+hexon/hexon.aarch64  |  12.9 MB  |  program, aarch64  |  19cf037e21a54f10

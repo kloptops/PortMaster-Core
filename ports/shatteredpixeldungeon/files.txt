@@ -1,0 +1,60 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+shatteredpixeldungeon/.shatteredpixel/shattered-pixel-dungeon/bones.dat  |  31 bytes  |  archive of 1 file  |  06779aa818781035
+shatteredpixeldungeon/.shatteredpixel/shattered-pixel-dungeon/bones.dat > bones.dat  |  11 bytes  |  dat  |  3a69a297ff05b5e4
+shatteredpixeldungeon/.shatteredpixel/shattered-pixel-dungeon/journal.dat  |  390 bytes  |  archive of 1 file  |  19cfb9802838241c
+shatteredpixeldungeon/.shatteredpixel/shattered-pixel-dungeon/journal.dat > journal.dat  |  1 KB  |  dat  |  1ebfe9e6821acbe5
+shatteredpixeldungeon/.shatteredpixel/shattered-pixel-dungeon/keybinds.dat  |  110 bytes  |  archive of 1 file  |  842c71182ab25888
+shatteredpixeldungeon/.shatteredpixel/shattered-pixel-dungeon/keybinds.dat > keybinds.dat  |  179 bytes  |  dat  |  f5a96382bb549b81
+shatteredpixeldungeon/.shatteredpixel/shattered-pixel-dungeon/rankings.dat  |  1 KB  |  archive of 1 file  |  67b121c85ca006b8
+shatteredpixeldungeon/.shatteredpixel/shattered-pixel-dungeon/rankings.dat > rankings.dat  |  4 KB  |  dat  |  960a4c2c2620069a
+shatteredpixeldungeon/ShatteredPD.jar  |  49.3 MB  |  archive of 5704 files  |  4e8e28738b2ce013
+shatteredpixeldungeon/ShatteredPD.jar > gdx.dll  |  138 KB  |  Windows program  |  f42a0bb6f73d4ea3
+shatteredpixeldungeon/ShatteredPD.jar > gdx64.dll  |  148 KB  |  Windows program  |  94ec4c079ac99c7c
+shatteredpixeldungeon/ShatteredPD.jar > libgdx64.so  |  134 KB  |  program, x86_64  |  f5b01b24fc6d3e49
+shatteredpixeldungeon/ShatteredPD.jar > libgdxarm.so  |  86 KB  |  program, armhf  |  fdd01502616ce7ce
+shatteredpixeldungeon/ShatteredPD.jar > libgdxarm64.so  |  118 KB  |  program, aarch64  |  8d286cdfb0a8f89d
+shatteredpixeldungeon/ShatteredPD.jar > gdx-freetype.dll  |  652 KB  |  Windows program  |  08e29dd729673a5f
+shatteredpixeldungeon/ShatteredPD.jar > gdx-freetype64.dll  |  691 KB  |  Windows program  |  e79e19a08a622da5
+shatteredpixeldungeon/ShatteredPD.jar > libgdx-freetype64.so  |  815 KB  |  program, x86_64  |  80c2cc05d2c361d2
+shatteredpixeldungeon/ShatteredPD.jar > libgdx-freetypearm.so  |  486 KB  |  program, armhf  |  4fa305715f41fa8f
+shatteredpixeldungeon/ShatteredPD.jar > libgdx-freetypearm64.so  |  691 KB  |  program, aarch64  |  e71c2d8cd5d29b62
+shatteredpixeldungeon/ShatteredPD.jar > windows/x64/org/lwjgl/tinyfd/lwjgl_tinyfd.dll  |  246 KB  |  Windows program  |  ec7d76e6ef7a9962
+shatteredpixeldungeon/ShatteredPD.jar > linux/x64/org/lwjgl/tinyfd/liblwjgl_tinyfd.so  |  95 KB  |  program, x86_64  |  260089011d06d43e
+shatteredpixeldungeon/ShatteredPD.jar > linux/arm64/org/lwjgl/tinyfd/liblwjgl_tinyfd.so  |  91 KB  |  program, aarch64  |  5893a79f4d774c81
+shatteredpixeldungeon/ShatteredPD.jar > linux/x64/org/lwjgl/glfw/libglfw.so  |  406 KB  |  program, x86_64  |  f95f570d56ecafc7
+shatteredpixeldungeon/ShatteredPD.jar > linux/arm32/org/lwjgl/glfw/libglfw.so  |  318 KB  |  program, armhf  |  589fc6e7cb8386df
+shatteredpixeldungeon/ShatteredPD.jar > linux/arm64/org/lwjgl/glfw/libglfw.so  |  394 KB  |  program, aarch64  |  0fe0470ed78593b4
+shatteredpixeldungeon/ShatteredPD.jar > windows/x64/org/lwjgl/glfw/glfw.dll  |  484 KB  |  Windows program  |  affa7e54eb0dedce
+shatteredpixeldungeon/ShatteredPD.jar > windows/x86/org/lwjgl/glfw/glfw.dll  |  446 KB  |  Windows program  |  aefaaede7009b599
+shatteredpixeldungeon/ShatteredPD.jar > linux/x64/org/lwjgl/jemalloc/libjemalloc.so  |  463 KB  |  program, x86_64  |  26cfa8fa9bef2d5e
+shatteredpixeldungeon/ShatteredPD.jar > linux/arm32/org/lwjgl/jemalloc/libjemalloc.so  |  278 KB  |  program, armhf  |  6ca654accecdb6e7
+shatteredpixeldungeon/ShatteredPD.jar > linux/arm64/org/lwjgl/jemalloc/libjemalloc.so  |  395 KB  |  program, aarch64  |  6411c96b7c8ee942
+shatteredpixeldungeon/ShatteredPD.jar > windows/x64/org/lwjgl/jemalloc/jemalloc.dll  |  389 KB  |  Windows program  |  9abf0095066ebab3
+shatteredpixeldungeon/ShatteredPD.jar > windows/x86/org/lwjgl/jemalloc/jemalloc.dll  |  328 KB  |  Windows program  |  577a7890889386f5
+shatteredpixeldungeon/ShatteredPD.jar > linux/x64/org/lwjgl/openal/libopenal.so  |  1.1 MB  |  program, x86_64  |  524b44b55a27a017
+shatteredpixeldungeon/ShatteredPD.jar > linux/arm32/org/lwjgl/openal/libopenal.so  |  775 KB  |  program, armhf  |  34a008cebd048109
+shatteredpixeldungeon/ShatteredPD.jar > linux/arm64/org/lwjgl/openal/libopenal.so  |  1.1 MB  |  program, aarch64  |  661b7faf4f1c733f
+shatteredpixeldungeon/ShatteredPD.jar > windows/x64/org/lwjgl/openal/OpenAL.dll  |  1.3 MB  |  Windows program  |  0630aa42492f7812
+shatteredpixeldungeon/ShatteredPD.jar > windows/x86/org/lwjgl/openal/OpenAL.dll  |  1.1 MB  |  Windows program  |  71aea8309a1504ab
+shatteredpixeldungeon/ShatteredPD.jar > linux/x64/org/lwjgl/opengl/liblwjgl_opengl.so  |  350 KB  |  program, x86_64  |  db299a8336fadb6c
+shatteredpixeldungeon/ShatteredPD.jar > linux/arm32/org/lwjgl/opengl/liblwjgl_opengl.so  |  241 KB  |  program, armhf  |  0bbb388e89efeec8
+shatteredpixeldungeon/ShatteredPD.jar > linux/arm64/org/lwjgl/opengl/liblwjgl_opengl.so  |  274 KB  |  program, aarch64  |  a6a882dc2ee93340
+shatteredpixeldungeon/ShatteredPD.jar > windows/x64/org/lwjgl/opengl/lwjgl_opengl.dll  |  356 KB  |  Windows program  |  fe200dc96ab31237
+shatteredpixeldungeon/ShatteredPD.jar > windows/x86/org/lwjgl/opengl/lwjgl_opengl.dll  |  328 KB  |  Windows program  |  03518c7246ed045c
+shatteredpixeldungeon/ShatteredPD.jar > linux/x64/org/lwjgl/stb/liblwjgl_stb.so  |  475 KB  |  program, x86_64  |  67bfb70131582e15
+shatteredpixeldungeon/ShatteredPD.jar > linux/arm32/org/lwjgl/stb/liblwjgl_stb.so  |  230 KB  |  program, armhf  |  cce241cf6217ed6a
+shatteredpixeldungeon/ShatteredPD.jar > linux/arm64/org/lwjgl/stb/liblwjgl_stb.so  |  375 KB  |  program, aarch64  |  3f0fabed002f93bd
+shatteredpixeldungeon/ShatteredPD.jar > windows/x64/org/lwjgl/stb/lwjgl_stb.dll  |  498 KB  |  Windows program  |  de03f38f8c7471b4
+shatteredpixeldungeon/ShatteredPD.jar > windows/x86/org/lwjgl/stb/lwjgl_stb.dll  |  421 KB  |  Windows program  |  ce7a3feef20f1e96
+shatteredpixeldungeon/ShatteredPD.jar > linux/x64/org/lwjgl/liblwjgl.so  |  467 KB  |  program, x86_64  |  4b1bd42c05e0c11c
+shatteredpixeldungeon/ShatteredPD.jar > linux/arm32/org/lwjgl/liblwjgl.so  |  282 KB  |  program, armhf  |  f59be42a3c1a8ed2
+shatteredpixeldungeon/ShatteredPD.jar > linux/arm64/org/lwjgl/liblwjgl.so  |  395 KB  |  program, aarch64  |  7d0fcec9315b7832
+shatteredpixeldungeon/ShatteredPD.jar > windows/x64/org/lwjgl/lwjgl.dll  |  468 KB  |  Windows program  |  a39adf52947fafd9
+shatteredpixeldungeon/ShatteredPD.jar > windows/x86/org/lwjgl/lwjgl.dll  |  378 KB  |  Windows program  |  7788cee2b6ddd467
+shatteredpixeldungeon/ShatteredPD.jar > jamepad.dll  |  925 KB  |  Windows program  |  73a0bdedcb1eb924
+shatteredpixeldungeon/ShatteredPD.jar > jamepad64.dll  |  1.1 MB  |  Windows program  |  5c70fa781a5a8e31
+shatteredpixeldungeon/ShatteredPD.jar > libjamepad.so  |  1.1 MB  |  program, x86  |  52d3d6ad29df4bb1
+shatteredpixeldungeon/ShatteredPD.jar > libjamepad64.so  |  2.1 MB  |  program, x86_64  |  dd2d02f6a82a4070
+shatteredpixeldungeon/ShatteredPD.jar > libjamepadarm.so  |  834 KB  |  program, armhf  |  5cd61de9fa8bd2f1
+shatteredpixeldungeon/ShatteredPD.jar > libjamepadarm64.so  |  1.3 MB  |  program, aarch64  |  071b55e93a997311
+shatteredpixeldungeon/licenses/shatteredpd.LICENSE  |  32 KB  |  license  |  d0495053051967eb

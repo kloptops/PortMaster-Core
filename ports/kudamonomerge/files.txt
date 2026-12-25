@@ -1,0 +1,9 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+kudamonomerge/gamedata/_PUT_HERE_KudamonoMerge.pyxapp  |  0 bytes  |  pyxapp  |  e3b0c44298fc1c14
+kudamonomerge/gamedata/_cffi_backend.cpython-311-aarch64-linux-gnu.so  |  1.1 MB  |  program, aarch64  |  e6b0af155338739f
+kudamonomerge/gamedata/cffi/_cffi_errors.h  |  4 KB  |  h  |  cd05edeee47f9bc8
+kudamonomerge/gamedata/cffi/_cffi_include.h  |  15 KB  |  h  |  131866826f6acc75
+kudamonomerge/gamedata/cffi/_embedding.h  |  18 KB  |  h  |  1032b0e50acbbd0a
+kudamonomerge/gamedata/cffi/parse_c_type.h  |  6 KB  |  h  |  39dc107f033d92da
+kudamonomerge/gamedata/pymunk/_chipmunk.abi3.so  |  2.8 MB  |  program, aarch64  |  f7eb90a5c975cf70
+kudamonomerge/gamedata/pymunk/py.typed  |  0 bytes  |  typed  |  e3b0c44298fc1c14

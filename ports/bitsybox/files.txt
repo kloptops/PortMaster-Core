@@ -1,0 +1,5 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+bitsybox/bitsybox.aarch64  |  777 KB  |  program, aarch64  |  c20ac234249f03f1
+bitsybox/games/a_night_train_to_the_forest_zone.bitsy  |  55 KB  |  bitsy  |  6984ae25f1c40a4b
+bitsybox/games/hello.bitsy  |  1 KB  |  bitsy  |  a95140abbf79a515
+bitsybox/games/mossland.bitsy  |  11 KB  |  bitsy  |  ebf15c2ace97488d

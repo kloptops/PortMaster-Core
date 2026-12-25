@@ -1,0 +1,161 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+minesector/appicon.png  |  6 KB  |  png  |  e4ec256a375aab23
+minesector/assets/fonts/Arbutus-Regular.ttf  |  80 KB  |  ttf  |  bb0365451e8d111e
+minesector/assets/images/cursor.png  |  1 KB  |  png  |  9ec0093703d2d835
+minesector/assets/images/flag.png  |  7 KB  |  png  |  7ed78084766a55f2
+minesector/assets/images/hovered_tile.png  |  1 KB  |  png  |  aab61504026c1965
+minesector/assets/images/icon_muted.png  |  2 KB  |  png  |  28ec1b509f60d2dc
+minesector/assets/images/icon_sound.png  |  3 KB  |  png  |  43fccecd7d4d0d03
+minesector/assets/images/mine.png  |  845 bytes  |  png  |  adb0fa1b72fb339a
+minesector/assets/images/square_blank.png  |  673 bytes  |  png  |  03c12929df65d800
+minesector/assets/images/square_red.png  |  679 bytes  |  png  |  52ab4e4374708d50
+minesector/assets/images/tile.png  |  1 KB  |  png  |  67dc78afa33b9316
+minesector/assets/sounds/blip.wav  |  70 KB  |  wav  |  14c870e22bea6d68
+minesector/assets/sounds/explode.wav  |  292 KB  |  wav  |  208147ecb7ae2862
+minesector/assets/sounds/flag.wav  |  50 KB  |  wav  |  04de2d50d71a469f
+minesector/assets/sounds/whoosh.wav  |  43 KB  |  wav  |  98c39de72a73185a
+minesector/docs/app.js  |  385 KB  |  js  |  e438738bc63b0b2f
+minesector/docs/favicon.png  |  6 KB  |  png  |  e4ec256a375aab23
+minesector/docs/index.html  |  4 KB  |  html  |  548c44c77616d41f
+minesector/docs/mine.js  |  847 bytes  |  js  |  7cc466e8b021e9af
+minesector/libs.aarch64/libFLAC.so.8  |  202 KB  |  program, aarch64  |  fb84a504580e16a6
+minesector/libs.aarch64/libXau.so.6  |  14 KB  |  program, aarch64  |  eda1406d1eff7c70
+minesector/libs.aarch64/libXdmcp.so.6  |  22 KB  |  program, aarch64  |  0f32b817e0bcecd7
+minesector/libs.aarch64/libasound.so.2  |  998 KB  |  program, aarch64  |  c6ab45741c13144e
+minesector/libs.aarch64/libasyncns.so.0  |  22 KB  |  program, aarch64  |  87ea0755fb0c6e57
+minesector/libs.aarch64/libbsd.so.0  |  86 KB  |  program, aarch64  |  db1a155fe53084c1
+minesector/libs.aarch64/libfluidsynth.so.1  |  354 KB  |  program, aarch64  |  6c7859578b1638a2
+minesector/libs.aarch64/libfreetype.so.6  |  686 KB  |  program, aarch64  |  a39e6397fa61b68c
+minesector/libs.aarch64/libgcrypt.so.20  |  751 KB  |  program, aarch64  |  fecd996e7f612344
+minesector/libs.aarch64/libgpg-error.so.0  |  126 KB  |  program, aarch64  |  e903509195f92185
+minesector/libs.aarch64/libjack.so.0  |  292 KB  |  program, aarch64  |  0aeaa48901523687
+minesector/libs.aarch64/libjbig.so.0  |  53 KB  |  program, aarch64  |  1ac901d3a8dc3d15
+minesector/libs.aarch64/libjpeg.so.8  |  255 KB  |  program, aarch64  |  34e0c65077d9ffc3
+minesector/libs.aarch64/liblz4.so.1  |  110 KB  |  program, aarch64  |  3b15cb091af2e24f
+minesector/libs.aarch64/liblzma.so.5  |  142 KB  |  program, aarch64  |  310e963b9e7a0d66
+minesector/libs.aarch64/libmodplug.so.1  |  250 KB  |  program, aarch64  |  026b2287c9d68f92
+minesector/libs.aarch64/libnsl.so.1  |  91 KB  |  program, aarch64  |  85b7cdd5845805b5
+minesector/libs.aarch64/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+minesector/libs.aarch64/libopus.so.0  |  322 KB  |  program, aarch64  |  29b7d02c15b66536
+minesector/libs.aarch64/libopusfile.so.0  |  38 KB  |  program, aarch64  |  69c20baba9cd9eba
+minesector/libs.aarch64/libpng16.so.16  |  206 KB  |  program, aarch64  |  aabc860f6ef05c53
+minesector/libs.aarch64/libreadline.so.8  |  312 KB  |  program, aarch64  |  b033d0310cc8297d
+minesector/libs.aarch64/libresolv.so.2  |  79 KB  |  program, aarch64  |  d98ec8c8e53607d5
+minesector/libs.aarch64/libsndfile.so.1  |  464 KB  |  program, aarch64  |  f55589b37f9bec25
+minesector/libs.aarch64/libtiff.so.5  |  482 KB  |  program, aarch64  |  841b43db56fe76af
+minesector/libs.aarch64/libtinfo.so.6  |  183 KB  |  program, aarch64  |  c1ed32420c8c7c72
+minesector/libs.aarch64/libvorbis.so.0  |  162 KB  |  program, aarch64  |  dfef336d30bfa1db
+minesector/libs.aarch64/libvorbisenc.so.2  |  638 KB  |  program, aarch64  |  a994ac9d6359f3c7
+minesector/libs.aarch64/libvorbisfile.so.3  |  34 KB  |  program, aarch64  |  94b3678ad6a27d83
+minesector/libs.aarch64/libwebp.so.6  |  282 KB  |  program, aarch64  |  982a296f5f7a4557
+minesector/libs.aarch64/libxcb.so.1  |  150 KB  |  program, aarch64  |  aa47e6d5cf39fac5
+minesector/libs.aarch64/libz.so.1  |  102 KB  |  program, aarch64  |  981be324472bdf35
+minesector/libs.aarch64/libzstd.so.1  |  570 KB  |  program, aarch64  |  8142b76b35c3ef94
+minesector/libs.armhf/libFLAC.so.12  |  257 KB  |  program, armhf  |  57da6db49fd1476b
+minesector/libs.armhf/libLerc.so.4  |  385 KB  |  program, armhf  |  9d7da18d443d4e46
+minesector/libs.armhf/libSDL2_image-2.0.so.0  |  77 KB  |  program, armhf  |  e96e0dde49724b0d
+minesector/libs.armhf/libSDL2_mixer-2.0.so.0  |  130 KB  |  program, armhf  |  c82a8858f9841f8b
+minesector/libs.armhf/libSDL2_ttf-2.0.so.0  |  65 KB  |  program, armhf  |  67bfc2c915fc428b
+minesector/libs.armhf/libX11-xcb.so.1  |  5 KB  |  program, armhf  |  e708bc5073ec1bfc
+minesector/libs.armhf/libX11.so.6  |  923 KB  |  program, armhf  |  21f6bce50b2028d4
+minesector/libs.armhf/libXau.so.6  |  9 KB  |  program, armhf  |  18f7d5355b078c12
+minesector/libs.armhf/libXdmcp.so.6  |  13 KB  |  program, armhf  |  f810c74d45b6bc4a
+minesector/libs.armhf/libasound.so.2  |  706 KB  |  program, armhf  |  3ca988276fe69cf5
+minesector/libs.armhf/libasyncns.so.0  |  65 KB  |  program, armhf  |  08e4b5c5a7cc5925
+minesector/libs.armhf/libbrotlicommon.so.1  |  129 KB  |  program, armhf  |  8b2a6c16ad2560b8
+minesector/libs.armhf/libbrotlidec.so.1  |  29 KB  |  program, armhf  |  0b5b150452aabbc8
+minesector/libs.armhf/libbsd.so.0  |  54 KB  |  program, armhf  |  6a817712907ebb17
+minesector/libs.armhf/libcap.so.2  |  26 KB  |  program, armhf  |  ee0b400290ac72e5
+minesector/libs.armhf/libdb-5.3.so  |  1.1 MB  |  program, armhf  |  d253069f9e3c8dd0
+minesector/libs.armhf/libdeflate.so.0  |  129 KB  |  program, armhf  |  00843419d45e4dba
+minesector/libs.armhf/libfluidsynth.so.3  |  334 KB  |  program, armhf  |  bc58946773bd20c5
+minesector/libs.armhf/libfreetype.so.6  |  473 KB  |  program, armhf  |  ea08aad64bf9e5a0
+minesector/libs.armhf/libgcrypt.so.20  |  785 KB  |  program, armhf  |  1cd40dee125d41d6
+minesector/libs.armhf/libglib-2.0.so.0  |  922 KB  |  program, armhf  |  bb9f988f6aaeebb7
+minesector/libs.armhf/libgobject-2.0.so.0  |  246 KB  |  program, armhf  |  bb7f5e67680479aa
+minesector/libs.armhf/libgpg-error.so.0  |  129 KB  |  program, armhf  |  6c92cf1193eff88d
+minesector/libs.armhf/libinstpatch-1.0.so.2  |  474 KB  |  program, armhf  |  02dd33e0948dc78e
+minesector/libs.armhf/libjack.so.0  |  66 KB  |  program, armhf  |  d3ffd9cdc9b2005e
+minesector/libs.armhf/libjbig.so.0  |  76 KB  |  program, armhf  |  b6b3ea3fd1b356eb
+minesector/libs.armhf/libjpeg.so.62  |  201 KB  |  program, armhf  |  dff81349a4e88137
+minesector/libs.armhf/liblz4.so.1  |  130 KB  |  program, armhf  |  b35f9428d6e8604b
+minesector/libs.armhf/liblzma.so.5  |  121 KB  |  program, armhf  |  653bad932b87109f
+minesector/libs.armhf/libmodplug.so.1  |  217 KB  |  program, armhf  |  783f995c2d9923cf
+minesector/libs.armhf/libmpg123.so.0  |  247 KB  |  program, armhf  |  c6e955b2f088c176
+minesector/libs.armhf/libogg.so.0  |  65 KB  |  program, armhf  |  0c7953b97f93225f
+minesector/libs.armhf/libopus.so.0  |  258 KB  |  program, armhf  |  2e2042354cf00f21
+minesector/libs.armhf/libopusfile.so.0  |  33 KB  |  program, armhf  |  04f167135015186c
+minesector/libs.armhf/libpcre2-8.so.0  |  450 KB  |  program, armhf  |  89e68bd667f36719
+minesector/libs.armhf/libpng16.so.16  |  193 KB  |  program, armhf  |  57b2e78ad5a4b593
+minesector/libs.armhf/libpulse-simple.so.0  |  65 KB  |  program, armhf  |  f12668a7b8298a19
+minesector/libs.armhf/libpulse.so.0  |  258 KB  |  program, armhf  |  086e1d269de75bfa
+minesector/libs.armhf/libpulsecommon-16.1.so  |  386 KB  |  program, armhf  |  dd40fdccb18c9782
+minesector/libs.armhf/libreadline.so.8  |  207 KB  |  program, armhf  |  b2b27e3f1d17e082
+minesector/libs.armhf/libsndfile.so.1  |  387 KB  |  program, armhf  |  312bdf71018ff98c
+minesector/libs.armhf/libsystemd.so.0  |  548 KB  |  program, armhf  |  675abfa3cf2208b7
+minesector/libs.armhf/libtiff.so.6  |  401 KB  |  program, armhf  |  bfb30aac7ed745a1
+minesector/libs.armhf/libtinfo.so.6  |  126 KB  |  program, armhf  |  10fa63e377193a20
+minesector/libs.armhf/libvorbis.so.0  |  129 KB  |  program, armhf  |  58f2570bf0fe3c5b
+minesector/libs.armhf/libvorbisenc.so.2  |  517 KB  |  program, armhf  |  4d7eb69f6a6b8aae
+minesector/libs.armhf/libvorbisfile.so.3  |  25 KB  |  program, armhf  |  0c6fbcc7dd660b98
+minesector/libs.armhf/libwebp.so.7  |  246 KB  |  program, armhf  |  71d7dabfe2a45097
+minesector/libs.armhf/libxcb.so.1  |  130 KB  |  program, armhf  |  657b4ec70e085a32
+minesector/libs.armhf/libz.so.1  |  130 KB  |  program, armhf  |  3d2a253e968b09d5
+minesector/libs.armhf/libzstd.so.1  |  457 KB  |  program, armhf  |  45aa63fa9f653a34
+minesector/libs.x86_64/libFLAC.so.8  |  474 KB  |  program, x86_64  |  2662af5c1459ef97
+minesector/libs.x86_64/libSDL2_image-2.0.so.0  |  127 KB  |  program, x86_64  |  de9643a7ad063656
+minesector/libs.x86_64/libSDL2_mixer-2.0.so.0  |  124 KB  |  program, x86_64  |  fb1e71e1be5bdbb4
+minesector/libs.x86_64/libSDL2_ttf-2.0.so.0  |  30 KB  |  program, x86_64  |  af55a53e77c3d2cc
+minesector/libs.x86_64/libfluidsynth.so.1  |  350 KB  |  program, x86_64  |  a056e05b54b87f9e
+minesector/libs.x86_64/libjbig.so.0  |  57 KB  |  program, x86_64  |  73f8fe2191c20035
+minesector/libs.x86_64/libjpeg.so.8  |  415 KB  |  program, x86_64  |  724b00137a292828
+minesector/libs.x86_64/libmad.so.0  |  126 KB  |  program, x86_64  |  ca146e76d119e38d
+minesector/libs.x86_64/libreadline.so.7  |  288 KB  |  program, x86_64  |  f4eee5647a0a9c87
+minesector/libs.x86_64/libtiff.so.5  |  478 KB  |  program, x86_64  |  bd2fcd1ef0870e61
+minesector/libs.x86_64/libtinfo.so.5  |  167 KB  |  program, x86_64  |  12cffc7274190ca1
+minesector/libs.x86_64/libwebp.so.6  |  410 KB  |  program, x86_64  |  f17b7c9020901b0b
+minesector/minesector.aarch64  |  119 KB  |  program, aarch64  |  16943ff88ab43560
+minesector/minesector.armhf  |  86 KB  |  program, armhf  |  6df3a786298fed49
+minesector/minesector.screenshot.png  |  73 KB  |  png  |  bc555cc3c58b3e23
+minesector/minesector.x86_64  |  127 KB  |  program, x86_64  |  0f26cb6509b9d42c
+minesector/minesector_sauce.7z  |  673 KB  |  archive of 134 files  |  f5cd925ba72a68e9
+minesector/minesector_sauce.7z > CMakeFiles/3.25.0/CMakeDetermineCompilerABI_C.bin  |  9 KB  |  program, aarch64  |  34b551eb53c5ea12
+minesector/minesector_sauce.7z > CMakeFiles/3.25.0/CMakeDetermineCompilerABI_CXX.bin  |  9 KB  |  program, aarch64  |  4d76d5fbf6f73c13
+minesector/minesector_sauce.7z > CMakeFiles/3.25.0/CompilerIdC/a.out  |  9 KB  |  program, aarch64  |  ef43a6bff050af5c
+minesector/minesector_sauce.7z > CMakeFiles/3.25.0/CompilerIdCXX/a.out  |  9 KB  |  program, aarch64  |  d7af625bde3c87af
+minesector/minesector_sauce.7z > CMakeFiles/minesector.dir/src/anim.cpp.o  |  10 KB  |  program, aarch64  |  e360aea419d2c923
+minesector/minesector_sauce.7z > CMakeFiles/minesector.dir/src/button.cpp.o  |  12 KB  |  program, aarch64  |  f89b9916cfe5a7a5
+minesector/minesector_sauce.7z > CMakeFiles/minesector.dir/src/color.cpp.o  |  2 KB  |  program, aarch64  |  3703abbda5a27793
+minesector/minesector_sauce.7z > CMakeFiles/minesector.dir/src/font.cpp.o  |  6 KB  |  program, aarch64  |  d104228496b61eb2
+minesector/minesector_sauce.7z > CMakeFiles/minesector.dir/src/frontend.cpp.o  |  8 KB  |  program, aarch64  |  081ac09c76607db3
+minesector/minesector_sauce.7z > CMakeFiles/minesector.dir/src/game.cpp.o  |  96 KB  |  program, aarch64  |  8464be13a2817da3
+minesector/minesector_sauce.7z > CMakeFiles/minesector.dir/src/main.cpp.o  |  21 KB  |  program, aarch64  |  56347ba69b26c3bb
+minesector/minesector_sauce.7z > CMakeFiles/minesector.dir/src/text.cpp.o  |  4 KB  |  program, aarch64  |  7883112f380dcc83
+minesector/minesector_sauce.7z > CMakeFiles/minesector.dir/src/texture.cpp.o  |  13 KB  |  program, aarch64  |  19ca43cfaa204bc6
+minesector/minesector_sauce.7z > CMakeFiles/minesector.dir/src/tile.cpp.o  |  35 KB  |  program, aarch64  |  170022a83c5331f6
+minesector/minesector_sauce.7z > build_emcc.sh  |  553 bytes  |  script  |  e3652b0508e5a5ba
+minesector/minesector_sauce.7z > configure  |  80 bytes  |  script  |  becd589932c21456
+minesector/minesector_sauce.7z > docs/testing_server.sh  |  141 bytes  |  script  |  27c450567299aa85
+minesector/minesector_sauce.7z > extra/build_cursors.py  |  4 KB  |  script  |  4e23c37a2330f7e8
+minesector/minesector_sauce.7z > gimp/speaker_icon.kra  |  476 KB  |  archive of 20 files  |  993d4e7e5b17c2c2
+minesector/minesector_sauce.7z > gimp/speaker_icon.kra > mimetype  |  19 bytes  |  data  |  5ac206a084f868fb
+minesector/minesector_sauce.7z > gimp/speaker_icon.kra > maindoc.xml  |  3 KB  |  xml  |  3ecb85fbe1cb2e12
+minesector/minesector_sauce.7z > gimp/speaker_icon.kra > documentinfo.xml  |  884 bytes  |  xml  |  7fe5ffdedcaff36a
+minesector/minesector_sauce.7z > gimp/speaker_icon.kra > preview.png  |  5 KB  |  png  |  fabc02cad7a1c585
+minesector/minesector_sauce.7z > gimp/speaker_icon.kra > icon_sound/layers/layer3  |  2 KB  |  data  |  2f4012c3d3499cd1
+minesector/minesector_sauce.7z > gimp/speaker_icon.kra > icon_sound/layers/layer3.defaultpixel  |  4 bytes  |  defaultpixel  |  df3f619804a92fdb
+minesector/minesector_sauce.7z > gimp/speaker_icon.kra > icon_sound/layers/layer3.icc  |  9 KB  |  icc  |  5991c8d8fcb628da
+minesector/minesector_sauce.7z > gimp/speaker_icon.kra > icon_sound/layers/layer4  |  3 KB  |  data  |  050fad490b47b4f5
+minesector/minesector_sauce.7z > gimp/speaker_icon.kra > icon_sound/layers/layer4.defaultpixel  |  4 bytes  |  defaultpixel  |  df3f619804a92fdb
+minesector/minesector_sauce.7z > gimp/speaker_icon.kra > icon_sound/layers/layer4.icc  |  9 KB  |  icc  |  5991c8d8fcb628da
+minesector/minesector_sauce.7z > gimp/speaker_icon.kra > icon_sound/layers/layer5  |  5 KB  |  data  |  466b012f1354270a
+minesector/minesector_sauce.7z > gimp/speaker_icon.kra > icon_sound/layers/layer5.defaultpixel  |  4 bytes  |  defaultpixel  |  df3f619804a92fdb
+minesector/minesector_sauce.7z > gimp/speaker_icon.kra > icon_sound/layers/layer5.icc  |  9 KB  |  icc  |  5991c8d8fcb628da
+minesector/minesector_sauce.7z > gimp/speaker_icon.kra > icon_sound/layers/layer6  |  360 bytes  |  data  |  b8f0551f696074c0
+minesector/minesector_sauce.7z > gimp/speaker_icon.kra > icon_sound/layers/layer6.defaultpixel  |  4 bytes  |  defaultpixel  |  ad95131bc0b799c0
+minesector/minesector_sauce.7z > gimp/speaker_icon.kra > icon_sound/layers/layer6.icc  |  9 KB  |  icc  |  5991c8d8fcb628da
+minesector/minesector_sauce.7z > gimp/speaker_icon.kra > icon_sound/annotations/icc  |  9 KB  |  data  |  5991c8d8fcb628da
+minesector/minesector_sauce.7z > gimp/speaker_icon.kra > icon_sound/annotations/proofing/icc  |  939 KB  |  data  |  156e7c14f244cfc4
+minesector/minesector_sauce.7z > gimp/speaker_icon.kra > mergedimage.png  |  2 KB  |  png  |  3a501c228f8204f3
+minesector/minesector_sauce.7z > gimp/speaker_icon.kra > icon_sound/animation/index.xml  |  538 bytes  |  xml  |  36a46f700b348bf8
+minesector/minesector_sauce.7z > tools/test.lua  |  875 bytes  |  script  |  bc04eb77eb1a8fb7

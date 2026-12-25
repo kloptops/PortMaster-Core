@@ -1,0 +1,4 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+must-have-been-the-wind/LICENSE/LICENSE.RTR.png  |  22 KB  |  png  |  df78ff0c4d090b18
+must-have-been-the-wind/gamedata/MHB_the_wind_linux.pck  |  1.2 MB  |  pck  |  1ebb64d2b73d844c
+must-have-been-the-wind/patch.xdelta  |  25 KB  |  xdelta  |  0bfc0f7685cd0a5c

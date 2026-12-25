@@ -1,0 +1,54 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+hex-a-hop/data/emi.dat  |  293 KB  |  dat  |  e6f293496472a82b
+hex-a-hop/data/font.dat  |  42 KB  |  dat  |  b616b771125154cc
+hex-a-hop/data/font.ttf  |  152 KB  |  ttf  |  283ec48bf2837140
+hex-a-hop/data/gradient.dat  |  378 KB  |  dat  |  8c77a209ce4d6720
+hex-a-hop/data/icon.bmp  |  3 KB  |  bmp  |  4e7a1d92eb29f181
+hex-a-hop/data/levels.dat  |  21 KB  |  dat  |  9b66321648344399
+hex-a-hop/data/map.dat  |  1.2 MB  |  dat  |  7b8d79db129fbe2b
+hex-a-hop/data/map_top.dat  |  321 KB  |  dat  |  41f50ec197687c3a
+hex-a-hop/data/music-ending-nonfree.ogg  |  1.1 MB  |  ogg  |  c8a9356cbeb0f554
+hex-a-hop/data/music-game-nonfree-1.ogg  |  2.8 MB  |  ogg  |  3eaa8a4370743f99
+hex-a-hop/data/music-game-nonfree.ogg  |  3.6 MB  |  ogg  |  739b0a37b4db1d78
+hex-a-hop/data/sound-builder-nonfree.ogg  |  25 KB  |  ogg  |  40ad05f94b03bcb1
+hex-a-hop/data/sound-collapse-nonfree.ogg  |  8 KB  |  ogg  |  dcf97b4987263e30
+hex-a-hop/data/sound-crack.ogg  |  46 KB  |  ogg  |  3397888cca436bcb
+hex-a-hop/data/sound-death.ogg  |  18 KB  |  ogg  |  a30d752ef1d21e16
+hex-a-hop/data/sound-explode-big.ogg  |  31 KB  |  ogg  |  820939f07bcb17ad
+hex-a-hop/data/sound-explode-small.ogg  |  23 KB  |  ogg  |  b072b81932ae45dd
+hex-a-hop/data/sound-floater-enter.ogg  |  40 KB  |  ogg  |  8e8ccbee05b1d1ed
+hex-a-hop/data/sound-found-antiice-nonfree.ogg  |  14 KB  |  ogg  |  d76f83da08857c2f
+hex-a-hop/data/sound-found-jump-nonfree.ogg  |  15 KB  |  ogg  |  1299167f7fe76fd8
+hex-a-hop/data/sound-ice.ogg  |  8 KB  |  ogg  |  22cc5f5cfd0de314
+hex-a-hop/data/sound-laser.ogg  |  18 KB  |  ogg  |  d7b780841fc97535
+hex-a-hop/data/sound-lift-down-nonfree.ogg  |  37 KB  |  ogg  |  54dcce07e9788442
+hex-a-hop/data/sound-lift-up-nonfree.ogg  |  23 KB  |  ogg  |  5a1887c3a0c3f4a1
+hex-a-hop/data/sound-spinner-nonfree.ogg  |  20 KB  |  ogg  |  184d527197d155a0
+hex-a-hop/data/sound-trampoline.ogg  |  17 KB  |  ogg  |  794c5b6eb8ca3631
+hex-a-hop/data/sound-used-antiice.ogg  |  27 KB  |  ogg  |  48e5d955db0b5b33
+hex-a-hop/data/sound-used-jump.ogg  |  17 KB  |  ogg  |  eab9e4e15f3e1838
+hex-a-hop/data/sound-win.ogg  |  31 KB  |  ogg  |  e0d8a9b17c15b975
+hex-a-hop/data/tiles.dat  |  116 KB  |  dat  |  450448ec1216dc21
+hex-a-hop/data/tiles_reflect.dat  |  35 KB  |  dat  |  a7710019e8d16e65
+hex-a-hop/data/title.dat  |  288 KB  |  dat  |  55b7d008b89ad335
+hex-a-hop/hex-a-hop  |  1.3 MB  |  program, aarch64  |  8ba776410047a692
+hex-a-hop/libs/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+hex-a-hop/libs/libSDL-1.2.so  |  278 KB  |  program, aarch64  |  a12a090f2219a9e2
+hex-a-hop/libs/libSDL-1.2.so.0  |  278 KB  |  program, aarch64  |  a12a090f2219a9e2
+hex-a-hop/libs/libSDL-1.2.so.1.2.59  |  278 KB  |  program, aarch64  |  a12a090f2219a9e2
+hex-a-hop/libs/libSDL_image-1.2.so.0  |  58 KB  |  program, aarch64  |  6544d8dec161308a
+hex-a-hop/libs/libSDL_mixer-1.2.so.0  |  186 KB  |  program, aarch64  |  c303132c30d36582
+hex-a-hop/libs/libSDL_ttf-2.0.so.0  |  26 KB  |  program, aarch64  |  3ffc118417f42cb7
+hex-a-hop/libs/libfluidsynth.so.2  |  446 KB  |  program, aarch64  |  b73e010fecf9076b
+hex-a-hop/libs/libinstpatch-1.0.so.2  |  755 KB  |  program, aarch64  |  4f9732032cf53c1a
+hex-a-hop/libs/libjack.so.0  |  292 KB  |  program, aarch64  |  d3d680f11545428b
+hex-a-hop/libs/libjbig.so.0  |  53 KB  |  program, aarch64  |  1ac901d3a8dc3d15
+hex-a-hop/libs/liblzma.so.5  |  142 KB  |  program, aarch64  |  f7cb072a4ae93a60
+hex-a-hop/libs/libmad.so.0  |  122 KB  |  program, aarch64  |  bebe6276f539c0c0
+hex-a-hop/libs/libmikmod.so.3  |  243 KB  |  program, aarch64  |  f6d652f2e4bd8907
+hex-a-hop/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+hex-a-hop/libs/libreadline.so.8  |  312 KB  |  program, aarch64  |  170e852880b40c44
+hex-a-hop/libs/libtiff.so.5  |  482 KB  |  program, aarch64  |  f377321629192ad0
+hex-a-hop/libs/libtinfo.so.6  |  183 KB  |  program, aarch64  |  0f7959c5e83412fd
+hex-a-hop/libs/libwebp.so.6  |  314 KB  |  program, aarch64  |  d215bc3d2d6450f0
+hex-a-hop/libs/libzstd.so.1  |  578 KB  |  program, aarch64  |  2b6c1b1fedc02c64

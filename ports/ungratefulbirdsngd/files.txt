@@ -1,0 +1,14 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+ungratefulbirdsngd/game.apk  |  4.2 MB  |  archive of 4 files  |  c1c3299c843bb53c
+ungratefulbirdsngd/game.apk > assets/portrait_splash.png  |  20 KB  |  png  |  41d4675db796874e
+ungratefulbirdsngd/game.apk > assets/splash.png  |  14 KB  |  png  |  6d8340c5fa35ee79
+ungratefulbirdsngd/game.apk > lib/arm64-v8a/libc++_shared.so  |  1003 KB  |  program, aarch64  |  28e7a3a306d7fc22
+ungratefulbirdsngd/game.apk > lib/arm64-v8a/libyoyo.so  |  11.6 MB  |  program, aarch64  |  2d556eb6a8340cb2
+ungratefulbirdsngd/gamedata/splash.png  |  3 KB  |  png  |  5c8780ab954ff96c
+ungratefulbirdsngd/gmloadernext  |  714 KB  |  program, aarch64  |  2cdd59af73248d3d
+ungratefulbirdsngd/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+ungratefulbirdsngd/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+ungratefulbirdsngd/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+ungratefulbirdsngd/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+ungratefulbirdsngd/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+ungratefulbirdsngd/lib/libzip.so.5  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51

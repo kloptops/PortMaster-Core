@@ -1,0 +1,11 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+firebrimstone/bin/machismo  |  548 KB  |  program, aarch64  |  b8c95fa9529133fc
+firebrimstone/libs/libatomic.so.1  |  34 KB  |  program, aarch64  |  43bbd1594d394c83
+firebrimstone/libs/libc++.so.1  |  1.4 MB  |  program, aarch64  |  486088a508de7142
+firebrimstone/libs/libc++abi.so.1  |  357 KB  |  program, aarch64  |  652ced6202c7fbea
+firebrimstone/libs/libgl4es.so.1  |  6.4 MB  |  program, aarch64  |  8f52fe2a9b891132
+firebrimstone/libs/libluajit-5.1.so.2  |  3.0 MB  |  program, aarch64  |  bc737eee1240eced
+firebrimstone/libs/libsugar_patches_sdl2.so  |  99 KB  |  program, aarch64  |  f72c387f217e9cec
+firebrimstone/libs/libsystem_shim.so  |  109 KB  |  program, aarch64  |  db5d8c2966cbebbf
+firebrimstone/splash.png  |  20 KB  |  png  |  93ac229531c631fc
+firebrimstone/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

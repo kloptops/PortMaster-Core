@@ -1,0 +1,74 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+chocolate-keen/GAMEDATA/KEEN1/CTLPANEL.CK1  |  44 bytes  |  ck1  |  9bc7926889fc3e93
+chocolate-keen/GAMEDATA/KEEN1/EGAHEAD.CK1  |  15 KB  |  ck1  |  5f5352d8e2783aec
+chocolate-keen/GAMEDATA/KEEN1/EGALATCH.CK1  |  56 KB  |  ck1  |  628392e9d8afd6f9
+chocolate-keen/GAMEDATA/KEEN1/EGASPRIT.CK1  |  17 KB  |  ck1  |  b8afa7c64b63bea8
+chocolate-keen/GAMEDATA/KEEN1/ENDTEXT.CK1  |  902 bytes  |  ck1  |  f2f5dcf6c3b56da3
+chocolate-keen/GAMEDATA/KEEN1/FINALE.CK1  |  8 KB  |  ck1  |  4f934d78747ca82b
+chocolate-keen/GAMEDATA/KEEN1/HELPTEXT.CK1  |  2 KB  |  ck1  |  d465810f50a3110d
+chocolate-keen/GAMEDATA/KEEN1/KEEN1.EXE  |  50 KB  |  Windows program  |  8b3f829f7eeab18a
+chocolate-keen/GAMEDATA/KEEN1/LEVEL01.CK1  |  1 KB  |  ck1  |  3216a6d9c6f3c643
+chocolate-keen/GAMEDATA/KEEN1/LEVEL02.CK1  |  724 bytes  |  ck1  |  003d235b6c36462d
+chocolate-keen/GAMEDATA/KEEN1/LEVEL03.CK1  |  3 KB  |  ck1  |  f337bb077b3b0a3c
+chocolate-keen/GAMEDATA/KEEN1/LEVEL04.CK1  |  2 KB  |  ck1  |  f679c0a3de3e2db8
+chocolate-keen/GAMEDATA/KEEN1/LEVEL05.CK1  |  810 bytes  |  ck1  |  0cca5186f6854339
+chocolate-keen/GAMEDATA/KEEN1/LEVEL06.CK1  |  928 bytes  |  ck1  |  e41f628df4c7b306
+chocolate-keen/GAMEDATA/KEEN1/LEVEL07.CK1  |  6 KB  |  ck1  |  c768b9d3156b7581
+chocolate-keen/GAMEDATA/KEEN1/LEVEL08.CK1  |  3 KB  |  ck1  |  e4e5d70bf8d5bd7b
+chocolate-keen/GAMEDATA/KEEN1/LEVEL09.CK1  |  2 KB  |  ck1  |  4a4aeb19d06e6663
+chocolate-keen/GAMEDATA/KEEN1/LEVEL10.CK1  |  2 KB  |  ck1  |  8adcead150f09bd3
+chocolate-keen/GAMEDATA/KEEN1/LEVEL11.CK1  |  2 KB  |  ck1  |  b8580bbf00d91298
+chocolate-keen/GAMEDATA/KEEN1/LEVEL12.CK1  |  2 KB  |  ck1  |  6a794cad6f67013f
+chocolate-keen/GAMEDATA/KEEN1/LEVEL13.CK1  |  10 KB  |  ck1  |  dc73938ebe313859
+chocolate-keen/GAMEDATA/KEEN1/LEVEL14.CK1  |  7 KB  |  ck1  |  1219d11fa0d21b5a
+chocolate-keen/GAMEDATA/KEEN1/LEVEL15.CK1  |  2 KB  |  ck1  |  c9113bb116664088
+chocolate-keen/GAMEDATA/KEEN1/LEVEL16.CK1  |  6 KB  |  ck1  |  43e33c77d4b2bf83
+chocolate-keen/GAMEDATA/KEEN1/LEVEL80.CK1  |  6 KB  |  ck1  |  a86188084bc06bb4
+chocolate-keen/GAMEDATA/KEEN1/LEVEL81.CK1  |  758 bytes  |  ck1  |  eb6b815e6c6406c0
+chocolate-keen/GAMEDATA/KEEN1/LEVEL90.CK1  |  1 KB  |  ck1  |  6900afc98ffc76f2
+chocolate-keen/GAMEDATA/KEEN1/ORDER.FRM  |  5 KB  |  frm  |  9e7f6cde591ed250
+chocolate-keen/GAMEDATA/KEEN1/PREVIEW2.CK1  |  27 KB  |  ck1  |  6952b775fd769f56
+chocolate-keen/GAMEDATA/KEEN1/PREVIEW3.CK1  |  25 KB  |  ck1  |  efe1f4181d4623a8
+chocolate-keen/GAMEDATA/KEEN1/PREVIEWS.CK1  |  2 KB  |  ck1  |  dfe207006fb330aa
+chocolate-keen/GAMEDATA/KEEN1/SCORES.CK1  |  204 bytes  |  ck1  |  cb0cf92acb456acc
+chocolate-keen/GAMEDATA/KEEN1/SOUNDS.CK1  |  9 KB  |  ck1  |  5a9cdc1cc3e7bb3d
+chocolate-keen/GAMEDATA/KEEN1/STORYTXT.CK1  |  3 KB  |  ck1  |  662befb32445b7f2
+chocolate-keen/GAMEDATA/KEEN1/VENDOR.DOC  |  8 KB  |  doc  |  71a0ead53747ceb2
+chocolate-keen/GAMEDATA/KEEN1/keen1.ico  |  768 bytes  |  ico  |  faab5e20f3aa997f
+chocolate-keen/GAMEDATA/KEEN2/CTLPANEL.CK2  |  44 bytes  |  ck2  |  9bc7926889fc3e93
+chocolate-keen/GAMEDATA/KEEN2/keen2.ico  |  768 bytes  |  ico  |  c6b15ebfd2f0b1e5
+chocolate-keen/GAMEDATA/KEEN3/CTLPANEL.CK3  |  44 bytes  |  ck3  |  9bc7926889fc3e93
+chocolate-keen/GAMEDATA/KEEN3/keen3.ico  |  768 bytes  |  ico  |  7cb589769461f149
+chocolate-keen/chocolate-keen.aarch64  |  419 KB  |  program, aarch64  |  631d5a2a86c0a261
+chocolate-keen/chocolate-keen.x86_64  |  402 KB  |  program, x86_64  |  31d0315635c13c5e
+chocolate-keen/chocolatekeensrc.7z  |  800 KB  |  archive of 222 files  |  0de08bed735e10fb
+chocolate-keen/chocolatekeensrc.7z > build/emscripten/build_emscripten.sh  |  130 bytes  |  script  |  1b5df220c55dce0a
+chocolate-keen/chocolatekeensrc.7z > build/linux/build_linux.sh  |  75 bytes  |  script  |  6bff275963ea4baf
+chocolate-keen/chocolatekeensrc.7z > build/mingw/build_mingw-w64.sh  |  670 bytes  |  script  |  775bbc7899188d86
+chocolate-keen/chocolatekeensrc.7z > build/mingw/build_mingw32.sh  |  668 bytes  |  script  |  b09d1699966939f3
+chocolate-keen/chocolatekeensrc.7z > build/vita/build_vita.sh  |  383 bytes  |  script  |  4d3f2e4abf2cb805
+chocolate-keen/chocolatekeensrc.7z > data/GAMEDATA/KEEN1/KEEN1.EXE  |  50 KB  |  Windows program  |  8b3f829f7eeab18a
+chocolate-keen/chocolatekeensrc.7z > docs/legacy/readme/filesystem_handling.odt  |  32 KB  |  archive of 9 files  |  0e1d1bb650bf504b
+chocolate-keen/chocolatekeensrc.7z > docs/legacy/readme/filesystem_handling.odt > mimetype  |  39 bytes  |  data  |  714dbe370b0a7063
+chocolate-keen/chocolatekeensrc.7z > docs/legacy/readme/filesystem_handling.odt > meta.xml  |  1 KB  |  xml  |  d6de1554e293b42a
+chocolate-keen/chocolatekeensrc.7z > docs/legacy/readme/filesystem_handling.odt > settings.xml  |  9 KB  |  xml  |  1dc0d8b33e48a7e1
+chocolate-keen/chocolatekeensrc.7z > docs/legacy/readme/filesystem_handling.odt > content.xml  |  28 KB  |  xml  |  7397857fb7de8344
+chocolate-keen/chocolatekeensrc.7z > docs/legacy/readme/filesystem_handling.odt > Thumbnails/thumbnail.png  |  22 KB  |  png  |  80e0ad1d621aaa5a
+chocolate-keen/chocolatekeensrc.7z > docs/legacy/readme/filesystem_handling.odt > manifest.rdf  |  899 bytes  |  rdf  |  aeb297984b26a30b
+chocolate-keen/chocolatekeensrc.7z > docs/legacy/readme/filesystem_handling.odt > Configurations2/accelerator/current.xml  |  0 bytes  |  xml  |  e3b0c44298fc1c14
+chocolate-keen/chocolatekeensrc.7z > docs/legacy/readme/filesystem_handling.odt > styles.xml  |  11 KB  |  xml  |  f2b5e312f2043b7e
+chocolate-keen/chocolatekeensrc.7z > docs/legacy/readme/filesystem_handling.odt > META-INF/manifest.xml  |  1 KB  |  xml  |  9f0f7b3a6ab6f956
+chocolate-keen/chocolatekeensrc.7z > docs/legacy/readme/networking_downloader.odt  |  14 KB  |  archive of 9 files  |  070408496374acf2
+chocolate-keen/chocolatekeensrc.7z > docs/legacy/readme/networking_downloader.odt > mimetype  |  39 bytes  |  data  |  714dbe370b0a7063
+chocolate-keen/chocolatekeensrc.7z > docs/legacy/readme/networking_downloader.odt > meta.xml  |  1 KB  |  xml  |  d1001758054bbaae
+chocolate-keen/chocolatekeensrc.7z > docs/legacy/readme/networking_downloader.odt > settings.xml  |  9 KB  |  xml  |  051ca5e60e73a298
+chocolate-keen/chocolatekeensrc.7z > docs/legacy/readme/networking_downloader.odt > content.xml  |  8 KB  |  xml  |  cc20db858d466491
+chocolate-keen/chocolatekeensrc.7z > docs/legacy/readme/networking_downloader.odt > Thumbnails/thumbnail.png  |  6 KB  |  png  |  0adb9205351bc516
+chocolate-keen/chocolatekeensrc.7z > docs/legacy/readme/networking_downloader.odt > manifest.rdf  |  899 bytes  |  rdf  |  aeb297984b26a30b
+chocolate-keen/chocolatekeensrc.7z > docs/legacy/readme/networking_downloader.odt > Configurations2/accelerator/current.xml  |  0 bytes  |  xml  |  e3b0c44298fc1c14
+chocolate-keen/chocolatekeensrc.7z > docs/legacy/readme/networking_downloader.odt > styles.xml  |  12 KB  |  xml  |  03a32f676b447cef
+chocolate-keen/chocolatekeensrc.7z > docs/legacy/readme/networking_downloader.odt > META-INF/manifest.xml  |  1 KB  |  xml  |  9f0f7b3a6ab6f956
+chocolate-keen/chocolatekeensrc.7z > scripts/ci-local.sh  |  204 bytes  |  script  |  b7c196f5da4d60e2
+chocolate-keen/k1.png  |  4 KB  |  png  |  d4b440c2e9e5f147
+chocolate-keen/k2.png  |  9 KB  |  png  |  8ab93229abaf8185
+chocolate-keen/k3.png  |  10 KB  |  png  |  d3b9791ff315504f

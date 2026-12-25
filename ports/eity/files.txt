@@ -1,0 +1,49 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+eity/Eity/assets/Arimo-Bold.ttf  |  429 KB  |  ttf  |  0a1502023046ac0d
+eity/Eity/assets/ButtonHit.wav  |  106 KB  |  wav  |  110795253155003b
+eity/Eity/assets/ButtonOver.wav  |  8 KB  |  wav  |  7a321801596866aa
+eity/Eity/assets/Eity.mp3  |  6.9 MB  |  mp3  |  f4b519d4d7ae141f
+eity/Eity/assets/Eity_icon.ico  |  102 KB  |  ico  |  1224c9a182f94b91
+eity/Eity/assets/Eity_icon.png  |  8 KB  |  png  |  6f612ab974f51401
+eity/Eity/assets/HolderTick.wav  |  149 KB  |  wav  |  4f6e0f9a1e62ee46
+eity/Eity/assets/MainBG.jpg  |  268 KB  |  jpg  |  621d12b0f2f7fcc5
+eity/Eity/assets/MainBG2.jpg  |  1.2 MB  |  jpg  |  aa88ed28a1fb321e
+eity/Eity/assets/MainBG3.jpg  |  1.8 MB  |  jpg  |  e19029d92a39c7de
+eity/Eity/assets/MainBG4.jpg  |  1.3 MB  |  jpg  |  c93bd90bb1b33cd6
+eity/Eity/assets/Notification.mp3  |  22 KB  |  mp3  |  d5541c353700751f
+eity/Eity/assets/Scroll.wav  |  14 KB  |  wav  |  f25d0102237205a9
+eity/Eity/assets/hit.wav  |  28 KB  |  wav  |  473f44c4a4cea5f4
+eity/Eity/assets/menu-snow.png  |  3 KB  |  png  |  62c437bd213b367e
+eity/Eity/assets/menu-snow2.png  |  21 KB  |  png  |  eec751df199a7702
+eity/Eity/assets/menu-snow3.png  |  16 KB  |  png  |  477d13f278a08913
+eity/Eity/assets/miss.wav  |  607 KB  |  wav  |  13ae4fe0d665752a
+eity/Eity/assets/roboto.ttf  |  159 KB  |  ttf  |  ef2ab0e402d5cb9d
+eity/Eity/assets/slider.wav  |  66 KB  |  wav  |  5cc2555d5b8545d5
+eity/Eity/assets/verse_one_bgmusic.mp3  |  3.8 MB  |  mp3  |  ae4969c8ed8b82da
+eity/Eity/discord-rpc.dll  |  382 KB  |  Windows program  |  fc9088ee10fca61d
+eity/Eity/left_ptr.png  |  252 bytes  |  png  |  13524997504680a6
+eity/Eity/maps/Cold Green Eyes/bg.jpg  |  485 KB  |  jpg  |  7efdceeb036f4913
+eity/Eity/maps/Cold Green Eyes/song.mp3  |  3.1 MB  |  mp3  |  92c34746346fee0a
+eity/Eity/maps/Elaman koulu/bg.png  |  286 KB  |  png  |  77f562011deba4b4
+eity/Eity/maps/Elaman koulu/song.mp3  |  3.0 MB  |  mp3  |  2c75223a92014654
+eity/Eity/maps/FREEDOM DiVE/bg.jpg  |  237 KB  |  jpg  |  4967059a0c3415d2
+eity/Eity/maps/FREEDOM DiVE/song.mp3  |  6.3 MB  |  mp3  |  c8409bc83da0d6d0
+eity/Eity/maps/Highscore/bg.png  |  891 KB  |  png  |  97f4955d547272b3
+eity/Eity/maps/Highscore/song.mp3  |  5.9 MB  |  mp3  |  24494ac291037694
+eity/Eity/maps/Paradigm Shift/bg.jpg  |  539 KB  |  jpg  |  804086035a3450fa
+eity/Eity/maps/Paradigm Shift/song.mp3  |  5.8 MB  |  mp3  |  06588b3204c635c3
+eity/Eity/maps/Prayer Blue/bg.jpg  |  580 KB  |  jpg  |  65f3decb8010f8c7
+eity/Eity/maps/Prayer Blue/song.mp3  |  2.2 MB  |  mp3  |  7d18bb4109944e89
+eity/Eity/maps/Shelter/bg.jpg  |  759 KB  |  jpg  |  4019eac79c1f0920
+eity/Eity/maps/Shelter/bg2.jpg  |  515 KB  |  jpg  |  7c287e79c790828b
+eity/Eity/maps/Shelter/bg3.jpg  |  710 KB  |  jpg  |  60612dc1929d1a4b
+eity/Eity/maps/Shelter/song.mp3  |  2.7 MB  |  mp3  |  f8a83b3b6518ffd3
+eity/Eity/maps/Stella-rium/bg.jpg  |  752 KB  |  jpg  |  15dd5986adfa2ab9
+eity/Eity/maps/Stella-rium/song.mp3  |  2.1 MB  |  mp3  |  5578db3edae9312d
+eity/Eity/maps/Template/bg.jpg  |  13 KB  |  jpg  |  91ecd28ea5667d8e
+eity/Eity/maps/The Pressure/bg.jpg  |  298 KB  |  jpg  |  503378a9fe905c0d
+eity/Eity/maps/The Pressure/song.mp3  |  1.3 MB  |  mp3  |  df64fff67f8a0af2
+eity/Eity/maps/Virtual Paradise/bg.jpg  |  1.9 MB  |  jpg  |  213b3b2ae6f1cd73
+eity/Eity/maps/Virtual Paradise/song.mp3  |  2.3 MB  |  mp3  |  80ebe50a48394cac
+eity/Eity/maps/Yumeiro Parade/bg.jpg  |  406 KB  |  jpg  |  d6c1d79afc51eb46
+eity/Eity/maps/Yumeiro Parade/song.mp3  |  5.6 MB  |  mp3  |  ef05df45636a798e

@@ -1,0 +1,7 @@
+{
+  "name": "PMJS v1",
+  "default": "aarch64",
+  "arch": [
+    "aarch64"
+  ]
+}

@@ -1,0 +1,16 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+ppengui/gamedata/data.win  |  3.1 MB  |  win  |  e1a987b2c2e9c68b
+ppengui/gamedata/license.png  |  234 KB  |  png  |  facbfd77fbdbd929
+ppengui/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+ppengui/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+ppengui/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+ppengui/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+ppengui/ppengui.apk  |  6.9 MB  |  archive of 8 files  |  9931fc3202019765
+ppengui/ppengui.apk > AndroidManifest.xml  |  6 KB  |  xml  |  bcbd96fd8b26f0b7
+ppengui/ppengui.apk > assets/splash.png  |  48 KB  |  png  |  79322a8fe4ac6ccd
+ppengui/ppengui.apk > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  27e29db36ef5010c
+ppengui/ppengui.apk > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  8d744035e6f8ca7e
+ppengui/ppengui.apk > lib/armeabi-v7a/libyoyo.so  |  5.7 MB  |  program, armhf  |  3f004618ed22a234
+ppengui/ppengui.apk > assets/msTitle.ogg  |  1.4 MB  |  ogg  |  5413beba4c1e9e6e
+ppengui/ppengui.apk > assets/msPause.ogg  |  1.5 MB  |  ogg  |  b181399ae52a9dc3
+ppengui/ppengui.apk > assets/msGame.ogg  |  1.5 MB  |  ogg  |  218079c9ed26e4fa

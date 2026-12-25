@@ -1,0 +1,31 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+Half-Life/binaries/bshift/cl_dlls/client_arm64.so  |  400 KB  |  program, aarch64  |  a86829250c20f177
+Half-Life/binaries/bshift/cl_dlls/client_armv7hf.so  |  2.5 MB  |  program, armhf  |  8d51c5ec7720a39a
+Half-Life/binaries/bshift/dlls/bshift_arm64.so  |  1.8 MB  |  program, aarch64  |  0254d7875e565bd5
+Half-Life/binaries/bshift/dlls/bshift_armv7hf.so  |  7.6 MB  |  program, armhf  |  2918aa66ea558880
+Half-Life/binaries/bshift/liblist.gam  |  351 bytes  |  gam  |  504ee2345c1cf668
+Half-Life/binaries/gearbox/cl_dlls/client_arm64.so  |  476 KB  |  program, aarch64  |  f42c91a77b059f7a
+Half-Life/binaries/gearbox/cl_dlls/client_armv7hf.so  |  3.0 MB  |  program, armhf  |  6f78767ed1da4632
+Half-Life/binaries/gearbox/dlls/opfor_arm64.so  |  2.5 MB  |  program, aarch64  |  953bcc987abcc3f8
+Half-Life/binaries/gearbox/dlls/opfor_armv7hf.so  |  10.8 MB  |  program, armhf  |  6d692cb72b0da4e8
+Half-Life/binaries/gearbox/liblist.gam  |  284 bytes  |  gam  |  7892ddc19df7f581
+Half-Life/binaries/valve/cl_dlls/client_arm64.so  |  408 KB  |  program, aarch64  |  6b4008667300e4be
+Half-Life/binaries/valve/cl_dlls/client_armv7hf.so  |  2.5 MB  |  program, armhf  |  aaf1c2cf66040f17
+Half-Life/binaries/valve/dlls/hl_arm64.so  |  1.8 MB  |  program, aarch64  |  a1ae227cc7bb9de2
+Half-Life/binaries/valve/dlls/hl_armv7hf.so  |  7.6 MB  |  program, armhf  |  a1ae9cb8dceba1f5
+Half-Life/binaries/valve/extras.pk3  |  2.7 MB  |  archive of 127 files  |  ed00fec160cc99cf
+Half-Life/binaries/valve/liblist.gam  |  297 bytes  |  gam  |  26dd30cb4a4c7156
+Half-Life/libs.aarch64/filesystem_stdio.so  |  135 KB  |  program, aarch64  |  30d4739e53df0fd6
+Half-Life/libs.aarch64/libmenu.so  |  536 KB  |  program, aarch64  |  a2d6352df681309f
+Half-Life/libs.aarch64/libref_gl.so  |  296 KB  |  program, aarch64  |  01f2307f688241bd
+Half-Life/libs.aarch64/libref_gles2.so  |  380 KB  |  program, aarch64  |  a9a35374c6d993e8
+Half-Life/libs.aarch64/libref_soft.so  |  267 KB  |  program, aarch64  |  fa2f6541f615eb1e
+Half-Life/libs.aarch64/libxash.so  |  1.6 MB  |  program, aarch64  |  9a8d757def229df2
+Half-Life/libs.armhf/filesystem_stdio.so  |  553 KB  |  program, armhf  |  1d8b221e40f73fa7
+Half-Life/libs.armhf/libmenu.so  |  4.3 MB  |  program, armhf  |  629fc1602baa5006
+Half-Life/libs.armhf/libref_gl.so  |  1.4 MB  |  program, armhf  |  58fd60183f0bacc3
+Half-Life/libs.armhf/libref_gles2.so  |  1.7 MB  |  program, armhf  |  edc4ede182131913
+Half-Life/libs.armhf/libref_soft.so  |  1.3 MB  |  program, armhf  |  30decc23a07e5182
+Half-Life/libs.armhf/libxash.so  |  8.7 MB  |  program, armhf  |  92ff93af147e0288
+Half-Life/xash3d.aarch64  |  10 KB  |  program, aarch64  |  82f52734f77734a6
+Half-Life/xash3d.armhf  |  22 KB  |  program, armhf  |  9561123d3177af1b

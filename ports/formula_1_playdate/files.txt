@@ -1,0 +1,17 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+formula_1_playdate/Source1/images/background.png  |  58 KB  |  png  |  209219cff3492d7f
+formula_1_playdate/Source1/images/enemy.png  |  8 KB  |  png  |  4344e616e81d1cb4
+formula_1_playdate/Source1/images/lcdfont-table-8-8.png  |  7 KB  |  png  |  14978d812bd753b0
+formula_1_playdate/Source1/images/player.png  |  8 KB  |  png  |  0b8f8dbcae7ccb78
+formula_1_playdate/System/Fonts/Asheville-Sans-14-Light.ttf  |  47 KB  |  ttf  |  6bc250e1a19cd8e9
+formula_1_playdate/System/Fonts/Roobert-10-Bold.ttf  |  11 KB  |  ttf  |  0c277c45054a72cf
+formula_1_playdate/game.aarch64  |  372 KB  |  program, aarch64  |  4346afb57dbf302e
+formula_1_playdate/game.armhf  |  286 KB  |  program, armhf  |  096c174c52e6e512
+formula_1_playdate/images/background.png  |  24 KB  |  png  |  1ed3391b14d2d247
+formula_1_playdate/images/bigfont-table-24-24.png  |  2 KB  |  png  |  7d89c6b683d40791
+formula_1_playdate/images/enemy.png  |  9 KB  |  png  |  97febc9686fcdc32
+formula_1_playdate/images/lcdfont-table-8-8.png  |  7 KB  |  png  |  99afefa891f6daea
+formula_1_playdate/images/player.png  |  9 KB  |  png  |  4113c913705149f6
+formula_1_playdate/libs.aarch64/libSDL2_mixer-2.0.so.0  |  1.9 MB  |  program, aarch64  |  ee9034fbc97b1a99
+formula_1_playdate/sound/crash.wav  |  151 KB  |  wav  |  44ecd7e97f46e458
+formula_1_playdate/sound/tick.wav  |  592 bytes  |  wav  |  526cfed30de5ea56

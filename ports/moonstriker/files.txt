@@ -1,0 +1,12 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+moonstriker/gmloadernext.aarch64  |  919 KB  |  program, aarch64  |  9ac0463a4fa4f73c
+moonstriker/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+moonstriker/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+moonstriker/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+moonstriker/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+moonstriker/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+moonstriker/lib/libzip.so.4  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+moonstriker/moonstriker.port  |  2.2 MB  |  archive of 1 file  |  8aaaefabafe064c8
+moonstriker/moonstriker.port > lib/arm64-v8a/libyoyo.so  |  5.7 MB  |  program, aarch64  |  c271c3616a336ae1
+moonstriker/tools/7zzs  |  3.0 MB  |  program, aarch64  |  2b8bd8073b0d4327
+moonstriker/tools/patchms.xdelta  |  20 KB  |  xdelta  |  653de5c083734ff7

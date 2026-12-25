@@ -1,0 +1,166 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+VVVVVV/VVVVVV  |  2.7 MB  |  program, aarch64  |  c6a0aac1f25ead19
+VVVVVV/data.zip  |  58.6 MB  |  archive of 69 files  |  6fae3cdec06062d0
+VVVVVV/data.zip > VVVVVV.png  |  87 KB  |  png  |  f56b318a4e27d209
+VVVVVV/data.zip > graphics/covered.png  |  195 bytes  |  png  |  4c8f1d53138040e6
+VVVVVV/data.zip > graphics/elephant.png  |  5 KB  |  png  |  cf6c2c8d2413d458
+VVVVVV/data.zip > graphics/ending.png  |  14 KB  |  png  |  95a91e77571e66d1
+VVVVVV/data.zip > graphics/entcolours.png  |  11 KB  |  png  |  ac792a909b709bfc
+VVVVVV/data.zip > graphics/flipgamecomplete.png  |  538 bytes  |  png  |  8af1657b3de2c7a8
+VVVVVV/data.zip > graphics/fliplevelcomplete.png  |  531 bytes  |  png  |  0a7486120eadff10
+VVVVVV/data.zip > graphics/flipsprites.png  |  21 KB  |  png  |  0d7e967b47bd40cc
+VVVVVV/data.zip > graphics/font.png  |  2 KB  |  png  |  ce3493af6af3ee42
+VVVVVV/data.zip > graphics/fontmask.png  |  3 KB  |  png  |  b650e92a89ad2820
+VVVVVV/data.zip > graphics/gamecomplete.png  |  517 bytes  |  png  |  174b667bcf84395c
+VVVVVV/data.zip > graphics/levelcomplete.png  |  536 bytes  |  png  |  f1d6b5546cbf38b9
+VVVVVV/data.zip > graphics/minimap.png  |  5 KB  |  png  |  d65833225a2c17aa
+VVVVVV/data.zip > graphics/site.png  |  3 KB  |  png  |  0e3177a55c130583
+VVVVVV/data.zip > graphics/site2.png  |  342 bytes  |  png  |  7d36b66a7a934a13
+VVVVVV/data.zip > graphics/site3.png  |  331 bytes  |  png  |  b7c62e02b9931942
+VVVVVV/data.zip > graphics/site4.png  |  445 bytes  |  png  |  19a2d075f7bf518f
+VVVVVV/data.zip > graphics/sprites.png  |  25 KB  |  png  |  942d3862473fd9ac
+VVVVVV/data.zip > graphics/teleporter.png  |  8 KB  |  png  |  a3e94c2200743cb6
+VVVVVV/data.zip > graphics/tiles.png  |  29 KB  |  png  |  ffadea2819cedbd9
+VVVVVV/data.zip > graphics/tiles2.png  |  24 KB  |  png  |  3beb5141720497ce
+VVVVVV/data.zip > graphics/tiles3.png  |  14 KB  |  png  |  e3e2b97119ed59c0
+VVVVVV/data.zip > levels/333333_easy.vvvvvv  |  752 KB  |  vvvvvv  |  c9744fa92dfa0ef1
+VVVVVV/data.zip > levels/4kvvvv.vvvvvv  |  307 KB  |  vvvvvv  |  e1ce60ed55fb5241
+VVVVVV/data.zip > levels/a_new_dimension.vvvvvv  |  1.5 MB  |  vvvvvv  |  0fdade37ed7a4bc2
+VVVVVV/data.zip > levels/linewrap.vvvvvv  |  380 KB  |  vvvvvv  |  79d57b72b8624fe3
+VVVVVV/data.zip > levels/pyramid.vvvvvv  |  336 KB  |  vvvvvv  |  ae5efa943c7155b6
+VVVVVV/data.zip > levels/quantumtunnel12.vvvvvv  |  261 KB  |  vvvvvv  |  f7129bd79a0bbb01
+VVVVVV/data.zip > levels/roadtrip.vvvvvv  |  364 KB  |  vvvvvv  |  9b9b74eb30b51126
+VVVVVV/data.zip > levels/seasons.vvvvvv  |  190 KB  |  vvvvvv  |  cd2698e87c20a911
+VVVVVV/data.zip > levels/soulsearching.vvvvvv  |  331 KB  |  vvvvvv  |  5bbb0697e81a4776
+VVVVVV/data.zip > levels/the_dual_challenge.vvvvvv  |  261 KB  |  vvvvvv  |  b48d998f26f6e5d1
+VVVVVV/data.zip > levels/towerofpower.vvvvvv  |  658 KB  |  vvvvvv  |  00fc51cab9c34385
+VVVVVV/data.zip > levels/variationventure.vvvvvv  |  205 KB  |  vvvvvv  |  c76ce61529752b5a
+VVVVVV/data.zip > levels/varietyshow.vvvvvv  |  201 KB  |  vvvvvv  |  2781d2ba10dc0507
+VVVVVV/data.zip > levels/vertexvortex.vvvvvv  |  270 KB  |  vvvvvv  |  62a0277f4f24b645
+VVVVVV/data.zip > levels/vertiginousviridian.vvvvvv  |  469 KB  |  vvvvvv  |  92151d7eb8bbdf25
+VVVVVV/data.zip > levels/victuals.vvvvvv  |  189 KB  |  vvvvvv  |  4006a3144cfeca74
+VVVVVV/data.zip > levels/vvvvvvgoldenspiral.vvvvvv  |  361 KB  |  vvvvvv  |  caa555dc21078886
+VVVVVV/data.zip > sounds/blip.wav  |  7 KB  |  wav  |  ce1a0bfb2654484d
+VVVVVV/data.zip > sounds/blip2.wav  |  47 KB  |  wav  |  7589057eeb7a0eab
+VVVVVV/data.zip > sounds/coin.wav  |  26 KB  |  wav  |  edc0f939bc726836
+VVVVVV/data.zip > sounds/combine.wav  |  152 KB  |  wav  |  f6f99c1b2a5ec7d7
+VVVVVV/data.zip > sounds/countdown.wav  |  11 KB  |  wav  |  3c3221cc924c5bad
+VVVVVV/data.zip > sounds/crash.wav  |  54 KB  |  wav  |  c6906b3dee7c0866
+VVVVVV/data.zip > sounds/crashing.wav  |  39 KB  |  wav  |  eb5767a27941793f
+VVVVVV/data.zip > sounds/crew1.wav  |  10 KB  |  wav  |  b29ac0434524febf
+VVVVVV/data.zip > sounds/crew2.wav  |  10 KB  |  wav  |  5cdbea1f4f3e0352
+VVVVVV/data.zip > sounds/crew3.wav  |  10 KB  |  wav  |  19bbfa4fcaee0c3f
+VVVVVV/data.zip > sounds/crew4.wav  |  10 KB  |  wav  |  dc1715596edaedca
+VVVVVV/data.zip > sounds/crew5.wav  |  10 KB  |  wav  |  3e474bdbcbe6ab86
+VVVVVV/data.zip > sounds/crew6.wav  |  10 KB  |  wav  |  836413afae1e4c36
+VVVVVV/data.zip > sounds/crumble.wav  |  6 KB  |  wav  |  6d5c106f84508e37
+VVVVVV/data.zip > sounds/gamesaved.wav  |  37 KB  |  wav  |  07a777d08c350bad
+VVVVVV/data.zip > sounds/go.wav  |  82 KB  |  wav  |  8c2940c7f44e1717
+VVVVVV/data.zip > sounds/hurt.wav  |  55 KB  |  wav  |  25ee819a702b595a
+VVVVVV/data.zip > sounds/jump.wav  |  8 KB  |  wav  |  17b51ffd5051ebf6
+VVVVVV/data.zip > sounds/jump2.wav  |  8 KB  |  wav  |  595a51fcd3b96c3e
+VVVVVV/data.zip > sounds/newrecord.wav  |  49 KB  |  wav  |  88d7be6d9b4d3a03
+VVVVVV/data.zip > sounds/preteleport.wav  |  33 KB  |  wav  |  5fc63ebc3a125ff0
+VVVVVV/data.zip > sounds/rescue.wav  |  751 KB  |  wav  |  54678a2ce66f727a
+VVVVVV/data.zip > sounds/save.wav  |  19 KB  |  wav  |  6c36ba7525373ae2
+VVVVVV/data.zip > sounds/souleyeminijingle.wav  |  534 KB  |  wav  |  c0c575295920cac9
+VVVVVV/data.zip > sounds/teleport.wav  |  130 KB  |  wav  |  09cc4eb2a978e573
+VVVVVV/data.zip > sounds/terminal.wav  |  8 KB  |  wav  |  2614f7ea95cc3003
+VVVVVV/data.zip > sounds/trinket.wav  |  46 KB  |  wav  |  77cfa9f4e6346526
+VVVVVV/data.zip > sounds/trophy.wav  |  37 KB  |  wav  |  3a25893f933bf67a
+VVVVVV/data.zip > sounds/vanish.wav  |  14 KB  |  wav  |  31a2dc51c9778363
+VVVVVV/data.zip > vvvvvvmusic.vvv  |  58.8 MB  |  vvv  |  74e3487dcc74978f
+VVVVVV/fonts/buttons_10x10.fontmeta  |  330 bytes  |  fontmeta  |  228cde43c43144e8
+VVVVVV/fonts/buttons_10x10.png  |  2 KB  |  png  |  e712811c80f6c8ea
+VVVVVV/fonts/buttons_12x12.fontmeta  |  330 bytes  |  fontmeta  |  cd526c7e6c15ce1f
+VVVVVV/fonts/buttons_12x12.png  |  3 KB  |  png  |  c713f62171e54dda
+VVVVVV/fonts/buttons_8x8.fontmeta  |  328 bytes  |  fontmeta  |  49345942d0b331d9
+VVVVVV/fonts/buttons_8x8.png  |  2 KB  |  png  |  e73c43394b2187f2
+VVVVVV/fonts/font.fontmeta  |  4 KB  |  fontmeta  |  cbb4bf67a76a98d4
+VVVVVV/fonts/font.png  |  4 KB  |  png  |  0b7350b54ace3ccc
+VVVVVV/fonts/font_ar.fontmeta  |  620 bytes  |  fontmeta  |  58e17e4a7150579d
+VVVVVV/fonts/font_ar.png  |  3 KB  |  png  |  53032e106a8698a5
+VVVVVV/fonts/font_ja.fontmeta  |  183 KB  |  fontmeta  |  77454a3253464f1f
+VVVVVV/fonts/font_ja.png  |  67 KB  |  png  |  05ec447cf4f9738f
+VVVVVV/fonts/font_ko.fontmeta  |  184 KB  |  fontmeta  |  8db737501309749c
+VVVVVV/fonts/font_ko.png  |  94 KB  |  png  |  3b2b57c510927fa3
+VVVVVV/fonts/font_sc.fontmeta  |  145 KB  |  fontmeta  |  f45158e2eb4691fc
+VVVVVV/fonts/font_sc.png  |  239 KB  |  png  |  7bd25370679c1c67
+VVVVVV/fonts/font_tc.fontmeta  |  145 KB  |  fontmeta  |  1c40f25d98fa8c51
+VVVVVV/fonts/font_tc.png  |  239 KB  |  png  |  12d4224d91ef9997
+VVVVVV/lang/ar/cutscenes.xml  |  100 KB  |  xml  |  cb4e9ab20130ca19
+VVVVVV/lang/ar/graphics/flipsprites.png  |  2 KB  |  png  |  6c97c5a6e06abd79
+VVVVVV/lang/ar/graphics/sprites.png  |  2 KB  |  png  |  c358647300f8d044
+VVVVVV/lang/ar/strings.xml  |  128 KB  |  xml  |  a7e366d24e1cc4b6
+VVVVVV/lang/ca/graphics/flipsprites.png  |  2 KB  |  png  |  83a0271fd7fafbc2
+VVVVVV/lang/ca/graphics/sprites.png  |  2 KB  |  png  |  c919bd00e950a460
+VVVVVV/lang/ca/strings.xml  |  111 KB  |  xml  |  5e30016d2a32b360
+VVVVVV/lang/cy/graphics/flipsprites.png  |  2 KB  |  png  |  8ac36406d3f411b9
+VVVVVV/lang/cy/graphics/sprites.png  |  2 KB  |  png  |  a11f8b4b2e1bdf8d
+VVVVVV/lang/cy/strings.xml  |  111 KB  |  xml  |  21d649fa047e487f
+VVVVVV/lang/de/graphics/flipsprites.png  |  2 KB  |  png  |  5d71b872854b4606
+VVVVVV/lang/de/graphics/sprites.png  |  2 KB  |  png  |  d8bdf861034285fa
+VVVVVV/lang/de/strings.xml  |  110 KB  |  xml  |  94feb89395106be6
+VVVVVV/lang/eo/graphics/flipsprites.png  |  2 KB  |  png  |  ed50c36ec85eb931
+VVVVVV/lang/eo/graphics/sprites.png  |  2 KB  |  png  |  743a7f66229f6663
+VVVVVV/lang/eo/strings.xml  |  109 KB  |  xml  |  61826e55b4eaa259
+VVVVVV/lang/es/graphics/flipsprites.png  |  2 KB  |  png  |  8487db3c112f064f
+VVVVVV/lang/es/graphics/sprites.png  |  2 KB  |  png  |  57287cca8abaa585
+VVVVVV/lang/es/strings.xml  |  111 KB  |  xml  |  6ffe9a2f68f92189
+VVVVVV/lang/es_419/graphics/flipsprites.png  |  2 KB  |  png  |  8487db3c112f064f
+VVVVVV/lang/es_419/graphics/sprites.png  |  2 KB  |  png  |  57287cca8abaa585
+VVVVVV/lang/es_419/strings.xml  |  111 KB  |  xml  |  ce9a8d8ca263e544
+VVVVVV/lang/es_AR/graphics/flipsprites.png  |  2 KB  |  png  |  8487db3c112f064f
+VVVVVV/lang/es_AR/graphics/sprites.png  |  2 KB  |  png  |  57287cca8abaa585
+VVVVVV/lang/es_AR/strings.xml  |  111 KB  |  xml  |  6e3d62b3e7ae0d3e
+VVVVVV/lang/fr/graphics/flipsprites.png  |  2 KB  |  png  |  6aec58f6b8d233a0
+VVVVVV/lang/fr/graphics/sprites.png  |  2 KB  |  png  |  399f87dfba79a66f
+VVVVVV/lang/fr/strings.xml  |  112 KB  |  xml  |  ec1d6003ed15b6cd
+VVVVVV/lang/ga/graphics/flipsprites.png  |  2 KB  |  png  |  c54e8e23be8a2d52
+VVVVVV/lang/ga/graphics/sprites.png  |  2 KB  |  png  |  40a1e99cf244c827
+VVVVVV/lang/ga/strings.xml  |  112 KB  |  xml  |  38e60c5d6da07ead
+VVVVVV/lang/it/graphics/flipsprites.png  |  2 KB  |  png  |  9cbb053480541b1b
+VVVVVV/lang/it/graphics/sprites.png  |  2 KB  |  png  |  937fe1ca3be09e90
+VVVVVV/lang/it/strings.xml  |  110 KB  |  xml  |  201e4e20de265ae6
+VVVVVV/lang/ja/cutscenes.xml  |  103 KB  |  xml  |  234b00390370a666
+VVVVVV/lang/ja/graphics/flipsprites.png  |  2 KB  |  png  |  6a5baaf53caca779
+VVVVVV/lang/ja/graphics/sprites.png  |  2 KB  |  png  |  f1db78159cb1b634
+VVVVVV/lang/ja/strings.xml  |  125 KB  |  xml  |  c924af0df83322e6
+VVVVVV/lang/ko/graphics/flipsprites.png  |  2 KB  |  png  |  dc4bcf7dc42dcdd7
+VVVVVV/lang/ko/graphics/sprites.png  |  2 KB  |  png  |  6bcee5f988bd5606
+VVVVVV/lang/ko/strings.xml  |  121 KB  |  xml  |  e37ec471b96a1b48
+VVVVVV/lang/nl/graphics/flipsprites.png  |  409 bytes  |  png  |  0e60704b7c462012
+VVVVVV/lang/nl/graphics/sprites.png  |  407 bytes  |  png  |  c43d82a550a66548
+VVVVVV/lang/nl/strings.xml  |  110 KB  |  xml  |  e655dc9b83420ea8
+VVVVVV/lang/pl/graphics/flipsprites.png  |  2 KB  |  png  |  ba67c20802a9bd89
+VVVVVV/lang/pl/graphics/sprites.png  |  2 KB  |  png  |  71dc1cf498e196ee
+VVVVVV/lang/pl/strings.xml  |  109 KB  |  xml  |  898c880b0b0d07c6
+VVVVVV/lang/pt_BR/graphics/flipsprites.png  |  2 KB  |  png  |  b5595f483c00b5ef
+VVVVVV/lang/pt_BR/graphics/sprites.png  |  2 KB  |  png  |  e50eb1a72ca5dfd6
+VVVVVV/lang/pt_BR/strings.xml  |  111 KB  |  xml  |  9715b3c9a9ada988
+VVVVVV/lang/pt_PT/graphics/flipsprites.png  |  2 KB  |  png  |  13d2070291592c7a
+VVVVVV/lang/pt_PT/graphics/sprites.png  |  2 KB  |  png  |  e09506091a006541
+VVVVVV/lang/pt_PT/strings.xml  |  110 KB  |  xml  |  a7b519ec3dcf2688
+VVVVVV/lang/ru/cutscenes.xml  |  109 KB  |  xml  |  57a97a2338cf9a5b
+VVVVVV/lang/ru/graphics/flipsprites.png  |  2 KB  |  png  |  f2c98d885db7de5c
+VVVVVV/lang/ru/graphics/sprites.png  |  2 KB  |  png  |  58e938b9cade1b69
+VVVVVV/lang/ru/strings.xml  |  127 KB  |  xml  |  72f5d89ca660a6bd
+VVVVVV/lang/szl/graphics/flipsprites.png  |  2 KB  |  png  |  541661d0ffd977d8
+VVVVVV/lang/szl/graphics/sprites.png  |  2 KB  |  png  |  ae1c7205fd156aa1
+VVVVVV/lang/szl/strings.xml  |  109 KB  |  xml  |  e03c4cbeb317bae5
+VVVVVV/lang/tr/graphics/flipsprites.png  |  2 KB  |  png  |  9970cf435aeae9e8
+VVVVVV/lang/tr/graphics/sprites.png  |  2 KB  |  png  |  fe89b09b1955758b
+VVVVVV/lang/tr/strings.xml  |  110 KB  |  xml  |  7e019010799d759f
+VVVVVV/lang/uk/cutscenes.xml  |  102 KB  |  xml  |  49d13450025e3401
+VVVVVV/lang/uk/graphics/flipsprites.png  |  2 KB  |  png  |  8c0d2399f9b12b5e
+VVVVVV/lang/uk/graphics/sprites.png  |  2 KB  |  png  |  ee157a5a2db3d81a
+VVVVVV/lang/uk/strings.xml  |  124 KB  |  xml  |  043bbdbeb502f525
+VVVVVV/lang/zh/graphics/flipsprites.png  |  2 KB  |  png  |  ca7055a25afbce24
+VVVVVV/lang/zh/graphics/sprites.png  |  2 KB  |  png  |  3db863fdbadf1624
+VVVVVV/lang/zh/strings.xml  |  116 KB  |  xml  |  9f742c8dd3bbb539
+VVVVVV/lang/zh_TW/graphics/flipsprites.png  |  2 KB  |  png  |  ca7055a25afbce24
+VVVVVV/lang/zh_TW/graphics/sprites.png  |  2 KB  |  png  |  3db863fdbadf1624
+VVVVVV/lang/zh_TW/strings.xml  |  116 KB  |  xml  |  4745e95efeae4811
+VVVVVV/saves/levelstats.vvv  |  251 bytes  |  vvv  |  892dfa29767a4922
+VVVVVV/saves/settings.vvv  |  1 KB  |  vvv  |  8ab1d7fd52678b89
+VVVVVV/saves/unlock.vvv  |  2 KB  |  vvv  |  08f8f39521dfb6c4

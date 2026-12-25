@@ -1,0 +1,7 @@
+{
+  "name": "Mesapack 0.1",
+  "default": "aarch64",
+  "arch": [
+    "aarch64"
+  ]
+}

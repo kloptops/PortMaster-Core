@@ -1,0 +1,23 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+bootlegbox/bootlegbox.apk  |  9.9 MB  |  archive of 521 files  |  480c2a666e22f30f
+bootlegbox/bootlegbox.apk > lib/arm64-v8a/libc++_shared.so  |  969 KB  |  program, aarch64  |  01011d4bc0de289a
+bootlegbox/bootlegbox.apk > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  ed4b8c8f8e07a9e8
+bootlegbox/bootlegbox.apk > lib/arm64-v8a/libyoyo.so  |  6.4 MB  |  program, aarch64  |  d82b3307f7597af4
+bootlegbox/bootlegbox.apk > lib/armeabi-v7a/libc++_shared.so  |  587 KB  |  program, armhf  |  7fd089d33cb1ec18
+bootlegbox/bootlegbox.apk > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  7afb01694250e59a
+bootlegbox/bootlegbox.apk > lib/armeabi-v7a/libyoyo.so  |  5.6 MB  |  program, armhf  |  255c6fa4cfb01b1a
+bootlegbox/bootlegbox.apk > lib/x86_64/libc++_shared.so  |  1015 KB  |  program, x86_64  |  4061e37d076ca6b6
+bootlegbox/bootlegbox.apk > lib/x86_64/liboboe.so  |  258 KB  |  program, x86_64  |  05d1eccc9f03ab1f
+bootlegbox/bootlegbox.apk > lib/x86_64/libyoyo.so  |  6.8 MB  |  program, x86_64  |  7b2da864a457ee33
+bootlegbox/gamedata/audiogroup1.dat  |  138 KB  |  dat  |  c4a6f457f316e872
+bootlegbox/gamedata/audiogroup2.dat  |  98 KB  |  dat  |  5062cf7e9285c9cf
+bootlegbox/gamedata/audiogroup3.dat  |  91 KB  |  dat  |  abca6312a2cc7345
+bootlegbox/gamedata/audiogroup4.dat  |  227 KB  |  dat  |  5c5d28aba893ecd3
+bootlegbox/gamedata/audiogroup5.dat  |  234 KB  |  dat  |  c289057a8de2a82a
+bootlegbox/gamedata/audiogroup6.dat  |  48 KB  |  dat  |  52035b18bfbbfbfd
+bootlegbox/gamedata/game.droid  |  355 KB  |  droid  |  9f1ac4f996eb834e
+bootlegbox/gamedata/splash.png  |  28 KB  |  png  |  60f32da92a38d4cf
+bootlegbox/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+bootlegbox/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+bootlegbox/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+bootlegbox/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f

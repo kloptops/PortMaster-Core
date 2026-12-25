@@ -1,0 +1,27 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+nkaruga/nKaruga.elf  |  2.0 MB  |  program, aarch64  |  a557c708fb15e4c9
+nkaruga/sfx/boss_alert.wav  |  1.3 MB  |  wav  |  d56aa352c48f889d
+nkaruga/sfx/bullet/fire_enemy_0.wav  |  18 KB  |  wav  |  fab532a38f4e0977
+nkaruga/sfx/bullet/fire_enemy_1.wav  |  24 KB  |  wav  |  31bc047d52ef91b3
+nkaruga/sfx/bullet/fire_enemy_2.wav  |  38 KB  |  wav  |  075e6c59d095599d
+nkaruga/sfx/bullet/fire_enemy_homing.wav  |  67 KB  |  wav  |  59062a189109b4fe
+nkaruga/sfx/bullet/fire_fragment.wav  |  21 KB  |  wav  |  8a6cb009573b4e99
+nkaruga/sfx/bullet/fire_player_bullet.wav  |  10 KB  |  wav  |  2af33ae4da0ce467
+nkaruga/sfx/bullet/impact.wav  |  14 KB  |  wav  |  8764e669a28578d0
+nkaruga/sfx/enemy/explosion_big.wav  |  94 KB  |  wav  |  13fe281ae828d669
+nkaruga/sfx/enemy/explosion_small.wav  |  98 KB  |  wav  |  20d8ade7e5be5204
+nkaruga/sfx/enemy/laser_charge.wav  |  74 KB  |  wav  |  913c9ea005e0f64f
+nkaruga/sfx/enemy/laser_release.wav  |  38 KB  |  wav  |  e0e2fd3f34236f1c
+nkaruga/sfx/menu/accept.wav  |  179 KB  |  wav  |  c8789acb011b63f1
+nkaruga/sfx/menu/back.wav  |  115 KB  |  wav  |  0141e9027c249663
+nkaruga/sfx/menu/cursor.wav  |  41 KB  |  wav  |  5219348063bba014
+nkaruga/sfx/menu/select.wav  |  86 KB  |  wav  |  4c95523243d26cde
+nkaruga/sfx/menu/start.wav  |  178 KB  |  wav  |  906c314e5087b4cb
+nkaruga/sfx/music/Butsutekkai.ogg  |  899 KB  |  ogg  |  e11deba284bac3e7
+nkaruga/sfx/music/Ideal_loop.ogg  |  301 KB  |  ogg  |  753a96dac0106ad9
+nkaruga/sfx/music/Ideal_main.ogg  |  1.6 MB  |  ogg  |  bdf6fc6eb9076754
+nkaruga/sfx/music/Trial_loop.ogg  |  1.3 MB  |  ogg  |  db3236ed89f95c5e
+nkaruga/sfx/music/Trial_main.ogg  |  814 KB  |  ogg  |  8b91afe678899927
+nkaruga/sfx/player/chain.wav  |  36 KB  |  wav  |  eb3e0fdfc39870e9
+nkaruga/sfx/player/death.wav  |  243 KB  |  wav  |  14dd39467ea0f862
+nkaruga/sfx/player/switch.wav  |  67 KB  |  wav  |  d412b76e9ecf574a

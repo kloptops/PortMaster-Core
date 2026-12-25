@@ -1,0 +1,346 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+exult/cmanip  |  100 KB  |  program, aarch64  |  9b6fa8e3f4585a34
+exult/data/bgmods/Keyring.zip  |  752 KB  |  archive of 50 files  |  268d82f96b90efc2
+exult/data/bgmods/Keyring.zip > Keyring/data/armor.dat  |  31 bytes  |  dat  |  056c8d2739ef132f
+exult/data/bgmods/Keyring.zip > Keyring/data/avatar_data.txt  |  2 KB  |  txt  |  af7cddb1d5b9b39e
+exult/data/bgmods/Keyring.zip > Keyring/data/bodies.txt  |  501 bytes  |  txt  |  966f9032c0b24837
+exult/data/bgmods/Keyring.zip > Keyring/data/combos.flx  |  473 bytes  |  flx  |  a723de7c12209409
+exult/data/bgmods/Keyring.zip > Keyring/data/container.dat  |  188 bytes  |  dat  |  d913fddb1c8cc346
+exult/data/bgmods/Keyring.zip > Keyring/data/equip.dat  |  2 KB  |  dat  |  c128d0fb0f613ff4
+exult/data/bgmods/Keyring.zip > Keyring/data/faces.vga  |  92 KB  |  vga  |  80c345395f0b60d4
+exult/data/bgmods/Keyring.zip > Keyring/data/gumps.vga  |  91 KB  |  vga  |  890c2dedb1940a3b
+exult/data/bgmods/Keyring.zip > Keyring/data/initgame.dat  |  195 KB  |  dat with a zip in it  |  05e0f9e1bcd4e7c9
+exult/data/bgmods/Keyring.zip > Keyring/data/mainshp.flx  |  13 KB  |  flx  |  95b183934cc3cbff
+exult/data/bgmods/Keyring.zip > Keyring/data/map01/u7ifix77  |  8 KB  |  data  |  1785ea3e1c9836f4
+exult/data/bgmods/Keyring.zip > Keyring/data/map01/u7ifix7d  |  7 KB  |  data  |  f77aef9b4af43f9b
+exult/data/bgmods/Keyring.zip > Keyring/data/map01/u7map  |  72 KB  |  data  |  3cdb2bc9efba6e19
+exult/data/bgmods/Keyring.zip > Keyring/data/minimaps.vga  |  35 KB  |  vga  |  1c650f938ea7054a
+exult/data/bgmods/Keyring.zip > Keyring/data/monsters.dat  |  51 bytes  |  dat  |  608013610b8e764d
+exult/data/bgmods/Keyring.zip > Keyring/data/occlude.dat  |  256 bytes  |  dat  |  387e7030ed468186
+exult/data/bgmods/Keyring.zip > Keyring/data/paperdol.vga  |  17 KB  |  vga  |  7ffaabc23e5923e6
+exult/data/bgmods/Keyring.zip > Keyring/data/paperdol_info.txt  |  1 KB  |  txt  |  13fc8efca4fa5d8b
+exult/data/bgmods/Keyring.zip > Keyring/data/patchkeys.txt  |  78 bytes  |  txt  |  76b4902d2049e956
+exult/data/bgmods/Keyring.zip > Keyring/data/ready.dat  |  73 bytes  |  dat  |  a345c340b6d3930e
+exult/data/bgmods/Keyring.zip > Keyring/data/shapes.vga  |  726 KB  |  vga  |  ec7f707a91967aad
+exult/data/bgmods/Keyring.zip > Keyring/data/shape_info.txt  |  641 bytes  |  txt  |  c7b958c7b74f14a6
+exult/data/bgmods/Keyring.zip > Keyring/data/shpdims.dat  |  2 KB  |  dat  |  9754e940cb3f0fde
+exult/data/bgmods/Keyring.zip > Keyring/data/textmsg.txt  |  24 KB  |  txt  |  efd5b5434a6af25f
+exult/data/bgmods/Keyring.zip > Keyring/data/tfa.dat  |  3 KB  |  dat  |  cd8d57da58a71e41
+exult/data/bgmods/Keyring.zip > Keyring/data/U7CHUNKS.grp  |  771 bytes  |  grp  |  0ee6518eda5abb6c
+exult/data/bgmods/Keyring.zip > Keyring/data/u7ifix02  |  2 KB  |  data  |  1ca97d4eafcb0cbc
+exult/data/bgmods/Keyring.zip > Keyring/data/u7ifix0d  |  6 KB  |  data  |  1ee570d3c0d70b17
+exult/data/bgmods/Keyring.zip > Keyring/data/u7ifix2d  |  2 KB  |  data  |  d33615f8703d7b34
+exult/data/bgmods/Keyring.zip > Keyring/data/u7ifix32  |  6 KB  |  data  |  8180a198f0b1a9aa
+exult/data/bgmods/Keyring.zip > Keyring/data/u7ifix3a  |  3 KB  |  data  |  32e77f133be7ae8a
+exult/data/bgmods/Keyring.zip > Keyring/data/u7ifix41  |  3 KB  |  data  |  5a6c9f4b3e01a25d
+exult/data/bgmods/Keyring.zip > Keyring/data/u7ifix52  |  5 KB  |  data  |  09e890401ef927ba
+exult/data/bgmods/Keyring.zip > Keyring/data/u7ifix6f  |  3 KB  |  data  |  3c876d00cf8be64d
+exult/data/bgmods/Keyring.zip > Keyring/data/u7ifix77  |  5 KB  |  data  |  85cb7ede0ed1b99e
+exult/data/bgmods/Keyring.zip > Keyring/data/u7ifix79  |  5 KB  |  data  |  444e9fde6abbb569
+exult/data/bgmods/Keyring.zip > Keyring/data/u7ifix7b  |  3 KB  |  data  |  93b012491ed147c8
+exult/data/bgmods/Keyring.zip > Keyring/data/u7ifix7d  |  6 KB  |  data  |  81d3ed15dcfb8747
+exult/data/bgmods/Keyring.zip > Keyring/data/u7ifix82  |  8 KB  |  data  |  b81a4e192277e9a5
+exult/data/bgmods/Keyring.zip > Keyring/data/u7ifix8e  |  4 KB  |  data  |  7cdc6834efb0783c
+exult/data/bgmods/Keyring.zip > Keyring/data/u7map  |  72 KB  |  data  |  6908cde58db5be83
+exult/data/bgmods/Keyring.zip > Keyring/data/usecode  |  297 KB  |  data  |  4fb15756e9a8d812
+exult/data/bgmods/Keyring.zip > Keyring/data/weapons.dat  |  64 bytes  |  dat  |  c37194c278874766
+exult/data/bgmods/Keyring.zip > Keyring/data/wgtvol.dat  |  2 KB  |  dat  |  2c7ad0fe3fa7ac34
+exult/data/bgmods/Keyring.zip > Keyring/data/wihh.dat  |  18 KB  |  dat  |  6b89fac127f27e95
+exult/data/bgmods/Keyring.zip > Keyring/Keyring.ico  |  11 KB  |  ico  |  134c5dc8ed5f1e10
+exult/data/bgmods/Keyring.zip > Keyring/Keyring.png  |  3 KB  |  png  |  e1a09b97fc05f707
+exult/data/bgmods/Keyring.zip > Keyring/License.txt  |  18 KB  |  txt  |  32b1062f7da84967
+exult/data/bgmods/Keyring.zip > Keyring/Readme.txt  |  15 KB  |  txt  |  ecf0502fd03efc1c
+exult/data/bgmods/Keyring.zip > keyring.cfg  |  224 bytes  |  cfg  |  c733918a389e37b3
+exult/data/bgmods/Keyring/Keyring.ico  |  11 KB  |  ico  |  134c5dc8ed5f1e10
+exult/data/bgmods/Keyring/Keyring.png  |  3 KB  |  png  |  e1a09b97fc05f707
+exult/data/bgmods/Keyring/data/U7CHUNKS.grp  |  771 bytes  |  grp  |  0ee6518eda5abb6c
+exult/data/bgmods/Keyring/data/armor.dat  |  31 bytes  |  dat  |  056c8d2739ef132f
+exult/data/bgmods/Keyring/data/combos.flx  |  473 bytes  |  flx  |  a723de7c12209409
+exult/data/bgmods/Keyring/data/container.dat  |  188 bytes  |  dat  |  d913fddb1c8cc346
+exult/data/bgmods/Keyring/data/equip.dat  |  2 KB  |  dat  |  c128d0fb0f613ff4
+exult/data/bgmods/Keyring/data/faces.vga  |  92 KB  |  vga  |  80c345395f0b60d4
+exult/data/bgmods/Keyring/data/gumps.vga  |  91 KB  |  vga  |  890c2dedb1940a3b
+exult/data/bgmods/Keyring/data/initgame.dat  |  195 KB  |  dat with a zip in it  |  05e0f9e1bcd4e7c9
+exult/data/bgmods/Keyring/data/mainshp.flx  |  13 KB  |  flx  |  95b183934cc3cbff
+exult/data/bgmods/Keyring/data/map01/u7ifix77  |  8 KB  |  data  |  1785ea3e1c9836f4
+exult/data/bgmods/Keyring/data/map01/u7ifix7d  |  7 KB  |  data  |  f77aef9b4af43f9b
+exult/data/bgmods/Keyring/data/map01/u7map  |  72 KB  |  data  |  3cdb2bc9efba6e19
+exult/data/bgmods/Keyring/data/minimaps.vga  |  35 KB  |  vga  |  1c650f938ea7054a
+exult/data/bgmods/Keyring/data/monsters.dat  |  51 bytes  |  dat  |  608013610b8e764d
+exult/data/bgmods/Keyring/data/occlude.dat  |  256 bytes  |  dat  |  387e7030ed468186
+exult/data/bgmods/Keyring/data/paperdol.vga  |  17 KB  |  vga  |  7ffaabc23e5923e6
+exult/data/bgmods/Keyring/data/ready.dat  |  73 bytes  |  dat  |  a345c340b6d3930e
+exult/data/bgmods/Keyring/data/shapes.vga  |  726 KB  |  vga  |  ec7f707a91967aad
+exult/data/bgmods/Keyring/data/shpdims.dat  |  2 KB  |  dat  |  9754e940cb3f0fde
+exult/data/bgmods/Keyring/data/tfa.dat  |  3 KB  |  dat  |  cd8d57da58a71e41
+exult/data/bgmods/Keyring/data/u7ifix02  |  2 KB  |  data  |  1ca97d4eafcb0cbc
+exult/data/bgmods/Keyring/data/u7ifix0d  |  6 KB  |  data  |  1ee570d3c0d70b17
+exult/data/bgmods/Keyring/data/u7ifix2d  |  2 KB  |  data  |  d33615f8703d7b34
+exult/data/bgmods/Keyring/data/u7ifix32  |  6 KB  |  data  |  8180a198f0b1a9aa
+exult/data/bgmods/Keyring/data/u7ifix3a  |  3 KB  |  data  |  32e77f133be7ae8a
+exult/data/bgmods/Keyring/data/u7ifix41  |  3 KB  |  data  |  5a6c9f4b3e01a25d
+exult/data/bgmods/Keyring/data/u7ifix52  |  5 KB  |  data  |  09e890401ef927ba
+exult/data/bgmods/Keyring/data/u7ifix6f  |  3 KB  |  data  |  3c876d00cf8be64d
+exult/data/bgmods/Keyring/data/u7ifix77  |  5 KB  |  data  |  85cb7ede0ed1b99e
+exult/data/bgmods/Keyring/data/u7ifix79  |  5 KB  |  data  |  444e9fde6abbb569
+exult/data/bgmods/Keyring/data/u7ifix7b  |  3 KB  |  data  |  93b012491ed147c8
+exult/data/bgmods/Keyring/data/u7ifix7d  |  6 KB  |  data  |  81d3ed15dcfb8747
+exult/data/bgmods/Keyring/data/u7ifix82  |  8 KB  |  data  |  b81a4e192277e9a5
+exult/data/bgmods/Keyring/data/u7ifix8e  |  4 KB  |  data  |  7cdc6834efb0783c
+exult/data/bgmods/Keyring/data/u7map  |  72 KB  |  data  |  6908cde58db5be83
+exult/data/bgmods/Keyring/data/usecode  |  297 KB  |  data  |  4fb15756e9a8d812
+exult/data/bgmods/Keyring/data/weapons.dat  |  64 bytes  |  dat  |  c37194c278874766
+exult/data/bgmods/Keyring/data/wgtvol.dat  |  2 KB  |  dat  |  2c7ad0fe3fa7ac34
+exult/data/bgmods/Keyring/data/wihh.dat  |  18 KB  |  dat  |  6b89fac127f27e95
+exult/data/exult/bg_mr_faces.vga  |  53 KB  |  vga  |  a5f7944876a9b87f
+exult/data/exult/bg_paperdol.vga  |  98 KB  |  vga  |  1b8619462be0b8ed
+exult/data/exult/exult.flx  |  158 KB  |  flx  |  0711420266ff5420
+exult/data/exult/exult_bg.flx  |  284 KB  |  flx  |  bf6d11258a0a512f
+exult/data/exult/exult_iphone.flx  |  1018 bytes  |  flx  |  1ea85f2e7b0db393
+exult/data/exult/exult_si.flx  |  144 KB  |  flx  |  e1331abe47e4c3ff
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/armor.dat  |  31 bytes  |  dat  |  056c8d2739ef132f
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/combos.flx  |  473 bytes  |  flx  |  a723de7c12209409
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/container.dat  |  188 bytes  |  dat  |  d913fddb1c8cc346
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/equip.dat  |  2 KB  |  dat  |  c128d0fb0f613ff4
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/faces.vga  |  92 KB  |  vga  |  80c345395f0b60d4
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/gumps.vga  |  91 KB  |  vga  |  890c2dedb1940a3b
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/initgame.dat  |  195 KB  |  dat with a zip in it  |  05e0f9e1bcd4e7c9
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/mainshp.flx  |  13 KB  |  flx  |  95b183934cc3cbff
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/map01/u7ifix77  |  8 KB  |  data  |  1785ea3e1c9836f4
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/map01/u7ifix7d  |  7 KB  |  data  |  f77aef9b4af43f9b
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/map01/u7map  |  72 KB  |  data  |  3cdb2bc9efba6e19
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/minimaps.vga  |  35 KB  |  vga  |  1c650f938ea7054a
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/monsters.dat  |  51 bytes  |  dat  |  608013610b8e764d
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/occlude.dat  |  256 bytes  |  dat  |  387e7030ed468186
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/paperdol.vga  |  17 KB  |  vga  |  7ffaabc23e5923e6
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/ready.dat  |  73 bytes  |  dat  |  a345c340b6d3930e
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/shapes.vga  |  726 KB  |  vga  |  ec7f707a91967aad
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/shpdims.dat  |  2 KB  |  dat  |  9754e940cb3f0fde
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/tfa.dat  |  3 KB  |  dat  |  cd8d57da58a71e41
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/u7ifix02  |  2 KB  |  data  |  1ca97d4eafcb0cbc
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/u7ifix0d  |  6 KB  |  data  |  1ee570d3c0d70b17
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/u7ifix2d  |  2 KB  |  data  |  d33615f8703d7b34
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/u7ifix32  |  6 KB  |  data  |  8180a198f0b1a9aa
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/u7ifix3a  |  3 KB  |  data  |  32e77f133be7ae8a
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/u7ifix41  |  3 KB  |  data  |  5a6c9f4b3e01a25d
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/u7ifix52  |  5 KB  |  data  |  09e890401ef927ba
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/u7ifix6f  |  3 KB  |  data  |  3c876d00cf8be64d
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/u7ifix77  |  5 KB  |  data  |  85cb7ede0ed1b99e
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/u7ifix79  |  5 KB  |  data  |  444e9fde6abbb569
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/u7ifix7b  |  3 KB  |  data  |  93b012491ed147c8
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/u7ifix7d  |  6 KB  |  data  |  81d3ed15dcfb8747
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/u7ifix82  |  8 KB  |  data  |  b81a4e192277e9a5
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/u7ifix8e  |  4 KB  |  data  |  7cdc6834efb0783c
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/u7map  |  72 KB  |  data  |  6908cde58db5be83
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/usecode  |  297 KB  |  data  |  4fb15756e9a8d812
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/weapons.dat  |  64 bytes  |  dat  |  c37194c278874766
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/wgtvol.dat  |  2 KB  |  dat  |  2c7ad0fe3fa7ac34
+exult/data/exult/forgeofvirtue/mods.orig/Keyring/data/wihh.dat  |  18 KB  |  dat  |  6b89fac127f27e95
+exult/data/exult/forgeofvirtue/mods.orig/islefaq/patch/faces.vga  |  5 KB  |  vga  |  8c2a26a794801140
+exult/data/exult/forgeofvirtue/mods.orig/islefaq/patch/initgame.dat  |  193 KB  |  dat with a zip in it  |  4a89be155b927a78
+exult/data/exult/forgeofvirtue/mods.orig/islefaq/patch/ready.dat  |  1 KB  |  dat  |  211ad1fd98617898
+exult/data/exult/forgeofvirtue/mods.orig/islefaq/patch/shapes.vga  |  9 KB  |  vga  |  e80537357eb37192
+exult/data/exult/forgeofvirtue/mods.orig/islefaq/patch/shpdims.dat  |  2 KB  |  dat  |  bd4c8ad58bc997a1
+exult/data/exult/forgeofvirtue/mods.orig/islefaq/patch/tfa.dat  |  3 KB  |  dat  |  055a8fc49772913d
+exult/data/exult/forgeofvirtue/mods.orig/islefaq/patch/u7ifix0d  |  5 KB  |  data  |  3808f74b2bc81315
+exult/data/exult/forgeofvirtue/mods.orig/islefaq/patch/u7ifix64  |  4 KB  |  data  |  637fd6a426266ffb
+exult/data/exult/forgeofvirtue/mods.orig/islefaq/patch/u7ifix65  |  4 KB  |  data  |  6c580e72f507d7e6
+exult/data/exult/forgeofvirtue/mods.orig/islefaq/patch/u7map  |  72 KB  |  data  |  9c3b7cf1bfd4d995
+exult/data/exult/forgeofvirtue/mods.orig/islefaq/patch/usecode  |  15 KB  |  data  |  f896fbda118d1462
+exult/data/exult/forgeofvirtue/mods.orig/islefaq/patch/wihh.dat  |  11 KB  |  dat  |  66e7cf25e3dafba0
+exult/data/exult/forgeofvirtue/mods.orig/lbjoin/patch/usecode  |  554 bytes  |  data  |  a96b0e186fb6b285
+exult/data/exult/jmsfx.flx  |  5.6 MB  |  flx  |  0e2220c3a8124a6e
+exult/data/exult/jmsisfx.flx  |  7.3 MB  |  flx  |  3c057e3a2d8ccb6d
+exult/data/exult/midisfx.flx  |  25 KB  |  flx  |  26fe949ac29bdccf
+exult/data/exult/music/00bg.ogg  |  115 KB  |  ogg  |  3847271475dc7d1b
+exult/data/exult/music/01bg.ogg  |  190 KB  |  ogg  |  869fe085c59ed544
+exult/data/exult/music/02bg.ogg  |  653 KB  |  ogg  |  bff24d87ab5ef76b
+exult/data/exult/music/03bg.ogg  |  252 KB  |  ogg  |  a2758764cd9fc234
+exult/data/exult/music/04bg.ogg  |  855 KB  |  ogg  |  0fe0a5d9c1a6c9b9
+exult/data/exult/music/05bg.ogg  |  907 KB  |  ogg  |  6936694dc9bb79f7
+exult/data/exult/music/06bg.ogg  |  573 KB  |  ogg  |  619b7faef2ebd984
+exult/data/exult/music/07bg.ogg  |  849 KB  |  ogg  |  1510945a57a42817
+exult/data/exult/music/08bg.ogg  |  355 KB  |  ogg  |  098b46122406af42
+exult/data/exult/music/09bg.ogg  |  63 KB  |  ogg  |  335534e6bee368f8
+exult/data/exult/music/10bg.ogg  |  363 KB  |  ogg  |  4112912c46fd08f9
+exult/data/exult/music/11bg.ogg  |  379 KB  |  ogg  |  74f4395e1d688ea1
+exult/data/exult/music/12bg.ogg  |  261 KB  |  ogg  |  a9b2a0bfe156eedc
+exult/data/exult/music/13bg.ogg  |  51 KB  |  ogg  |  019eee5b93215521
+exult/data/exult/music/14bg.ogg  |  48 KB  |  ogg  |  cb2fcd71cc5ea1fc
+exult/data/exult/music/15bg.ogg  |  41 KB  |  ogg  |  842e80a837c3db57
+exult/data/exult/music/16bg.ogg  |  142 KB  |  ogg  |  39837a5577417e15
+exult/data/exult/music/17bg.ogg  |  166 KB  |  ogg  |  bd88ba73bc6c7a65
+exult/data/exult/music/18bg.ogg  |  158 KB  |  ogg  |  d974104480615101
+exult/data/exult/music/19bg.ogg  |  186 KB  |  ogg  |  5ad64b6561cc4b26
+exult/data/exult/music/20bg.ogg  |  170 KB  |  ogg  |  f3d4794d3eedb4d1
+exult/data/exult/music/21bg.ogg  |  168 KB  |  ogg  |  958c212c8576dfe3
+exult/data/exult/music/22bg.ogg  |  589 KB  |  ogg  |  a4f89966cd776c91
+exult/data/exult/music/23bg.ogg  |  395 KB  |  ogg  |  b4113bf1fa99fa03
+exult/data/exult/music/24bg.ogg  |  115 KB  |  ogg  |  c756c816c11e7915
+exult/data/exult/music/25bg.ogg  |  238 KB  |  ogg  |  07b8a28e0b502d7f
+exult/data/exult/music/26bg.ogg  |  277 KB  |  ogg  |  e1e74169e240ee4c
+exult/data/exult/music/27bg.ogg  |  217 KB  |  ogg  |  8fcac973961d2e17
+exult/data/exult/music/28bg.ogg  |  279 KB  |  ogg  |  d87007bf10b8c52a
+exult/data/exult/music/29bg.ogg  |  327 KB  |  ogg  |  389e9b95d2b5c9ec
+exult/data/exult/music/30bg.ogg  |  251 KB  |  ogg  |  240396d6d31dd78b
+exult/data/exult/music/31bg.ogg  |  245 KB  |  ogg  |  a2798216285c0462
+exult/data/exult/music/32bg.ogg  |  215 KB  |  ogg  |  44262809fdfd5415
+exult/data/exult/music/33bg.ogg  |  191 KB  |  ogg  |  65f1fa7ef74edb47
+exult/data/exult/music/34bg.ogg  |  63 KB  |  ogg  |  e9dfcfcaaef94a3e
+exult/data/exult/music/35bg.ogg  |  286 KB  |  ogg  |  f816257ce8650d4f
+exult/data/exult/music/36bg.ogg  |  94 KB  |  ogg  |  c3110dc4d3e19915
+exult/data/exult/music/37bg.ogg  |  110 KB  |  ogg  |  8043a1e1f378fa56
+exult/data/exult/music/38bg.ogg  |  136 KB  |  ogg  |  ecb5de16c008a3bf
+exult/data/exult/music/39bg.ogg  |  560 KB  |  ogg  |  e3df622b5d70c452
+exult/data/exult/music/40bg.ogg  |  215 KB  |  ogg  |  54222b597937dbc1
+exult/data/exult/music/41bg.ogg  |  168 KB  |  ogg  |  7f01551f500be03d
+exult/data/exult/music/42bg.ogg  |  90 KB  |  ogg  |  d66ba63e8ede5821
+exult/data/exult/music/43bg.ogg  |  83 KB  |  ogg  |  bec5c72fcff92a9b
+exult/data/exult/music/44bg.ogg  |  88 KB  |  ogg  |  8d11336bdab5b030
+exult/data/exult/music/45bg.ogg  |  89 KB  |  ogg  |  c8a9a99a02888969
+exult/data/exult/music/46bg.ogg  |  91 KB  |  ogg  |  ef5dd00faaacf635
+exult/data/exult/music/47bg.ogg  |  87 KB  |  ogg  |  9bc27fa0c456f8b2
+exult/data/exult/music/48bg.ogg  |  90 KB  |  ogg  |  9ae7fd21edc4ff6f
+exult/data/exult/music/52bg.ogg  |  1.5 MB  |  ogg  |  423fbf76facba2fa
+exult/data/exult/music/53bg.ogg  |  459 KB  |  ogg  |  4b3f0e9716d6eaa0
+exult/data/exult/music/54bg.ogg  |  408 KB  |  ogg  |  407c6bc9157b9bd5
+exult/data/exult/music/55bg.ogg  |  341 KB  |  ogg  |  d1992c20682ec1e0
+exult/data/exult/music/56bg.ogg  |  56 KB  |  ogg  |  62d1cceef2dcc1c4
+exult/data/exult/music/57bg.ogg  |  119 KB  |  ogg  |  e2f09a3a116b6b0b
+exult/data/exult/music/58bg.ogg  |  39 KB  |  ogg  |  4d45ed5c792c2ba1
+exult/data/exult/music/59bg.ogg  |  49 KB  |  ogg  |  9283a25f0802e42d
+exult/data/exult/music/end01bg.ogg  |  202 KB  |  ogg  |  606a616f39e56483
+exult/data/exult/music/end02bg.ogg  |  340 KB  |  ogg  |  c8823e8c771c7428
+exult/data/exult/music/endcr01.ogg  |  1.7 MB  |  ogg  |  03961681a318ebe7
+exult/data/exult/music/endcr02.ogg  |  1.0 MB  |  ogg  |  2db4591ad4360df5
+exult/data/exult/music/exult.ogg  |  561 KB  |  ogg  |  600618899fc5e473
+exult/data/exult/music/si01.ogg  |  428 KB  |  ogg  |  8da3e0b434af5ccf
+exult/data/exult/music/si02.ogg  |  410 KB  |  ogg  |  e6c456cf5ad20ae4
+exult/data/exult/music/si03.ogg  |  241 KB  |  ogg  |  015efb420c901983
+exult/data/exult/music/si04.ogg  |  212 KB  |  ogg  |  26b276b7f99b7fc9
+exult/data/exult/music/si05.ogg  |  260 KB  |  ogg  |  27cdda1553eafe77
+exult/data/exult/music/si06.ogg  |  559 KB  |  ogg  |  9705d1ab01b935a1
+exult/data/exult/music/si07.ogg  |  239 KB  |  ogg  |  9b851668c22552e0
+exult/data/exult/music/si08.ogg  |  527 KB  |  ogg  |  ac5dacf79720eb69
+exult/data/exult/music/si09.ogg  |  190 KB  |  ogg  |  2fb1a871f9ca34c9
+exult/data/exult/music/si10.ogg  |  328 KB  |  ogg  |  0be482b2925a186c
+exult/data/exult/music/si11.ogg  |  373 KB  |  ogg  |  838217f21a120e96
+exult/data/exult/music/si12.ogg  |  186 KB  |  ogg  |  771ac7f0555300ec
+exult/data/exult/music/si13.ogg  |  452 KB  |  ogg  |  6ec0ed8386d5a6ba
+exult/data/exult/music/si14.ogg  |  355 KB  |  ogg  |  d3e2b8bf6fcbfebf
+exult/data/exult/silverseed/mods.orig/curecantra/patch/usecode  |  810 bytes  |  data  |  1da6b6ad4be9e4bd
+exult/data/exult/silverseed/mods.orig/sifixes/data/gumps.vga  |  78 KB  |  vga  |  748425eafba727e9
+exult/data/exult/silverseed/mods.orig/sifixes/data/initgame.dat  |  208 KB  |  dat with a zip in it  |  40bfbef662f58cd7
+exult/data/exult/silverseed/mods.orig/sifixes/data/mainshp.flx  |  14 KB  |  flx  |  f4e23b81b6d2ff24
+exult/data/exult/silverseed/mods.orig/sifixes/data/shapes.vga  |  7 KB  |  vga  |  0d2c74b1016648a1
+exult/data/exult/silverseed/mods.orig/sifixes/data/usecode  |  67 KB  |  data  |  46df08e822acb77f
+exult/data/exult/sqsfxbg.flx  |  7.9 MB  |  flx  |  0b920e4b48b932a5
+exult/data/exult/sqsfxsi.flx  |  11.3 MB  |  flx  |  17d2bfde896dfd4d
+exult/data/exult/u7bgintrinsics.data  |  6 KB  |  data  |  2723c355c3358537
+exult/data/exult/u7misc.data  |  262 bytes  |  data  |  2fc77169a3a57338
+exult/data/exult/u7opcodes.data  |  34 KB  |  data  |  842982ccd2311e60
+exult/data/exult/u7sibetaintrinsics.data  |  6 KB  |  data  |  a03ffa43d80bf234
+exult/data/exult/u7siintrinsics.data  |  6 KB  |  data  |  1fe36b024349fb15
+exult/data/simods/Sifixes/data/gumps.vga  |  78 KB  |  vga  |  748425eafba727e9
+exult/data/simods/Sifixes/data/initgame.dat  |  206 KB  |  dat with a zip in it  |  7c2f87dc076bee3e
+exult/data/simods/Sifixes/data/mainshp.flx  |  14 KB  |  flx  |  f4e23b81b6d2ff24
+exult/data/simods/Sifixes/data/shapes.vga  |  7 KB  |  vga  |  0d2c74b1016648a1
+exult/data/simods/Sifixes/data/usecode  |  67 KB  |  data  |  46df08e822acb77f
+exult/data/simods/Sifixes/sifixes.ico  |  11 KB  |  ico  |  f0ec91d488217b3a
+exult/data/simods/Sifixes/sifixes.png  |  6 KB  |  png  |  4eb69df17834097b
+exult/data/simods/sifixes.zip  |  299 KB  |  archive of 10 files  |  3a74f3ef50ec7368
+exult/data/simods/sifixes.zip > sifixes.cfg  |  225 bytes  |  cfg  |  25e1e7e2e6a221d5
+exult/data/simods/sifixes.zip > Sifixes/data/gumps.vga  |  78 KB  |  vga  |  748425eafba727e9
+exult/data/simods/sifixes.zip > Sifixes/data/initgame.dat  |  206 KB  |  dat with a zip in it  |  7c2f87dc076bee3e
+exult/data/simods/sifixes.zip > Sifixes/data/mainshp.flx  |  14 KB  |  flx  |  f4e23b81b6d2ff24
+exult/data/simods/sifixes.zip > Sifixes/data/shapes.vga  |  7 KB  |  vga  |  0d2c74b1016648a1
+exult/data/simods/sifixes.zip > Sifixes/data/usecode  |  67 KB  |  data  |  46df08e822acb77f
+exult/data/simods/sifixes.zip > Sifixes/License.txt  |  18 KB  |  txt  |  32b1062f7da84967
+exult/data/simods/sifixes.zip > Sifixes/Readme.txt  |  14 KB  |  txt  |  eceb7cc316018466
+exult/data/simods/sifixes.zip > Sifixes/sifixes.ico  |  11 KB  |  ico  |  f0ec91d488217b3a
+exult/data/simods/sifixes.zip > Sifixes/sifixes.png  |  6 KB  |  png  |  4eb69df17834097b
+exult/expack  |  139 KB  |  program, aarch64  |  4fd262bbd044c9c3
+exult/extras/keyring.zip  |  752 KB  |  archive of 50 files  |  268d82f96b90efc2
+exult/extras/keyring.zip > Keyring/data/armor.dat  |  31 bytes  |  dat  |  056c8d2739ef132f
+exult/extras/keyring.zip > Keyring/data/avatar_data.txt  |  2 KB  |  txt  |  af7cddb1d5b9b39e
+exult/extras/keyring.zip > Keyring/data/bodies.txt  |  501 bytes  |  txt  |  966f9032c0b24837
+exult/extras/keyring.zip > Keyring/data/combos.flx  |  473 bytes  |  flx  |  a723de7c12209409
+exult/extras/keyring.zip > Keyring/data/container.dat  |  188 bytes  |  dat  |  d913fddb1c8cc346
+exult/extras/keyring.zip > Keyring/data/equip.dat  |  2 KB  |  dat  |  c128d0fb0f613ff4
+exult/extras/keyring.zip > Keyring/data/faces.vga  |  92 KB  |  vga  |  80c345395f0b60d4
+exult/extras/keyring.zip > Keyring/data/gumps.vga  |  91 KB  |  vga  |  890c2dedb1940a3b
+exult/extras/keyring.zip > Keyring/data/initgame.dat  |  195 KB  |  dat with a zip in it  |  05e0f9e1bcd4e7c9
+exult/extras/keyring.zip > Keyring/data/mainshp.flx  |  13 KB  |  flx  |  95b183934cc3cbff
+exult/extras/keyring.zip > Keyring/data/map01/u7ifix77  |  8 KB  |  data  |  1785ea3e1c9836f4
+exult/extras/keyring.zip > Keyring/data/map01/u7ifix7d  |  7 KB  |  data  |  f77aef9b4af43f9b
+exult/extras/keyring.zip > Keyring/data/map01/u7map  |  72 KB  |  data  |  3cdb2bc9efba6e19
+exult/extras/keyring.zip > Keyring/data/minimaps.vga  |  35 KB  |  vga  |  1c650f938ea7054a
+exult/extras/keyring.zip > Keyring/data/monsters.dat  |  51 bytes  |  dat  |  608013610b8e764d
+exult/extras/keyring.zip > Keyring/data/occlude.dat  |  256 bytes  |  dat  |  387e7030ed468186
+exult/extras/keyring.zip > Keyring/data/paperdol.vga  |  17 KB  |  vga  |  7ffaabc23e5923e6
+exult/extras/keyring.zip > Keyring/data/paperdol_info.txt  |  1 KB  |  txt  |  13fc8efca4fa5d8b
+exult/extras/keyring.zip > Keyring/data/patchkeys.txt  |  78 bytes  |  txt  |  76b4902d2049e956
+exult/extras/keyring.zip > Keyring/data/ready.dat  |  73 bytes  |  dat  |  a345c340b6d3930e
+exult/extras/keyring.zip > Keyring/data/shapes.vga  |  726 KB  |  vga  |  ec7f707a91967aad
+exult/extras/keyring.zip > Keyring/data/shape_info.txt  |  641 bytes  |  txt  |  c7b958c7b74f14a6
+exult/extras/keyring.zip > Keyring/data/shpdims.dat  |  2 KB  |  dat  |  9754e940cb3f0fde
+exult/extras/keyring.zip > Keyring/data/textmsg.txt  |  24 KB  |  txt  |  efd5b5434a6af25f
+exult/extras/keyring.zip > Keyring/data/tfa.dat  |  3 KB  |  dat  |  cd8d57da58a71e41
+exult/extras/keyring.zip > Keyring/data/U7CHUNKS.grp  |  771 bytes  |  grp  |  0ee6518eda5abb6c
+exult/extras/keyring.zip > Keyring/data/u7ifix02  |  2 KB  |  data  |  1ca97d4eafcb0cbc
+exult/extras/keyring.zip > Keyring/data/u7ifix0d  |  6 KB  |  data  |  1ee570d3c0d70b17
+exult/extras/keyring.zip > Keyring/data/u7ifix2d  |  2 KB  |  data  |  d33615f8703d7b34
+exult/extras/keyring.zip > Keyring/data/u7ifix32  |  6 KB  |  data  |  8180a198f0b1a9aa
+exult/extras/keyring.zip > Keyring/data/u7ifix3a  |  3 KB  |  data  |  32e77f133be7ae8a
+exult/extras/keyring.zip > Keyring/data/u7ifix41  |  3 KB  |  data  |  5a6c9f4b3e01a25d
+exult/extras/keyring.zip > Keyring/data/u7ifix52  |  5 KB  |  data  |  09e890401ef927ba
+exult/extras/keyring.zip > Keyring/data/u7ifix6f  |  3 KB  |  data  |  3c876d00cf8be64d
+exult/extras/keyring.zip > Keyring/data/u7ifix77  |  5 KB  |  data  |  85cb7ede0ed1b99e
+exult/extras/keyring.zip > Keyring/data/u7ifix79  |  5 KB  |  data  |  444e9fde6abbb569
+exult/extras/keyring.zip > Keyring/data/u7ifix7b  |  3 KB  |  data  |  93b012491ed147c8
+exult/extras/keyring.zip > Keyring/data/u7ifix7d  |  6 KB  |  data  |  81d3ed15dcfb8747
+exult/extras/keyring.zip > Keyring/data/u7ifix82  |  8 KB  |  data  |  b81a4e192277e9a5
+exult/extras/keyring.zip > Keyring/data/u7ifix8e  |  4 KB  |  data  |  7cdc6834efb0783c
+exult/extras/keyring.zip > Keyring/data/u7map  |  72 KB  |  data  |  6908cde58db5be83
+exult/extras/keyring.zip > Keyring/data/usecode  |  297 KB  |  data  |  4fb15756e9a8d812
+exult/extras/keyring.zip > Keyring/data/weapons.dat  |  64 bytes  |  dat  |  c37194c278874766
+exult/extras/keyring.zip > Keyring/data/wgtvol.dat  |  2 KB  |  dat  |  2c7ad0fe3fa7ac34
+exult/extras/keyring.zip > Keyring/data/wihh.dat  |  18 KB  |  dat  |  6b89fac127f27e95
+exult/extras/keyring.zip > Keyring/Keyring.ico  |  11 KB  |  ico  |  134c5dc8ed5f1e10
+exult/extras/keyring.zip > Keyring/Keyring.png  |  3 KB  |  png  |  e1a09b97fc05f707
+exult/extras/keyring.zip > Keyring/License.txt  |  18 KB  |  txt  |  32b1062f7da84967
+exult/extras/keyring.zip > Keyring/Readme.txt  |  15 KB  |  txt  |  ecf0502fd03efc1c
+exult/extras/keyring.zip > keyring.cfg  |  224 bytes  |  cfg  |  c733918a389e37b3
+exult/extras/optionalscripts.zip  |  4 KB  |  archive of 7 files  |  ecbe464f51720527
+exult/extras/optionalscripts.zip > Exult-SIfixes-keyring.sh  |  633 bytes  |  script  |  02de47a34840a7b5
+exult/extras/optionalscripts.zip > Exult-SIfixes-nokeyring.sh  |  635 bytes  |  script  |  e23414ff34b11393
+exult/extras/optionalscripts.zip > Exult-SI-keyring.sh  |  617 bytes  |  script  |  42ee42cc62c2b8df
+exult/extras/optionalscripts.zip > Exult-SI-nokeyring.sh  |  618 bytes  |  script  |  706a228b132f11aa
+exult/extras/optionalscripts.zip > Exult-BGkeymod-keyring.sh  |  634 bytes  |  script  |  5ee8a6581de93f43
+exult/extras/optionalscripts.zip > Exult-BGkeymod-nokeyring.sh  |  636 bytes  |  script  |  6886a7ac576f7659
+exult/extras/optionalscripts.zip > Exult-BG-nokeyring.sh  |  620 bytes  |  script  |  68a01a248f42a0ed
+exult/extras/sifixes.zip  |  299 KB  |  archive of 10 files  |  3a74f3ef50ec7368
+exult/extras/sifixes.zip > sifixes.cfg  |  225 bytes  |  cfg  |  25e1e7e2e6a221d5
+exult/extras/sifixes.zip > Sifixes/data/gumps.vga  |  78 KB  |  vga  |  748425eafba727e9
+exult/extras/sifixes.zip > Sifixes/data/initgame.dat  |  206 KB  |  dat with a zip in it  |  7c2f87dc076bee3e
+exult/extras/sifixes.zip > Sifixes/data/mainshp.flx  |  14 KB  |  flx  |  f4e23b81b6d2ff24
+exult/extras/sifixes.zip > Sifixes/data/shapes.vga  |  7 KB  |  vga  |  0d2c74b1016648a1
+exult/extras/sifixes.zip > Sifixes/data/usecode  |  67 KB  |  data  |  46df08e822acb77f
+exult/extras/sifixes.zip > Sifixes/License.txt  |  18 KB  |  txt  |  32b1062f7da84967
+exult/extras/sifixes.zip > Sifixes/Readme.txt  |  14 KB  |  txt  |  eceb7cc316018466
+exult/extras/sifixes.zip > Sifixes/sifixes.ico  |  11 KB  |  ico  |  f0ec91d488217b3a
+exult/extras/sifixes.zip > Sifixes/sifixes.png  |  6 KB  |  png  |  4eb69df17834097b
+exult/exult  |  4.5 MB  |  program, aarch64  |  60db207b20af22d9
+exult/exult.keyring - Copy.cfg.orig  |  3 KB  |  orig  |  90ea6b4c0efbcd5d
+exult/exult.nokeyring - Copy.cfg.orig  |  3 KB  |  orig  |  07c44c1b98b2d866
+exult/ipack  |  200 KB  |  program, aarch64  |  a6ef94a88d4ee3c1
+exult/libs/libogg.so.0  |  30 KB  |  program, aarch64  |  44490dd63c36d867
+exult/log.txt  |  100 KB  |  txt  |  a0f53b7a81c65b0f
+exult/mklink  |  20 KB  |  program, aarch64  |  3f9579ba20901f13
+exult/rip  |  14 KB  |  program, aarch64  |  6db5646d6d612958
+exult/shp2pcx  |  20 KB  |  program, aarch64  |  14a38cfc9f94bea1
+exult/splitshp  |  20 KB  |  program, aarch64  |  aec2dc51c35db2e2
+exult/textpack  |  95 KB  |  program, aarch64  |  d08af6a0553f8597
+exult/ucc  |  388 KB  |  program, aarch64  |  edc8da70720fc384
+exult/ucxt  |  324 KB  |  program, aarch64  |  69f33fab3a053c5a
+exult/wuc  |  57 KB  |  program, aarch64  |  b66a0e8ba70987fd

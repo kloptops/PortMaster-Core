@@ -1,0 +1,7 @@
+{
+  "name": "GMToolkit",
+  "default": "aarch64",
+  "arch": [
+    "aarch64"
+  ]
+}

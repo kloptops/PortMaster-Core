@@ -1,0 +1,58 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+tmntsr/FNARepacker.exe  |  14 KB  |  Windows program  |  30be4cb253290078
+tmntsr/FiraCode-Regular.ttf  |  283 KB  |  ttf  |  5992ab9640e2df49
+tmntsr/MMLoader.exe  |  6 KB  |  Windows program  |  199600f186122368
+tmntsr/common.src  |  1 KB  |  script  |  4c0da15e002f0603
+tmntsr/dlls/DotNetZip.dll  |  461 KB  |  Windows program  |  8e9c0362e9bfb3c4
+tmntsr/dlls/FNA.dll  |  814 KB  |  Windows program  |  1360b1c4c74277ba
+tmntsr/dlls/FNA.dll.config  |  637 bytes  |  config  |  f9c22a8fa140d5ea
+tmntsr/dlls/FNA.dll.so  |  2.0 MB  |  program, aarch64  |  148742267b9135e1
+tmntsr/dlls/OpenAL-CS.dll  |  19 KB  |  Windows program  |  e40a040556a01982
+tmntsr/dlls/OpenAL-CS.dll.config  |  268 bytes  |  config  |  3ecbe28b6f770ff8
+tmntsr/dlls/SDL2-CS.dll  |  142 KB  |  Windows program  |  b4dbe403f811462d
+tmntsr/dlls/SDL2-CS.dll.config  |  1 KB  |  config  |  bf214a501150b341
+tmntsr/dlls/SDL2-CS.dll.so  |  155 KB  |  program, aarch64  |  499a15970a3ef9ba
+tmntsr/gamedata/Content/Videos/PATCH_TMNT_GameIntro.ogv  |  8 KB  |  ogv  |  8233eb5a84f3cdd3
+tmntsr/libs/EOSSDK-Win64-Shipping.so  |  150 KB  |  program, aarch64  |  e3f04fbce7e7f2ce
+tmntsr/libs/libEOSSDK-Linux-Shipping.so  |  150 KB  |  program, aarch64  |  e3f04fbce7e7f2ce
+tmntsr/libs/libEOSSDK-Win64-Shipping.so  |  150 KB  |  program, aarch64  |  e3f04fbce7e7f2ce
+tmntsr/libs/libFAudio.so.0  |  276 KB  |  program, aarch64  |  70cd8a690f99201e
+tmntsr/libs/libFNA3D.so.0  |  637 KB  |  program, aarch64  |  fc6888e8254f421e
+tmntsr/libs/libastcUtil.so  |  147 KB  |  program, aarch64  |  23f288179021c5ff
+tmntsr/libs/libsteam_api.so  |  20 KB  |  program, aarch64  |  7e5e9c8cd2e01ea6
+tmntsr/libs/libsteam_api64.so  |  20 KB  |  program, aarch64  |  7e5e9c8cd2e01ea6
+tmntsr/libs/libtheorafile.so  |  328 KB  |  program, aarch64  |  6ec294240a10d3aa
+tmntsr/licenses/astc-encoder.LICENSE  |  10 KB  |  license  |  a2aea85fac9ba9ed
+tmntsr/licenses/fna.LICENSE  |  3 KB  |  license  |  956883a4e1fb2402
+tmntsr/licenses/fnapatches.LICENSE  |  1 KB  |  license  |  47475efa7b4058ad
+tmntsr/licenses/fnarepacker.LICENSE  |  10 KB  |  license  |  a2aea85fac9ba9ed
+tmntsr/licenses/libogg.LICENSE  |  1 KB  |  license  |  89ce280bcfcec3f2
+tmntsr/licenses/libtheora.LICENSE  |  1 KB  |  license  |  dd80d2d8e7a8dc71
+tmntsr/licenses/libvorbis.LICENSE  |  1 KB  |  license  |  6011a60d81d2c185
+tmntsr/licenses/lzxdecoder.LICENSE  |  1 KB  |  license  |  7a53e82fccc27ee1
+tmntsr/licenses/mono.LICENSE  |  72 KB  |  license  |  844242559dbdb96c
+tmntsr/licenses/monomod.LICENSE  |  1 KB  |  license  |  320f00de1f9da62e
+tmntsr/licenses/monoxna.LICENSE  |  1 KB  |  license  |  96fd21a0b6a9c3cd
+tmntsr/licenses/theorafile.LICENSE  |  1 KB  |  license  |  93ff5e4252976322
+tmntsr/monomod/0Harmony.dll  |  110 KB  |  Windows program  |  e271d22a7c32bfca
+tmntsr/monomod/0Harmony.xml  |  146 KB  |  xml  |  569a24e44d37564e
+tmntsr/monomod/Mono.Cecil.Mdb.dll  |  42 KB  |  Windows program  |  411f8ed8c49738fa
+tmntsr/monomod/Mono.Cecil.Pdb.dll  |  88 KB  |  Windows program  |  447ede1984bb4acd
+tmntsr/monomod/Mono.Cecil.Rocks.dll  |  27 KB  |  Windows program  |  2e2623319bdc3629
+tmntsr/monomod/Mono.Cecil.dll  |  350 KB  |  Windows program  |  f66f97866433e688
+tmntsr/monomod/MonoMod.Common.dll  |  158 KB  |  Windows program  |  c6aa735d85568966
+tmntsr/monomod/MonoMod.DebugIL.exe  |  21 KB  |  Windows program  |  1d0e7bd7066641dd
+tmntsr/monomod/MonoMod.DebugIL.exe.config  |  176 bytes  |  config  |  b44739eeff82db2b
+tmntsr/monomod/MonoMod.RuntimeDetour.HookGen.exe  |  24 KB  |  Windows program  |  30b0c504fd5471ef
+tmntsr/monomod/MonoMod.RuntimeDetour.HookGen.exe.config  |  176 bytes  |  config  |  b44739eeff82db2b
+tmntsr/monomod/MonoMod.RuntimeDetour.dll  |  109 KB  |  Windows program  |  007026361014f09e
+tmntsr/monomod/MonoMod.UnitTest.dll  |  143 KB  |  Windows program  |  a5c12833d64f8d8a
+tmntsr/monomod/MonoMod.Utils.dll  |  193 KB  |  Windows program  |  1b5bac160abea0e0
+tmntsr/monomod/MonoMod.exe  |  66 KB  |  Windows program  |  2b4a0ea107d8b749
+tmntsr/monomod/MonoMod.exe.config  |  176 bytes  |  config  |  b44739eeff82db2b
+tmntsr/patches/ParisEngine.TMNTSRPatches.mm.dll  |  14 KB  |  Windows program  |  5b3f41167184d34d
+tmntsr/patches/TMNT.TMNTSRPatches.mm.dll  |  10 KB  |  Windows program  |  b5b2bb424365565d
+tmntsr/progressor  |  327 KB  |  program, aarch64  |  02d50933508d4735
+tmntsr/repack.src  |  4 KB  |  script  |  76786063b57270d3
+tmntsr/utils/base64  |  38 KB  |  program, aarch64  |  7774c5eaec29a788
+tmntsr/utils/ffmpeg  |  7.1 MB  |  program, aarch64  |  a545547edf4d2305

@@ -1,0 +1,15 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+lostinsideact1/gmloadernext.aarch64  |  875 KB  |  program, aarch64  |  70ab3acb64bdd7df
+lostinsideact1/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+lostinsideact1/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+lostinsideact1/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+lostinsideact1/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+lostinsideact1/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+lostinsideact1/lib/libzip.so.5  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+lostinsideact1/licences/LICENSE.LOSTINSIDE.png  |  64 KB  |  png  |  09ec0b142e3a97f8
+lostinsideact1/lostinsideact1.port  |  33.6 MB  |  archive of 5 files  |  b85b43dea195429b
+lostinsideact1/lostinsideact1.port > lib/arm64-v8a/libyoyo.so  |  12.6 MB  |  program, aarch64  |  e425da168eb40cfb
+lostinsideact1/lostinsideact1.port > lib/armeabi-v7a/libyoyo.so  |  11.1 MB  |  program, armhf  |  30a3505452797d52
+lostinsideact1/lostinsideact1.port > lib/x86_64/libyoyo.so  |  13.7 MB  |  program, x86_64  |  e4b098835bb9241d
+lostinsideact1/lostinsideact1.port > assets/game.droid  |  20.5 MB  |  droid  |  fa741d299a32d5b5
+lostinsideact1/lostinsideact1.port > assets/options.ini  |  40 bytes  |  ini  |  d2b6d2ed327bcec3

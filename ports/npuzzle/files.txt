@@ -1,0 +1,9 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+npuzzle/fonts/sample_font.ttf  |  14 KB  |  ttf  |  890057a11e2552de
+npuzzle/images/image0.png  |  1.6 MB  |  png  |  c42b88c2011acc59
+npuzzle/images/image1.png  |  1.9 MB  |  png  |  905739d7263518f0
+npuzzle/images/image2.png  |  1.4 MB  |  png  |  e6a510f9031402a5
+npuzzle/images/image3.png  |  1003 KB  |  png  |  c419aaf2397e95fa
+npuzzle/images/image4.png  |  1.5 MB  |  png  |  c60be1f0bb592cfd
+npuzzle/images/image5.png  |  944 KB  |  png  |  7c43bd6d4abc94da
+npuzzle/npuzzle  |  199 KB  |  program, aarch64  |  8a987780f13fb93b

@@ -1,0 +1,4 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+motoracer/motoracer-source.zip  |  311 KB  |  archive of 109 files  |  b5266af0e5999546
+motoracer/motoracer-source.zip > motoracer-source/portmaster/Moto Racer.sh  |  1 KB  |  script  |  53a31f9cf69cd9a2
+motoracer/mracer.aarch64  |  777 KB  |  program, aarch64  |  83a823ca1e2443cf

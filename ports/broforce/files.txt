@@ -1,0 +1,208 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk  |  11.8 MB  |  archive of 32 files  |  5b1730b6edd4b04c
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk > assets/bin/Data/Managed/Metadata/global-metadata.dat  |  2.5 MB  |  dat  |  ec56dbfd0a0acb84
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk > assets/bin/Data/Managed/Resources/System.dll-resources.dat  |  53 KB  |  dat  |  0a1ea11a162d6513
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk > assets/bin/Data/Managed/Resources/mscorlib.dll-resources.dat  |  330 KB  |  dat  |  c5baa176a5b72cd5
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk > assets/bin/Data/Managed/SymbolMap-ARM64  |  311 KB  |  data  |  a03ee24680b81fd3
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk > assets/bin/Data/Managed/etc/mono/1.0/DefaultWsdlHelpGenerator.aspx  |  57 KB  |  aspx  |  d87d5196b2ae2abf
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk > assets/bin/Data/Managed/etc/mono/1.0/machine.config  |  17 KB  |  config  |  eded908c507a7a23
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk > assets/bin/Data/Managed/etc/mono/2.0/Browsers/Compat.browser  |  2 KB  |  browser  |  8a1082057ac5681d
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk > assets/bin/Data/Managed/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx  |  59 KB  |  aspx  |  ae044cd9cc2c7c42
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk > assets/bin/Data/Managed/etc/mono/2.0/machine.config  |  27 KB  |  config  |  531d0d5bc30466a8
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk > assets/bin/Data/Managed/etc/mono/2.0/settings.map  |  3 KB  |  map  |  ca89036b7d7f1ae9
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk > assets/bin/Data/Managed/etc/mono/2.0/web.config  |  11 KB  |  config  |  3c1a76a5849074b4
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk > assets/bin/Data/Managed/etc/mono/browscap.ini  |  305 KB  |  ini  |  4ddd50f31fb968f3
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk > assets/bin/Data/Managed/etc/mono/config  |  2 KB  |  data  |  b585c70c70c88b3e
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk > assets/bin/Data/Managed/etc/mono/mconfig/config.xml  |  25 KB  |  xml  |  0c56e34c69124510
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk > assets/bin/Data/Resources/unity_builtin_extra  |  378 KB  |  data  |  2ce79ca2cf21913a
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk > assets/bin/Data/boot.config  |  27 bytes  |  config  |  ca5f05780f0a824b
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk > assets/bin/Data/globalgamemanagers  |  27 KB  |  data  |  06cfedee4164633f
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk > assets/bin/Data/globalgamemanagers.assets  |  25 KB  |  assets  |  aaec0fcd7d4dd44e
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk > assets/bin/Data/level0  |  133 KB  |  data  |  c4382a5190492bd8
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk > assets/bin/Data/sharedassets0.assets  |  18 KB  |  assets  |  6eed981e4ad0de69
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk > assets/bin/Data/unity default resources  |  3.3 MB  |  data  |  2acfec25cb681df6
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk > classes.dex  |  82 KB  |  dex  |  dd06c5b765706abd
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk > AndroidManifest.xml  |  4 KB  |  xml  |  69d0d269b6ff8558
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk > res/drawable-mdpi-v4/app_icon.png  |  8 KB  |  png  |  3e10daa0f93d457c
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk > res/drawable-xhdpi-v4/app_banner.png  |  9 KB  |  png  |  6b192297c6bdfd0f
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk > resources.arsc  |  2 KB  |  arsc  |  5939d04bec91490a
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk > lib/arm64-v8a/libmain.so  |  7 KB  |  program, aarch64  |  70e113ef3db21245
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk > lib/arm64-v8a/libil2cpp.so  |  9.7 MB  |  program, aarch64  |  c71d47427b4bd3f6
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk > lib/arm64-v8a/libunity.so  |  18.4 MB  |  program, aarch64  |  79eddea99a16ceea
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk > META-INF/ANDROIDD.SF  |  3 KB  |  sf  |  3b48c40f6fee54a3
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk > META-INF/ANDROIDD.RSA  |  1 KB  |  rsa  |  9ff4511606abf704
+broforce/donor/donor-2017.4.40f1-il2cpp-arm64.apk > META-INF/MANIFEST.MF  |  3 KB  |  mf  |  3e0a3c5111de4d40
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk  |  12.3 MB  |  archive of 77 files  |  7896964211c92d94
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/Assembly-CSharp.dll  |  6 KB  |  Windows program  |  8183456e5f945759
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/Mono.Posix.dll  |  180 KB  |  Windows program  |  46d748f9f44bc604
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/Mono.Security.dll  |  288 KB  |  Windows program  |  53dff320069435ee
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/System.Configuration.dll  |  122 KB  |  Windows program  |  df8da32a48bd8c39
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/System.Core.dll  |  291 KB  |  Windows program  |  3908504cfde5661c
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/System.Security.dll  |  132 KB  |  Windows program  |  89bc6dca53d4bc32
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/System.Xml.dll  |  1.2 MB  |  Windows program  |  7e03e35cfbc0e23b
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/System.dll  |  1.6 MB  |  Windows program  |  489dbf6328a6cc75
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.AIModule.dll  |  30 KB  |  Windows program  |  3ff748e9f6d9e39e
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.ARModule.dll  |  20 KB  |  Windows program  |  9150bd49b71f6ff8
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.AccessibilityModule.dll  |  6 KB  |  Windows program  |  c47d1b0a095ada98
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.AnimationModule.dll  |  72 KB  |  Windows program  |  4ec9cf071c427e34
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.AssetBundleModule.dll  |  4 KB  |  Windows program  |  efc753f8bdf43e7a
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.AudioModule.dll  |  45 KB  |  Windows program  |  91bf29cca7cfd740
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.ClothModule.dll  |  10 KB  |  Windows program  |  7e1c776bddd81729
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.CoreModule.dll  |  659 KB  |  Windows program  |  ed4c3f9559a5cf1b
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.CrashReportingModule.dll  |  4 KB  |  Windows program  |  d9a8a66f9f87a65c
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.DirectorModule.dll  |  7 KB  |  Windows program  |  2618cda49fd6a769
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.GameCenterModule.dll  |  22 KB  |  Windows program  |  9ae62174e8c99aab
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.GridModule.dll  |  8 KB  |  Windows program  |  e9b1cf564ccdcbec
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.IMGUIModule.dll  |  134 KB  |  Windows program  |  ada4d147928e0ec3
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.ImageConversionModule.dll  |  5 KB  |  Windows program  |  b4d4409dc2f66d4b
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.InputModule.dll  |  11 KB  |  Windows program  |  8c6ba0d20297082b
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.JSONSerializeModule.dll  |  4 KB  |  Windows program  |  b286cd652cb6ccb7
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.Networking.dll  |  250 KB  |  Windows program  |  9e97f49fae568a4f
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.ParticleSystemModule.dll  |  102 KB  |  Windows program  |  8fbeea84a4743959
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.ParticlesLegacyModule.dll  |  12 KB  |  Windows program  |  d5cde9a23fac9125
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.PerformanceReportingModule.dll  |  4 KB  |  Windows program  |  cdb5b47bf2983ade
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.Physics2DModule.dll  |  70 KB  |  Windows program  |  96353c6a115e3c74
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.PhysicsModule.dll  |  61 KB  |  Windows program  |  afbf644639230571
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.ScreenCaptureModule.dll  |  4 KB  |  Windows program  |  8cd9fa41e26eaa65
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.SharedInternalsModule.dll  |  15 KB  |  Windows program  |  8a99777b125d6149
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.SpatialTracking.dll  |  9 KB  |  Windows program  |  b38cc3a77bbf79b2
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.SpriteMaskModule.dll  |  6 KB  |  Windows program  |  5fa026ffb81c129d
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.SpriteShapeModule.dll  |  6 KB  |  Windows program  |  759878115e9713c4
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.StandardEvents.dll  |  32 KB  |  Windows program  |  74bb6c96d9284f3f
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.StyleSheetsModule.dll  |  10 KB  |  Windows program  |  5ebcc7e6f643417a
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.TerrainModule.dll  |  30 KB  |  Windows program  |  48c4d735402507e8
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.TerrainPhysicsModule.dll  |  4 KB  |  Windows program  |  6a8f609de4d83838
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.TextRenderingModule.dll  |  22 KB  |  Windows program  |  d23a0e16c9548012
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.TilemapModule.dll  |  18 KB  |  Windows program  |  f50a572b751e6f5c
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.Timeline.dll  |  88 KB  |  Windows program  |  d5736699c5727ba5
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UI.dll  |  246 KB  |  Windows program  |  cecfd7ac133454b6
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UIElementsModule.dll  |  189 KB  |  Windows program  |  5495b3b23445a299
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UIModule.dll  |  17 KB  |  Windows program  |  5c5fa6a1788c1c4c
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UNETModule.dll  |  70 KB  |  Windows program  |  42aab1872074e343
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UnityAnalyticsModule.dll  |  12 KB  |  Windows program  |  772431aa84020aca
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UnityConnectModule.dll  |  8 KB  |  Windows program  |  2678b0ad2d196870
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll  |  6 KB  |  Windows program  |  7c1628103ff5b35f
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UnityWebRequestModule.dll  |  34 KB  |  Windows program  |  cc1a804127ddee41
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll  |  6 KB  |  Windows program  |  714ad6e906b8b718
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll  |  14 KB  |  Windows program  |  66838b1436f5e7c6
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.VRModule.dll  |  22 KB  |  Windows program  |  7e806d8d48e10203
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.VehiclesModule.dll  |  8 KB  |  Windows program  |  a39fbf516eb145fb
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.VideoModule.dll  |  18 KB  |  Windows program  |  da9c4e4804a2ace4
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.WebModule.dll  |  27 KB  |  Windows program  |  58986f93a9369f30
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.WindModule.dll  |  5 KB  |  Windows program  |  6051cf6b28bf50a7
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.dll  |  51 KB  |  Windows program  |  4209dc57b366e400
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Managed/mscorlib.dll  |  2.5 MB  |  Windows program  |  d57df18eab7ccfae
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/Resources/unity_builtin_extra  |  378 KB  |  data  |  2ce79ca2cf21913a
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/boot.config  |  27 bytes  |  config  |  ca5f05780f0a824b
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/globalgamemanagers  |  27 KB  |  data  |  9418479910ddfde6
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/globalgamemanagers.assets  |  25 KB  |  assets  |  aaec0fcd7d4dd44e
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/level0  |  133 KB  |  data  |  a0f288171957183d
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/sharedassets0.assets  |  18 KB  |  assets  |  6eed981e4ad0de69
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > assets/bin/Data/unity default resources  |  3.3 MB  |  data  |  2acfec25cb681df6
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > classes.dex  |  82 KB  |  dex  |  dd06c5b765706abd
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > AndroidManifest.xml  |  4 KB  |  xml  |  97cdf84709e93c72
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > res/drawable-mdpi-v4/app_icon.png  |  8 KB  |  png  |  3e10daa0f93d457c
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > res/drawable-xhdpi-v4/app_banner.png  |  9 KB  |  png  |  6b192297c6bdfd0f
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > resources.arsc  |  2 KB  |  arsc  |  5939d04bec91490a
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > lib/armeabi-v7a/libmain.so  |  18 KB  |  program, armhf  |  495bc8652d2f6b75
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > lib/armeabi-v7a/libunity.so  |  17.1 MB  |  program, armhf  |  a1edcfc6b34bad3f
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > lib/armeabi-v7a/libmono.so  |  3.6 MB  |  program, armhf  |  0a2e172eca1a5295
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > META-INF/ANDROIDD.SF  |  7 KB  |  sf  |  d44273d4e2af6426
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > META-INF/ANDROIDD.RSA  |  1 KB  |  rsa  |  da88c3f6c699eeb8
+broforce/donor/donor-2017.4.40f1-mono-armv7.apk > META-INF/MANIFEST.MF  |  7 KB  |  mf  |  774e7a9589599956
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk  |  12.3 MB  |  archive of 77 files  |  194cef098ac66ce2
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/Assembly-CSharp.dll  |  6 KB  |  Windows program  |  8183456e5f945759
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/Mono.Posix.dll  |  180 KB  |  Windows program  |  7351307d30930168
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/Mono.Security.dll  |  288 KB  |  Windows program  |  880a8e734fa63458
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/System.Configuration.dll  |  122 KB  |  Windows program  |  c85ebb98221db405
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/System.Core.dll  |  291 KB  |  Windows program  |  52085471a2e00696
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/System.Security.dll  |  132 KB  |  Windows program  |  15759892fd1e9bdc
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/System.Xml.dll  |  1.2 MB  |  Windows program  |  d9e5b0b6dd478075
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/System.dll  |  1.6 MB  |  Windows program  |  6e182ccf9c44e092
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.AIModule.dll  |  30 KB  |  Windows program  |  3ff748e9f6d9e39e
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.ARModule.dll  |  20 KB  |  Windows program  |  77f3e673b4a796ef
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.AccessibilityModule.dll  |  6 KB  |  Windows program  |  c47d1b0a095ada98
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.AnimationModule.dll  |  72 KB  |  Windows program  |  4ec9cf071c427e34
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.AssetBundleModule.dll  |  4 KB  |  Windows program  |  efc753f8bdf43e7a
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.AudioModule.dll  |  45 KB  |  Windows program  |  91bf29cca7cfd740
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.ClothModule.dll  |  10 KB  |  Windows program  |  7e1c776bddd81729
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.CoreModule.dll  |  658 KB  |  Windows program  |  932fae3a6bf66e5f
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.CrashReportingModule.dll  |  4 KB  |  Windows program  |  d9a8a66f9f87a65c
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.DirectorModule.dll  |  7 KB  |  Windows program  |  2618cda49fd6a769
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.GameCenterModule.dll  |  22 KB  |  Windows program  |  9ae62174e8c99aab
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.GridModule.dll  |  8 KB  |  Windows program  |  e9b1cf564ccdcbec
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.IMGUIModule.dll  |  134 KB  |  Windows program  |  b0fe371967208c7f
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.ImageConversionModule.dll  |  5 KB  |  Windows program  |  b4d4409dc2f66d4b
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.InputModule.dll  |  11 KB  |  Windows program  |  8c6ba0d20297082b
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.JSONSerializeModule.dll  |  4 KB  |  Windows program  |  b286cd652cb6ccb7
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.Networking.dll  |  250 KB  |  Windows program  |  eb0254ac6a0eea4c
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.ParticleSystemModule.dll  |  102 KB  |  Windows program  |  fe35259fb49a619a
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.ParticlesLegacyModule.dll  |  12 KB  |  Windows program  |  d5cde9a23fac9125
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.PerformanceReportingModule.dll  |  4 KB  |  Windows program  |  cdb5b47bf2983ade
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.Physics2DModule.dll  |  70 KB  |  Windows program  |  96353c6a115e3c74
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.PhysicsModule.dll  |  61 KB  |  Windows program  |  afbf644639230571
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.ScreenCaptureModule.dll  |  4 KB  |  Windows program  |  8cd9fa41e26eaa65
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.SharedInternalsModule.dll  |  15 KB  |  Windows program  |  8a99777b125d6149
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.SpatialTracking.dll  |  9 KB  |  Windows program  |  b38cc3a77bbf79b2
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.SpriteMaskModule.dll  |  6 KB  |  Windows program  |  5fa026ffb81c129d
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.SpriteShapeModule.dll  |  6 KB  |  Windows program  |  759878115e9713c4
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.StandardEvents.dll  |  32 KB  |  Windows program  |  74bb6c96d9284f3f
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.StyleSheetsModule.dll  |  10 KB  |  Windows program  |  5ebcc7e6f643417a
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.TerrainModule.dll  |  30 KB  |  Windows program  |  48c4d735402507e8
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.TerrainPhysicsModule.dll  |  4 KB  |  Windows program  |  6a8f609de4d83838
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.TextRenderingModule.dll  |  22 KB  |  Windows program  |  fbd69d33d916bb44
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.TilemapModule.dll  |  18 KB  |  Windows program  |  f50a572b751e6f5c
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.Timeline.dll  |  87 KB  |  Windows program  |  677a78e3b8b2bf75
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UI.dll  |  244 KB  |  Windows program  |  d6925513e19634dd
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UIElementsModule.dll  |  189 KB  |  Windows program  |  9f03b8d100791d57
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UIModule.dll  |  17 KB  |  Windows program  |  5c5fa6a1788c1c4c
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UNETModule.dll  |  70 KB  |  Windows program  |  42aab1872074e343
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UnityAnalyticsModule.dll  |  11 KB  |  Windows program  |  b6f4ee8de4e6e5c5
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UnityConnectModule.dll  |  8 KB  |  Windows program  |  2678b0ad2d196870
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll  |  6 KB  |  Windows program  |  7c1628103ff5b35f
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UnityWebRequestModule.dll  |  34 KB  |  Windows program  |  cc1a804127ddee41
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll  |  6 KB  |  Windows program  |  714ad6e906b8b718
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll  |  14 KB  |  Windows program  |  68b0cf881769d33b
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.VRModule.dll  |  22 KB  |  Windows program  |  53bf2c46810da6ba
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.VehiclesModule.dll  |  8 KB  |  Windows program  |  a39fbf516eb145fb
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.VideoModule.dll  |  18 KB  |  Windows program  |  da9c4e4804a2ace4
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.WebModule.dll  |  27 KB  |  Windows program  |  58986f93a9369f30
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.WindModule.dll  |  5 KB  |  Windows program  |  6051cf6b28bf50a7
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.dll  |  51 KB  |  Windows program  |  16b3e3f002239c11
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Managed/mscorlib.dll  |  2.5 MB  |  Windows program  |  f178ab424e3ebfa7
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/Resources/unity_builtin_extra  |  374 KB  |  data  |  0fdcb1e934a54a3e
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/boot.config  |  27 bytes  |  config  |  ca5f05780f0a824b
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/globalgamemanagers  |  27 KB  |  data  |  bf0ccb3e4a91ac5b
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/globalgamemanagers.assets  |  25 KB  |  assets  |  83edf4441b74651e
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/level0  |  133 KB  |  data  |  797871945dd6b1de
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/sharedassets0.assets  |  18 KB  |  assets  |  5921de9cfda96c0e
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > assets/bin/Data/unity default resources  |  3.3 MB  |  data  |  2acfec25cb681df6
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > classes.dex  |  82 KB  |  dex  |  54283c2387f00c2b
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > AndroidManifest.xml  |  4 KB  |  xml  |  f32d05e826bcc318
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > res/drawable-mdpi-v4/app_icon.png  |  8 KB  |  png  |  3e10daa0f93d457c
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > res/drawable-xhdpi-v4/app_banner.png  |  9 KB  |  png  |  6b192297c6bdfd0f
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > resources.arsc  |  1 KB  |  arsc  |  0ab5d4ec11e3adf1
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > lib/armeabi-v7a/libmain.so  |  17 KB  |  program, armhf  |  5bd98d3359536185
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > lib/armeabi-v7a/libunity.so  |  17.0 MB  |  program, armhf  |  b7d24200bca684f7
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > lib/armeabi-v7a/libmono.so  |  3.6 MB  |  program, armhf  |  ff694111d543bb99
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > META-INF/MANIFEST.MF  |  7 KB  |  mf  |  32db2d581c503ae4
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > META-INF/CERT.SF  |  7 KB  |  sf  |  7ce3bb57a09c7119
+broforce/donor/donor-2017.4.9f1-mono-armv7.apk > META-INF/CERT.RSA  |  1 KB  |  rsa  |  d3a116b060255214
+broforce/licenses/LICENSE.rust-crates.txt  |  597 KB  |  txt  |  62fb0119ea07253e
+broforce/setup/asmpatch  |  13.2 MB  |  program, aarch64  |  0e7e0a29f70a4ed7
+broforce/setup/linux.sha256  |  15 KB  |  sha256  |  7348d1978b5f94c7
+broforce/setup/pmu  |  10.4 MB  |  program, aarch64  |  d65ced49abb02903
+broforce/setup64/mono64/classlibs/Mono.Posix.dll  |  222 KB  |  Windows program  |  59a7264a7d3c0b5d
+broforce/setup64/mono64/classlibs/Mono.Security.dll  |  328 KB  |  Windows program  |  fd6b2215f879af75
+broforce/setup64/mono64/classlibs/System.Configuration.dll  |  126 KB  |  Windows program  |  0204b64fba929e6e
+broforce/setup64/mono64/classlibs/System.Core.dll  |  1.0 MB  |  Windows program  |  c371ce0874acc807
+broforce/setup64/mono64/classlibs/System.Security.dll  |  130 KB  |  Windows program  |  b36f7cc1458963f3
+broforce/setup64/mono64/classlibs/System.Xml.dll  |  3.2 MB  |  Windows program  |  87191b20b20add78
+broforce/setup64/mono64/classlibs/System.dll  |  2.6 MB  |  Windows program  |  a2c5fccf090eb4c4
+broforce/setup64/mono64/classlibs/mscorlib.dll  |  3.9 MB  |  Windows program  |  c1584abea6e03d65
+broforce/setup64/mono64/etc/mono/4.5/machine.config  |  33 KB  |  config  |  a61d3c1b07e997e6
+broforce/setup64/mono64/libMonoPosixHelper.so  |  256 KB  |  program, aarch64  |  dbe5979a645cfa1e
+broforce/setup64/mono64/libil2cpp.so  |  66 KB  |  program, aarch64  |  e0cd1bdb4816cd09
+broforce/setup64/mono64/libmonobdwgc-2.0.so  |  3.4 MB  |  program, aarch64  |  01e0633b74705419
+broforce/ua_host  |  3.4 MB  |  program, armhf  |  5fc4a8dffa5c1439
+broforce/ua_host64  |  3.7 MB  |  program, aarch64  |  8c96489b04928de0

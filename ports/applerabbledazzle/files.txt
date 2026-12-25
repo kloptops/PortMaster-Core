@@ -1,0 +1,14 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+applerabbledazzle/controls.png  |  206 KB  |  png  |  9a25755f785d8f8e
+applerabbledazzle/game.port  |  13.6 MB  |  archive of 1 file  |  fe23da8ea69ea578
+applerabbledazzle/game.port > lib/arm64-v8a/libyoyo.so  |  13.6 MB  |  program, aarch64  |  d1ff73752aa82cbf
+applerabbledazzle/gmloadernext.aarch64  |  940 KB  |  program, aarch64  |  11d6ed6a951fe973
+applerabbledazzle/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+applerabbledazzle/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+applerabbledazzle/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+applerabbledazzle/license/bionic.LICENSE  |  11 KB  |  license  |  51c76f796b6f621d
+applerabbledazzle/license/gmloader-next.LICENSE  |  17 KB  |  license  |  5d05a329bdd65bc1
+applerabbledazzle/saves/SaveFile  |  731 bytes  |  data  |  7b833eaa95e704b4
+applerabbledazzle/splash.png  |  65 KB  |  png  |  c81a9bd0513c96a0
+applerabbledazzle/tools/NewTextureRepacker.csx  |  18 KB  |  csx  |  c34fb4a7b3eed1b0
+applerabbledazzle/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

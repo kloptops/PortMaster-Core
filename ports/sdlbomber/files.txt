@@ -1,0 +1,44 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+sdlbomber/bomber  |  76 KB  |  program, aarch64  |  cc1b6544af0ade09
+sdlbomber/data/bigfont.pcx  |  8 KB  |  pcx  |  358e4bd33498e2b8
+sdlbomber/data/blocks1.pcx  |  4 KB  |  pcx  |  2261442804a60cb7
+sdlbomber/data/blocks1x.pcx  |  6 KB  |  pcx  |  66f5ce268cd24b11
+sdlbomber/data/blocks2.pcx  |  4 KB  |  pcx  |  9c0ad8c7ed466dab
+sdlbomber/data/blocks2x.pcx  |  10 KB  |  pcx  |  b7aa29cab143c8bf
+sdlbomber/data/blocks3.pcx  |  6 KB  |  pcx  |  c26542c95ce5aada
+sdlbomber/data/blocks3x.pcx  |  13 KB  |  pcx  |  cac9fdd67a70d031
+sdlbomber/data/bomb1.pcx  |  10 KB  |  pcx  |  2a3f16f7d3c31a58
+sdlbomber/data/bomb1.raw  |  85 KB  |  raw  |  efb93e3c2726ea5c
+sdlbomber/data/bomb1.wav  |  85 KB  |  wav  |  bbb592a6862dbdba
+sdlbomber/data/bomb2.pcx  |  8 KB  |  pcx  |  30c9f6cc47a0c042
+sdlbomber/data/bomb2.raw  |  60 KB  |  raw  |  67394386b4307fe2
+sdlbomber/data/bomb2.wav  |  60 KB  |  wav  |  860e7e142b11c4d5
+sdlbomber/data/death.raw  |  118 KB  |  raw  |  c38b714568ac0684
+sdlbomber/data/death.wav  |  118 KB  |  wav  |  d36e57dc8bde9b9c
+sdlbomber/data/death1.pcx  |  57 KB  |  pcx  |  65de417b1b5821e9
+sdlbomber/data/death2.pcx  |  26 KB  |  pcx  |  338b3aaa72b82a56
+sdlbomber/data/death3.pcx  |  23 KB  |  pcx  |  3dce4ef4bb7fa130
+sdlbomber/data/drop.raw  |  16 KB  |  raw  |  1c935e92f34dbc78
+sdlbomber/data/drop.wav  |  16 KB  |  wav  |  481754bb70cbb285
+sdlbomber/data/field0.pcx  |  284 KB  |  pcx  |  24eb8e1daec81de6
+sdlbomber/data/flames.pcx  |  41 KB  |  pcx  |  d54c42f09ec747a2
+sdlbomber/data/font.pcx  |  5 KB  |  pcx  |  100d21c7969eca49
+sdlbomber/data/pal0.pcx  |  2 KB  |  pcx  |  cbe092caa2584deb
+sdlbomber/data/pal1.pcx  |  2 KB  |  pcx  |  c24e0ef66a842fbd
+sdlbomber/data/pal2.pcx  |  2 KB  |  pcx  |  dc417b5042df7955
+sdlbomber/data/pal3.pcx  |  2 KB  |  pcx  |  1de43c7920f2e62a
+sdlbomber/data/pal4.pcx  |  2 KB  |  pcx  |  3bfb606788ce277a
+sdlbomber/data/pal5.pcx  |  2 KB  |  pcx  |  f0e1f39e00f8cab0
+sdlbomber/data/pal6.pcx  |  2 KB  |  pcx  |  7cb17826f8f3d7e7
+sdlbomber/data/pal7.pcx  |  2 KB  |  pcx  |  69b847d6f6df5b5f
+sdlbomber/data/pal8.pcx  |  2 KB  |  pcx  |  c6fbb9635b0d83dd
+sdlbomber/data/pal9.pcx  |  2 KB  |  pcx  |  ab24687463a1a51e
+sdlbomber/data/power1.raw  |  30 KB  |  raw  |  3abf7e0528b2275b
+sdlbomber/data/power1.wav  |  31 KB  |  wav  |  1913b49d536e97b3
+sdlbomber/data/power2.raw  |  27 KB  |  raw  |  2accedc1679f9d5e
+sdlbomber/data/power2.wav  |  27 KB  |  wav  |  5ce4cf9b8e9a3ee5
+sdlbomber/data/tiles.pcx  |  14 KB  |  pcx  |  f9eef263b4493f33
+sdlbomber/data/walk.pcx  |  82 KB  |  pcx  |  4f5cb402424f7223
+sdlbomber/libs.aarch64/libSDL-1.2.so.0  |  191 KB  |  program, aarch64  |  988845fe3aae88aa
+sdlbomber/libs.aarch64/libSDL_mixer-1.2.so.0  |  327 KB  |  program, aarch64  |  233883bb46576f03
+sdlbomber/matcher  |  19 KB  |  program, aarch64  |  ab22bf0804e7e131

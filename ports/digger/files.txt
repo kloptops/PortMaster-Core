@@ -1,0 +1,5 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+digger/digger.aarch64  |  405 KB  |  program, aarch64  |  fde8b154629c0d4d
+digger/digger.x86_64  |  1.1 MB  |  program, x86_64  |  911f1ec7420bc448
+digger/libs.aarch64/libz.so.1  |  102 KB  |  program, aarch64  |  981be324472bdf35
+digger/libs.x86_64/libz.so.1  |  114 KB  |  program, x86_64  |  7d49957222b354be

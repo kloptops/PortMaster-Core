@@ -1,0 +1,33 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+rafkill/gamedata.tar.gz  |  5.8 MB  |  archive of 26 files  |  26f17e8ba77d19da
+rafkill/gamedata.tar.gz > data/raptor.dat  |  536 KB  |  dat  |  1c53624f88c524fe
+rafkill/gamedata.tar.gz > data/sound.dat  |  185 KB  |  dat  |  0c00cb3531d42527
+rafkill/gamedata.tar.gz > data/beast.fnt  |  15 KB  |  fnt  |  8185dc928ffc5090
+rafkill/gamedata.tar.gz > data/1.pck  |  192 KB  |  pck  |  0230c4a594e90100
+rafkill/gamedata.tar.gz > data/level6.lev  |  558 bytes  |  lev  |  ebbc2a19c4c99d6d
+rafkill/gamedata.tar.gz > data/3.pck  |  160 KB  |  pck  |  9a7fdeef5d1f267c
+rafkill/gamedata.tar.gz > data/logosmoot.pcx  |  588 KB  |  pcx  |  749ef1a8dca54cf9
+rafkill/gamedata.tar.gz > data/level7.lev  |  558 bytes  |  lev  |  ebbc2a19c4c99d6d
+rafkill/gamedata.tar.gz > data/level4.lev  |  557 bytes  |  lev  |  eb29ead61e54535a
+rafkill/gamedata.tar.gz > data/level8.lev  |  558 bytes  |  lev  |  ebbc2a19c4c99d6d
+rafkill/gamedata.tar.gz > data/intro.mod  |  310 KB  |  mod  |  e815a5e986348683
+rafkill/gamedata.tar.gz > data/vulture.fnt  |  8 KB  |  fnt  |  7480c2f4c0712dc0
+rafkill/gamedata.tar.gz > data/level3.lev  |  554 bytes  |  lev  |  79da105a811a103f
+rafkill/gamedata.tar.gz > data/2.pck  |  193 KB  |  pck  |  417f1c6d64459d69
+rafkill/gamedata.tar.gz > data/level1.lev  |  548 bytes  |  lev  |  a190e509de19ce80
+rafkill/gamedata.tar.gz > data/level5.lev  |  564 bytes  |  lev  |  4d26ee361edaf80a
+rafkill/gamedata.tar.gz > data/buy-scene.pcx  |  622 KB  |  pcx  |  de3b1a11861f477f
+rafkill/gamedata.tar.gz > data/fonts.dat  |  490 KB  |  dat  |  a8a0077085c1fb3f
+rafkill/gamedata.tar.gz > data/table.col  |  45 bytes  |  col  |  8619a6c84fedae74
+rafkill/gamedata.tar.gz > data/level2.lev  |  537 bytes  |  lev  |  dad69a26ebd6e0a1
+rafkill/gamedata.tar.gz > data/buy-menu.pcx  |  189 KB  |  pcx  |  c0c8723d28a4b978
+rafkill/gamedata.tar.gz > music/song5.xm  |  951 KB  |  xm  |  606f38330cf0c5ca
+rafkill/gamedata.tar.gz > music/song3.xm  |  3.2 MB  |  xm  |  85d30f43debfbe76
+rafkill/gamedata.tar.gz > music/song1.xm  |  53 KB  |  xm  |  a7cc8b49e9f06f6e
+rafkill/gamedata.tar.gz > music/song2.xm  |  1.4 MB  |  xm  |  3b43868097f41fc0
+rafkill/gamedata.tar.gz > music/song4.xm  |  1.0 MB  |  xm  |  3695a4092c875de5
+rafkill/libs.aarch64/liballeg.so.4.4  |  862 KB  |  program, aarch64  |  7c2ba4cdda43c9fc
+rafkill/libs.aarch64/liballegro.so.5.2  |  869 KB  |  program, aarch64  |  755ba6cad49639aa
+rafkill/libs.aarch64/liballegro_audio.so.5.2  |  91 KB  |  program, aarch64  |  db2e74af97f8faea
+rafkill/patches/glibc-compat.h  |  434 bytes  |  h  |  a580cd22d592eecc
+rafkill/rafkill.aarch64  |  649 KB  |  program, aarch64  |  d4389f495a02a2b1

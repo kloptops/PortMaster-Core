@@ -1,0 +1,2 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+akeyspath/gamedata/a_keys_path_v0.7_patched.pck  |  7.5 MB  |  pck  |  b448bf7e2afee362

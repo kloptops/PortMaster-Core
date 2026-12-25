@@ -1,0 +1,14 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+passage/Passage  |  396 KB  |  program, aarch64  |  146785ad05c9bc0a
+passage/graphics/characterSprite.tga  |  8 KB  |  tga  |  3e146318dca25b4a
+passage/graphics/characterSpriteSad.tga  |  2 KB  |  tga  |  055c9daecc689e48
+passage/graphics/chest.tga  |  426 bytes  |  tga  |  007e52c59dc55f68
+passage/graphics/chestDust.tga  |  4 KB  |  tga  |  b4aad3aed87af23c
+passage/graphics/chestPrize.tga  |  5 KB  |  tga  |  edd9a1b90ad199e5
+passage/graphics/heart.tga  |  4 KB  |  tga  |  2ceb042815c46073
+passage/graphics/numerals.tga  |  459 bytes  |  tga  |  059169c0f2c9fd4b
+passage/graphics/spouseSprite.tga  |  6 KB  |  tga  |  35e98e0df90cf9b4
+passage/graphics/tileSet.tga  |  76 KB  |  tga  |  54177d1d36224075
+passage/graphics/title.tga  |  5 KB  |  tga  |  9d4515572259f7de
+passage/libs.aarch64/libSDL-1.2.so.0  |  191 KB  |  program, aarch64  |  988845fe3aae88aa
+passage/music/music.tga  |  139 KB  |  tga  |  9c63e88b7dc9dcbd

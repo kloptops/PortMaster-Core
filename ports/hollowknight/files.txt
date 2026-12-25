@@ -1,0 +1,155 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk  |  17.4 MB  |  archive of 34 files  |  709e20fd9efb252b
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > META-INF/com/android/build/gradle/app-metadata.properties  |  57 bytes  |  properties  |  04662d0fa65117ed
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > META-INF/version-control-info.textproto  |  46 bytes  |  textproto  |  38d377afa76b6364
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > classes.dex  |  159 KB  |  dex  |  adf3f4fa1c9d7c24
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > classes2.dex  |  912 bytes  |  dex  |  b3470f62b4a58a38
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > lib/arm64-v8a/libc++_shared.so  |  1.2 MB  |  program, aarch64  |  4397241b4bd20a8e
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > lib/arm64-v8a/libil2cpp.so  |  14.3 MB  |  program, aarch64  |  963e69e36f55a1d1
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > lib/arm64-v8a/libmain.so  |  7 KB  |  program, aarch64  |  74239fee829c3be8
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > lib/arm64-v8a/libswappywrapper.so  |  219 KB  |  program, aarch64  |  cbe1856be5c1d376
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > lib/arm64-v8a/libunity.so  |  25.7 MB  |  program, aarch64  |  d42a6805f3463080
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > assets/bin/Data/Managed/Metadata/global-metadata.dat  |  2.4 MB  |  dat  |  12e1f1f1501e46d3
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > assets/bin/Data/Managed/Resources/mscorlib.dll-resources.dat  |  330 KB  |  dat  |  c5baa176a5b72cd5
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > assets/bin/Data/Resources/unity default resources  |  3.6 MB  |  data  |  32b37bf1dfe4c3c0
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > assets/bin/Data/Resources/unity_builtin_extra  |  370 KB  |  data  |  638d1848863fc183
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > assets/bin/Data/RuntimeInitializeOnLoads.json  |  12 bytes  |  json  |  ea8e0dcdeb310625
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > assets/bin/Data/ScriptingAssemblies.json  |  3 KB  |  json  |  a2268f47fb42966a
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > assets/bin/Data/boot.config  |  192 bytes  |  config  |  a6fafc09e77024a7
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > assets/bin/Data/globalgamemanagers.assets.split0  |  1.0 MB  |  split0  |  b88449fb5c51220e
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > assets/bin/Data/globalgamemanagers.assets.split1  |  1.0 MB  |  split1  |  136974c7f92a2c8a
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > assets/bin/Data/globalgamemanagers.assets.split2  |  685 KB  |  split2  |  40237fe95069d457
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > assets/bin/Data/globalgamemanagers  |  21 KB  |  data  |  650edc8c15472ffa
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > assets/bin/Data/level0  |  2 KB  |  data  |  36a6680d8b02b182
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > assets/bin/Data/sharedassets0.assets  |  521 KB  |  assets  |  b730e595092c24b5
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > assets/bin/Data/unity_app_guid  |  36 bytes  |  data  |  ed505dad68ee4698
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > META-INF/com.android.games.engine.build_fingerprint  |  78 bytes  |  build_fingerprint  |  8cf00066d6dcfb13
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > AndroidManifest.xml  |  6 KB  |  xml  |  9dc0cac9192b15cb
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > res/3z.png  |  101 bytes  |  png  |  6a8101da621f49fb
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > res/QZ.png  |  2 KB  |  png  |  0d50d465ab68e033
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > res/Qu.xml  |  448 bytes  |  xml  |  6b5c8fe0661fc90b
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > res/W5.png  |  926 bytes  |  png  |  529e173ae9584753
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > res/hH.xml  |  448 bytes  |  xml  |  6b5c8fe0661fc90b
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > resources.arsc  |  2 KB  |  arsc  |  387d439482a95367
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > META-INF/CERT.SF  |  3 KB  |  sf  |  d91e03f77d24068f
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > META-INF/CERT.RSA  |  1 KB  |  rsa  |  fecab1cd8a0785df
+hollowknight/donor/donor-6000.0.61f1-il2cpp-arm64.apk > META-INF/MANIFEST.MF  |  3 KB  |  mf  |  b839912444b53231
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk  |  22.2 MB  |  archive of 126 files  |  d4989249c69c710c
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > lib/armeabi-v7a/libMonoPosixHelper.so  |  342 KB  |  program, armhf  |  a1ea660c1f645fc1
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > lib/armeabi-v7a/libc++_shared.so  |  852 KB  |  program, armhf  |  91b49f121b312053
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > lib/armeabi-v7a/libmain.so  |  8 KB  |  program, armhf  |  f9ea09a232a33b4c
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > lib/armeabi-v7a/libmono-native.so  |  1.1 MB  |  program, armhf  |  121a4dd122912a75
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > lib/armeabi-v7a/libmonobdwgc-2.0.so  |  5.7 MB  |  program, armhf  |  a93d80074e64c193
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > lib/armeabi-v7a/libswappywrapper.so  |  165 KB  |  program, armhf  |  869f59c9656a63ea
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > lib/armeabi-v7a/libunity.so  |  19.0 MB  |  program, armhf  |  4ac0f68ffd66e0af
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/Assembly-CSharp.dll  |  6 KB  |  Windows program  |  d67ede7c38e35c03
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/Mono.Security.dll  |  236 KB  |  Windows program  |  b7a662e28a643381
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/System.ComponentModel.Composition.dll  |  251 KB  |  Windows program  |  879c8121bb0c2449
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/System.Configuration.dll  |  122 KB  |  Windows program  |  376056e8ff2088e4
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/System.Core.dll  |  1.1 MB  |  Windows program  |  a288fffe9fc77f76
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/System.Data.DataSetExtensions.dll  |  29 KB  |  Windows program  |  2165090b66d7bd9c
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/System.Data.dll  |  2.0 MB  |  Windows program  |  a1b78afd4f796005
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/System.Drawing.dll  |  478 KB  |  Windows program  |  aadca2c1347db263
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/System.EnterpriseServices.dll  |  44 KB  |  Windows program  |  8b6942394d03cebe
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/System.IO.Compression.FileSystem.dll  |  18 KB  |  Windows program  |  3b0b71a3c53c30cc
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/System.IO.Compression.dll  |  112 KB  |  Windows program  |  a381b6f88a254013
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/System.Net.Http.dll  |  275 KB  |  Windows program  |  4670e12a582ce6f8
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/System.Numerics.dll  |  116 KB  |  Windows program  |  69e2d3d1fc59bf67
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/System.Runtime.Serialization.dll  |  912 KB  |  Windows program  |  fb3def74ddf9081b
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/System.Security.dll  |  308 KB  |  Windows program  |  d5d6f65f606db9b2
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/System.ServiceModel.Internals.dll  |  210 KB  |  Windows program  |  9015abdedf3f6dc3
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/System.Transactions.dll  |  34 KB  |  Windows program  |  3cd81850203202be
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/System.Xml.Linq.dll  |  134 KB  |  Windows program  |  192a735f14bbde7f
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/System.Xml.dll  |  3.0 MB  |  Windows program  |  0896c5f4fd114fb4
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/System.dll  |  2.5 MB  |  Windows program  |  860a10554549abf0
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/Unity.Multiplayer.Center.Common.dll  |  10 KB  |  Windows program  |  5b430f88c3ffc574
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.AIModule.dll  |  62 KB  |  Windows program  |  38600caac4c2cf33
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.ARModule.dll  |  11 KB  |  Windows program  |  7b443a2ab74ec397
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.AccessibilityModule.dll  |  42 KB  |  Windows program  |  5cfde5cc833f38ce
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.AndroidJNIModule.dll  |  110 KB  |  Windows program  |  e6e6004f02be5673
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.AnimationModule.dll  |  198 KB  |  Windows program  |  6727fdc38f814188
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.AssetBundleModule.dll  |  28 KB  |  Windows program  |  b1332745cba6d330
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.AudioModule.dll  |  90 KB  |  Windows program  |  669fdb865211373c
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.ClothModule.dll  |  22 KB  |  Windows program  |  8f3a147f3614fe22
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.ContentLoadModule.dll  |  18 KB  |  Windows program  |  8e31aef5a71f5706
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.CoreModule.dll  |  1.7 MB  |  Windows program  |  7043527e1a656014
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.CrashReportingModule.dll  |  12 KB  |  Windows program  |  e4069e3695141075
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.DSPGraphModule.dll  |  19 KB  |  Windows program  |  ba31c2f8485d543f
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.DirectorModule.dll  |  27 KB  |  Windows program  |  8aa5e719105471fc
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.GIModule.dll  |  10 KB  |  Windows program  |  a7dd8df8cd7e88cd
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.GameCenterModule.dll  |  31 KB  |  Windows program  |  40ed599495cae57a
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.GraphicsStateCollectionSerializerModule.dll  |  4 KB  |  Windows program  |  d7c730daa1fad175
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.GridModule.dll  |  16 KB  |  Windows program  |  f30ab7bf2fb4091c
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.HierarchyCoreModule.dll  |  79 KB  |  Windows program  |  2ca7792e12bab315
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.HotReloadModule.dll  |  10 KB  |  Windows program  |  513618ca0e8b9a0c
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.IMGUIModule.dll  |  192 KB  |  Windows program  |  50c92ae986f5ee10
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.ImageConversionModule.dll  |  16 KB  |  Windows program  |  e01acc35cde251c3
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.InputForUIModule.dll  |  46 KB  |  Windows program  |  644dc046f200ac34
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.InputLegacyModule.dll  |  32 KB  |  Windows program  |  ab280569da9f4168
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.InputModule.dll  |  14 KB  |  Windows program  |  dcb7ef2947a226f7
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.JSONSerializeModule.dll  |  12 KB  |  Windows program  |  fa24aa182402eaa4
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.LocalizationModule.dll  |  12 KB  |  Windows program  |  688d34780c172e0d
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.MarshallingModule.dll  |  52 KB  |  Windows program  |  360066cb01b108af
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.MultiplayerModule.dll  |  5 KB  |  Windows program  |  3e0116f6205459b4
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.ParticleSystemModule.dll  |  152 KB  |  Windows program  |  94d4dff6ab830955
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.PerformanceReportingModule.dll  |  10 KB  |  Windows program  |  fd7828bd5e31effb
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.Physics2DModule.dll  |  186 KB  |  Windows program  |  853a58d5600c9709
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.PhysicsModule.dll  |  168 KB  |  Windows program  |  42b2ad42eeb80c1f
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.PropertiesModule.dll  |  136 KB  |  Windows program  |  2b3d5e6fc02a5fd2
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll  |  10 KB  |  Windows program  |  d2a2d9b90a2b4b61
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.ScreenCaptureModule.dll  |  12 KB  |  Windows program  |  9a0db948f8e172d7
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.ShaderVariantAnalyticsModule.dll  |  10 KB  |  Windows program  |  a1f3ed6c65676a88
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.SharedInternalsModule.dll  |  21 KB  |  Windows program  |  1f400babf655ac2a
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.SpriteMaskModule.dll  |  14 KB  |  Windows program  |  81671996ee8583f1
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.SpriteShapeModule.dll  |  18 KB  |  Windows program  |  120dda05e9602983
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.StreamingModule.dll  |  12 KB  |  Windows program  |  08b359939e5e46e2
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.SubstanceModule.dll  |  14 KB  |  Windows program  |  4992a6f48d475a75
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.SubsystemsModule.dll  |  27 KB  |  Windows program  |  a50d982546e686c2
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.TLSModule.dll  |  16 KB  |  Windows program  |  1da9c565a2268aea
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.TerrainModule.dll  |  116 KB  |  Windows program  |  faa3cc460a51eb2c
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.TerrainPhysicsModule.dll  |  12 KB  |  Windows program  |  ee9cea04db6f3583
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.TextCoreFontEngineModule.dll  |  72 KB  |  Windows program  |  d4c856ea059f5fca
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.TextCoreTextEngineModule.dll  |  286 KB  |  Windows program  |  64d71ac4898f36a6
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.TextRenderingModule.dll  |  34 KB  |  Windows program  |  aff8960d0301efd7
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.TilemapModule.dll  |  43 KB  |  Windows program  |  481bb6dd250096db
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UIElementsModule.dll  |  2.0 MB  |  Windows program  |  66468329c92a36b8
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UIModule.dll  |  34 KB  |  Windows program  |  8849b676fb6e2507
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UmbraModule.dll  |  10 KB  |  Windows program  |  ec917f82a341e2fc
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll  |  21 KB  |  Windows program  |  4701f883cbd914b9
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UnityAnalyticsModule.dll  |  46 KB  |  Windows program  |  349d09417a7729d2
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UnityConnectModule.dll  |  13 KB  |  Windows program  |  e5f7559d8812eb43
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UnityCurlModule.dll  |  12 KB  |  Windows program  |  0c5cb744053a812b
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UnityTestProtocolModule.dll  |  10 KB  |  Windows program  |  011c0952d6209358
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll  |  14 KB  |  Windows program  |  ebc069bb927f1462
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll  |  13 KB  |  Windows program  |  f55174bec745c9dd
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UnityWebRequestModule.dll  |  54 KB  |  Windows program  |  5c78a6e318658c6b
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll  |  13 KB  |  Windows program  |  629d36f488ccb073
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll  |  21 KB  |  Windows program  |  3bd7224fc3f68705
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.VFXModule.dll  |  62 KB  |  Windows program  |  9dd93c5c7031832a
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.VRModule.dll  |  17 KB  |  Windows program  |  53b117ee1bcc4f92
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.VehiclesModule.dll  |  17 KB  |  Windows program  |  5a88d0255a1a69aa
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.VideoModule.dll  |  44 KB  |  Windows program  |  efc8e9aa4d2e6d97
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.WindModule.dll  |  12 KB  |  Windows program  |  7e78f9cd58523156
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.XRModule.dll  |  72 KB  |  Windows program  |  dee4415449c2d58a
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/UnityEngine.dll  |  152 KB  |  Windows program  |  386324e2c3c7011c
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/mscorlib.dll  |  4.4 MB  |  Windows program  |  19c81960f79980f1
+hollowknight/donor/donor-6000.0.61f1-mono-armv7.apk > assets/bin/Data/Managed/netstandard.dll  |  88 KB  |  Windows program  |  bf0b7eac9010b754
+hollowknight/licenses/LICENSE.rust-crates.txt  |  103 KB  |  txt  |  88ffa41670135bbc
+hollowknight/pmhwdec/libpmhwdec.so.1  |  114 KB  |  program, armhf  |  e23323eed6b3b4b4
+hollowknight/pmhwdec/librockchip_mpp.so  |  432 KB  |  program, armhf  |  6c0aeec5bece05cb
+hollowknight/pmhwdec/pmhwdec-cedard  |  82 KB  |  program, aarch64  |  501febc2cda5adb3
+hollowknight/pmhwdec/pmhwdec-test  |  118 KB  |  program, armhf  |  167dd5603a91ac49
+hollowknight/pmhwdec64/libpmhwdec.so.1  |  147 KB  |  program, aarch64  |  9e5fe53af3648298
+hollowknight/pmhwdec64/pmhwdec-cedard  |  82 KB  |  program, aarch64  |  501febc2cda5adb3
+hollowknight/pmhwdec64/pmhwdec-test  |  150 KB  |  program, aarch64  |  cd380aae87942b9e
+hollowknight/port.env  |  2 KB  |  env  |  5b129466cd2abebe
+hollowknight/setup/asmpatch  |  13.0 MB  |  program, aarch64  |  9b7ad100788e2ed9
+hollowknight/setup/mono64/6000.0/libMonoPosixHelper.so  |  286 KB  |  program, aarch64  |  f590eb218caab135
+hollowknight/setup/mono64/6000.0/libil2cpp.so  |  66 KB  |  program, aarch64  |  e0cd1bdb4816cd09
+hollowknight/setup/mono64/6000.0/libmono-native.so  |  734 KB  |  program, aarch64  |  b7963e9d9e1adae7
+hollowknight/setup/mono64/6000.0/libmonobdwgc-2.0.so  |  4.0 MB  |  program, aarch64  |  7513f0b7e4eda5ca
+hollowknight/setup/pmu  |  10.1 MB  |  program, aarch64  |  a56464d21d30f089
+hollowknight/setup/setup.env  |  1 KB  |  env  |  d208e24cd835c0a9
+hollowknight/ua_host  |  2.3 MB  |  program, armhf  |  77bd47d4667117f3
+hollowknight/ua_host64  |  3.0 MB  |  program, aarch64  |  08cdf6a794a72ff4
+hollowknight/uaflipbook.dll  |  13 KB  |  Windows program  |  4c7065400b7ce4d6

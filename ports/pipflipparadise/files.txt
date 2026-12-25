@@ -1,0 +1,63 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+pipflipparadise/game.port  |  19.5 MB  |  archive of 52 files  |  df2153d55a43d426
+pipflipparadise/game.port > lib/arm64-v8a/libc++_shared.so  |  969 KB  |  program, aarch64  |  01011d4bc0de289a
+pipflipparadise/game.port > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  ed4b8c8f8e07a9e8
+pipflipparadise/game.port > lib/arm64-v8a/libyoyo.so  |  8.2 MB  |  program, aarch64  |  3986a31066b51538
+pipflipparadise/game.port > lib/armeabi-v7a/libc++_shared.so  |  587 KB  |  program, armhf  |  7fd089d33cb1ec18
+pipflipparadise/game.port > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  7afb01694250e59a
+pipflipparadise/game.port > lib/armeabi-v7a/libyoyo.so  |  7.1 MB  |  program, armhf  |  4fa948f2804af1ca
+pipflipparadise/game.port > assets/game.droid  |  2.0 MB  |  droid  |  c71b58bc958f7d1c
+pipflipparadise/game.port > assets/stage/w4/levels.txt  |  6 bytes  |  txt  |  867e6af1260c3ccc
+pipflipparadise/game.port > assets/stage/w4/last.json  |  1015 bytes  |  json  |  db8bda39f183eab9
+pipflipparadise/game.port > assets/stage/w3/temple.json  |  3 KB  |  json  |  f310b761b597fd3a
+pipflipparadise/game.port > assets/stage/w3/spikesbounce.json  |  4 KB  |  json  |  f792d190ecb2397a
+pipflipparadise/game.port > assets/stage/w3/spearpillar.json  |  4 KB  |  json  |  129716f51e694401
+pipflipparadise/game.port > assets/stage/w3/slinkbug.json  |  2 KB  |  json  |  4b0e138f5685b7f8
+pipflipparadise/game.port > assets/stage/w3/levels.txt  |  303 bytes  |  txt  |  2d68d77f0520eab7
+pipflipparadise/game.port > assets/stage/w3/levelnard.json  |  3 KB  |  json  |  78cb76eb5bdca02f
+pipflipparadise/game.port > assets/stage/w3/key2.json  |  3 KB  |  json  |  fefacbb7ae39d477
+pipflipparadise/game.port > assets/stage/w3/goosebumps.json  |  2 KB  |  json  |  41806e28149a4f5e
+pipflipparadise/game.port > assets/stage/w3/final.json  |  2 KB  |  json  |  9d30ac5afb15f0b9
+pipflipparadise/game.port > assets/stage/w3/droolerjail.json  |  5 KB  |  json  |  6e204f7013597299
+pipflipparadise/game.port > assets/stage/w3/drooler1.json  |  3 KB  |  json  |  a54ba3fcce4b29a6
+pipflipparadise/game.port > assets/stage/w3/drooler.json  |  2 KB  |  json  |  5867c223f96175d1
+pipflipparadise/game.port > assets/stage/w3/boats1.json  |  4 KB  |  json  |  d9f00dfb656128c7
+pipflipparadise/game.port > assets/stage/w3/background.json  |  3 KB  |  json  |  aeac0b0b8cec3a39
+pipflipparadise/game.port > assets/stage/w2/walkersprison.json  |  3 KB  |  json  |  b0cff3b46bd876d8
+pipflipparadise/game.port > assets/stage/w2/walker2.json  |  2 KB  |  json  |  4b7e0a3d5db18366
+pipflipparadise/game.port > assets/stage/w2/Trickledown.json  |  3 KB  |  json  |  1d9b20b0886d711f
+pipflipparadise/game.port > assets/stage/w2/spring3.json  |  3 KB  |  json  |  03a19a225c7bf030
+pipflipparadise/game.port > assets/stage/w2/spikes2.json  |  7 KB  |  json  |  91cdbd5d84d85869
+pipflipparadise/game.port > assets/stage/w2/spikes1.json  |  3 KB  |  json  |  998d120bb1926430
+pipflipparadise/game.port > assets/stage/w2/slinky1.json  |  2 KB  |  json  |  79d3f6fbc5cf2ca5
+pipflipparadise/game.port > assets/stage/w2/level_icon.jpg  |  55 KB  |  jpg  |  4bbc725134317524
+pipflipparadise/game.port > assets/stage/w2/levels.txt  |  232 bytes  |  txt  |  7310b12dcbe455dc
+pipflipparadise/game.port > assets/stage/w2/easy1.json  |  2 KB  |  json  |  18a00617dd953a0a
+pipflipparadise/game.port > assets/stage/w2/crown.json  |  1 KB  |  json  |  5cfe4c4b4e378536
+pipflipparadise/game.port > assets/stage/w2/boats2.json  |  3 KB  |  json  |  4605f75528794f97
+pipflipparadise/game.port > assets/stage/w1/walker1.json  |  3 KB  |  json  |  c3245560680f2790
+pipflipparadise/game.port > assets/stage/w1/tut2.json  |  3 KB  |  json  |  a5c020e68f61db5a
+pipflipparadise/game.port > assets/stage/w1/tut1.json  |  2 KB  |  json  |  dbf6d97c680d2928
+pipflipparadise/game.port > assets/stage/w1/springlock.json  |  1 KB  |  json  |  9f6da947e3a9c893
+pipflipparadise/game.port > assets/stage/w1/slime1.json  |  2 KB  |  json  |  8e4acf2e59a21913
+pipflipparadise/game.port > assets/stage/w1/levels.txt  |  225 bytes  |  txt  |  09a11fa5969fe4ab
+pipflipparadise/game.port > assets/stage/w1/key1.json  |  1 KB  |  json  |  0ee56cc550f49948
+pipflipparadise/game.port > assets/stage/w1/iceintro.json  |  3 KB  |  json  |  65d0859b834cfb6c
+pipflipparadise/game.port > assets/stage/w1/easywalker.json  |  2 KB  |  json  |  443c7dedbc664c73
+pipflipparadise/game.port > assets/stage/w1/easy3.json  |  2 KB  |  json  |  6b9225d42d35a946
+pipflipparadise/game.port > assets/stage/w1/easy2.json  |  3 KB  |  json  |  0ddcf43e79c068df
+pipflipparadise/game.port > assets/sndTeamBugulon.ogg  |  167 KB  |  ogg  |  2e03e53dca810610
+pipflipparadise/game.port > assets/options.ini  |  41 bytes  |  ini  |  9a1699c168ae8978
+pipflipparadise/game.port > assets/mus_WipeYourBoogersAREA2.ogg  |  3.3 MB  |  ogg  |  1b5fbf193d7bd32e
+pipflipparadise/game.port > assets/mus_LoseAndGambleAllOfYourMoneyAREA3.ogg  |  2.9 MB  |  ogg  |  09d2454d5d2aa965
+pipflipparadise/game.port > assets/mus_DogAndBabyAREA1.ogg  |  3.5 MB  |  ogg  |  08f9885a9cfd83db
+pipflipparadise/game.port > assets/mus_CrayonsTasteGoodMENU.ogg  |  981 KB  |  ogg  |  3992624f9921f05b
+pipflipparadise/gmloadernext.aarch64  |  875 KB  |  program, aarch64  |  70ab3acb64bdd7df
+pipflipparadise/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+pipflipparadise/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+pipflipparadise/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+pipflipparadise/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+pipflipparadise/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+pipflipparadise/lib/libzip.so.5  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+pipflipparadise/splash.png  |  2 KB  |  png  |  8364a36f041bffc0
+pipflipparadise/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

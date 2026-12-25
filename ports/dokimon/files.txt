@@ -1,0 +1,52 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+dokimon/assets/splash.png  |  361 KB  |  png  |  16685f9320f08545
+dokimon/dokimon.port  |  13.6 MB  |  archive of 1 file  |  39f81cc581bb0e46
+dokimon/dokimon.port > lib/arm64-v8a/libyoyo.so  |  13.6 MB  |  program, aarch64  |  b9f7da9010e94084
+dokimon/dokimondemo.port  |  63.4 MB  |  archive of 40 files  |  08517cd83f60a725
+dokimon/dokimondemo.port > lib/arm64-v8a/libyoyo.so  |  13.4 MB  |  program, aarch64  |  02259ba3574564d9
+dokimon/dokimondemo.port > assets/options.ini  |  67 bytes  |  ini  |  938a86313119a5d5
+dokimon/dokimondemo.port > assets/game.droid  |  49.1 MB  |  droid  |  a8e6afcb6f15f4e2
+dokimon/dokimondemo.port > assets/config.ini  |  0 bytes  |  ini  |  e3b0c44298fc1c14
+dokimon/dokimondemo.port > assets/Localization/english_char.txt  |  15 KB  |  txt  |  c3764f821d3d75b4
+dokimon/dokimondemo.port > assets/Localization/english_scene.txt  |  36 KB  |  txt  |  e6232b773ebc06d8
+dokimon/dokimondemo.port > assets/Localization/english_npc.txt  |  55 KB  |  txt  |  b942934f03941e58
+dokimon/dokimondemo.port > assets/Localization/english_ui.txt  |  4 KB  |  txt  |  5ab0320e3692ef84
+dokimon/dokimondemo.port > assets/Localization/english_monsters.txt  |  23 KB  |  txt  |  e56718a8c11a8ba8
+dokimon/dokimondemo.port > assets/Localization/english_object.txt  |  22 KB  |  txt  |  2fd87dee9c234623
+dokimon/dokimondemo.port > assets/Localization/english_trainer.txt  |  21 KB  |  txt  |  b058f3b5aca38f0e
+dokimon/dokimondemo.port > assets/Localization/zMisc/monsters_names_only.txt  |  1 KB  |  txt  |  11cf44f235178329
+dokimon/dokimondemo.port > assets/Localization/zMisc/char accent range import.txt  |  3 KB  |  txt  |  d6c6c30c81ad7606
+dokimon/dokimondemo.port > assets/Localization/japanese/world.txt  |  3 KB  |  txt  |  68af229411a96d5b
+dokimon/dokimondemo.port > assets/Localization/japanese/monsters.txt  |  26 KB  |  txt  |  2734b86fc66b001d
+dokimon/dokimondemo.port > assets/Localization/japanese/char.txt  |  22 KB  |  txt  |  782f040d74f9a00f
+dokimon/dokimondemo.port > assets/Localization/japanese/object.txt  |  28 KB  |  txt  |  c0d1f153ba25184f
+dokimon/dokimondemo.port > assets/Localization/japanese/trainer.txt  |  25 KB  |  txt  |  b4c229588c599db0
+dokimon/dokimondemo.port > assets/Localization/japanese/items.txt  |  5 KB  |  txt  |  65ddfdd054c20d68
+dokimon/dokimondemo.port > assets/Localization/japanese/ui.txt  |  5 KB  |  txt  |  cdbb9bc683bfa6ca
+dokimon/dokimondemo.port > assets/Localization/japanese/intro.txt  |  2 KB  |  txt  |  04f895964daadc97
+dokimon/dokimondemo.port > assets/Localization/japanese/npc.txt  |  76 KB  |  txt  |  3ab1686db8e61f24
+dokimon/dokimondemo.port > assets/Localization/japanese/scene.txt  |  55 KB  |  txt  |  a02544efb7a54c3a
+dokimon/dokimondemo.port > assets/Localization/japanese/moves.txt  |  3 KB  |  txt  |  370ac1ea44ef962e
+dokimon/dokimondemo.port > assets/Localization/english_moves.txt  |  9 KB  |  txt  |  bacd70467c40eee3
+dokimon/dokimondemo.port > assets/Localization/german/char.txt  |  4 KB  |  txt  |  45601c331f48a99e
+dokimon/dokimondemo.port > assets/Localization/german/object.txt  |  1 KB  |  txt  |  0bc9be981488cec6
+dokimon/dokimondemo.port > assets/Localization/german/ui.txt  |  2 KB  |  txt  |  2c40f60c9ad6061e
+dokimon/dokimondemo.port > assets/Localization/german/npc.txt  |  1 KB  |  txt  |  0043fba1c513b343
+dokimon/dokimondemo.port > assets/Localization/german/scene.txt  |  4 KB  |  txt  |  9680dc1299581754
+dokimon/dokimondemo.port > assets/Localization/english_items.txt  |  4 KB  |  txt  |  411d04afd1e29f49
+dokimon/dokimondemo.port > assets/Localization/english_world.txt  |  2 KB  |  txt  |  52d1fd09d42047c2
+dokimon/dokimondemo.port > assets/Localization/spanish/char.txt  |  9 KB  |  txt  |  6cbd9fc3dfbb5bfc
+dokimon/dokimondemo.port > assets/Localization/spanish/object.txt  |  2 KB  |  txt  |  919cbf2450e6467f
+dokimon/dokimondemo.port > assets/Localization/spanish/ui.txt  |  2 KB  |  txt  |  1b2a947cdcb3fa13
+dokimon/dokimondemo.port > assets/Localization/spanish/npc.txt  |  2 KB  |  txt  |  7584a4ad3e0e1729
+dokimon/dokimondemo.port > assets/Localization/spanish/zSteam Page.txt  |  4 KB  |  txt  |  6c24600053144a60
+dokimon/dokimondemo.port > assets/Localization/spanish/scene.txt  |  4 KB  |  txt  |  a86a4891369a9289
+dokimon/dokimondemo.port > assets/Localization/english_intro.txt  |  1 KB  |  txt  |  dd986203d4eced38
+dokimon/dokimondemo.port > assets/splash.png  |  361 KB  |  png  |  16685f9320f08545
+dokimon/gmloadernext.aarch64  |  1.1 MB  |  program, aarch64  |  419b9c51bb75c6e1
+dokimon/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+dokimon/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+dokimon/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+dokimon/tools/gml_GlobalScript_GMLive.gml  |  87 KB  |  gml  |  923b00203a2f9f4b
+dokimon/tools/gml_GlobalScript_GMLiveAPI.gml  |  300 bytes  |  gml  |  c473524ef1386492
+dokimon/tools/gmtoolkit.aarch64  |  3.1 MB  |  program, aarch64  |  132538c512ba977d

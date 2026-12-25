@@ -1,0 +1,28 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+squeek/gamedata/License.png  |  745 KB  |  png  |  0a2ee0876517373f
+squeek/gamedata/game.droid  |  50.8 MB  |  droid  |  4d9517b6a63023f1
+squeek/gamedata/splash.png  |  3 KB  |  png  |  f1fa0a04b7497574
+squeek/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+squeek/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+squeek/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+squeek/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+squeek/squeek.apk  |  7.3 MB  |  archive of 19 files  |  c6e26c1d67c534dd
+squeek/squeek.apk > AndroidManifest.xml  |  6 KB  |  xml  |  affc5dcac80bcbdf
+squeek/squeek.apk > classes.dex  |  1.6 MB  |  dex  |  068be6f7ed901921
+squeek/squeek.apk > lib/arm64-v8a/libyoyo.so  |  5.7 MB  |  program, aarch64  |  c271c3616a336ae1
+squeek/squeek.apk > lib/armeabi/libyoyo.so  |  4.8 MB  |  program, armhf  |  7df2afc6c1d75201
+squeek/squeek.apk > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  812ef945c69d0045
+squeek/squeek.apk > res/drawable/icon.png  |  1 KB  |  png  |  dd94aa5babc2a4fe
+squeek/squeek.apk > res/drawable-hdpi-v4/icon.png  |  1 KB  |  png  |  7295c94d0acc9980
+squeek/squeek.apk > res/drawable-ldpi-v4/icon.png  |  734 bytes  |  png  |  d93c4b3e45137797
+squeek/squeek.apk > res/drawable-mdpi-v4/icon.png  |  903 bytes  |  png  |  c2d97acdce5582b6
+squeek/squeek.apk > res/drawable-xhdpi-v4/icon.png  |  1 KB  |  png  |  dd94aa5babc2a4fe
+squeek/squeek.apk > res/drawable-xhdpi-v4/ouya_icon.png  |  529 KB  |  png  |  8bafa3768f7ec10c
+squeek/squeek.apk > res/drawable-xxhdpi-v4/icon.png  |  1 KB  |  png  |  a80c850b34da4ec7
+squeek/squeek.apk > res/drawable-xxxhdpi-v4/icon.png  |  2 KB  |  png  |  58e74eec90e8a8ed
+squeek/squeek.apk > res/layout/download.xml  |  5 KB  |  xml  |  d03f714eafa1520a
+squeek/squeek.apk > res/layout/main.xml  |  804 bytes  |  xml  |  d7524423ddc73630
+squeek/squeek.apk > res/layout/userpasslayout.xml  |  1 KB  |  xml  |  c97c054caab08750
+squeek/squeek.apk > res/xml/preferences.xml  |  1 KB  |  xml  |  a98f7dc40be7cd0c
+squeek/squeek.apk > resources.arsc  |  5 KB  |  arsc  |  e13b4691ce33b628
+squeek/squeek.apk > assets/splash.png  |  51 KB  |  png  |  13279283516f84c6

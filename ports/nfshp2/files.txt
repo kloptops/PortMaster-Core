@@ -1,0 +1,2 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+nfshp2/nfshp2.armhf  |  1.5 MB  |  program, armhf  |  21f160e422fa19b2

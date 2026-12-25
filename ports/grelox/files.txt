@@ -1,0 +1,28 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+grelox/gmloader  |  294 KB  |  program, armhf  |  044edf0c881e3132
+grelox/grelox.port  |  38.1 MB  |  archive of 19 files  |  b0a43ceff26f9a27
+grelox/grelox.port > lib/armeabi/libopenal.so  |  306 KB  |  program, armhf  |  65c4c4a14b567793
+grelox/grelox.port > lib/armeabi/libyoyo.so  |  4.7 MB  |  program, armhf  |  9100d734d2b7757d
+grelox/grelox.port > lib/armeabi-v7a/libopenal.so  |  282 KB  |  program, armhf  |  1be397415ad16652
+grelox/grelox.port > lib/armeabi-v7a/libyoyo.so  |  4.5 MB  |  program, armhf  |  3bbedd09ad0cc60f
+grelox/grelox.port > assets/game.droid  |  3.7 MB  |  droid  |  929ab6438d18376f
+grelox/grelox.port > assets/music_level1.ogg  |  2.5 MB  |  ogg  |  f703c5e73a73408f
+grelox/grelox.port > assets/music_level2.ogg  |  2.1 MB  |  ogg  |  0a47e6a05fcd9f5f
+grelox/grelox.port > assets/music_level3.ogg  |  3.2 MB  |  ogg  |  d6d87aca8cbe19a4
+grelox/grelox.port > assets/music_level4.ogg  |  2.2 MB  |  ogg  |  917be0c20cce5b82
+grelox/grelox.port > assets/music_level5.ogg  |  3.0 MB  |  ogg  |  d6d5ea3ee275bddf
+grelox/grelox.port > assets/music_level6.ogg  |  2.5 MB  |  ogg  |  50aeda72566d4eea
+grelox/grelox.port > assets/music_level7.ogg  |  2.3 MB  |  ogg  |  93314b022411b3dd
+grelox/grelox.port > assets/music_map.ogg  |  3.4 MB  |  ogg  |  20b96faf0807f6a5
+grelox/grelox.port > assets/music_title.ogg  |  3.6 MB  |  ogg  |  5b9e554908544804
+grelox/grelox.port > assets/options.ini  |  98 bytes  |  ini  |  2f86e5e199fa5eff
+grelox/grelox.port > assets/music_castlist.ogg  |  3.1 MB  |  ogg  |  672cf6a99a370f72
+grelox/grelox.port > assets/music_ending1.ogg  |  1.2 MB  |  ogg  |  71a5db25237def81
+grelox/grelox.port > assets/music_endoflevel.ogg  |  437 KB  |  ogg  |  a66a427ec8b2dff5
+grelox/grelox.port > assets/splash.png  |  1.0 MB  |  png  |  7decb9484cfe5317
+grelox/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+grelox/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+grelox/libs/libssl.so.1.1  |  336 KB  |  program, armhf  |  5bea7a23c514704d
+grelox/libs/libzip.so.4  |  62 KB  |  program, armhf  |  a4a8e57589e9dcab
+grelox/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+grelox/license/license.jpg  |  108 KB  |  jpg  |  2e336b6786b472b1

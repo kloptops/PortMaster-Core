@@ -1,0 +1,2 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+diverdown/diverDown.pck  |  3.4 MB  |  pck  |  7c6ec9709b47a00d

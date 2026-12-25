@@ -1,0 +1,42 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+kondor/gamedata.tar.gz  |  329 KB  |  archive of 38 files  |  a1d45093456d96f5
+kondor/gamedata.tar.gz > data/KONDOR4.DAT  |  62 KB  |  dat  |  e7810ad83f5cc31a
+kondor/gamedata.tar.gz > data/KONDOR14.DAT  |  3 KB  |  dat  |  6abaded527def52a
+kondor/gamedata.tar.gz > data/KONDOR.CFG  |  26 bytes  |  cfg  |  d594da21144671a4
+kondor/gamedata.tar.gz > data/KONDOR7.MAP  |  12 KB  |  map  |  1da6f909b8a8f168
+kondor/gamedata.tar.gz > data/KONDOR2.MAP  |  11 KB  |  map  |  7a66eef33062d812
+kondor/gamedata.tar.gz > data/KONDOR3.DAT  |  40 KB  |  dat  |  46c397b15e709e27
+kondor/gamedata.tar.gz > data/KONDOR19.DAT  |  62 KB  |  dat  |  89c8d17c8665da7e
+kondor/gamedata.tar.gz > data/README.TXT  |  2 KB  |  txt  |  e921325a49e97db5
+kondor/gamedata.tar.gz > data/KONDOR12.MAP  |  14 KB  |  map  |  e7c8fcc13c51046c
+kondor/gamedata.tar.gz > data/KONDOR.FNT  |  2 KB  |  fnt  |  083f11ece6b46288
+kondor/gamedata.tar.gz > data/KONDOR13.DAT  |  33 KB  |  dat  |  f103dbf8fed4e58b
+kondor/gamedata.tar.gz > data/KONDOR8.MAP  |  11 KB  |  map  |  27482d3976bcae7c
+kondor/gamedata.tar.gz > data/KONDOR7.DAT  |  3 KB  |  dat  |  354554aa088ce3c7
+kondor/gamedata.tar.gz > data/KONDOR9.DAT  |  6 KB  |  dat  |  1225f077edfd0576
+kondor/gamedata.tar.gz > data/KONDOR6.DAT  |  62 KB  |  dat  |  05da9c181e051665
+kondor/gamedata.tar.gz > data/KONDOR8.DAT  |  3 KB  |  dat  |  fa651ab6d5836cac
+kondor/gamedata.tar.gz > data/KONDOR12.DAT  |  11 KB  |  dat  |  3088ba6dde286b00
+kondor/gamedata.tar.gz > data/KONDOR15.DAT  |  12 KB  |  dat  |  02c4895767bf726c
+kondor/gamedata.tar.gz > data/KONDOR6.MAP  |  10 KB  |  map  |  170b938d2c048f93
+kondor/gamedata.tar.gz > data/KONDOR16.DAT  |  3 KB  |  dat  |  d85bef1f48e6a9cb
+kondor/gamedata.tar.gz > data/KONDOR10.MAP  |  13 KB  |  map  |  3a8e90c8e6d355c1
+kondor/gamedata.tar.gz > data/KONDOR11.DAT  |  11 KB  |  dat  |  e1a2f4df0273d3a3
+kondor/gamedata.tar.gz > data/KONDOR4.MAP  |  15 KB  |  map  |  891cd78322e1448d
+kondor/gamedata.tar.gz > data/KONDOR20.DAT  |  768 bytes  |  dat  |  d1f88517d23d48f6
+kondor/gamedata.tar.gz > data/KONDOR17.DAT  |  62 KB  |  dat  |  237df614e63d227c
+kondor/gamedata.tar.gz > data/KONDOR9.MAP  |  11 KB  |  map  |  86cf7dc3c08fa291
+kondor/gamedata.tar.gz > data/KONDOR10.DAT  |  13 KB  |  dat  |  8e418afb6090533a
+kondor/gamedata.tar.gz > data/KONDOR.PAL  |  768 bytes  |  pal  |  8afd5a6c77f6884e
+kondor/gamedata.tar.gz > data/KONDOR18.DAT  |  768 bytes  |  dat  |  fcf4c5c96810504b
+kondor/gamedata.tar.gz > data/KONDOR11.MAP  |  13 KB  |  map  |  6cba46f3828e6612
+kondor/gamedata.tar.gz > data/KONDOR5.MAP  |  16 KB  |  map  |  d4cb0c1daba18be2
+kondor/gamedata.tar.gz > data/KONDOR5.DAT  |  62 KB  |  dat  |  3b4e8d77fd8193f5
+kondor/gamedata.tar.gz > data/KONDOR3.MAP  |  13 KB  |  map  |  89635afc204945db
+kondor/gamedata.tar.gz > data/KONDOR.DAT  |  29 KB  |  dat  |  9d4372a14c57dc88
+kondor/gamedata.tar.gz > data/KONDOR.HSC  |  0 bytes  |  hsc  |  e3b0c44298fc1c14
+kondor/gamedata.tar.gz > data/KONDOR1.MAP  |  10 KB  |  map  |  81ee2ca37572c771
+kondor/gamedata.tar.gz > data/KONDOR.EXE  |  216 KB  |  Windows program  |  231079fed9609f29
+kondor/gamedata.tar.gz > data/KONDOR2.DAT  |  4 KB  |  dat  |  978e13333a2abe82
+kondor/kondor.aarch64  |  139 KB  |  program, aarch64  |  c8e3d3fa2a1b615e
+kondor/libs.aarch64/libomni_osk.so  |  892 KB  |  program, aarch64  |  c4c5ce708af9731c

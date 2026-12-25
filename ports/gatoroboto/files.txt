@@ -1,0 +1,24 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+gatoroboto/gatoroboto.port  |  2.4 MB  |  archive of 2 files  |  d8b89cc3810a3c0e
+gatoroboto/gatoroboto.port > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  1d3551513b78695a
+gatoroboto/gatoroboto.port > lib/arm64-v8a/libyoyo.so  |  5.9 MB  |  program, aarch64  |  813c7cb51b3dd042
+gatoroboto/gmloadernext.aarch64  |  879 KB  |  program, aarch64  |  337a1da6d757f905
+gatoroboto/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+gatoroboto/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+gatoroboto/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+gatoroboto/lib/arm64-v8a/libopenal.so  |  16.5 MB  |  Android program, aarch64  |  a2cc486fd9d2194c
+gatoroboto/libs.aarch64/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+gatoroboto/libs.aarch64/libopenal.so.1  |  716 KB  |  program, aarch64  |  8f7842c6ca2316b1
+gatoroboto/libs.aarch64/libzip.so.5  |  99 KB  |  program, aarch64  |  5f10f33e2bfb2e4c
+gatoroboto/patch/patch.amazon.xdelta  |  10.2 MB  |  xdelta  |  591bb6ae77d01389
+gatoroboto/patch/patch.gog.xdelta  |  3.9 MB  |  xdelta  |  14710bc000d4cd64
+gatoroboto/patch/patch.steam.xdelta  |  3.9 MB  |  xdelta  |  074908c7db80f62a
+gatoroboto/splash.png  |  118 KB  |  png  |  6675bb1e7ed8b88c
+gatoroboto/tools/libs.aarch64/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+gatoroboto/tools/libs.aarch64/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+gatoroboto/tools/libs.aarch64/libvorbis.so.0  |  162 KB  |  program, aarch64  |  9fa2ef36b894c4fc
+gatoroboto/tools/libs.aarch64/libvorbisenc.so.2  |  638 KB  |  program, aarch64  |  d0584b63037a885a
+gatoroboto/tools/oggdec  |  18 KB  |  program, aarch64  |  ede5c9be81eef6c6
+gatoroboto/tools/oggenc  |  72 KB  |  program, aarch64  |  77451fde8dd8f7b3
+gatoroboto/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829
+gatoroboto/tools/text_viewer  |  759 KB  |  program, aarch64  |  43c3fa91d54441be

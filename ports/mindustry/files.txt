@@ -1,0 +1,54 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+mindustry/Mindustry.jar  |  69.6 MB  |  archive of 4484 files  |  3ab0e46c3cbdc863
+mindustry/Mindustry.jar > arc.dll  |  730 KB  |  Windows program  |  f0114b05311e77a2
+mindustry/Mindustry.jar > arc64.dll  |  746 KB  |  Windows program  |  d4c00d290f17de95
+mindustry/Mindustry.jar > libarc64.so  |  890 KB  |  program, x86_64  |  5251cf968194f836
+mindustry/Mindustry.jar > arc-freetype.dll  |  355 KB  |  Windows program  |  ed51409834b9c75a
+mindustry/Mindustry.jar > arc-freetype64.dll  |  378 KB  |  Windows program  |  6e11d103fcdb1f43
+mindustry/Mindustry.jar > libarc-freetype64.so  |  451 KB  |  program, x86_64  |  4a2dfa097d51310f
+mindustry/Mindustry.jar > libSDL2.so  |  1.5 MB  |  program, x86_64  |  faf17ead0ce02224
+mindustry/Mindustry.jar > libsdl-arc64.so  |  763 KB  |  program, x86_64  |  5324362e4053b13d
+mindustry/Mindustry.jar > sdl-arc.dll  |  2.3 MB  |  Windows program  |  5a614a805fa73e7d
+mindustry/Mindustry.jar > sdl-arc64.dll  |  2.4 MB  |  Windows program  |  e2b56d39567bc608
+mindustry/Mindustry.jar > net/jpountz/util/linux/aarch64/liblz4-java.so  |  84 KB  |  program, aarch64  |  25f2e16f54b0232d
+mindustry/Mindustry.jar > net/jpountz/util/linux/amd64/liblz4-java.so  |  151 KB  |  program, x86_64  |  9008c9b9ae43485c
+mindustry/Mindustry.jar > net/jpountz/util/linux/i386/liblz4-java.so  |  67 KB  |  program, x86  |  f72fff01f82b13bf
+mindustry/Mindustry.jar > net/jpountz/util/linux/ppc64le/liblz4-java.so  |  204 KB  |  program, another machine  |  92a09b1f08e94416
+mindustry/Mindustry.jar > net/jpountz/util/linux/s390x/liblz4-java.so  |  95 KB  |  program, another machine  |  88f490d7b1de4538
+mindustry/Mindustry.jar > net/jpountz/util/win32/amd64/liblz4-java.so  |  508 KB  |  Windows program  |  885eca7cafb15f38
+mindustry/conf/Mindustry/settings.bin  |  28 KB  |  bin  |  3d461c9b87787efb
+mindustry/libs.aarch64/findlib  |  13 KB  |  program, aarch64  |  4021f5209d44efac
+mindustry/libs.aarch64/libbsd.so.0  |  86 KB  |  program, aarch64  |  db1a155fe53084c1
+mindustry/libs.aarch64/nosignals.so  |  13 KB  |  program, aarch64  |  1bc738236184855c
+mindustry/libs.aarch64/sdl_cursor.so  |  30 KB  |  program, aarch64  |  685cfbb5ae6e7e67
+mindustry/libs.aarch64/x11_libs/libX11.so.6  |  1.2 MB  |  program, aarch64  |  53e9b754d4c053f8
+mindustry/libs.aarch64/x11_libs/libXau.so.6  |  14 KB  |  program, aarch64  |  eda1406d1eff7c70
+mindustry/libs.aarch64/x11_libs/libXdmcp.so.6  |  22 KB  |  program, aarch64  |  0f32b817e0bcecd7
+mindustry/libs.aarch64/x11_libs/libxcb.so.1  |  150 KB  |  program, aarch64  |  aa47e6d5cf39fac5
+mindustry/patch/classes/arc/backend/sdl/SdlApplication$1.class  |  2 KB  |  class  |  0e8b7130e047159f
+mindustry/patch/classes/arc/backend/sdl/SdlApplication$SdlError.class  |  513 bytes  |  class  |  b5cc75be6e31d87e
+mindustry/patch/classes/arc/backend/sdl/SdlApplication.class  |  15 KB  |  class  |  8245f2930282289d
+mindustry/patch/classes/arc/backend/sdl/SdlConfig.class  |  2 KB  |  class  |  53319206856b3b18
+mindustry/patch/classes/arc/backend/sdl/SdlFiles$SdlFi.class  |  2 KB  |  class  |  baeafb557f5be0fe
+mindustry/patch/classes/arc/backend/sdl/SdlFiles.class  |  1 KB  |  class  |  87fc96d11d7fd008
+mindustry/patch/classes/arc/backend/sdl/SdlGL20.class  |  22 KB  |  class  |  5eb58920215caccc
+mindustry/patch/classes/arc/backend/sdl/SdlGL30.class  |  15 KB  |  class  |  66f963580a6a7069
+mindustry/patch/classes/arc/backend/sdl/SdlGraphics$1.class  |  1000 bytes  |  class  |  689e8ece1702dae2
+mindustry/patch/classes/arc/backend/sdl/SdlGraphics$SdlCursor.class  |  793 bytes  |  class  |  8c83d95544b85f4b
+mindustry/patch/classes/arc/backend/sdl/SdlGraphics.class  |  10 KB  |  class  |  dcfd5c8925c18c98
+mindustry/patch/classes/arc/backend/sdl/SdlInput$1.class  |  785 bytes  |  class  |  005f18989330472e
+mindustry/patch/classes/arc/backend/sdl/SdlInput$1ImeData.class  |  714 bytes  |  class  |  f3a62eec6cebffb2
+mindustry/patch/classes/arc/backend/sdl/SdlInput$2.class  |  961 bytes  |  class  |  9be5527ba1af02b4
+mindustry/patch/classes/arc/backend/sdl/SdlInput$EditEvent.class  |  550 bytes  |  class  |  210be13d25c30b54
+mindustry/patch/classes/arc/backend/sdl/SdlInput.class  |  7 KB  |  class  |  bd389c3b60c3102e
+mindustry/patch/classes/arc/backend/sdl/SdlKeymap.class  |  3 KB  |  class  |  2e4479171794ab00
+mindustry/patch/classes/arc/backend/sdl/SdlScanmap.class  |  4 KB  |  class  |  0fa214b11a51a5a4
+mindustry/patch/classes/arc/backend/sdl/jni/SDL$1.class  |  2 KB  |  class  |  ac31082f0afe0224
+mindustry/patch/classes/arc/backend/sdl/jni/SDL.class  |  6 KB  |  class  |  4aba4bbb0bfa42a2
+mindustry/patch/classes/arc/backend/sdl/jni/SDLGL.class  |  9 KB  |  class  |  fa1471c2872f74a7
+mindustry/patch/classes/arc/graphics/gl/GLVersion$GlType.class  |  1 KB  |  class  |  0562ef891bf56d49
+mindustry/patch/classes/arc/graphics/gl/GLVersion.class  |  4 KB  |  class  |  67a27a783310237c
+mindustry/patch/libarc/libarc-filedialogsarm64.so  |  63 KB  |  program, aarch64  |  99cd93b2f7cc31cb
+mindustry/patch/libarc/libarc-freetypearm64.so  |  482 KB  |  program, aarch64  |  d442dd153f342da1
+mindustry/patch/libarc/libarcarm64.so  |  790 KB  |  program, aarch64  |  cf94e5f56669a314
+mindustry/patch/libarc/libsdl-arcarm64.so  |  322 KB  |  program, aarch64  |  a63b7bbeabe9e1f1

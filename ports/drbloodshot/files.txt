@@ -1,0 +1,12 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+drbloodshot/drbloodshot.apk  |  3.4 MB  |  archive of 3 files  |  ecc3388d5edea85f
+drbloodshot/drbloodshot.apk > AndroidManifest.xml  |  21 KB  |  xml  |  b27bc2bd6a1dcb38
+drbloodshot/drbloodshot.apk > lib/armeabi-v7a/libc++_shared.so  |  596 KB  |  program, armhf  |  4d48066957347b44
+drbloodshot/drbloodshot.apk > lib/armeabi-v7a/libyoyo.so  |  7.6 MB  |  program, armhf  |  ec08a533a3ba13cc
+drbloodshot/gamedata/data.win  |  9.4 MB  |  win  |  662b5f646b912c70
+drbloodshot/gamedata/license.png  |  184 KB  |  png  |  a4d084b97e796b6c
+drbloodshot/gamedata/splash.png  |  85 KB  |  png  |  c047905cd0aeff2b
+drbloodshot/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+drbloodshot/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+drbloodshot/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+drbloodshot/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f

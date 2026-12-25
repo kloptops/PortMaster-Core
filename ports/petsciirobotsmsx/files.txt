@@ -1,0 +1,132 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+petsciirobotsmsx/7zzs.aarch64  |  1.9 MB  |  program, armhf  |  85a88142d3fc50c3
+petsciirobotsmsx/7zzs.x86_64  |  3.6 MB  |  program, x86_64  |  c71efffb2beb8da9
+petsciirobotsmsx/aotpr_marquee.png  |  123 KB  |  png  |  87f8a836f4c2f3b4
+petsciirobotsmsx/bin/openmsx.aarch64  |  6.6 MB  |  program, aarch64  |  e05fbbc90f170adc
+petsciirobotsmsx/bin/openmsx.x86_64  |  7.3 MB  |  program, x86_64  |  df2b1d99026cad4e
+petsciirobotsmsx/carts/MSXdev23_AttackofthePetsciiRobots_v1.2.rom  |  2.0 MB  |  rom  |  520e091d2144dd23
+petsciirobotsmsx/gl4es.aarch64/libEGL.so.1  |  26 KB  |  program, aarch64  |  b260588d8a4f67f7
+petsciirobotsmsx/gl4es.aarch64/libGL.so.1  |  1.4 MB  |  program, aarch64  |  a63efb11497978e3
+petsciirobotsmsx/libs.aarch64/libGLEW.so.2.1  |  682 KB  |  program, aarch64  |  135f79c71f397714
+petsciirobotsmsx/libs.aarch64/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+petsciirobotsmsx/libs.aarch64/libtcl8.6.so  |  1.7 MB  |  program, aarch64  |  a69f8a324bb12c34
+petsciirobotsmsx/libs.x86_64/libGLEW.so.2.1  |  823 KB  |  program, x86_64  |  535d407c7c61ddb2
+petsciirobotsmsx/libs.x86_64/libtcl8.6.so  |  1.7 MB  |  program, x86_64  |  babce2569f3cf09a
+petsciirobotsmsx/openmsxdata.7z  |  1.7 MB  |  archive of 727 files  |  0caf585805697bc5
+petsciirobotsmsx/openmsxdata.7z > share/extensions/Lascom_Kanji-dummy.rom.gz  |  165 bytes  |  archive of 1 file  |  dff1ade690bf2221
+petsciirobotsmsx/openmsxdata.7z > share/extensions/Lascom_Kanji-dummy.rom.gz > tmpoc946fzk-Lascom_Kanji_dummy.rom  |  128 KB  |  rom  |  91dd119aad902396
+petsciirobotsmsx/openmsxdata.7z > share/skins/Vera.ttf.gz  |  39 KB  |  archive of 1 file  |  e6b687760fa1b2fd
+petsciirobotsmsx/openmsxdata.7z > share/skins/Vera.ttf.gz > tmpii86p6n6-Vera.ttf  |  64 KB  |  ttf  |  c4c45690b345435b
+petsciirobotsmsx/openmsxdata.7z > share/skins/VeraMono.ttf.gz  |  27 KB  |  archive of 1 file  |  99e42f3567c141c0
+petsciirobotsmsx/openmsxdata.7z > share/skins/VeraMono.ttf.gz > tmpijyzclop-VeraMono.ttf  |  48 KB  |  ttf  |  da4281dc7db17a3d
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/0808d0486f77a44d3aa08cd77828a3748a356b8d.cbios_main_msx2.rom.gz  |  6 KB  |  archive of 1 file  |  b30f61b2d05d569b
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/0808d0486f77a44d3aa08cd77828a3748a356b8d.cbios_main_msx2.rom.gz > tmpnng96zf9-0808d0486f77a44d3aa08cd77828a3748a356b8d.cbios_main_msx2.rom  |  32 KB  |  rom  |  0172ae8c78d7164f
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/0ee5d3ab75bd579b7d08502b24afbb73d5d9f8bc.cbios_main_msx2+_jp.rom.gz  |  7 KB  |  archive of 1 file  |  1d4a9dc10bd7fd03
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/0ee5d3ab75bd579b7d08502b24afbb73d5d9f8bc.cbios_main_msx2+_jp.rom.gz > tmptle84v6t-0ee5d3ab75bd579b7d08502b24afbb73d5d9f8bc.cbios_main_msx2__jp.rom  |  32 KB  |  rom  |  79ef388e35d6bd60
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/12ebcebc65de0e8927c75d7b9b38e53ade65ce7c.cbios_main_msx2+.rom.gz  |  6 KB  |  archive of 1 file  |  28fdf17a8de9ea58
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/12ebcebc65de0e8927c75d7b9b38e53ade65ce7c.cbios_main_msx2+.rom.gz > tmpgw70_ezu-12ebcebc65de0e8927c75d7b9b38e53ade65ce7c.cbios_main_msx2_.rom  |  32 KB  |  rom  |  db4a061abaa8c852
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/1423ddcf06c2033ded10cae4a8c01dd640d9b8a9.cbios_main_msx2+.rom.gz  |  6 KB  |  archive of 1 file  |  26b25b94fbf245ed
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/1423ddcf06c2033ded10cae4a8c01dd640d9b8a9.cbios_main_msx2+.rom.gz > tmpvisyikgk-1423ddcf06c2033ded10cae4a8c01dd640d9b8a9.cbios_main_msx2_.rom  |  32 KB  |  rom  |  41c4a4313f7d5861
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/146b0acd4ac5829f6c068ff25bf1c95d632fdfb0.cbios_logo_msx2.rom.gz  |  2 KB  |  archive of 1 file  |  563b3b75caac79ef
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/146b0acd4ac5829f6c068ff25bf1c95d632fdfb0.cbios_logo_msx2.rom.gz > tmpyi9gxxe_-146b0acd4ac5829f6c068ff25bf1c95d632fdfb0.cbios_logo_msx2.rom  |  16 KB  |  rom  |  284ac69f8c417566
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/1755a38a29c7df6c7360e9e97ba1730f66e203a7.cbios_main_msx2+.rom.gz  |  6 KB  |  archive of 1 file  |  0bac4594186e5253
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/1755a38a29c7df6c7360e9e97ba1730f66e203a7.cbios_main_msx2+.rom.gz > tmpaqb2w4_t-1755a38a29c7df6c7360e9e97ba1730f66e203a7.cbios_main_msx2_.rom  |  32 KB  |  rom  |  42d74e7a61218a79
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/18559fa9c2d9e99a319550d809009ecdba6d396e.cbios_basic.rom.gz  |  1 KB  |  archive of 1 file  |  c26b2d2904296f4b
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/18559fa9c2d9e99a319550d809009ecdba6d396e.cbios_basic.rom.gz > tmpkls8pmua-18559fa9c2d9e99a319550d809009ecdba6d396e.cbios_basic.rom  |  16 KB  |  rom  |  fd8e5a8ca1ee60ac
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/210ed25184e20de7d28d5629d8de027078d111a8.cbios_main_msx2.rom.gz  |  6 KB  |  archive of 1 file  |  ee82214dcb67533a
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/210ed25184e20de7d28d5629d8de027078d111a8.cbios_main_msx2.rom.gz > tmpaggat1lo-210ed25184e20de7d28d5629d8de027078d111a8.cbios_main_msx2.rom  |  32 KB  |  rom  |  b13f09fcccaf37ef
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/2636a5926f50fa07781ebd9d1682a6e453cef291.cbios_logo_msx1.rom.gz  |  897 bytes  |  archive of 1 file  |  f3dea18e2a3cd926
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/2636a5926f50fa07781ebd9d1682a6e453cef291.cbios_logo_msx1.rom.gz > tmpqfq7yhgw-2636a5926f50fa07781ebd9d1682a6e453cef291.cbios_logo_msx1.rom  |  16 KB  |  rom  |  13f61b941518ed54
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/2bdde7097ffb1208c27d99b1bf18eb32bf1c735a.cbios_main_msx1_jp.rom.gz  |  6 KB  |  archive of 1 file  |  cdfb0dcfe1f78a17
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/2bdde7097ffb1208c27d99b1bf18eb32bf1c735a.cbios_main_msx1_jp.rom.gz > tmp5gi1dlgt-2bdde7097ffb1208c27d99b1bf18eb32bf1c735a.cbios_main_msx1_jp.rom  |  32 KB  |  rom  |  4b2b000b36ce863b
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/2d2df4a7cba89805c80315125d3ac0c0bd7488a4.cbios_main_msx1_br.rom.gz  |  6 KB  |  archive of 1 file  |  87b4e84d12994d9c
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/2d2df4a7cba89805c80315125d3ac0c0bd7488a4.cbios_main_msx1_br.rom.gz > tmpfcr89pj8-2d2df4a7cba89805c80315125d3ac0c0bd7488a4.cbios_main_msx1_br.rom  |  32 KB  |  rom  |  231f03f08c6f72db
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/2fcb40413e7d373f0f2dbdc815ce18746ddf3684.cbios_sub.rom.gz  |  3 KB  |  archive of 1 file  |  fd651261f9e5478e
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/2fcb40413e7d373f0f2dbdc815ce18746ddf3684.cbios_sub.rom.gz > tmplk9lt7oz-2fcb40413e7d373f0f2dbdc815ce18746ddf3684.cbios_sub.rom  |  16 KB  |  rom  |  95db258195d1dea6
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/366c76ded9e9fb8253397ade83acc10ca3a35fcd.cbios_main_msx2+_jp.rom.gz  |  7 KB  |  archive of 1 file  |  e453172986573b21
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/366c76ded9e9fb8253397ade83acc10ca3a35fcd.cbios_main_msx2+_jp.rom.gz > tmpq5k3mkjx-366c76ded9e9fb8253397ade83acc10ca3a35fcd.cbios_main_msx2__jp.rom  |  32 KB  |  rom  |  30352dc656b89d0f
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/3e71f6335ef2038f21ad83ccb10bc26bc8fd92e6.cbios_logo_msx2+.rom.gz  |  2 KB  |  archive of 1 file  |  51e49b61117809b3
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/3e71f6335ef2038f21ad83ccb10bc26bc8fd92e6.cbios_logo_msx2+.rom.gz > tmpry_od3on-3e71f6335ef2038f21ad83ccb10bc26bc8fd92e6.cbios_logo_msx2_.rom  |  16 KB  |  rom  |  95f1b0e7ed68b7f0
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/41402816b98c3656806dcc4513caf9f48cdd02cf.cbios_logo_msx1.rom.gz  |  894 bytes  |  archive of 1 file  |  756713164d6f6a35
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/41402816b98c3656806dcc4513caf9f48cdd02cf.cbios_logo_msx1.rom.gz > tmpwg2d0_2g-41402816b98c3656806dcc4513caf9f48cdd02cf.cbios_logo_msx1.rom  |  16 KB  |  rom  |  63151e6761efb80f
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/4eac4b402e3b0f37521676aeab0685c900ae0ec6.cbios_main_msx2+_br.rom.gz  |  6 KB  |  archive of 1 file  |  8e0a193ea264d60d
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/4eac4b402e3b0f37521676aeab0685c900ae0ec6.cbios_main_msx2+_br.rom.gz > tmpprpsafrj-4eac4b402e3b0f37521676aeab0685c900ae0ec6.cbios_main_msx2__br.rom  |  32 KB  |  rom  |  3f607703656c4679
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/513b4464940027c8df792d65ccad80e7e54b484c.cbios_logo_msx2+.rom.gz  |  2 KB  |  archive of 1 file  |  9710b29958cf9166
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/513b4464940027c8df792d65ccad80e7e54b484c.cbios_logo_msx2+.rom.gz > tmpbywuo9lz-513b4464940027c8df792d65ccad80e7e54b484c.cbios_logo_msx2_.rom  |  16 KB  |  rom  |  04c6a2c2261e0012
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/52250a895fb6e7440e076d59c22ca40f039d591e.cbios_logo_msx1.rom.gz  |  892 bytes  |  archive of 1 file  |  10602e4768fee41b
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/52250a895fb6e7440e076d59c22ca40f039d591e.cbios_logo_msx1.rom.gz > tmp8mplfjlz-52250a895fb6e7440e076d59c22ca40f039d591e.cbios_logo_msx1.rom  |  16 KB  |  rom  |  77a369fd2963d215
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/5577f8cf11c51d4d49192e8fdbd8da4d7b1e9c52.cbios_main_msx1_br.rom.gz  |  6 KB  |  archive of 1 file  |  74bf4145376a4b7a
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/5577f8cf11c51d4d49192e8fdbd8da4d7b1e9c52.cbios_main_msx1_br.rom.gz > tmpq_fym0wa-5577f8cf11c51d4d49192e8fdbd8da4d7b1e9c52.cbios_main_msx1_br.rom  |  32 KB  |  rom  |  63a8bb10bb58d43c
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/565143f7c6fe0ffa12ec3069048113f44759d91a.cbios_sub.rom.gz  |  3 KB  |  archive of 1 file  |  8b8a99260f3f19db
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/565143f7c6fe0ffa12ec3069048113f44759d91a.cbios_sub.rom.gz > tmpl0l_h95k-565143f7c6fe0ffa12ec3069048113f44759d91a.cbios_sub.rom  |  16 KB  |  rom  |  fa89daa803d4f1f2
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/570874efdf6663b49f0933e2e49d445d47fe996f.cbios_sub.rom.gz  |  3 KB  |  archive of 1 file  |  b3452951d3b0257f
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/570874efdf6663b49f0933e2e49d445d47fe996f.cbios_sub.rom.gz > tmprohap5s3-570874efdf6663b49f0933e2e49d445d47fe996f.cbios_sub.rom  |  16 KB  |  rom  |  ef1db013c3fa2b57
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/5ac97614abd0044c9cbf0a8bf7101959f5865b4d.cbios_main_msx2_br.rom.gz  |  6 KB  |  archive of 1 file  |  e6f3046279cfa00c
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/5ac97614abd0044c9cbf0a8bf7101959f5865b4d.cbios_main_msx2_br.rom.gz > tmp77jnl0e2-5ac97614abd0044c9cbf0a8bf7101959f5865b4d.cbios_main_msx2_br.rom  |  32 KB  |  rom  |  e818380fc1030e92
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/5b496df8bd55c563aed1b4ae163271afa76db367.cbios_disk.rom.gz  |  877 bytes  |  archive of 1 file  |  0dd96a8bf727333b
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/5b496df8bd55c563aed1b4ae163271afa76db367.cbios_disk.rom.gz > tmpqsyhoi9a-5b496df8bd55c563aed1b4ae163271afa76db367.cbios_disk.rom  |  16 KB  |  rom  |  cef9177082f49493
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/5c5eb001e6a1fe29edb7abd428a3967bb388e5db.cbios_music.rom.gz  |  268 bytes  |  archive of 1 file  |  9ec667d424f8e5a0
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/5c5eb001e6a1fe29edb7abd428a3967bb388e5db.cbios_music.rom.gz > tmphc3tmaft-5c5eb001e6a1fe29edb7abd428a3967bb388e5db.cbios_music.rom  |  16 KB  |  rom  |  8b4adaea1893d817
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/61be882d690ac0ba9d6067fcf33f6f40287bf52e.cbios_main_msx1.rom.gz  |  6 KB  |  archive of 1 file  |  6e1093b196ca3fad
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/61be882d690ac0ba9d6067fcf33f6f40287bf52e.cbios_main_msx1.rom.gz > tmpi6qt7kor-61be882d690ac0ba9d6067fcf33f6f40287bf52e.cbios_main_msx1.rom  |  32 KB  |  rom  |  d1c8a22469716399
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/689aea39b9c1112bfb8db239f9be48f245ed8618.cbios_logo_msx2.rom.gz  |  2 KB  |  archive of 1 file  |  84b77008feb38703
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/689aea39b9c1112bfb8db239f9be48f245ed8618.cbios_logo_msx2.rom.gz > tmpk2dukg0l-689aea39b9c1112bfb8db239f9be48f245ed8618.cbios_logo_msx2.rom  |  16 KB  |  rom  |  5756bfef05bb8515
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/6a2868faf6c3de590fa86a911dbc6e051680cf3a.cbios_main_msx1_jp.rom.gz  |  6 KB  |  archive of 1 file  |  8f0b367310666407
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/6a2868faf6c3de590fa86a911dbc6e051680cf3a.cbios_main_msx1_jp.rom.gz > tmpfxtwflmf-6a2868faf6c3de590fa86a911dbc6e051680cf3a.cbios_main_msx1_jp.rom  |  32 KB  |  rom  |  0653ec415e9b40e0
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/6e55cfc48d0d6ee57b041cb09427f614fb6a1910.cbios_logo_msx2+.rom.gz  |  2 KB  |  archive of 1 file  |  79b36a6b40b8759f
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/6e55cfc48d0d6ee57b041cb09427f614fb6a1910.cbios_logo_msx2+.rom.gz > tmpyq387mde-6e55cfc48d0d6ee57b041cb09427f614fb6a1910.cbios_logo_msx2_.rom  |  16 KB  |  rom  |  3436ed432f8afca2
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/6f7bb07d04c22beacc04f55405af72272d85e905.cbios_main_msx2+_br.rom.gz  |  6 KB  |  archive of 1 file  |  ad3865f69176165a
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/6f7bb07d04c22beacc04f55405af72272d85e905.cbios_main_msx2+_br.rom.gz > tmp1jxqvca5-6f7bb07d04c22beacc04f55405af72272d85e905.cbios_main_msx2__br.rom  |  32 KB  |  rom  |  08f535315883267d
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/6fc989ae715fe8492700a9d15934113d910aed36.cbios_logo_msx2.rom.gz  |  2 KB  |  archive of 1 file  |  525db468540039cb
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/6fc989ae715fe8492700a9d15934113d910aed36.cbios_logo_msx2.rom.gz > tmp32eiarb3-6fc989ae715fe8492700a9d15934113d910aed36.cbios_logo_msx2.rom  |  16 KB  |  rom  |  ba26b4fa1f479123
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/7d704a6116d5478661eb8743e44d148aa036d721.cbios_main_msx2_jp.rom.gz  |  7 KB  |  archive of 1 file  |  d2e87b2e7b3daee6
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/7d704a6116d5478661eb8743e44d148aa036d721.cbios_main_msx2_jp.rom.gz > tmpp1bazdfs-7d704a6116d5478661eb8743e44d148aa036d721.cbios_main_msx2_jp.rom  |  32 KB  |  rom  |  3436f37de7d486e0
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/7e32510e89b07b0b4888dc815b33bd5552084059.cbios_main_msx2+_br.rom.gz  |  6 KB  |  archive of 1 file  |  fed68dfe15dcea58
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/7e32510e89b07b0b4888dc815b33bd5552084059.cbios_main_msx2+_br.rom.gz > tmp2czojkhh-7e32510e89b07b0b4888dc815b33bd5552084059.cbios_main_msx2__br.rom  |  32 KB  |  rom  |  fafbdcc4ecf08644
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/7ff9dea68aa3d9ad4e465c7b3f72633fc12f595f.cbios_main_msx1_br.rom.gz  |  6 KB  |  archive of 1 file  |  b3ed68deebce422e
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/7ff9dea68aa3d9ad4e465c7b3f72633fc12f595f.cbios_main_msx1_br.rom.gz > tmpdso40v75-7ff9dea68aa3d9ad4e465c7b3f72633fc12f595f.cbios_main_msx1_br.rom  |  32 KB  |  rom  |  c4563ed1006b5912
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/8339f5f2be69a166af128ceb0c9c7799f25a6f35.cbios_main_msx2.rom.gz  |  6 KB  |  archive of 1 file  |  87e46c28974af846
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/8339f5f2be69a166af128ceb0c9c7799f25a6f35.cbios_main_msx2.rom.gz > tmpoousli1l-8339f5f2be69a166af128ceb0c9c7799f25a6f35.cbios_main_msx2.rom  |  32 KB  |  rom  |  1a0e26fb6139acfd
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/9489d48e9618e480aa6082ebfce9b6dc2f543bca.cbios_main_msx2+_jp.rom.gz  |  7 KB  |  archive of 1 file  |  0aa166fd67a31950
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/9489d48e9618e480aa6082ebfce9b6dc2f543bca.cbios_main_msx2+_jp.rom.gz > tmp8155z4x_-9489d48e9618e480aa6082ebfce9b6dc2f543bca.cbios_main_msx2__jp.rom  |  32 KB  |  rom  |  630d30b84a3e4ace
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/95fe138745f5e627b021085c7e4629a6dfe6f93a.cbios_logo_msx1.rom.gz  |  892 bytes  |  archive of 1 file  |  c40276f5132c239b
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/95fe138745f5e627b021085c7e4629a6dfe6f93a.cbios_logo_msx1.rom.gz > tmpuli6_a38-95fe138745f5e627b021085c7e4629a6dfe6f93a.cbios_logo_msx1.rom  |  16 KB  |  rom  |  0859615554861142
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/9921987867eb11657f8fb86b45304f4351a6ff32.cbios_main_msx1_jp.rom.gz  |  6 KB  |  archive of 1 file  |  186aa878938eb280
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/9921987867eb11657f8fb86b45304f4351a6ff32.cbios_main_msx1_jp.rom.gz > tmpx83pdemh-9921987867eb11657f8fb86b45304f4351a6ff32.cbios_main_msx1_jp.rom  |  32 KB  |  rom  |  1b599c0d3c9f77f7
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/9e23773efec08e471327074d68ee8860e6992036.cbios_logo_msx1.rom.gz  |  894 bytes  |  archive of 1 file  |  7e4985f9f0ec6ec1
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/9e23773efec08e471327074d68ee8860e6992036.cbios_logo_msx1.rom.gz > tmpf1icywcs-9e23773efec08e471327074d68ee8860e6992036.cbios_logo_msx1.rom  |  16 KB  |  rom  |  54463ce282f6b0a7
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/a197a7f78900fd9a168d8e726c3651706357671e.cbios_main_msx2_br.rom.gz  |  6 KB  |  archive of 1 file  |  bf67e4c2e1bc6340
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/a197a7f78900fd9a168d8e726c3651706357671e.cbios_main_msx2_br.rom.gz > tmpy_zgpwry-a197a7f78900fd9a168d8e726c3651706357671e.cbios_main_msx2_br.rom  |  32 KB  |  rom  |  5d0011da2411b05b
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/a49bcf7a5a1115815f730782a1fd7d1c79ce29e7.cbios_main_msx1.rom.gz  |  6 KB  |  archive of 1 file  |  0e0751fd632860c2
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/a49bcf7a5a1115815f730782a1fd7d1c79ce29e7.cbios_main_msx1.rom.gz > tmpr959sx8e-a49bcf7a5a1115815f730782a1fd7d1c79ce29e7.cbios_main_msx1.rom  |  32 KB  |  rom  |  b7cec7c09c438167
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/a9b093982064bf8494215c528bb28c6ddf01a47f.cbios_logo_msx2+.rom.gz  |  2 KB  |  archive of 1 file  |  003328db70af273f
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/a9b093982064bf8494215c528bb28c6ddf01a47f.cbios_logo_msx2+.rom.gz > tmpig64e4h2-a9b093982064bf8494215c528bb28c6ddf01a47f.cbios_logo_msx2_.rom  |  16 KB  |  rom  |  063ba3430a090d20
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/adb9411124bbb98996c0e494e2ad26840f62548d.cbios_main_msx2.rom.gz  |  6 KB  |  archive of 1 file  |  9d0b36e4e7a45993
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/adb9411124bbb98996c0e494e2ad26840f62548d.cbios_main_msx2.rom.gz > tmpjdpz7zbz-adb9411124bbb98996c0e494e2ad26840f62548d.cbios_main_msx2.rom  |  32 KB  |  rom  |  a8785826202b19d1
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/b1f4851f1c27fcbee2ddc67f4e658eaf227568d9.cbios_main_msx2.rom.gz  |  6 KB  |  archive of 1 file  |  b581073389e97b0b
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/b1f4851f1c27fcbee2ddc67f4e658eaf227568d9.cbios_main_msx2.rom.gz > tmp9kyczsq9-b1f4851f1c27fcbee2ddc67f4e658eaf227568d9.cbios_main_msx2.rom  |  32 KB  |  rom  |  819bb7eb6f88f840
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/bf7cbbfdf68aeeb9dc0ff925fe4f631df172775e.cbios_logo_msx2.rom.gz  |  2 KB  |  archive of 1 file  |  f72c36219183e41f
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/bf7cbbfdf68aeeb9dc0ff925fe4f631df172775e.cbios_logo_msx2.rom.gz > tmpcef8nzgq-bf7cbbfdf68aeeb9dc0ff925fe4f631df172775e.cbios_logo_msx2.rom  |  16 KB  |  rom  |  7e73e2bf32a37047
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/c1d04eca7b704caa5b96f9f020e8c6db8d279afc.cbios_main_msx1.rom.gz  |  6 KB  |  archive of 1 file  |  c17da5d993c5a2c4
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/c1d04eca7b704caa5b96f9f020e8c6db8d279afc.cbios_main_msx1.rom.gz > tmpv5w2r6my-c1d04eca7b704caa5b96f9f020e8c6db8d279afc.cbios_main_msx1.rom  |  32 KB  |  rom  |  7df00f89444cd2cc
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/c3a774e650f1ed39bd93777c0525bfd4099f3cc6.cbios_main_msx2_jp.rom.gz  |  7 KB  |  archive of 1 file  |  372e3bb7ce57f1e5
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/c3a774e650f1ed39bd93777c0525bfd4099f3cc6.cbios_main_msx2_jp.rom.gz > tmpf8nyas99-c3a774e650f1ed39bd93777c0525bfd4099f3cc6.cbios_main_msx2_jp.rom  |  32 KB  |  rom  |  a1596d6461456569
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/c51525895149a78f07a9dcc076bae4efff5f1514.cbios_logo_msx2.rom.gz  |  2 KB  |  archive of 1 file  |  79dceb60cb9ad0de
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/c51525895149a78f07a9dcc076bae4efff5f1514.cbios_logo_msx2.rom.gz > tmp8x5kf5_z-c51525895149a78f07a9dcc076bae4efff5f1514.cbios_logo_msx2.rom  |  16 KB  |  rom  |  9a904cfb9475ce82
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/c5edc3b289dea120fe60ad38596a51c2e28838aa.cbios_main_msx2+.rom.gz  |  6 KB  |  archive of 1 file  |  b3e11ba17d97c631
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/c5edc3b289dea120fe60ad38596a51c2e28838aa.cbios_main_msx2+.rom.gz > tmpzw0xw806-c5edc3b289dea120fe60ad38596a51c2e28838aa.cbios_main_msx2_.rom  |  32 KB  |  rom  |  ca2814c8f28d745f
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/c9dfa8b97f628aaf299951d49be7fa68173e2fb8.cbios_main_msx2_br.rom.gz  |  6 KB  |  archive of 1 file  |  ffe17b85c0310c0b
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/c9dfa8b97f628aaf299951d49be7fa68173e2fb8.cbios_main_msx2_br.rom.gz > tmpw6c_8rwo-c9dfa8b97f628aaf299951d49be7fa68173e2fb8.cbios_main_msx2_br.rom  |  32 KB  |  rom  |  7193dc80516f1eaa
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/d96e4ba798a866ba97eb75c29c9581a13ef3917b.cbios_main_msx1.rom.gz  |  6 KB  |  archive of 1 file  |  874fde70a1c39e21
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/d96e4ba798a866ba97eb75c29c9581a13ef3917b.cbios_main_msx1.rom.gz > tmp7lq6h9tp-d96e4ba798a866ba97eb75c29c9581a13ef3917b.cbios_main_msx1.rom  |  32 KB  |  rom  |  620ba192bb8da546
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/e73ceb475e3f91492e700f45809c9b328dbee3fd.cbios_main_msx2+.rom.gz  |  6 KB  |  archive of 1 file  |  96d47e729575e3c0
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/e73ceb475e3f91492e700f45809c9b328dbee3fd.cbios_main_msx2+.rom.gz > tmphxc00zqi-e73ceb475e3f91492e700f45809c9b328dbee3fd.cbios_main_msx2_.rom  |  32 KB  |  rom  |  8c05dd3b29d7a140
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/e8ab07d341539c40bd97666fad63e7bda8961eff.cbios_main_msx2_jp.rom.gz  |  7 KB  |  archive of 1 file  |  d02d01f663185059
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/e8ab07d341539c40bd97666fad63e7bda8961eff.cbios_main_msx2_jp.rom.gz > tmp3o1nxu1g-e8ab07d341539c40bd97666fad63e7bda8961eff.cbios_main_msx2_jp.rom  |  32 KB  |  rom  |  6c10627436a1e2bd
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/ea405e0937035271528df13f6bf4a893ace8c644.cbios_logo_msx2+.rom.gz  |  2 KB  |  archive of 1 file  |  6765bbb4d09931a6
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/ea405e0937035271528df13f6bf4a893ace8c644.cbios_logo_msx2+.rom.gz > tmp2c7lrumj-ea405e0937035271528df13f6bf4a893ace8c644.cbios_logo_msx2_.rom  |  16 KB  |  rom  |  37d36ddc7fcb38d8
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/f41b26357bac1b75a3cfba933763764187b365f0.cbios_main_msx1.rom.gz  |  6 KB  |  archive of 1 file  |  37086d18b671431c
+petsciirobotsmsx/openmsxdata.7z > share/systemroms/cbios-old/f41b26357bac1b75a3cfba933763764187b365f0.cbios_main_msx1.rom.gz > tmpho45ejng-f41b26357bac1b75a3cfba933763764187b365f0.cbios_main_msx1.rom  |  32 KB  |  rom  |  63e52f8260772af0
+petsciirobotsmsx/openmsxdata.7z > share/unicodemaps/unicodemap.pl  |  14 KB  |  script  |  f6cd00a8a185fdfc
+petsciirobotsmsx/text_viewer.aarch64  |  759 KB  |  program, aarch64  |  43c3fa91d54441be
+petsciirobotsmsx/text_viewer.x86_64  |  819 KB  |  program, x86_64  |  8ebc262b22c6ae13

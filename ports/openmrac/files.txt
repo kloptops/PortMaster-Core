@@ -1,0 +1,6 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+openmrac/conf/Franticware/openmrac/settings-sdl2.dat  |  1 KB  |  dat  |  aeb2dcfe224d00b4
+openmrac/libs.x86_64/libjpeg.so.8  |  522 KB  |  program, x86_64  |  ac09f2cd6f8a3b8e
+openmrac/openmrac-es2.aarch64  |  436 KB  |  program, aarch64  |  74ce75cf782e7f9c
+openmrac/openmrac-es2.x86_64  |  496 KB  |  program, x86_64  |  10b9159978d2f72a
+openmrac/openmrac.dat  |  5.9 MB  |  archive of 256 files  |  5ee8584502d37d76

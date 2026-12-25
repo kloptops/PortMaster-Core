@@ -1,0 +1,21 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+swordofjade/7zzs  |  1.9 MB  |  program, armhf  |  85a88142d3fc50c3
+swordofjade/FluidR3_GM.sf2.7z.001  |  25.0 MB  |  archive of 1 file  |  0592f1326324cb10
+swordofjade/FluidR3_GM.sf2.7z.001 > FluidR3_GM.sf2  |  141.5 MB  |  sf2  |  74594e8f4250680a
+swordofjade/FluidR3_GM.sf2.7z.002  |  25.0 MB  |  002  |  73801c690824ad6e
+swordofjade/FluidR3_GM.sf2.7z.003  |  25.0 MB  |  003  |  ea7745b145343e28
+swordofjade/FluidR3_GM.sf2.7z.004  |  25.0 MB  |  004  |  48cc927cf793d73f
+swordofjade/FluidR3_GM.sf2.7z.005  |  12.1 MB  |  005  |  1540ff2d4d4f58b6
+swordofjade/libs.aarch64/libX11.so.6  |  1.2 MB  |  program, aarch64  |  4e3e2e37c1fedf2a
+swordofjade/libs.aarch64/libXau.so.6  |  10 KB  |  program, aarch64  |  433de0cc7381b16e
+swordofjade/libs.aarch64/libXdmcp.so.6  |  22 KB  |  program, aarch64  |  cff589ca553d3391
+swordofjade/libs.aarch64/libXext.so.6  |  63 KB  |  program, aarch64  |  f205981e2e44ea47
+swordofjade/libs.aarch64/libXinerama.so.1  |  10 KB  |  program, aarch64  |  6d2b7f2871e33e12
+swordofjade/libs.aarch64/libbsd.so.0  |  82 KB  |  program, aarch64  |  f7c36bb33b724fe2
+swordofjade/libs.aarch64/libtinfo.so.6  |  183 KB  |  program, aarch64  |  253a7d8dc1892920
+swordofjade/libs.aarch64/libxcb.so.1  |  155 KB  |  program, aarch64  |  2211a1981a5ba0fb
+swordofjade/licences/permissions.png  |  148 KB  |  png  |  95aeb8e7b851257a
+swordofjade/ohrrpgce-game  |  3.6 MB  |  program, aarch64  |  126527d166472766
+swordofjade/soundfont.sf2  |  9.9 MB  |  sf2  |  36ef83bf87a1e3ce
+swordofjade/sword-of-jade.rpg.7z  |  6.0 MB  |  archive of 1 file  |  1f38804724e40ab5
+swordofjade/sword-of-jade.rpg.7z > sword-of-jade.rpg  |  58.3 MB  |  rpg  |  ab8f08da98a1e7a1

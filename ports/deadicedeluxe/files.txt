@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+deadicedeluxe/deadicedeluxe.apk  |  20.6 MB  |  archive of 504 files  |  6313774356db998e
+deadicedeluxe/deadicedeluxe.apk > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  27e29db36ef5010c
+deadicedeluxe/deadicedeluxe.apk > lib/armeabi-v7a/libyoyo.so  |  5.3 MB  |  program, armhf  |  36d62a0e8e09029a
+deadicedeluxe/deadicedeluxe.screenshot.png  |  18 KB  |  png  |  e1a7eafe7615f0af
+deadicedeluxe/gamedata/game.droid  |  620 KB  |  droid  |  40637a5dd9781a8f
+deadicedeluxe/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+deadicedeluxe/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+deadicedeluxe/libs/libcrypto.so.1.1  |  1.7 MB  |  program, armhf  |  beb539437ad90e6c
+deadicedeluxe/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f

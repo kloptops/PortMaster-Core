@@ -1,0 +1,22 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+duelingdragons/duelingdragons.port  |  10.6 MB  |  archive of 10 files  |  3b482386cc9aac34
+duelingdragons/duelingdragons.port > assets/game.droid  |  1.3 MB  |  droid  |  9bbb81fbe488fea9
+duelingdragons/duelingdragons.port > assets/music_battle.ogg  |  982 KB  |  ogg  |  8c5599f6ae290de6
+duelingdragons/duelingdragons.port > assets/music_boss.ogg  |  1.2 MB  |  ogg  |  ed380469990f8b41
+duelingdragons/duelingdragons.port > assets/music_title.ogg  |  1.6 MB  |  ogg  |  8a3daeadc40694e9
+duelingdragons/duelingdragons.port > assets/options.ini  |  27 bytes  |  ini  |  8a8a8276fdcc0145
+duelingdragons/duelingdragons.port > assets/sfx_rain.ogg  |  1.4 MB  |  ogg  |  faed1b13c3849cfe
+duelingdragons/duelingdragons.port > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  1d3551513b78695a
+duelingdragons/duelingdragons.port > lib/arm64-v8a/libyoyo.so  |  5.9 MB  |  program, aarch64  |  8aa7a48cf3e2ac2a
+duelingdragons/duelingdragons.port > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  27e29db36ef5010c
+duelingdragons/duelingdragons.port > lib/armeabi-v7a/libyoyo.so  |  5.3 MB  |  program, armhf  |  bfc1d8f11580e6ae
+duelingdragons/gmloadernext.aarch64  |  823 KB  |  program, aarch64  |  436e242761117651
+duelingdragons/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+duelingdragons/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+duelingdragons/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+duelingdragons/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+duelingdragons/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+duelingdragons/lib/libzip.so.4  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+duelingdragons/license/LICENSE.Blabberg.png  |  309 KB  |  png  |  b1dc36887bd1aca2
+duelingdragons/splash.png  |  9 KB  |  png  |  a216d12758be04ec
+duelingdragons/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

@@ -1,0 +1,11 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+nainainights/gamedata/data.win  |  918 KB  |  win  |  512ad3a0a981ac48
+nainainights/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+nainainights/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+nainainights/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+nainainights/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+nainainights/nainainights.apk  |  8.0 MB  |  archive of 499 files  |  8da92d7ca27bfdd2
+nainainights/nainainights.apk > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  1d3551513b78695a
+nainainights/nainainights.apk > lib/arm64-v8a/libyoyo.so  |  6.5 MB  |  program, aarch64  |  80615f862ed326b7
+nainainights/nainainights.apk > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  27e29db36ef5010c
+nainainights/nainainights.apk > lib/armeabi-v7a/libyoyo.so  |  5.7 MB  |  program, armhf  |  134a45aa26825636

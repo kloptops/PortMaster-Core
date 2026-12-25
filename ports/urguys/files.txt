@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+urguys/marquee.png  |  3 KB  |  png  |  d5b451e9921ef4ab
+urguys/urguys.pck  |  11.8 MB  |  pck  |  15ca4ebc2e68c465

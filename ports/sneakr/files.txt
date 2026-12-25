@@ -1,0 +1,14 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+sneakr/gamedata/splash.png  |  18 KB  |  png  |  688911cfcd499605
+sneakr/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+sneakr/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+sneakr/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+sneakr/sneakr.apk  |  11.1 MB  |  archive of 239 files  |  6cebc8b7cbfede08
+sneakr/sneakr.apk > lib/armeabi/libopenal.so  |  306 KB  |  program, armhf  |  65c4c4a14b567793
+sneakr/sneakr.apk > lib/armeabi/libyoyo.so  |  4.0 MB  |  program, armhf  |  a89175cddaee4b77
+sneakr/sneakr.apk > lib/armeabi-v7a/libopenal.so  |  282 KB  |  program, armhf  |  1be397415ad16652
+sneakr/sneakr.apk > lib/armeabi-v7a/libyoyo.so  |  3.8 MB  |  program, armhf  |  bd5e83e6f002e4dd
+sneakr/sneakr.apk > lib/mips/libopenal.so  |  405 KB  |  program, mips  |  5a534ddb6c87bf9d
+sneakr/sneakr.apk > lib/mips/libyoyo.so  |  6.0 MB  |  program, mips  |  76cfb3ba99e4170f
+sneakr/sneakr.apk > lib/x86/libopenal.so  |  310 KB  |  program, x86  |  13d4439cbd77fc44
+sneakr/sneakr.apk > lib/x86/libyoyo.so  |  5.2 MB  |  program, x86  |  eb2a29ad335f6864

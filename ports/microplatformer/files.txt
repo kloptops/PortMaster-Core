@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+microplatformer/gamedata/Micro Platformer.pck  |  525 KB  |  pck  |  cd3a6371fb6d0435
+microplatformer/licenses/LICENSE.MICROPLATFORMER.png  |  250 KB  |  png  |  bfe8418c2b7e315b

@@ -1,0 +1,38 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+lix/assets.tar.gz  |  17.9 MB  |  archive of 3366 files  |  04f0cd623d5df61d
+lix/launcher/controls.png  |  135 KB  |  png  |  efe01a2462250ba0
+lix/libs.aarch64/liballegro.so.5.2  |  924 KB  |  program, aarch64  |  8ed5e61696c394cd
+lix/libs.aarch64/liballegro_acodec.so.5.2  |  38 KB  |  program, aarch64  |  2d1a17b622761359
+lix/libs.aarch64/liballegro_audio.so.5.2  |  108 KB  |  program, aarch64  |  4cbe18a1763d3d2a
+lix/libs.aarch64/liballegro_color.so.5.2  |  38 KB  |  program, aarch64  |  759c808f38a58646
+lix/libs.aarch64/liballegro_font.so.5.2  |  52 KB  |  program, aarch64  |  1253bf304628fe8a
+lix/libs.aarch64/liballegro_image.so.5.2  |  79 KB  |  program, aarch64  |  39b6145e5850fe12
+lix/libs.aarch64/liballegro_main.so.5.2  |  8 KB  |  program, aarch64  |  94bce62640293c62
+lix/libs.aarch64/liballegro_memfile.so.5.2  |  13 KB  |  program, aarch64  |  6e029aa0e58963f5
+lix/libs.aarch64/liballegro_primitives.so.5.2  |  88 KB  |  program, aarch64  |  4fae43a595030ec3
+lix/libs.aarch64/liballegro_ttf.so.5.2  |  33 KB  |  program, aarch64  |  bac33832d6169b34
+lix/libs.aarch64/libenet.so  |  38 KB  |  program, aarch64  |  6581775e8c54920c
+lix/libs.aarch64/libenet.so.7  |  38 KB  |  program, aarch64  |  6581775e8c54920c
+lix/libs.aarch64/libjpeg.so.8  |  255 KB  |  program, aarch64  |  5e14f0912289555d
+lix/libs.aarch64/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+lix/libs.aarch64/libtheoradec.so.1  |  98 KB  |  program, aarch64  |  c8f699cf8c0a5175
+lix/libs.aarch64/libvorbis.so.0  |  162 KB  |  program, aarch64  |  9fa2ef36b894c4fc
+lix/libs.aarch64/libvorbisfile.so.3  |  34 KB  |  program, aarch64  |  0d0f1186dbb171ab
+lix/libs.x86_64/liballegro.so.5.2  |  1.0 MB  |  program, x86_64  |  b7365d3bf3925b2c
+lix/libs.x86_64/liballegro_acodec.so.5.2  |  40 KB  |  program, x86_64  |  d74a492307c67801
+lix/libs.x86_64/liballegro_audio.so.5.2  |  134 KB  |  program, x86_64  |  1e2fbb7469836ad4
+lix/libs.x86_64/liballegro_color.so.5.2  |  45 KB  |  program, x86_64  |  6c089da1553a0e5f
+lix/libs.x86_64/liballegro_font.so.5.2  |  55 KB  |  program, x86_64  |  36149cff45eddb63
+lix/libs.x86_64/liballegro_image.so.5.2  |  89 KB  |  program, x86_64  |  bb8e66422c207810
+lix/libs.x86_64/liballegro_main.so.5.2  |  15 KB  |  program, x86_64  |  ed4cb4a10f62b59e
+lix/libs.x86_64/liballegro_memfile.so.5.2  |  16 KB  |  program, x86_64  |  90a181f7411a76af
+lix/libs.x86_64/liballegro_primitives.so.5.2  |  102 KB  |  program, x86_64  |  54482d6be9ca3582
+lix/libs.x86_64/liballegro_ttf.so.5.2  |  36 KB  |  program, x86_64  |  3593b31acae46754
+lix/libs.x86_64/libenet.so  |  46 KB  |  program, x86_64  |  d0df7a96a0ae20ea
+lix/libs.x86_64/libenet.so.7  |  46 KB  |  program, x86_64  |  d0df7a96a0ae20ea
+lix/libs.x86_64/libjpeg.so.8  |  522 KB  |  program, x86_64  |  ac09f2cd6f8a3b8e
+lix/libs.x86_64/libogg.so.0  |  34 KB  |  program, x86_64  |  1017f00b886f340a
+lix/libs.x86_64/libvorbis.so.0  |  178 KB  |  program, x86_64  |  ba08466742bf3f50
+lix/libs.x86_64/libvorbisfile.so.3  |  34 KB  |  program, x86_64  |  7499ededea9e6c2a
+lix/lix.aarch64  |  3.2 MB  |  program, aarch64  |  4e1e0005c8d6a45b
+lix/lix.x86_64  |  3.3 MB  |  program, x86_64  |  38d0ad6edeca346e

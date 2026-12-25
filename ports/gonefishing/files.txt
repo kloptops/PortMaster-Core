@@ -1,0 +1,2 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+gonefishing/gonefishing.love  |  65.6 MB  |  archive of 2267 files  |  f8f953e5d27e9e0c

@@ -1,0 +1,130 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+xargon/enemies.png  |  50 KB  |  png  |  780c0273430f6dd2
+xargon/gamedata.7z  |  611 KB  |  archive of 131 files  |  beb9f1a47331dbad
+xargon/libgamecommon_v1_src.7z  |  71 KB  |  archive of 60 files  |  49ddb0838748ee40
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/COPYING  |  34 KB  |  data  |  8ceb4b9ee5adedde
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/Makefile.am  |  319 bytes  |  am  |  09cc2de10e31f657
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/README  |  2 KB  |  data  |  332705d63c44a105
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/autogen.sh  |  223 bytes  |  script  |  23445d2b3f90e52e
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/configure.ac  |  1 KB  |  ac  |  b5f7c27d9fb988d0
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/doc/libgamecommon.doxygen  |  553 bytes  |  doxygen  |  ce5667a7cdbf41ff
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/include/Makefile.am  |  17 bytes  |  am  |  134a92be3dca5386
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/include/camoto/Makefile.am  |  966 bytes  |  am  |  12bf53c05f16a8a0
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/include/camoto/bitstream.hpp  |  8 KB  |  hpp  |  0a9377f039addd30
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/include/camoto/byteorder.hpp  |  11 KB  |  hpp  |  c35e924671c238f3
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/include/camoto/debug.hpp  |  3 KB  |  hpp  |  445b38f098d28f01
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/include/camoto/error.hpp  |  1 KB  |  hpp  |  0358a9fe4313a422
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/include/camoto/filter.hpp  |  5 KB  |  hpp  |  3c82a9b5067ea614
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/include/camoto/filter_dummy.hpp  |  1 KB  |  hpp  |  51d415ad5c8b880e
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/include/camoto/iff.hpp  |  5 KB  |  hpp  |  3e2fcf446eb3e986
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/include/camoto/iostream_helpers.hpp  |  7 KB  |  hpp  |  ca9366e4a318dfef
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/include/camoto/lzw.hpp  |  8 KB  |  hpp  |  ca7ad20eefee54ff
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/include/camoto/metadata.hpp  |  4 KB  |  hpp  |  5b3e132ab57978b1
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/include/camoto/stream.hpp  |  17 KB  |  hpp  |  71abf5ec9b24fe09
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/include/camoto/stream_file.hpp  |  5 KB  |  hpp  |  cb0cc30fd8662c54
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/include/camoto/stream_filtered.hpp  |  6 KB  |  hpp  |  27ce07c5a0bcaf7b
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/include/camoto/stream_memory.hpp  |  3 KB  |  hpp  |  e0a928177fcdc8ba
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/include/camoto/stream_seg.hpp  |  5 KB  |  hpp  |  0d704d845ce3101c
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/include/camoto/stream_string.hpp  |  4 KB  |  hpp  |  ee9b6bb3ffa54990
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/include/camoto/stream_sub.hpp  |  6 KB  |  hpp  |  293568f16cac7161
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/include/camoto/suppitem.hpp  |  2 KB  |  hpp  |  19f85133996e335c
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/include/camoto/util.hpp  |  3 KB  |  hpp  |  adf7d80036159acb
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/libgamecommon.pc.in  |  287 bytes  |  in  |  65b80f3ac5b2a67c
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/m4/boost.m4  |  51 KB  |  m4  |  29e89a333c1d6ef1
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/src/Makefile.am  |  1 KB  |  am  |  89663b507201242e
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/src/bitstream.cpp  |  12 KB  |  cpp  |  888b4f5a0f775250
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/src/error.cpp  |  1 KB  |  cpp  |  d2b65b19fd7d230d
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/src/filter.cpp  |  929 bytes  |  cpp  |  72c943413ebd024a
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/src/filter_dummy.cpp  |  1 KB  |  cpp  |  7e50b22c679a2758
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/src/iff.cpp  |  4 KB  |  cpp  |  b359a42ec52225fa
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/src/iostream_helpers.cpp  |  4 KB  |  cpp  |  c589843dfd43f547
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/src/lzw.cpp  |  13 KB  |  cpp  |  b293e5e6f688a90c
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/src/metadata.cpp  |  2 KB  |  cpp  |  a12c3f16b5863082
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/src/stream.cpp  |  6 KB  |  cpp  |  e957f4b9a7596605
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/src/stream_file.cpp  |  7 KB  |  cpp  |  c304656dde6e0a77
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/src/stream_filtered.cpp  |  6 KB  |  cpp  |  795bc3f372c2d085
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/src/stream_memory.cpp  |  3 KB  |  cpp  |  420ec88868411067
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/src/stream_seg.cpp  |  17 KB  |  cpp  |  32270643756f7d0b
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/src/stream_string.cpp  |  4 KB  |  cpp  |  94cf7793420baeeb
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/src/stream_sub.cpp  |  6 KB  |  cpp  |  0eaf5df044939199
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/src/suppitem.cpp  |  2 KB  |  cpp  |  f68211fd90ff886d
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/tests/Makefile.am  |  693 bytes  |  am  |  c2803f9eb77e5680
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/tests/test-bitstream.cpp  |  21 KB  |  cpp  |  68397dd9fe0bd3df
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/tests/test-byteorder.cpp  |  6 KB  |  cpp  |  68cb7fa4620d44fc
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/tests/test-iff.cpp  |  7 KB  |  cpp  |  6895a998b322f99e
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/tests/test-iostream_helpers.cpp  |  4 KB  |  cpp  |  0c2ef8963c640722
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/tests/test-lzw.cpp  |  12 KB  |  cpp  |  e72755470ad29b23
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/tests/test-stream.cpp  |  4 KB  |  cpp  |  8854df2749bf8e95
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/tests/test-stream_file.cpp  |  3 KB  |  cpp  |  7883111ed741dd8d
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/tests/test-stream_filtered.cpp  |  4 KB  |  cpp  |  a9f97b6280be0370
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/tests/test-stream_seg.cpp  |  21 KB  |  cpp  |  4547ed6c5a5f01cc
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/tests/test-stream_string.cpp  |  4 KB  |  cpp  |  daca75805e6ae025
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/tests/test-stream_sub.cpp  |  7 KB  |  cpp  |  0f604fe8ea54385e
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/tests/tests.cpp  |  3 KB  |  cpp  |  4855ed7b901b840d
+xargon/libgamecommon_v1_src.7z > libgamecommon_v1_src/tests/tests.hpp  |  2 KB  |  hpp  |  a94c021d29d429bc
+xargon/libgamemusic_v1_src.7z  |  153 KB  |  archive of 131 files  |  25f3aa7125bb43be
+xargon/libgamemusic_v1_src.7z > libgamemusic_v1_src/autogen.sh  |  223 bytes  |  script  |  23445d2b3f90e52e
+xargon/libs.aarch64/libSDL-1.2.so.0  |  218 KB  |  program, aarch64  |  320fc0dea70fc6d1
+xargon/libs.aarch64/libgamecommon.so.1  |  203 KB  |  program, aarch64  |  810c9b4507ba0277
+xargon/libs.aarch64/libgamemusic.so.1  |  869 KB  |  program, aarch64  |  735fee54ca68a266
+xargon/libs.x86_64/libSDL-1.2.so.0  |  229 KB  |  program, x86_64  |  778c46cd5309127e
+xargon/libs.x86_64/libgamecommon.so.1  |  199 KB  |  program, x86_64  |  a57306a16a0dd503
+xargon/libs.x86_64/libgamemusic.so.1  |  893 KB  |  program, x86_64  |  d5a8b56f32468187
+xargon/xargon2.png  |  72 KB  |  png  |  d75bace45251856a
+xargon/xargon3.png  |  53 KB  |  png  |  25b740ff5ef218a1
+xargon/xargon_src.7z  |  88 KB  |  archive of 49 files  |  13809521adaca74a
+xargon/xargon_src.7z > xargon_src/.gitignore  |  317 bytes  |  data  |  4cb459cbb0180e9d
+xargon/xargon_src.7z > xargon_src/COPYING  |  34 KB  |  data  |  8ceb4b9ee5adedde
+xargon/xargon_src.7z > xargon_src/LICENSE  |  589 bytes  |  data  |  18675422a14b5e4f
+xargon/xargon_src.7z > xargon_src/Makefile.am  |  143 bytes  |  am  |  09154823f1f68d51
+xargon/xargon_src.7z > xargon_src/README  |  1 KB  |  data  |  b91e96c5e29e522c
+xargon/xargon_src.7z > xargon_src/autogen.sh  |  226 bytes  |  script  |  56bfbae51a5e198a
+xargon/xargon_src.7z > xargon_src/configure.ac  |  1 KB  |  ac  |  15d8c709c84b3c99
+xargon/xargon_src.7z > xargon_src/src/Makefile.am  |  2 KB  |  am  |  ef3793573e335c31
+xargon/xargon_src.7z > xargon_src/src/_xargon.cpp  |  42 KB  |  cpp  |  b6ef7f1d52a1db5a
+xargon/xargon_src.7z > xargon_src/src/adlib.h  |  577 bytes  |  h  |  a20a4f942b997fe9
+xargon/xargon_src.7z > xargon_src/src/config.cpp  |  5 KB  |  cpp  |  da98aba8808cc6f8
+xargon/xargon_src.7z > xargon_src/src/dbopl.cpp  |  40 KB  |  cpp  |  331f87fef7ea6ce7
+xargon/xargon_src.7z > xargon_src/src/dbopl.h  |  7 KB  |  h  |  fbf2c5ae97313365
+xargon/xargon_src.7z > xargon_src/src/dosbox.h  |  577 bytes  |  h  |  52df91f676bcda25
+xargon/xargon_src.7z > xargon_src/src/gamectrl.cpp  |  9 KB  |  cpp  |  fb92c936bd5cf8b7
+xargon/xargon_src.7z > xargon_src/src/graphics.cpp  |  13 KB  |  cpp  |  1445c83a7cb6b71e
+xargon/xargon_src.7z > xargon_src/src/include/cfg_win.h  |  1 KB  |  h  |  26da7e8b25d4819d
+xargon/xargon_src.7z > xargon_src/src/include/config.h  |  410 bytes  |  h  |  e539ee98826c050c
+xargon/xargon_src.7z > xargon_src/src/include/copyfile.h  |  109 bytes  |  h  |  28656989b0be2e0f
+xargon/xargon_src.7z > xargon_src/src/include/gamectrl.h  |  730 bytes  |  h  |  323dbe862122d6e5
+xargon/xargon_src.7z > xargon_src/src/include/gr.h  |  3 KB  |  h  |  22817675990e9b83
+xargon/xargon_src.7z > xargon_src/src/include/keyboard.h  |  2 KB  |  h  |  1bab5c633bb4e6a1
+xargon/xargon_src.7z > xargon_src/src/include/music.h  |  1 KB  |  h  |  aad586ec023b83ce
+xargon/xargon_src.7z > xargon_src/src/include/pixwrite.h  |  89 bytes  |  h  |  40cc4cfa29ec40f5
+xargon/xargon_src.7z > xargon_src/src/include/uncrunch.h  |  210 bytes  |  h  |  1ba991ca4a1df730
+xargon/xargon_src.7z > xargon_src/src/include/windows.h  |  1017 bytes  |  h  |  bccd55001b2f42bc
+xargon/xargon_src.7z > xargon_src/src/include/worx.h  |  3 KB  |  h  |  043add55a7fa6a0d
+xargon/xargon_src.7z > xargon_src/src/include/x_obj.def  |  6 KB  |  def  |  0c53a605398cf32e
+xargon/xargon_src.7z > xargon_src/src/include/x_obj.h  |  2 KB  |  h  |  ded3fd6cb5c01064
+xargon/xargon_src.7z > xargon_src/src/include/x_snd.h  |  2 KB  |  h  |  3627172d36a3e693
+xargon/xargon_src.7z > xargon_src/src/include/xargon.h  |  8 KB  |  h  |  698961b113a0f673
+xargon/xargon_src.7z > xargon_src/src/music.cpp  |  11 KB  |  cpp  |  5371f0e9456eda59
+xargon/xargon_src.7z > xargon_src/src/port.cpp  |  18 KB  |  cpp  |  5deac012feb7fbd1
+xargon/xargon_src.7z > xargon_src/src/port.h  |  2 KB  |  h  |  9f665f83ca7d9fb1
+xargon/xargon_src.7z > xargon_src/src/shapeman.cpp  |  5 KB  |  cpp  |  b3e723970701d6c4
+xargon/xargon_src.7z > xargon_src/src/windows.cpp  |  7 KB  |  cpp  |  5a2f36a50f6a6d53
+xargon/xargon_src.7z > xargon_src/src/x_editor.cpp  |  11 KB  |  cpp  |  5a995b69e00bffbb
+xargon/xargon_src.7z > xargon_src/src/x_info.cpp  |  1 KB  |  cpp  |  55c916d64e6ff013
+xargon/xargon_src.7z > xargon_src/src/x_obj.cpp  |  69 KB  |  cpp  |  873e8f357665eef5
+xargon/xargon_src.7z > xargon_src/src/x_obj2.cpp  |  30 KB  |  cpp  |  357135b6537a08ae
+xargon/xargon_src.7z > xargon_src/src/x_obj3.cpp  |  5 KB  |  cpp  |  415dd86d1dbf75a1
+xargon/xargon_src.7z > xargon_src/src/x_objman.cpp  |  22 KB  |  cpp  |  9542f6ce20eb8f7f
+xargon/xargon_src.7z > xargon_src/src/x_player.cpp  |  18 KB  |  cpp  |  a2af5a0bf7e9a6fd
+xargon/xargon_src.7z > xargon_src/src/x_vol1.cpp  |  2 KB  |  cpp  |  98b48039b6c29dae
+xargon/xargon_src.7z > xargon_src/src/x_vol2.cpp  |  2 KB  |  cpp  |  313c41d77d888134
+xargon/xargon_src.7z > xargon_src/src/x_vol3.cpp  |  2 KB  |  cpp  |  298b75c841bd5404
+xargon/xargon_src.7z > xargon_src/unused/keyboard.cpp  |  3 KB  |  cpp  |  d89bd8ee4bcc8c03
+xargon/xargon_src.7z > xargon_src/unused/routines.cpp  |  5 KB  |  cpp  |  36d90c707e91c9b7
+xargon/xargon_src.7z > xargon_src/unused/xargon.cpp  |  37 KB  |  cpp  |  30e04365e40bfab2
+xargon/xrfile01.aarch64  |  228 KB  |  program, aarch64  |  686bcfe02fb04bcf
+xargon/xrfile01.x86_64  |  224 KB  |  program, x86_64  |  51acb15934f7d79d
+xargon/xrfile02.aarch64  |  228 KB  |  program, aarch64  |  0392773a1b122675
+xargon/xrfile02.x86_64  |  224 KB  |  program, x86_64  |  06356e68392aff59
+xargon/xrfile03.aarch64  |  228 KB  |  program, aarch64  |  2ede6dc430cf936b
+xargon/xrfile03.x86_64  |  224 KB  |  program, x86_64  |  8bb386aaa39bb98f

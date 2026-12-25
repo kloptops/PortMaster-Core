@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+cursedgem/gamedata/game.pck  |  49.8 MB  |  pck  |  83d1538d40de2f44
+cursedgem/licenses/LICENSE.CURSEDGEM.png  |  400 KB  |  png  |  8193ad9c8d879f15

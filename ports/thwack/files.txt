@@ -1,0 +1,6 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+thwack/gamedata/Thwack.pck GOES HERE  |  0 bytes  |  pck goes here  |  e3b0c44298fc1c14
+thwack/gamedata/Thwack.xdelta  |  5 KB  |  xdelta  |  50920110539332bf
+thwack/gamedata/thwack-jam.pck  |  9.6 MB  |  pck  |  a06357e940aa5a46
+thwack/lib/liblzma.so.5  |  147 KB  |  program, aarch64  |  1693b36bda61f60a
+thwack/xdelta3  |  135 KB  |  program, aarch64  |  821a2b5989360435

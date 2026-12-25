@@ -1,0 +1,5 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+plumberssdl/Data/Font.ttf  |  172 KB  |  ttf  |  61559748d95050f6
+plumberssdl/pdwt.aarch64  |  49 KB  |  program, aarch64  |  ff6ebb1b1cef9a57
+plumberssdl/pdwt.armhf  |  43 KB  |  program, armhf  |  cdc753761983cbe7
+plumberssdl/pdwt.x86_64  |  55 KB  |  program, x86_64  |  1461e5b4228f96b7

@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+cairn/gamedata/place cairn.pck here  |  0 bytes  |  pck here  |  e3b0c44298fc1c14
+cairn/patch/cairn.xdelta3  |  6 KB  |  xdelta3  |  fea76d6d9fe4595a

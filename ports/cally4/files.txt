@@ -1,0 +1,14 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+cally4/cally4.port  |  2.9 MB  |  archive of 6 files  |  812729ba4380c93f
+cally4/cally4.port > assets/splash.png  |  145 KB  |  png  |  44141b48be42273e
+cally4/cally4.port > lib/armeabi-v7a/libadcolony.so  |  37 KB  |  program, armhf  |  3bf6d6a7ded460d8
+cally4/cally4.port > lib/armeabi-v7a/libjs.so  |  914 KB  |  program, armhf  |  5eb5b2609d7f5402
+cally4/cally4.port > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  ad2c9de9def225d6
+cally4/cally4.port > lib/armeabi/libadcolony.so  |  45 KB  |  program, armhf  |  c23ccf01dc8b30c3
+cally4/cally4.port > lib/armeabi/libjs.so  |  1018 KB  |  program, armhf  |  7c6e96eae32f64c1
+cally4/gmloader  |  294 KB  |  program, armhf  |  044edf0c881e3132
+cally4/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+cally4/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+cally4/libs/libssl.so.1.1  |  336 KB  |  program, armhf  |  5bea7a23c514704d
+cally4/libs/libzip.so.4  |  62 KB  |  program, armhf  |  a4a8e57589e9dcab
+cally4/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f

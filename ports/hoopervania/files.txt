@@ -1,0 +1,12 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+hoopervania/game.port  |  77.1 MB  |  archive of 332 files  |  4d5652b523b6b909
+hoopervania/game.port > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  ad2c9de9def225d6
+hoopervania/game.port > lib/armeabi/libyoyo.so  |  4.7 MB  |  program, armhf  |  d4c6a34c5567b1fa
+hoopervania/game.port > lib/mips/libyoyo.so  |  6.5 MB  |  program, mips  |  35cde9c9a7e93cc6
+hoopervania/game.port > lib/x86/libyoyo.so  |  5.8 MB  |  program, x86  |  7fadfdc4c3e21cf8
+hoopervania/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+hoopervania/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+hoopervania/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+hoopervania/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+hoopervania/licenses/R2Rpermission.png  |  181 KB  |  png  |  d1841987fe33df22
+hoopervania/splash.png  |  82 KB  |  png  |  f7336a7ba1ade215

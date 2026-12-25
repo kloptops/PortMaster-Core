@@ -1,0 +1,42 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+stuntcarracer/Bitmap/atlas.png  |  63 KB  |  png  |  be98624d702d13b0
+stuntcarracer/Bitmap/cockpit.png  |  8 KB  |  png  |  b7f1c3fc08281a4f
+stuntcarracer/Bitmap/cracking.png  |  609 bytes  |  png  |  071a91d58156905d
+stuntcarracer/Bitmap/heads.png  |  18 KB  |  png  |  dcba5659b6eb1826
+stuntcarracer/Bitmap/hole.png  |  225 bytes  |  png  |  484bd035bbc933f7
+stuntcarracer/Bitmap/icon.png  |  1 KB  |  png  |  6989ab3a4dbb5227
+stuntcarracer/Bitmap/menu.png  |  14 KB  |  png  |  fe1fb3a7403565f0
+stuntcarracer/Bitmap/nohole.png  |  214 bytes  |  png  |  0b9b832a27745352
+stuntcarracer/Bitmap/racelost.png  |  19 KB  |  png  |  306b504ffee6ebc2
+stuntcarracer/Bitmap/racewin.png  |  23 KB  |  png  |  82841bcc2571b7dc
+stuntcarracer/Bitmap/wrecked.png  |  23 KB  |  png  |  aa6d322f79cc6b6a
+stuntcarracer/DejaVuSans-Bold.ttf  |  689 KB  |  ttf  |  e6476c1b80502924
+stuntcarracer/Sounds/Chime.wav  |  2 KB  |  wav  |  e1bb36b673d364ac
+stuntcarracer/Sounds/Creak.wav  |  5 KB  |  wav  |  24bf70ff49a88b6d
+stuntcarracer/Sounds/EnginePitch2.wav  |  2 KB  |  wav  |  2f21ccaf7719e4a7
+stuntcarracer/Sounds/EnginePitch3.wav  |  836 bytes  |  wav  |  0e25e046bdd7d02c
+stuntcarracer/Sounds/EnginePitch4.wav  |  440 bytes  |  wav  |  abafb45937d7b7c1
+stuntcarracer/Sounds/EnginePitch5.wav  |  242 bytes  |  wav  |  34132f59ba9f9aa3
+stuntcarracer/Sounds/EnginePitch6.wav  |  142 bytes  |  wav  |  25f1c018185e7395
+stuntcarracer/Sounds/EnginePitch7.wav  |  92 bytes  |  wav  |  02a7be965b44076e
+stuntcarracer/Sounds/EnginePitch8.wav  |  68 bytes  |  wav  |  cff14cdb3a4f3ca2
+stuntcarracer/Sounds/Grounded.wav  |  3 KB  |  wav  |  1685d6bc7a372573
+stuntcarracer/Sounds/HitCar.wav  |  8 KB  |  wav  |  ba57efd31f0221d3
+stuntcarracer/Sounds/OffRoad.wav  |  7 KB  |  wav  |  ecd0986a01a63107
+stuntcarracer/Sounds/Smash.wav  |  8 KB  |  wav  |  ec207f5e664d0ee1
+stuntcarracer/Sounds/TickOver.wav  |  3 KB  |  wav  |  e035a42a4dbe9e30
+stuntcarracer/Sounds/Wreck.wav  |  9 KB  |  wav  |  8b526a0f94b861c8
+stuntcarracer/Tracks/BigRamp.bin  |  804 bytes  |  bin  |  206217278de31608
+stuntcarracer/Tracks/DrawBridge.bin  |  804 bytes  |  bin  |  3ef368f94049c223
+stuntcarracer/Tracks/HighJump.bin  |  804 bytes  |  bin  |  d993d2cd962e9cc8
+stuntcarracer/Tracks/HumpBack.bin  |  804 bytes  |  bin  |  30374d72686a84e2
+stuntcarracer/Tracks/LittleRamp.bin  |  804 bytes  |  bin  |  0945e51ca007d969
+stuntcarracer/Tracks/RollerCoaster.bin  |  804 bytes  |  bin  |  4f051cf65118c1ab
+stuntcarracer/Tracks/SkiJump.bin  |  804 bytes  |  bin  |  68acaa5f29a7cd69
+stuntcarracer/Tracks/SteppingStones.bin  |  804 bytes  |  bin  |  5ab5c6f3dc304a48
+stuntcarracer/gl4es.aarch64/libEGL.so.1  |  36 KB  |  program, aarch64  |  86b126b3cd7ba93b
+stuntcarracer/gl4es.aarch64/libGL.so.1  |  1.8 MB  |  program, aarch64  |  be64f980099f0109
+stuntcarracer/libs.aarch64/libGLEW.so.2.1  |  682 KB  |  program, aarch64  |  135f79c71f397714
+stuntcarracer/libs.aarch64/libSDL_ttf-2.0.so.0  |  66 KB  |  program, aarch64  |  3f26a382b1b72083
+stuntcarracer/stuntcarracer.aarch64  |  245 KB  |  program, aarch64  |  32a8e6dc1581201a
+stuntcarracer/stuntcarracer.x86_64  |  273 KB  |  program, x86_64  |  e6be463eb9a97426

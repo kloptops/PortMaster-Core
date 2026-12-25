@@ -1,0 +1,32 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+a7xpg/a7xpg  |  1.4 MB  |  program, aarch64  |  994f2727abd2e7c1
+a7xpg/gl4es.aarch64/libGL.so.1  |  2.0 MB  |  program, aarch64  |  37927976ab5d8fb3
+a7xpg/images/title.bmp  |  12 KB  |  bmp  |  daa43e8a6cc88bf8
+a7xpg/libs.aarch64/libSDL-1.2.so.0  |  214 KB  |  program, aarch64  |  30c7029072cfbb3b
+a7xpg/libs.aarch64/libSDL_mixer-1.2.so.0  |  186 KB  |  program, aarch64  |  c303132c30d36582
+a7xpg/libs.aarch64/libfluidsynth.so.2  |  446 KB  |  program, aarch64  |  b73e010fecf9076b
+a7xpg/libs.aarch64/libgphobos.so.1  |  5.7 MB  |  program, aarch64  |  c60dfa065027a125
+a7xpg/libs.aarch64/libinstpatch-1.0.so.2  |  755 KB  |  program, aarch64  |  4f9732032cf53c1a
+a7xpg/libs.aarch64/libjack.so.0  |  292 KB  |  program, aarch64  |  d3d680f11545428b
+a7xpg/libs.aarch64/libmad.so.0  |  122 KB  |  program, aarch64  |  bebe6276f539c0c0
+a7xpg/libs.aarch64/libmikmod.so.3  |  243 KB  |  program, aarch64  |  f6d652f2e4bd8907
+a7xpg/libs.aarch64/libreadline.so.8  |  312 KB  |  program, aarch64  |  170e852880b40c44
+a7xpg/libs.aarch64/libtinfo.so.6  |  183 KB  |  program, aarch64  |  0f7959c5e83412fd
+a7xpg/resource/a7xpg.def  |  31 bytes  |  def  |  20f9db2d33d64e5c
+a7xpg/resource/a7xpg.ico  |  4 KB  |  ico  |  cb38220b48867399
+a7xpg/resource/a7xpg.rc  |  32 bytes  |  rc  |  dac3c4fb68f21a58
+a7xpg/sounds/accel.wav  |  135 KB  |  wav  |  7a5c2f7419eeb2d3
+a7xpg/sounds/bgm1.ogg  |  1.0 MB  |  ogg  |  6c11da95c4300e08
+a7xpg/sounds/bgm2.ogg  |  737 KB  |  ogg  |  fc2b65e4be40ada5
+a7xpg/sounds/bgm3.ogg  |  937 KB  |  ogg  |  af3b53c27f19105f
+a7xpg/sounds/boost.wav  |  74 KB  |  wav  |  a39c06de8c23f1ce
+a7xpg/sounds/enemyapp.wav  |  53 KB  |  wav  |  cd273a24f250fe75
+a7xpg/sounds/enemycrash.wav  |  58 KB  |  wav  |  bf3101b2e0829430
+a7xpg/sounds/extend.wav  |  95 KB  |  wav  |  6c6eb34c2dc81753
+a7xpg/sounds/getgold.wav  |  30 KB  |  wav  |  01034fa48dc540cc
+a7xpg/sounds/invfast.wav  |  13 KB  |  wav  |  aa9e27366852fb4d
+a7xpg/sounds/invincible.wav  |  24 KB  |  wav  |  3b0ed633f3d47ab2
+a7xpg/sounds/miss.wav  |  57 KB  |  wav  |  1cf0312b56d03357
+a7xpg/sounds/stageend.wav  |  53 KB  |  wav  |  514465afce1f0d1e
+a7xpg/sounds/stagestart.wav  |  121 KB  |  wav  |  1f6e1fb51594ecbb
+a7xpg/sounds/startinv.wav  |  42 KB  |  wav  |  eb2ddede30dbb8e2

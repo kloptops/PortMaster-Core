@@ -1,0 +1,14 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+entropipes/entropipes.pyxapp  |  11 KB  |  archive of 11 files  |  4832b2cf073e82f9
+entropipes/entropipes.pyxapp > build/.pyxapp_startup_script  |  13 bytes  |  data  |  83a4598b2fbb2237
+entropipes/entropipes.pyxapp > build/assets/entropipes.pyxpal  |  111 bytes  |  pyxpal  |  f3b8f124e0bc4b37
+entropipes/entropipes.pyxapp > build/assets/entropipes.pyxres  |  1014 bytes  |  archive of 1 file  |  a3c6b373644429ef
+entropipes/entropipes.pyxapp > build/assets/entropipes.pyxres > pyxel_resource.toml  |  26 KB  |  toml  |  2e45ca715c711155
+entropipes/entropipes.pyxapp > build/assets/logo.png  |  725 bytes  |  png  |  9b4bb85e2cfff255
+entropipes/entropipes.pyxapp > build/entropipes.py  |  21 KB  |  script  |  3a58a8ae10a98a4c
+entropipes/entropipes.pyxapp > build/puzzles/4x4.txt  |  340 bytes  |  txt  |  fdd94f1daf9d6391
+entropipes/entropipes.pyxapp > build/puzzles/6x4.txt  |  500 bytes  |  txt  |  75bffe5234d5cc29
+entropipes/entropipes.pyxapp > build/puzzles/6x6.txt  |  740 bytes  |  txt  |  4d2caa0ea378b4ff
+entropipes/entropipes.pyxapp > build/puzzles/8x6.txt  |  980 bytes  |  txt  |  1822df008b9bd541
+entropipes/entropipes.pyxapp > build/puzzles/8x8.txt  |  1 KB  |  txt  |  de29ee5d084615fc
+entropipes/entropipes.pyxapp > build/pyxel_menu.py  |  6 KB  |  script  |  fac560170d090099

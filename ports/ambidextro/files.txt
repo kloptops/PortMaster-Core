@@ -1,0 +1,83 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+ambidextro/ambidextro_loader.zip  |  107 KB  |  archive of 51 files  |  e2d00f54c62493ee
+ambidextro/ambidextro_loader.zip > addons/mod_loader/api/deprecated.gd  |  3 KB  |  gd  |  99b4def34c7ee136
+ambidextro/ambidextro_loader.zip > addons/mod_loader/api/log.gd  |  21 KB  |  gd  |  60cd1277f9ff254f
+ambidextro/ambidextro_loader.zip > addons/mod_loader/api/mod.gd  |  14 KB  |  gd  |  f2d4752ac1bfc161
+ambidextro/ambidextro_loader.zip > addons/mod_loader/api/hook_chain.gd  |  3 KB  |  gd  |  f7e971d243f07baa
+ambidextro/ambidextro_loader.zip > addons/mod_loader/api/config.gd  |  16 KB  |  gd  |  946236a9b3cb093a
+ambidextro/ambidextro_loader.zip > addons/mod_loader/api/profile.gd  |  18 KB  |  gd  |  554b3648091de742
+ambidextro/ambidextro_loader.zip > addons/mod_loader/restart_notification.gd  |  650 bytes  |  gd  |  55db7ad8f1a7b94a
+ambidextro/ambidextro_loader.zip > addons/mod_loader/mod_loader.gd  |  10 KB  |  gd  |  790affb6c0d77458
+ambidextro/ambidextro_loader.zip > addons/mod_loader/_export_plugin/plugin.gd  |  283 bytes  |  gd  |  6cdf0b3545cfa452
+ambidextro/ambidextro_loader.zip > addons/mod_loader/_export_plugin/plugin.cfg  |  174 bytes  |  cfg  |  68af7259d581ac16
+ambidextro/ambidextro_loader.zip > addons/mod_loader/_export_plugin/export_plugin.gd  |  670 bytes  |  gd  |  a3fb307e3ecfd2e6
+ambidextro/ambidextro_loader.zip > addons/mod_loader/LICENSE  |  7 KB  |  data  |  a2010f343487d3f7
+ambidextro/ambidextro_loader.zip > addons/mod_loader/resources/mod_data.gd  |  7 KB  |  gd  |  2f2d8dfe2ab375ef
+ambidextro/ambidextro_loader.zip > addons/mod_loader/resources/mod_user_profile.gd  |  481 bytes  |  gd  |  62e7c034b9f31d7e
+ambidextro/ambidextro_loader.zip > addons/mod_loader/resources/mod_manifest.gd  |  20 KB  |  gd  |  a7bbf2957e84c8e0
+ambidextro/ambidextro_loader.zip > addons/mod_loader/resources/options_current.gd  |  650 bytes  |  gd  |  9814993c8c331110
+ambidextro/ambidextro_loader.zip > addons/mod_loader/resources/mod_config.gd  |  2 KB  |  gd  |  1be9ffa152d8cbb7
+ambidextro/ambidextro_loader.zip > addons/mod_loader/resources/options_profile.gd  |  6 KB  |  gd  |  0cc1c3e20a4a9c35
+ambidextro/ambidextro_loader.zip > addons/mod_loader/vendor/GodotPCKExplorer/GodotPCKExplorer.Console-LICENSE  |  1 KB  |  console-license  |  f1772ffee700150f
+ambidextro/ambidextro_loader.zip > addons/mod_loader/options/options.tres  |  554 bytes  |  tres  |  39bed1bb72d1071c
+ambidextro/ambidextro_loader.zip > addons/mod_loader/options/profiles/production_no_workshop.tres  |  584 bytes  |  tres  |  d9435d23252d8688
+ambidextro/ambidextro_loader.zip > addons/mod_loader/options/profiles/editor.tres  |  483 bytes  |  tres  |  061c151357cd7f7c
+ambidextro/ambidextro_loader.zip > addons/mod_loader/options/profiles/disable_mods.tres  |  360 bytes  |  tres  |  8089b20ed89523ce
+ambidextro/ambidextro_loader.zip > addons/mod_loader/options/profiles/production_workshop.tres  |  583 bytes  |  tres  |  41a64e1750885274
+ambidextro/ambidextro_loader.zip > addons/mod_loader/options/profiles/default.tres  |  359 bytes  |  tres  |  5dd5fc009fcad94e
+ambidextro/ambidextro_loader.zip > addons/mod_loader/options/profiles/current.tres  |  384 bytes  |  tres  |  097450f8d7596403
+ambidextro/ambidextro_loader.zip > addons/mod_loader/mod_loader_setup.gd  |  13 KB  |  gd  |  0a520b6ea5f5d691
+ambidextro/ambidextro_loader.zip > addons/mod_loader/restart_notification.tscn  |  3 KB  |  tscn  |  3e8e59900fb330b9
+ambidextro/ambidextro_loader.zip > addons/mod_loader/mod_loader_store.gd  |  9 KB  |  gd  |  94b92d269ee76f95
+ambidextro/ambidextro_loader.zip > addons/mod_loader/setup/global_script_class_cache_mod_loader.cfg  |  4 KB  |  cfg  |  50c6f479bdc645dc
+ambidextro/ambidextro_loader.zip > addons/mod_loader/setup/setup_log.gd  |  6 KB  |  gd  |  1202429c727e5bce
+ambidextro/ambidextro_loader.zip > addons/mod_loader/setup/setup_utils.gd  |  10 KB  |  gd  |  402df0499107ecad
+ambidextro/ambidextro_loader.zip > addons/mod_loader/internal/mod_hook_packer.gd  |  3 KB  |  gd  |  c33e2157d9c628de
+ambidextro/ambidextro_loader.zip > addons/mod_loader/internal/path.gd  |  10 KB  |  gd  |  450a8f8f76f86556
+ambidextro/ambidextro_loader.zip > addons/mod_loader/internal/godot.gd  |  4 KB  |  gd  |  88deac7ee4f86251
+ambidextro/ambidextro_loader.zip > addons/mod_loader/internal/third_party/steam.gd  |  4 KB  |  gd  |  9672c33778e179c3
+ambidextro/ambidextro_loader.zip > addons/mod_loader/internal/dependency.gd  |  6 KB  |  gd  |  70d0c137651e03ea
+ambidextro/ambidextro_loader.zip > addons/mod_loader/internal/mod_hook_preprocessor.gd  |  22 KB  |  gd  |  fac653502cec8ffa
+ambidextro/ambidextro_loader.zip > addons/mod_loader/internal/cache.gd  |  2 KB  |  gd  |  479e34e10ec51651
+ambidextro/ambidextro_loader.zip > addons/mod_loader/internal/cli.gd  |  3 KB  |  gd  |  6cdf8e5a40966ce2
+ambidextro/ambidextro_loader.zip > addons/mod_loader/internal/hooks.gd  |  2 KB  |  gd  |  9ea88147e5e9693f
+ambidextro/ambidextro_loader.zip > addons/mod_loader/internal/mod_loader_utils.gd  |  4 KB  |  gd  |  c9b7560a763c718f
+ambidextro/ambidextro_loader.zip > addons/mod_loader/internal/scene_extension.gd  |  2 KB  |  gd  |  4ecc8f0b705128dd
+ambidextro/ambidextro_loader.zip > addons/mod_loader/internal/script_extension.gd  |  6 KB  |  gd  |  4871b779b3da190a
+ambidextro/ambidextro_loader.zip > addons/mod_loader/internal/file.gd  |  7 KB  |  gd  |  7edd35cf6f2750a2
+ambidextro/ambidextro_loader.zip > addons/JSON_Schema_Validator/json_schema_validator.gd  |  20 KB  |  gd  |  d2bd700a80c3fab3
+ambidextro/ambidextro_loader.zip > addons/JSON_Schema_Validator/JSON_Schema_validator_LICENSE  |  1 KB  |  data  |  a4593b65644cd880
+ambidextro/ambidextro_loader.zip > addons/README.md  |  345 bytes  |  md  |  72371b44a37174d1
+ambidextro/ambidextro_loader.zip > mods/lowlevel1989-AmbidextroAchievements.zip  |  6 KB  |  archive of 9 files  |  05b1cf0b313c5d76
+ambidextro/ambidextro_loader.zip > mods/lowlevel1989-AmbidextroAchievements.zip > mods-unpacked/lowlevel1989-AmbidextroAchievements/manifest.json  |  646 bytes  |  json  |  ab38c37da8cef38d
+ambidextro/ambidextro_loader.zip > mods/lowlevel1989-AmbidextroAchievements.zip > mods-unpacked/lowlevel1989-AmbidextroAchievements/mod_main.gd  |  1 KB  |  gd  |  71eb4cf77dd03d91
+ambidextro/ambidextro_loader.zip > mods/lowlevel1989-AmbidextroAchievements.zip > mods-unpacked/lowlevel1989-AmbidextroAchievements/extensions/scenes/main/menu_loader.gd  |  354 bytes  |  gd  |  38c93a30ae7e8151
+ambidextro/ambidextro_loader.zip > mods/lowlevel1989-AmbidextroAchievements.zip > mods-unpacked/lowlevel1989-AmbidextroAchievements/extensions/scenes/main/save_load.gd  |  981 bytes  |  gd  |  9bfdcdc75f6cb034
+ambidextro/ambidextro_loader.zip > mods/lowlevel1989-AmbidextroAchievements.zip > mods-unpacked/lowlevel1989-AmbidextroAchievements/extensions/scenes/main_menu/main_menu.gd  |  875 bytes  |  gd  |  bd74c1a43619c42e
+ambidextro/ambidextro_loader.zip > mods/lowlevel1989-AmbidextroAchievements.zip > mods-unpacked/lowlevel1989-AmbidextroAchievements/extensions/scenes/main_menu/main_menu_bg/main_menu_bg.tscn  |  354 bytes  |  tscn  |  4d000b41b7eb544d
+ambidextro/ambidextro_loader.zip > mods/lowlevel1989-AmbidextroAchievements.zip > mods-unpacked/lowlevel1989-AmbidextroAchievements/extensions/scenes/main_menu/settings_menu/video_menu/video_menu.gd  |  294 bytes  |  gd  |  1c060098a7b01902
+ambidextro/ambidextro_loader.zip > mods/lowlevel1989-AmbidextroAchievements.zip > mods-unpacked/lowlevel1989-AmbidextroAchievements/extensions/scenes/main_menu/achievements_menu/achievements_menu.gd  |  823 bytes  |  gd  |  a3affd70851428b9
+ambidextro/ambidextro_loader.zip > mods/lowlevel1989-AmbidextroAchievements.zip > mods-unpacked/lowlevel1989-AmbidextroAchievements/extensions/scenes/main_menu/achievements_menu/achievements_menu.tscn  |  5 KB  |  tscn  |  a9c3ae496e467143
+ambidextro/ambidextro_loader.zip > mods/lowlevel1989-AmbidextroShaderLow.zip  |  4 KB  |  archive of 6 files  |  027da7c5e6eea383
+ambidextro/ambidextro_loader.zip > mods/lowlevel1989-AmbidextroShaderLow.zip > mods-unpacked/lowlevel1989-AmbidextroShaderLow/manifest.json  |  612 bytes  |  json  |  85f9ca6c7df65538
+ambidextro/ambidextro_loader.zip > mods/lowlevel1989-AmbidextroShaderLow.zip > mods-unpacked/lowlevel1989-AmbidextroShaderLow/crt.gdshader  |  3 KB  |  gdshader  |  9ad1d2b2c9e09255
+ambidextro/ambidextro_loader.zip > mods/lowlevel1989-AmbidextroShaderLow.zip > mods-unpacked/lowlevel1989-AmbidextroShaderLow/mod_main.gd  |  1 KB  |  gd  |  128448bfc9d16b99
+ambidextro/ambidextro_loader.zip > mods/lowlevel1989-AmbidextroShaderLow.zip > mods-unpacked/lowlevel1989-AmbidextroShaderLow/passthrough.gdshader  |  263 bytes  |  gdshader  |  56548923fb9387ed
+ambidextro/ambidextro_loader.zip > mods/lowlevel1989-AmbidextroShaderLow.zip > mods-unpacked/lowlevel1989-AmbidextroShaderLow/extensions/scenes/player/player_chara.gd  |  550 bytes  |  gd  |  b38e9d599c039bfe
+ambidextro/ambidextro_loader.zip > mods/lowlevel1989-AmbidextroShaderLow.zip > mods-unpacked/lowlevel1989-AmbidextroShaderLow/extensions/scenes/main/fps_counter.gd  |  452 bytes  |  gd  |  6ebc7b44362a8cbf
+ambidextro/ambidextro_loader.zip > mods/lowlevel1989-AmbidextroVirtualGamepad.zip  |  2 KB  |  archive of 5 files  |  11130ce29b76c41c
+ambidextro/ambidextro_loader.zip > mods/lowlevel1989-AmbidextroVirtualGamepad.zip > mods-unpacked/lowlevel1989-AmbidextroVirtualGamepad/manifest.json  |  600 bytes  |  json  |  3de0b3ac565f61bd
+ambidextro/ambidextro_loader.zip > mods/lowlevel1989-AmbidextroVirtualGamepad.zip > mods-unpacked/lowlevel1989-AmbidextroVirtualGamepad/mod_main.gd  |  2 KB  |  gd  |  dc35976967acac74
+ambidextro/ambidextro_loader.zip > mods/lowlevel1989-AmbidextroVirtualGamepad.zip > mods-unpacked/lowlevel1989-AmbidextroVirtualGamepad/extensions/scenes/main/level_loader.gd  |  132 bytes  |  gd  |  62a898f16f15c754
+ambidextro/ambidextro_loader.zip > mods/lowlevel1989-AmbidextroVirtualGamepad.zip > mods-unpacked/lowlevel1989-AmbidextroVirtualGamepad/extensions/scenes/main_menu/main_menu_options.gd  |  197 bytes  |  gd  |  51cb7c682b7f934b
+ambidextro/ambidextro_loader.zip > mods/lowlevel1989-AmbidextroVirtualGamepad.zip > mods-unpacked/lowlevel1989-AmbidextroVirtualGamepad/extensions/scenes/levels/tutorial.gd  |  264 bytes  |  gd  |  847e63ae176cfe4e
+ambidextro/controller_info.aarch64  |  13 KB  |  program, aarch64  |  c41e9ad1727d8afa
+ambidextro/controller_info.c  |  822 bytes  |  c  |  ef5130f23f269f0a
+ambidextro/licenses/FiraCode-Regular.ttf.LICENSE  |  4 KB  |  license  |  1d41e10031ab1253
+ambidextro/licenses/launch_menu.LICENSE  |  10 KB  |  license  |  d3024d58024d8747
+ambidextro/menu/FiraCode-Regular.ttf  |  283 KB  |  ttf  |  5992ab9640e2df49
+ambidextro/menu/FiraCode-Regular.ttf.LICENSE  |  4 KB  |  license  |  1d41e10031ab1253
+ambidextro/menu/launch_menu.aarch64  |  65 KB  |  program, aarch64  |  99f6b964e6fd6a9b
+ambidextro/menu/launch_menu.c  |  24 KB  |  c  |  50b8faaf50b32923
+ambidextro/menu/launch_menu.x86_64  |  68 KB  |  program, x86_64  |  e96b71e0df6fc45b
+ambidextro/menu/menu.items  |  165 bytes  |  items  |  5e7a41ebf0622f2b

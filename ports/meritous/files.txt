@@ -1,0 +1,91 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+meritous/dat/a/circuitcharge.wav  |  11 KB  |  wav  |  e5eb8d7435ea0471
+meritous/dat/a/circuitrecover.wav  |  4 KB  |  wav  |  5775b1221432ce61
+meritous/dat/a/circuitrelease.wav  |  9 KB  |  wav  |  c527f7348f48a020
+meritous/dat/a/crystal.wav  |  21 KB  |  wav  |  d51dbcf6413ac312
+meritous/dat/a/crystal2.wav  |  43 KB  |  wav  |  0a9b2bdf82914945
+meritous/dat/a/enemyhit.wav  |  5 KB  |  wav  |  51acc05c619e274c
+meritous/dat/a/mons0shot.wav  |  6 KB  |  wav  |  e70c46359f2d737e
+meritous/dat/a/mons10shot.wav  |  4 KB  |  wav  |  ac8915b9c864cf1e
+meritous/dat/a/mons1shot.wav  |  12 KB  |  wav  |  45fd2e0420e9118f
+meritous/dat/a/mons2shot.wav  |  14 KB  |  wav  |  3f5d15d754ef5af3
+meritous/dat/a/mons3shot.wav  |  10 KB  |  wav  |  6bf96fbbd362b39d
+meritous/dat/a/mons4shot.wav  |  23 KB  |  wav  |  e79fffbf2e62c85f
+meritous/dat/a/mons5shot.wav  |  9 KB  |  wav  |  8f443156b01c7fcd
+meritous/dat/a/mons6shot.wav  |  30 KB  |  wav  |  28e148d35e1e674f
+meritous/dat/a/mons7shot.wav  |  8 KB  |  wav  |  b40da4003ade4414
+meritous/dat/a/mons8shot.wav  |  14 KB  |  wav  |  3f5d15d754ef5af3
+meritous/dat/a/mons9shot.wav  |  22 KB  |  wav  |  641421a676166447
+meritous/dat/a/playerhurt.wav  |  12 KB  |  wav  |  e01b37cf435bf474
+meritous/dat/a/shieldhit.wav  |  4 KB  |  wav  |  b0cc109b8f055129
+meritous/dat/a/teleport.wav  |  7 KB  |  wav  |  fc49f839f1472d7c
+meritous/dat/a/tone.wav  |  2 KB  |  wav  |  608d779b925e4009
+meritous/dat/d/bossroom.loc  |  234 bytes  |  loc  |  b4404fa206dde2ef
+meritous/dat/d/centre.loc  |  234 bytes  |  loc  |  943718a6ff2b2845
+meritous/dat/d/cstream.loc  |  374 bytes  |  loc  |  a0655296c50cfbe5
+meritous/dat/d/fbossroom.loc  |  234 bytes  |  loc  |  1fc2faf62b866b1a
+meritous/dat/d/font.dat  |  8 KB  |  dat  |  e7857d4e0e75edaf
+meritous/dat/d/icon_bitmask.dat  |  128 bytes  |  dat  |  2c0d2dddbf2a7922
+meritous/dat/d/weapon.loc  |  234 bytes  |  loc  |  cabb8d4579373bcf
+meritous/dat/i/agate.png  |  975 bytes  |  png  |  781c24fe6200dbf0
+meritous/dat/i/artifacts.png  |  2 KB  |  png  |  7e4706ab4fb0fcf5
+meritous/dat/i/artifacts_large.png  |  6 KB  |  png  |  2aaa89e4b0bcee98
+meritous/dat/i/asceai.png  |  21 KB  |  png  |  68cd2218ca222fa7
+meritous/dat/i/automap.png  |  1 KB  |  png  |  1832b0e53a3ef66d
+meritous/dat/i/boss1.png  |  488 bytes  |  png  |  e3456b80849b2665
+meritous/dat/i/boss2.png  |  953 bytes  |  png  |  e477b3ae726747b4
+meritous/dat/i/boss3.png  |  2 KB  |  png  |  9a64c96288c85c43
+meritous/dat/i/boss4.png  |  822 bytes  |  png  |  03563adbbeb0e856
+meritous/dat/i/boss_icon.png  |  392 bytes  |  png  |  4e71875dafc51c21
+meritous/dat/i/circuits_1.png  |  309 KB  |  png  |  d21b6ad0ac8de0d4
+meritous/dat/i/fin.png  |  8 KB  |  png  |  65f906c71778b7d7
+meritous/dat/i/gem.png  |  614 bytes  |  png  |  69e1817681c8f141
+meritous/dat/i/glitter.png  |  505 bytes  |  png  |  835590a95b4ef701
+meritous/dat/i/hidden_monster.png  |  869 bytes  |  png  |  47e3a5055e72e91d
+meritous/dat/i/icon.png  |  1 KB  |  png  |  ae6bc56146a29034
+meritous/dat/i/inrange.png  |  2 KB  |  png  |  b67c4155bb0e6592
+meritous/dat/i/linetest.png  |  489 bytes  |  png  |  7b4f0a193093094b
+meritous/dat/i/meter.png  |  902 bytes  |  png  |  aeb5e8f536f5bfa1
+meritous/dat/i/mons1.png  |  2 KB  |  png  |  9c048c93eed8915a
+meritous/dat/i/mons10.png  |  10 KB  |  png  |  e51e4b5b6e037b86
+meritous/dat/i/mons2.png  |  2 KB  |  png  |  946953aa6fc01d40
+meritous/dat/i/mons3.png  |  2 KB  |  png  |  5c749a579c8890c9
+meritous/dat/i/mons4.png  |  3 KB  |  png  |  b9457fd7b6e655aa
+meritous/dat/i/mons5.png  |  4 KB  |  png  |  e84cfb528f8b73dd
+meritous/dat/i/mons6.png  |  5 KB  |  png  |  7669008e32853532
+meritous/dat/i/mons7.png  |  4 KB  |  png  |  4389cd428b9d2310
+meritous/dat/i/mons8.png  |  5 KB  |  png  |  98360d85f54c1e4e
+meritous/dat/i/mons9.png  |  6 KB  |  png  |  d3905a0b4658ab7e
+meritous/dat/i/overview.png  |  700 bytes  |  png  |  d487b6b60ae55cf2
+meritous/dat/i/player.png  |  2 KB  |  png  |  29ea8a73722883e9
+meritous/dat/i/reticle.png  |  2 KB  |  png  |  d67a1098c2f0357a
+meritous/dat/i/star1.png  |  3 KB  |  png  |  7294c067dedfc0e9
+meritous/dat/i/star2.png  |  1 KB  |  png  |  5cbefee5ee637a0c
+meritous/dat/i/star3.png  |  3 KB  |  png  |  4386235c133f1a3b
+meritous/dat/i/stream.png  |  5 KB  |  png  |  d2e58582cd330d06
+meritous/dat/i/teleflash.png  |  3 KB  |  png  |  b3f8fd54b2bab417
+meritous/dat/i/theend.png  |  25 KB  |  png  |  bf3578eb3c85400f
+meritous/dat/i/tileset.png  |  21 KB  |  png  |  6b4a5358f83bed79
+meritous/dat/i/title.png  |  29 KB  |  png  |  ca3d4db42660691f
+meritous/dat/i/true_end.png  |  36 KB  |  png  |  5fcd160b40b38dea
+meritous/dat/i/wuss_ending.png  |  4 KB  |  png  |  40f4f896cde63aef
+meritous/libs/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+meritous/libs/libSDL-1.2.so  |  278 KB  |  program, aarch64  |  a12a090f2219a9e2
+meritous/libs/libSDL-1.2.so.0  |  278 KB  |  program, aarch64  |  a12a090f2219a9e2
+meritous/libs/libSDL-1.2.so.1.2.59  |  278 KB  |  program, aarch64  |  a12a090f2219a9e2
+meritous/libs/libSDL_image-1.2.so.0  |  58 KB  |  program, aarch64  |  6544d8dec161308a
+meritous/libs/libSDL_mixer-1.2.so.0  |  186 KB  |  program, aarch64  |  c303132c30d36582
+meritous/libs/libfluidsynth.so.2  |  446 KB  |  program, aarch64  |  b73e010fecf9076b
+meritous/libs/libinstpatch-1.0.so.2  |  755 KB  |  program, aarch64  |  4f9732032cf53c1a
+meritous/libs/libjack.so.0  |  292 KB  |  program, aarch64  |  d3d680f11545428b
+meritous/libs/libjbig.so.0  |  53 KB  |  program, aarch64  |  1ac901d3a8dc3d15
+meritous/libs/liblzma.so.5  |  142 KB  |  program, aarch64  |  f7cb072a4ae93a60
+meritous/libs/libmad.so.0  |  122 KB  |  program, aarch64  |  bebe6276f539c0c0
+meritous/libs/libmikmod.so.3  |  243 KB  |  program, aarch64  |  f6d652f2e4bd8907
+meritous/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+meritous/libs/libreadline.so.8  |  312 KB  |  program, aarch64  |  170e852880b40c44
+meritous/libs/libtiff.so.5  |  482 KB  |  program, aarch64  |  f377321629192ad0
+meritous/libs/libtinfo.so.6  |  183 KB  |  program, aarch64  |  0f7959c5e83412fd
+meritous/libs/libwebp.so.6  |  314 KB  |  program, aarch64  |  d215bc3d2d6450f0
+meritous/libs/libzstd.so.1  |  578 KB  |  program, aarch64  |  2b6c1b1fedc02c64
+meritous/meritous  |  601 KB  |  program, aarch64  |  e8b47a9e6e1e3fd9

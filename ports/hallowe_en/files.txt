@@ -1,0 +1,35 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+hallowe_en/Master.dsk  |  140 KB  |  dsk  |  70986935d95c4a91
+hallowe_en/disks/halloween.dsk  |  140 KB  |  dsk  |  da3a80176117449e
+hallowe_en/libs.aarch64/libSDL-1.2.so.0  |  191 KB  |  program, aarch64  |  988845fe3aae88aa
+hallowe_en/libs.aarch64/libSDL_image-1.2.so.0  |  270 KB  |  program, aarch64  |  8399de48b24b1d19
+hallowe_en/libs.aarch64/libX11.so.6  |  1.2 MB  |  program, aarch64  |  0cbc8e04803170cd
+hallowe_en/libs.aarch64/libXau.so.6  |  14 KB  |  program, aarch64  |  bf8211be5b10c213
+hallowe_en/libs.aarch64/libXdmcp.so.6  |  22 KB  |  program, aarch64  |  ef49542b9e5fa092
+hallowe_en/libs.aarch64/libcrypto.so.1.1  |  2.5 MB  |  program, aarch64  |  78631d40d94cffcf
+hallowe_en/libs.aarch64/libssl.so.1.1  |  548 KB  |  program, aarch64  |  8133319cccfc8ab7
+hallowe_en/libs.aarch64/libxcb.so.1  |  163 KB  |  program, aarch64  |  29525dd10f138430
+hallowe_en/libs.aarch64/libzip.so.5  |  99 KB  |  program, aarch64  |  5f10f33e2bfb2e4c
+hallowe_en/libs.x86_64/libSDL-1.2.so.0  |  229 KB  |  program, x86_64  |  778c46cd5309127e
+hallowe_en/libs.x86_64/libSDL_image-1.2.so.0  |  58 KB  |  program, x86_64  |  22f98d875abf8c5f
+hallowe_en/libs.x86_64/libasn1.so.8  |  646 KB  |  program, x86_64  |  e45af3aecd0a19c0
+hallowe_en/libs.x86_64/libcrypt.so.1  |  38 KB  |  program, x86_64  |  e7a623694d2eaefc
+hallowe_en/libs.x86_64/libcurl-gnutls.so.4  |  514 KB  |  program, x86_64  |  cadb26c88822fa58
+hallowe_en/libs.x86_64/libgssapi.so.3  |  259 KB  |  program, x86_64  |  039365b8b3834215
+hallowe_en/libs.x86_64/libhcrypto.so.4  |  212 KB  |  program, x86_64  |  52df0ad2412909ed
+hallowe_en/libs.x86_64/libheimbase.so.1  |  59 KB  |  program, x86_64  |  b668efee360b1b18
+hallowe_en/libs.x86_64/libheimntlm.so.0  |  35 KB  |  program, x86_64  |  42521e9634d4a7a2
+hallowe_en/libs.x86_64/libhx509.so.5  |  294 KB  |  program, x86_64  |  2af7b73c8b324ee6
+hallowe_en/libs.x86_64/libkrb5.so.26  |  560 KB  |  program, x86_64  |  6e4064d141cad70c
+hallowe_en/libs.x86_64/liblber-2.4.so.2  |  54 KB  |  program, x86_64  |  03a6a3d36aa84115
+hallowe_en/libs.x86_64/libldap_r-2.4.so.2  |  319 KB  |  program, x86_64  |  ac1284a4e31b46b8
+hallowe_en/libs.x86_64/libnettle.so.6  |  214 KB  |  program, x86_64  |  80a178a8187b7d38
+hallowe_en/libs.x86_64/libroken.so.18  |  87 KB  |  program, x86_64  |  62f5234d53bdc720
+hallowe_en/libs.x86_64/libwebp.so.6  |  410 KB  |  program, x86_64  |  f17b7c9020901b0b
+hallowe_en/libs.x86_64/libwind.so.0  |  162 KB  |  program, x86_64  |  eb20aae72909f0c8
+hallowe_en/libs.x86_64/libzip.so.4  |  78 KB  |  program, x86_64  |  9d34eaabc9b1dced
+hallowe_en/linapple.aarch64  |  906 KB  |  program, aarch64  |  143b68bbfd58a7ec
+hallowe_en/linapple.x86_64  |  931 KB  |  program, x86_64  |  a7881ff80740a3dd
+hallowe_en/marquee.png  |  28 KB  |  png  |  663c7b5e09041ecd
+hallowe_en/text_viewer.aarch64  |  759 KB  |  program, aarch64  |  43c3fa91d54441be
+hallowe_en/text_viewer.x86_64  |  819 KB  |  program, x86_64  |  8ebc262b22c6ae13

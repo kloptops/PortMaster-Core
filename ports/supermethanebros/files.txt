@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+supermethanebros/Methane.HiScores  |  48 bytes  |  hiscores  |  7007f294710e8ca4
+supermethanebros/libs.aarch64/libSDL-1.2.so.0  |  218 KB  |  program, aarch64  |  7e7e19ec663768f8
+supermethanebros/libs.aarch64/libSDL-1.2.so.1.2.69  |  218 KB  |  program, aarch64  |  7e7e19ec663768f8
+supermethanebros/libs.aarch64/libmikmod.so.3  |  243 KB  |  program, aarch64  |  f6d652f2e4bd8907
+supermethanebros/libs.x86_64/libSDL-1.2.so.0  |  229 KB  |  program, x86_64  |  778c46cd5309127e
+supermethanebros/libs.x86_64/libmikmod.so.3  |  259 KB  |  program, x86_64  |  605368846c83e599
+supermethanebros/methane.aarch64  |  1.9 MB  |  program, aarch64  |  b33197effa7016d6
+supermethanebros/methane.x86_64  |  1.9 MB  |  program, x86_64  |  500209bf7d05db3c
+supermethanebros/title.png  |  73 KB  |  png  |  a57b0042d0840bc0

@@ -1,0 +1,33 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+tecnoballz/gamedata.7z  |  1.5 MB  |  archive of 174 files  |  7d736410feff0e97
+tecnoballz/libs.aarch64/libFLAC.so.8  |  202 KB  |  program, aarch64  |  fb84a504580e16a6
+tecnoballz/libs.aarch64/libSDL-1.2.so.0  |  218 KB  |  program, aarch64  |  fc4fad4f4e6a8748
+tecnoballz/libs.aarch64/libSDL_image-1.2.so.0  |  58 KB  |  program, aarch64  |  6544d8dec161308a
+tecnoballz/libs.aarch64/libSDL_mixer-1.2.so.0  |  186 KB  |  program, aarch64  |  746aebd9204b3d9f
+tecnoballz/libs.aarch64/libfluidsynth.so.1  |  354 KB  |  program, aarch64  |  6c7859578b1638a2
+tecnoballz/libs.aarch64/libjack.so.0  |  292 KB  |  program, aarch64  |  0aeaa48901523687
+tecnoballz/libs.aarch64/libjbig.so.0  |  53 KB  |  program, aarch64  |  1ac901d3a8dc3d15
+tecnoballz/libs.aarch64/liblzma.so.5  |  142 KB  |  program, aarch64  |  310e963b9e7a0d66
+tecnoballz/libs.aarch64/libmad.so.0  |  122 KB  |  program, aarch64  |  bebe6276f539c0c0
+tecnoballz/libs.aarch64/libmikmod.so.3  |  243 KB  |  program, aarch64  |  f6d652f2e4bd8907
+tecnoballz/libs.aarch64/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+tecnoballz/libs.aarch64/libreadline.so.8  |  312 KB  |  program, aarch64  |  b033d0310cc8297d
+tecnoballz/libs.aarch64/libtiff.so.5  |  482 KB  |  program, aarch64  |  841b43db56fe76af
+tecnoballz/libs.aarch64/libtinfo.so.6  |  183 KB  |  program, aarch64  |  c1ed32420c8c7c72
+tecnoballz/libs.aarch64/libtinyxml.so.2.6.2  |  87 KB  |  program, aarch64  |  489a4a55edc63611
+tecnoballz/libs.aarch64/libwebp.so.6  |  282 KB  |  program, aarch64  |  982a296f5f7a4557
+tecnoballz/libs.x86_64/libFLAC.so.8  |  234 KB  |  program, x86_64  |  7f350d720a6ae1e0
+tecnoballz/libs.x86_64/libSDL-1.2.so.0  |  229 KB  |  program, x86_64  |  778c46cd5309127e
+tecnoballz/libs.x86_64/libSDL_image-1.2.so.0  |  62 KB  |  program, x86_64  |  d340f6baf3bd4d3a
+tecnoballz/libs.x86_64/libSDL_mixer-1.2.so.0  |  186 KB  |  program, x86_64  |  40b4d2dc31725dd3
+tecnoballz/libs.x86_64/libjbig.so.0  |  65 KB  |  program, x86_64  |  32ed19ff3065742c
+tecnoballz/libs.x86_64/libjpeg.so.8  |  527 KB  |  program, x86_64  |  55cb507f51d746b6
+tecnoballz/libs.x86_64/libmad.so.0  |  134 KB  |  program, x86_64  |  070a9850f392d344
+tecnoballz/libs.x86_64/libmikmod.so.3  |  271 KB  |  program, x86_64  |  798144e964a49617
+tecnoballz/libs.x86_64/libtiff.so.5  |  534 KB  |  program, x86_64  |  4f732bf2dc9a35a8
+tecnoballz/libs.x86_64/libtinyxml.so.2.6.2  |  83 KB  |  program, x86_64  |  3a6ea897e4a0ace4
+tecnoballz/tecnoballz-pm-src.7z  |  1.6 MB  |  archive of 331 files  |  8822f826b3948aa0
+tecnoballz/tecnoballz-pm-src.7z > bootstrap  |  220 bytes  |  script  |  3b849c651c9c35df
+tecnoballz/tecnoballz-pm-src.7z > make_opk.sh  |  777 bytes  |  script  |  b20022435c10028b
+tecnoballz/tecnoballz.aarch64  |  3.8 MB  |  program, aarch64  |  6cf5e313c5f3b5f7
+tecnoballz/tecnoballz.x86_64  |  3.8 MB  |  program, x86_64  |  638c9b0c8e1dea13

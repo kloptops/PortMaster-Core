@@ -1,0 +1,13 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+crossbowcavern/crossbowcavern.port  |  2.9 MB  |  archive of 3 files  |  906ecb04ccd062c9
+crossbowcavern/crossbowcavern.port > lib/arm64-v8a/libyoyo.so  |  5.7 MB  |  program, aarch64  |  c271c3616a336ae1
+crossbowcavern/crossbowcavern.port > assets/game.droid  |  729 KB  |  droid  |  0f5bf33caf442dc4
+crossbowcavern/crossbowcavern.port > assets/options.ini  |  97 bytes  |  ini  |  52a59e5417778aac
+crossbowcavern/gmloadernext.aarch64  |  930 KB  |  program, aarch64  |  5ccdd662626f4fab
+crossbowcavern/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+crossbowcavern/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+crossbowcavern/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+crossbowcavern/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+crossbowcavern/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+crossbowcavern/lib/libzip.so.4  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+crossbowcavern/licences/LICENSE.CROSSBOWCAVERN.png  |  132 KB  |  png  |  c65e22e05a1a1e13

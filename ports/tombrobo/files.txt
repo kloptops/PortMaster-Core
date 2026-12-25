@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+tombrobo/gmloadernext.aarch64  |  823 KB  |  program, aarch64  |  436e242761117651
+tombrobo/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+tombrobo/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+tombrobo/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+tombrobo/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+tombrobo/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+tombrobo/lib/libzip.so.4  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+tombrobo/robo.port  |  13.4 MB  |  archive of 1 file  |  f381c3f329287a10
+tombrobo/robo.port > lib/arm64-v8a/libyoyo.so  |  13.4 MB  |  program, aarch64  |  2ce20249a300baa6

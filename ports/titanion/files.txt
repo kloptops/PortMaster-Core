@@ -1,0 +1,19 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+titanion/Titanion  |  1.8 MB  |  program, aarch64  |  8b7c254904cf09b1
+titanion/gl4es.aarch64/libGL.so.1  |  1.8 MB  |  program, aarch64  |  64416f045ad30a29
+titanion/images/title.bmp  |  53 KB  |  bmp  |  ca52ee5cef6e6fa7
+titanion/images/ttn_icon32.bmp  |  3 KB  |  bmp  |  d60aaa373166134b
+titanion/libs.aarch64/libGLU.so.1  |  395 KB  |  program, aarch64  |  e05a487fbf7de78d
+titanion/sounds/chunks/explosion1.wav  |  43 KB  |  wav  |  c9d153bc8646ff9b
+titanion/sounds/chunks/explosion2.wav  |  29 KB  |  wav  |  b5d3de1ed524d6fa
+titanion/sounds/chunks/explosion3.wav  |  48 KB  |  wav  |  65a4a70a0d8b3b2b
+titanion/sounds/chunks/extend.wav  |  151 KB  |  wav  |  c82a172634f76ee0
+titanion/sounds/chunks/flick.wav  |  14 KB  |  wav  |  a81b8dec3fc12513
+titanion/sounds/chunks/flying_down.wav  |  157 KB  |  wav  |  6855d576f5a36586
+titanion/sounds/chunks/player_explosion.wav  |  77 KB  |  wav  |  40759c99bb9a01b5
+titanion/sounds/chunks/shot.wav  |  21 KB  |  wav  |  d8c8c12c80fbb9a8
+titanion/sounds/chunks/tractor.wav  |  32 KB  |  wav  |  0a066c154f9a8e96
+titanion/sounds/musics/ttn1.ogg  |  1.6 MB  |  ogg  |  21033d6202c3632d
+titanion/sounds/musics/ttn2.ogg  |  1.2 MB  |  ogg  |  6c87c70de9d6a5b9
+titanion/sounds/musics/ttn3.ogg  |  1.4 MB  |  ogg  |  5edecd2a7ec33cf4
+titanion/ttn.prf  |  128 bytes  |  prf  |  bb013262643bdd92

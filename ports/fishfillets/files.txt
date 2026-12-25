@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+fishfillets/data.tar.gz  |  69.4 MB  |  archive of 5439 files  |  8dea6f29672da363
+fishfillets/fillets  |  598 KB  |  program, aarch64  |  22e545711883577b
+fishfillets/libs.aarch64/libSDL-1.2.so.0  |  191 KB  |  program, aarch64  |  988845fe3aae88aa
+fishfillets/libs.aarch64/libSDL_image-1.2.so.0  |  270 KB  |  program, aarch64  |  8399de48b24b1d19
+fishfillets/libs.aarch64/libSDL_mixer-1.2.so.0  |  327 KB  |  program, aarch64  |  233883bb46576f03
+fishfillets/libs.aarch64/libSDL_ttf-2.0.so.0  |  26 KB  |  program, aarch64  |  3ffc118417f42cb7
+fishfillets/libs.aarch64/libfribidi.so.0  |  106 KB  |  program, aarch64  |  8c829d7202214c30
+fishfillets/libs.aarch64/liblua5.1.so.0  |  188 KB  |  program, aarch64  |  c494da88404fbd18
+fishfillets/libs.aarch64/libsmpeg-0.4.so.0  |  219 KB  |  program, aarch64  |  1ca63465bbda2797

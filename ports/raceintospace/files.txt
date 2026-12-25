@@ -1,0 +1,12 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+raceintospace/data-part1.tar.gz  |  70.2 MB  |  archive of 1684 files  |  0066b59f8b8c8073
+raceintospace/data-part2.tar.gz  |  32.4 MB  |  archive of 588 files  |  3cab0eed3888357e
+raceintospace/fonts/LiberationSans-Regular.ttf  |  136 KB  |  ttf  |  36efda825bcd7d1d
+raceintospace/libs.aarch64/libSDL-1.2.so.0  |  227 KB  |  program, aarch64  |  6df8043760b62fcf
+raceintospace/libs.aarch64/libjsoncpp.so.25  |  187 KB  |  program, aarch64  |  b4b91bd8d9a5e25a
+raceintospace/libs.aarch64/libogg.so.0  |  30 KB  |  program, aarch64  |  9fd67c9e20376f87
+raceintospace/libs.aarch64/libomni_osk.so  |  1014 KB  |  program, aarch64  |  57f85891f9786f7e
+raceintospace/libs.aarch64/libphysfs.so.1  |  154 KB  |  program, aarch64  |  25d173acd3a63ef2
+raceintospace/libs.aarch64/libtheoradec.so.1  |  86 KB  |  program, aarch64  |  8f38d01482ef3dd1
+raceintospace/libs.aarch64/libvorbis.so.0  |  162 KB  |  program, aarch64  |  30b2626064d1c8ad
+raceintospace/raceintospace.aarch64  |  1.6 MB  |  program, aarch64  |  f6bd3cd13349905b

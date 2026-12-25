@@ -1,0 +1,18 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+devbootleg/game.port  |  9.5 MB  |  archive of 8 files  |  8d37e46173b6b0ec
+devbootleg/game.port > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  1d3551513b78695a
+devbootleg/game.port > lib/arm64-v8a/libyoyo.so  |  5.9 MB  |  program, aarch64  |  8aa7a48cf3e2ac2a
+devbootleg/game.port > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  27e29db36ef5010c
+devbootleg/game.port > lib/armeabi-v7a/libyoyo.so  |  5.3 MB  |  program, armhf  |  bfc1d8f11580e6ae
+devbootleg/game.port > lib/x86/libc++_shared.so  |  1.0 MB  |  program, x86  |  13a43027e170745b
+devbootleg/game.port > lib/x86/libyoyo.so  |  5.9 MB  |  program, x86  |  958ed2dd5d80b72d
+devbootleg/game.port > lib/x86_64/libc++_shared.so  |  1.1 MB  |  program, x86_64  |  b8623f3ca279671f
+devbootleg/game.port > lib/x86_64/libyoyo.so  |  6.1 MB  |  program, x86_64  |  588f26c995414974
+devbootleg/gmloadernext.aarch64  |  940 KB  |  program, aarch64  |  11d6ed6a951fe973
+devbootleg/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+devbootleg/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+devbootleg/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+devbootleg/license/bionic.LICENSE  |  11 KB  |  license  |  51c76f796b6f621d
+devbootleg/license/gmloader-next.LICENSE  |  17 KB  |  license  |  5d05a329bdd65bc1
+devbootleg/splash.png  |  584 KB  |  png  |  291b4aa3b92ed9a7
+devbootleg/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

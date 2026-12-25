@@ -1,0 +1,107 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+hexen2/data1/demo1.dem  |  241 KB  |  dem  |  17110a1931b3d64c
+hexen2/data1/demo2.dem  |  124 KB  |  dem  |  f7734ff7d45ce054
+hexen2/data1/demo3.dem  |  399 KB  |  dem  |  57639d9b02a37e59
+hexen2/data1/hexen.rc  |  340 bytes  |  rc  |  fd30dba85635d879
+hexen2/data1/midi/100yrs.mid  |  60 KB  |  mid  |  38097a15219f5dba
+hexen2/data1/midi/gateways.mid  |  7 KB  |  mid  |  792a44ffc9c3f281
+hexen2/data1/midi/gravyard.mid  |  14 KB  |  mid  |  77c785bd3f281564
+hexen2/data1/midi/hall.mid  |  2 KB  |  mid  |  af3ca6265c683fc4
+hexen2/data1/midi/octor.mid  |  22 KB  |  mid  |  4461ce31f4d7d0a9
+hexen2/data1/midi/stalkr.mid  |  16 KB  |  mid  |  4ae0963720bbacdf
+hexen2/data1/midi/tower.mid  |  17 KB  |  mid  |  ed823ebf79e46a47
+hexen2/data1/midi/wutzitr.mid  |  21 KB  |  mid  |  1478209bdabedb47
+hexen2/data1/music/casa1.ogg  |  1.3 MB  |  ogg  |  36a44dbd40a51a0f
+hexen2/data1/music/casa2.ogg  |  1.3 MB  |  ogg  |  91877cd986c2d952
+hexen2/data1/music/casa3.ogg  |  1.2 MB  |  ogg  |  c183b8a1d0d4cf54
+hexen2/data1/music/casa4.ogg  |  1.2 MB  |  ogg  |  364a65065503d608
+hexen2/data1/music/casb1.ogg  |  1.3 MB  |  ogg  |  d2234cb94fc9ca74
+hexen2/data1/music/casb2.ogg  |  1.2 MB  |  ogg  |  47f7adffa0c1a733
+hexen2/data1/music/casb3.ogg  |  1.3 MB  |  ogg  |  35241dc37b516c8a
+hexen2/data1/music/egyp1.ogg  |  1.2 MB  |  ogg  |  926c5bb0026ad0e9
+hexen2/data1/music/egyp2.ogg  |  1.2 MB  |  ogg  |  fbaa8b26fc9b73be
+hexen2/data1/music/egyp3.ogg  |  1.2 MB  |  ogg  |  d3e1b53bb4fc9ed0
+hexen2/data1/music/meso1.ogg  |  1.4 MB  |  ogg  |  7dfc6888c4e984b5
+hexen2/data1/music/meso2.ogg  |  1.2 MB  |  ogg  |  9bf147b0235dbda6
+hexen2/data1/music/meso3.ogg  |  1.3 MB  |  ogg  |  b3118346965c54dd
+hexen2/data1/music/roma1.ogg  |  1.3 MB  |  ogg  |  7c979a0ddeeff4af
+hexen2/data1/music/roma2.ogg  |  1.4 MB  |  ogg  |  b3a501802a4e2d49
+hexen2/data1/music/roma3.ogg  |  1.1 MB  |  ogg  |  45e1b4ef3ad5c6fe
+hexen2/data1/music/tulku1.ogg  |  1.1 MB  |  ogg  |  f0e3f9758487ae70
+hexen2/data1/music/tulku10.ogg  |  1.2 MB  |  ogg  |  802040181ef34f63
+hexen2/data1/music/tulku2.ogg  |  1.2 MB  |  ogg  |  0bd01d0aa16b93cb
+hexen2/data1/music/tulku3.ogg  |  1.2 MB  |  ogg  |  187a15981d4386f9
+hexen2/data1/music/tulku4.ogg  |  1.2 MB  |  ogg  |  ea43635324ebbb1f
+hexen2/data1/music/tulku5.ogg  |  1.2 MB  |  ogg  |  34c7cc9fca1ee33d
+hexen2/data1/music/tulku6.ogg  |  1.2 MB  |  ogg  |  5a7b3d3cfbda8e44
+hexen2/data1/music/tulku7.ogg  |  1.4 MB  |  ogg  |  14a6710ef9c885bc
+hexen2/data1/music/tulku8.ogg  |  1.2 MB  |  ogg  |  a842f58beda9fac0
+hexen2/data1/music/tulku9.ogg  |  1.3 MB  |  ogg  |  a665a69d8d55637d
+hexen2/data1/progs.dat  |  866 KB  |  dat  |  6981e0076329c95f
+hexen2/data1/progs2.dat  |  817 KB  |  dat  |  07e26874d91383e0
+hexen2/gl4es.aarch64/libEGL.so.1  |  26 KB  |  program, aarch64  |  b260588d8a4f67f7
+hexen2/gl4es.aarch64/libGL.so.1  |  1.4 MB  |  program, aarch64  |  a63efb11497978e3
+hexen2/gl4es.armhf/libEGL.so.1  |  18 KB  |  program, armhf  |  376a9d9c6ef2ceb5
+hexen2/gl4es.armhf/libGL.so.1  |  1.4 MB  |  program, armhf  |  086d0a598051488a
+hexen2/glhexen2.aarch64  |  850 KB  |  program, aarch64  |  9b39086a0ae8bb47
+hexen2/glhexen2.armhf  |  626 KB  |  program, armhf  |  049958c86ee4e31b
+hexen2/glhexen2.x86_64  |  861 KB  |  program, x86_64  |  2f2c711a054e84e7
+hexen2/h2.ico  |  29 KB  |  ico  |  f7872451a6aeac3d
+hexen2/hexen2  |  894 KB  |  program, aarch64  |  5ebfc4b9571fcb5e
+hexen2/hexen2.ico  |  146 KB  |  ico  |  e5b1824ee0398c8a
+hexen2/hexen2.png  |  3 KB  |  png  |  c35e76b36c285ff2
+hexen2/libs.aarch64/libFLAC.so.8  |  202 KB  |  program, aarch64  |  fb84a504580e16a6
+hexen2/libs.aarch64/libSDL-1.2.so  |  218 KB  |  program, aarch64  |  7e7e19ec663768f8
+hexen2/libs.aarch64/libSDL-1.2.so.0  |  218 KB  |  program, aarch64  |  7e7e19ec663768f8
+hexen2/libs.aarch64/libSDL-1.2.so.1.2.69  |  218 KB  |  program, aarch64  |  7e7e19ec663768f8
+hexen2/libs.aarch64/libmad.so.0  |  122 KB  |  program, aarch64  |  bebe6276f539c0c0
+hexen2/libs.aarch64/libmikmod.so.3  |  243 KB  |  program, aarch64  |  f6d652f2e4bd8907
+hexen2/libs.aarch64/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+hexen2/libs.armhf/libFLAC.so.12  |  257 KB  |  program, armhf  |  57da6db49fd1476b
+hexen2/libs.armhf/libX11-xcb.so.1  |  5 KB  |  program, armhf  |  e708bc5073ec1bfc
+hexen2/libs.armhf/libX11.so.6  |  923 KB  |  program, armhf  |  21f6bce50b2028d4
+hexen2/libs.armhf/libXau.so.6  |  9 KB  |  program, armhf  |  18f7d5355b078c12
+hexen2/libs.armhf/libXdmcp.so.6  |  13 KB  |  program, armhf  |  f810c74d45b6bc4a
+hexen2/libs.armhf/libasyncns.so.0  |  65 KB  |  program, armhf  |  08e4b5c5a7cc5925
+hexen2/libs.armhf/libcap.so.2  |  26 KB  |  program, armhf  |  ee0b400290ac72e5
+hexen2/libs.armhf/libgcrypt.so.20  |  785 KB  |  program, armhf  |  1cd40dee125d41d6
+hexen2/libs.armhf/liblz4.so.1  |  130 KB  |  program, armhf  |  b35f9428d6e8604b
+hexen2/libs.armhf/liblzma.so.5  |  121 KB  |  program, armhf  |  653bad932b87109f
+hexen2/libs.armhf/libmad.so.0  |  130 KB  |  program, armhf  |  af3a040bbe038f7a
+hexen2/libs.armhf/libmikmod.so.3  |  173 KB  |  program, armhf  |  61d1b88a179d9c67
+hexen2/libs.armhf/libogg.so.0  |  65 KB  |  program, armhf  |  0c7953b97f93225f
+hexen2/libs.armhf/libpulse-simple.so.0  |  65 KB  |  program, armhf  |  f12668a7b8298a19
+hexen2/libs.armhf/libpulse.so.0  |  258 KB  |  program, armhf  |  086e1d269de75bfa
+hexen2/libs.armhf/libpulsecommon-16.1.so  |  386 KB  |  program, armhf  |  dd40fdccb18c9782
+hexen2/libs.armhf/libsystemd.so.0  |  548 KB  |  program, armhf  |  3e91c4ed1d1f41fe
+hexen2/libs.armhf/libxcb.so.1  |  130 KB  |  program, armhf  |  657b4ec70e085a32
+hexen2/libs.armhf/libzstd.so.1  |  457 KB  |  program, armhf  |  45aa63fa9f653a34
+hexen2/libs.x86_64/libFLAC.so.8  |  474 KB  |  program, x86_64  |  91de7986c684a92f
+hexen2/libs.x86_64/libSDL-1.2.so.0  |  220 KB  |  program, x86_64  |  81a26a32eaefbbce
+hexen2/libs.x86_64/libSDL-1.2.so.1.2.60  |  220 KB  |  program, x86_64  |  81a26a32eaefbbce
+hexen2/libs.x86_64/libXau.so.6  |  14 KB  |  program, x86_64  |  ee691e035b6f4bf5
+hexen2/libs.x86_64/libXdmcp.so.6  |  22 KB  |  program, x86_64  |  e79eafb78c766471
+hexen2/libs.x86_64/libXrandr.so.2  |  42 KB  |  program, x86_64  |  1c057ded22e6bc50
+hexen2/libs.x86_64/libXrender.so.1  |  39 KB  |  program, x86_64  |  cc7418b319483ce6
+hexen2/libs.x86_64/libbsd.so.0  |  78 KB  |  program, x86_64  |  8e668c0954d85986
+hexen2/libs.x86_64/libffi.so.6  |  30 KB  |  program, x86_64  |  5a675e4f4e40312e
+hexen2/libs.x86_64/libgdk-x11-2.0.so.0  |  723 KB  |  program, x86_64  |  b3d5b74fb1085d65
+hexen2/libs.x86_64/libgdk_pixbuf-2.0.so.0  |  143 KB  |  program, x86_64  |  77a46749aa78eaaa
+hexen2/libs.x86_64/libgobject-2.0.so.0  |  334 KB  |  program, x86_64  |  677342b9e18f64c6
+hexen2/libs.x86_64/libgtk-x11-2.0.so.0  |  4.2 MB  |  program, x86_64  |  0c25aafb5c182e7e
+hexen2/libs.x86_64/libjpeg.so.8  |  415 KB  |  program, x86_64  |  68f0f00f474d3a26
+hexen2/libs.x86_64/libmad.so.0  |  126 KB  |  program, x86_64  |  ca146e76d119e38d
+hexen2/libs.x86_64/libmikmod.so.3  |  278 KB  |  program, x86_64  |  35f890b84f22226f
+hexen2/libs.x86_64/libncurses.so.5  |  138 KB  |  program, x86_64  |  33bf17e7a5cbe0ea
+hexen2/libs.x86_64/libncursesw.so.5  |  186 KB  |  program, x86_64  |  ecf2fcc08b502d35
+hexen2/libs.x86_64/libogg.so.0  |  34 KB  |  program, x86_64  |  cf609408d756a71d
+hexen2/libs.x86_64/libpng16.so.16  |  198 KB  |  program, x86_64  |  0353da90d7c36996
+hexen2/libs.x86_64/libsndfile.so.1  |  476 KB  |  program, x86_64  |  d3d89d3cc5fc5bb5
+hexen2/libs.x86_64/libtinfo.so.5  |  167 KB  |  program, x86_64  |  91270aa70f6685df
+hexen2/libs.x86_64/libvorbis.so.0  |  170 KB  |  program, x86_64  |  c6c9cb830039d519
+hexen2/libs.x86_64/libvorbisenc.so.2  |  674 KB  |  program, x86_64  |  446fc1183546f900
+hexen2/libs.x86_64/libvorbisfile.so.3  |  30 KB  |  program, x86_64  |  efd4ee8dd237b23c
+hexen2/libs.x86_64/libxcb.so.1  |  158 KB  |  program, x86_64  |  acfb1c3a6ca36052
+hexen2/portals/hexen.rc  |  340 bytes  |  rc  |  fd30dba85635d879
+hexen2/portals/progs.dat  |  1.1 MB  |  dat  |  b868bc961670b57c
+hexen2/readme.txt  |  28 KB  |  txt  |  28bc34b6a7290ed8

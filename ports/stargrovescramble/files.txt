@@ -1,0 +1,57 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+stargrovescramble/gmloadernext.aarch64  |  940 KB  |  program, aarch64  |  11d6ed6a951fe973
+stargrovescramble/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+stargrovescramble/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+stargrovescramble/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+stargrovescramble/license/TeamBugulon-DistributionAgreement-20240307.png  |  34 KB  |  png  |  e455a1e632c7f6c6
+stargrovescramble/saves/stage/1_1.json  |  683 KB  |  json  |  6f653788225ebe87
+stargrovescramble/saves/stage/1_2.json  |  462 KB  |  json  |  280e0026494db1a6
+stargrovescramble/saves/stage/1_3.json  |  2.1 MB  |  json  |  eb0f63c4a50a4788
+stargrovescramble/saves/stage/1_4.json  |  270 KB  |  json  |  97a5511f9dc93bb5
+stargrovescramble/saves/stage/2_1.json  |  304 KB  |  json  |  03e8ecdc8214f84b
+stargrovescramble/saves/stage/2_2.json  |  204 KB  |  json  |  b04802ce32ca98c6
+stargrovescramble/saves/stage/2_3.json  |  229 KB  |  json  |  bf1b175be70d4efc
+stargrovescramble/saves/stage/2_4.json  |  185 KB  |  json  |  f1195dd561ac31d9
+stargrovescramble/saves/stage/3_1.json  |  467 KB  |  json  |  e9f4cc13c2a62584
+stargrovescramble/saves/stage/3_2.json  |  443 KB  |  json  |  caa728c49ef46882
+stargrovescramble/saves/stage/3_3.json  |  579 KB  |  json  |  e54f33ae528e2f27
+stargrovescramble/saves/stage/3_4.json  |  272 KB  |  json  |  d74e591b389aa7e9
+stargrovescramble/stargrovescramble.port  |  22.6 MB  |  archive of 38 files  |  2818c87ad5035529
+stargrovescramble/stargrovescramble.port > assets/game.droid  |  6.8 MB  |  droid  |  7caf58d3ed6961d3
+stargrovescramble/stargrovescramble.port > assets/musAmbience.ogg  |  167 KB  |  ogg  |  d26c6195779278d1
+stargrovescramble/stargrovescramble.port > assets/musArea1.ogg  |  1.9 MB  |  ogg  |  f22f1475d84dc495
+stargrovescramble/stargrovescramble.port > assets/musArea2.ogg  |  2.0 MB  |  ogg  |  63affd680f2df4ab
+stargrovescramble/stargrovescramble.port > assets/musBonus.ogg  |  844 KB  |  ogg  |  b954cb4f258e6d1b
+stargrovescramble/stargrovescramble.port > assets/musBoss.ogg  |  1.1 MB  |  ogg  |  5df781870d0b21a0
+stargrovescramble/stargrovescramble.port > assets/musDeadOut.ogg  |  657 KB  |  ogg  |  57478db9dbe360e5
+stargrovescramble/stargrovescramble.port > assets/musHerald.ogg  |  1.9 MB  |  ogg  |  983de5cfa6011387
+stargrovescramble/stargrovescramble.port > assets/musMenu.ogg  |  139 KB  |  ogg  |  23073efee526b37b
+stargrovescramble/stargrovescramble.port > assets/musPremonition.ogg  |  375 KB  |  ogg  |  67f19d35e57e7276
+stargrovescramble/stargrovescramble.port > assets/musTitle.ogg  |  57 KB  |  ogg  |  bbfcc11ec952da7c
+stargrovescramble/stargrovescramble.port > assets/musWishUponAStar.ogg  |  1.2 MB  |  ogg  |  2819b590f66df456
+stargrovescramble/stargrovescramble.port > assets/musYouWon.ogg  |  165 KB  |  ogg  |  d4b7aca39073c1db
+stargrovescramble/stargrovescramble.port > assets/sndLevelstart.ogg  |  45 KB  |  ogg  |  0f9f90b4917f8aa7
+stargrovescramble/stargrovescramble.port > assets/sndTeamBugulon.ogg  |  21 KB  |  ogg  |  aed993fff5fc04f1
+stargrovescramble/stargrovescramble.port > assets/sndWin.ogg  |  79 KB  |  ogg  |  57e3e29701bc0b7e
+stargrovescramble/stargrovescramble.port > assets/splash.png  |  6 KB  |  png  |  b0ef489f0dba7673
+stargrovescramble/stargrovescramble.port > assets/stage/1_1.json  |  684 KB  |  json  |  527df44eaa6d5867
+stargrovescramble/stargrovescramble.port > assets/stage/1_2.json  |  463 KB  |  json  |  3ea92913c0b79724
+stargrovescramble/stargrovescramble.port > assets/stage/1_3.json  |  2.1 MB  |  json  |  d695853584f44539
+stargrovescramble/stargrovescramble.port > assets/stage/1_4.json  |  271 KB  |  json  |  9001060a05f25945
+stargrovescramble/stargrovescramble.port > assets/stage/2_1.json  |  305 KB  |  json  |  eb373df7199160ba
+stargrovescramble/stargrovescramble.port > assets/stage/2_2.json  |  204 KB  |  json  |  a8051a34dfcc43dc
+stargrovescramble/stargrovescramble.port > assets/stage/2_3.json  |  230 KB  |  json  |  54cbb28baf961232
+stargrovescramble/stargrovescramble.port > assets/stage/2_4.json  |  185 KB  |  json  |  bdd780268756ef39
+stargrovescramble/stargrovescramble.port > assets/stage/3_1.json  |  467 KB  |  json  |  8bae907cb0de9856
+stargrovescramble/stargrovescramble.port > assets/stage/3_2.json  |  444 KB  |  json  |  bf451f7d09d24ca4
+stargrovescramble/stargrovescramble.port > assets/stage/3_3.json  |  580 KB  |  json  |  1aea0be5de265b74
+stargrovescramble/stargrovescramble.port > assets/stage/3_4.json  |  272 KB  |  json  |  b4c85f10893f67e1
+stargrovescramble/stargrovescramble.port > lib/arm64-v8a/libc++_shared.so  |  969 KB  |  program, aarch64  |  01011d4bc0de289a
+stargrovescramble/stargrovescramble.port > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  ed4b8c8f8e07a9e8
+stargrovescramble/stargrovescramble.port > lib/arm64-v8a/libyoyo.so  |  6.4 MB  |  program, aarch64  |  d82b3307f7597af4
+stargrovescramble/stargrovescramble.port > lib/armeabi-v7a/libc++_shared.so  |  587 KB  |  program, armhf  |  7fd089d33cb1ec18
+stargrovescramble/stargrovescramble.port > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  7afb01694250e59a
+stargrovescramble/stargrovescramble.port > lib/armeabi-v7a/libyoyo.so  |  5.6 MB  |  program, armhf  |  255c6fa4cfb01b1a
+stargrovescramble/stargrovescramble.port > lib/x86_64/libc++_shared.so  |  1015 KB  |  program, x86_64  |  4061e37d076ca6b6
+stargrovescramble/stargrovescramble.port > lib/x86_64/liboboe.so  |  258 KB  |  program, x86_64  |  05d1eccc9f03ab1f
+stargrovescramble/stargrovescramble.port > lib/x86_64/libyoyo.so  |  6.8 MB  |  program, x86_64  |  7b2da864a457ee33

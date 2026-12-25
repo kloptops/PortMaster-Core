@@ -1,0 +1,8 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+vanillatd/demo/vanillatd/DEMO.MIX  |  2.5 MB  |  mix  |  382a85403c5458d1
+vanillatd/demo/vanillatd/DEMOL.MIX  |  333 KB  |  mix  |  1c7bced1445db7c8
+vanillatd/demo/vanillatd/DEMOM.MIX  |  22.4 MB  |  mix  |  ef0775d76f12b0f8
+vanillatd/demo/vanillatd/SOUNDS.MIX  |  2.0 MB  |  mix  |  37dc88345e68a551
+vanillatd/demo/vanillatd/SPEECH.MIX  |  926 KB  |  mix  |  4d5e730df355fed1
+vanillatd/vanillatd.aarch64  |  1.8 MB  |  program, aarch64  |  4870cbde4ac35025
+vanillatd/vanillatd.armhf  |  1.6 MB  |  program, armhf  |  c606950772bcad73

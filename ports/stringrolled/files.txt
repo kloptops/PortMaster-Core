@@ -1,0 +1,543 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+stringrolled/gamedata.tar.gz  |  7.2 MB  |  archive of 1045 files  |  41fd7f34a6f5613c
+stringrolled/gamedata.tar.gz > python/bin/stringrolled  |  3.4 MB  |  program, aarch64  |  bcff80ec718a3f62
+stringrolled/gamedata.tar.gz > python/lib/python3.10/reprlib.py  |  5 KB  |  script  |  dc786fbc528e10bc
+stringrolled/gamedata.tar.gz > python/lib/python3.10/netrc.py  |  6 KB  |  script  |  fc92648a61d2e29b
+stringrolled/gamedata.tar.gz > python/lib/python3.10/_py_abc.py  |  6 KB  |  script  |  f9c6fe3dd9b51bd7
+stringrolled/gamedata.tar.gz > python/lib/python3.10/stat.py  |  5 KB  |  script  |  052af0327eae6941
+stringrolled/gamedata.tar.gz > python/lib/python3.10/quopri.py  |  7 KB  |  script  |  7070b61e5a582423
+stringrolled/gamedata.tar.gz > python/lib/python3.10/profile.py  |  22 KB  |  script  |  4d87bdc8b85bf0a9
+stringrolled/gamedata.tar.gz > python/lib/python3.10/bdb.py  |  32 KB  |  script  |  fe2841e182a4bc85
+stringrolled/gamedata.tar.gz > python/lib/python3.10/pdb.py  |  62 KB  |  script  |  2b9b37cf7a19ec1a
+stringrolled/gamedata.tar.gz > python/lib/python3.10/pickle.py  |  63 KB  |  script  |  f29792b7bad19b9b
+stringrolled/gamedata.tar.gz > python/lib/python3.10/code.py  |  10 KB  |  script  |  266841655656d5b2
+stringrolled/gamedata.tar.gz > python/lib/python3.10/shelve.py  |  8 KB  |  script  |  b978c6f0ffa901b0
+stringrolled/gamedata.tar.gz > python/lib/python3.10/_markupbase.py  |  14 KB  |  script  |  cb14dd6f2e2439eb
+stringrolled/gamedata.tar.gz > python/lib/python3.10/tracemalloc.py  |  18 KB  |  script  |  c2cc84a05b824df7
+stringrolled/gamedata.tar.gz > python/lib/python3.10/_threading_local.py  |  7 KB  |  script  |  e1bf3dae66d0bfa6
+stringrolled/gamedata.tar.gz > python/lib/python3.10/traceback.py  |  26 KB  |  script  |  5297dd527101c24f
+stringrolled/gamedata.tar.gz > python/lib/python3.10/sre_compile.py  |  27 KB  |  script  |  800f4c7df096e103
+stringrolled/gamedata.tar.gz > python/lib/python3.10/dis.py  |  20 KB  |  script  |  67075458fb59ec9e
+stringrolled/gamedata.tar.gz > python/lib/python3.10/binhex.py  |  14 KB  |  script  |  347151ad93436cac
+stringrolled/gamedata.tar.gz > python/lib/python3.10/wsgiref/__init__.py  |  587 bytes  |  script  |  db2259a74988dc73
+stringrolled/gamedata.tar.gz > python/lib/python3.10/wsgiref/simple_server.py  |  5 KB  |  script  |  d435cad48b5f63c0
+stringrolled/gamedata.tar.gz > python/lib/python3.10/wsgiref/util.py  |  6 KB  |  script  |  dcb02730111ea1af
+stringrolled/gamedata.tar.gz > python/lib/python3.10/wsgiref/validate.py  |  15 KB  |  script  |  622c6a2c69db3b10
+stringrolled/gamedata.tar.gz > python/lib/python3.10/wsgiref/handlers.py  |  21 KB  |  script  |  2b4afb6eb7db05f7
+stringrolled/gamedata.tar.gz > python/lib/python3.10/wsgiref/headers.py  |  7 KB  |  script  |  0fbf95a47d8e4c0d
+stringrolled/gamedata.tar.gz > python/lib/python3.10/pyclbr.py  |  11 KB  |  script  |  e8ca09333701ba41
+stringrolled/gamedata.tar.gz > python/lib/python3.10/http/__init__.py  |  7 KB  |  script  |  47bf36a5cbbcd6ff
+stringrolled/gamedata.tar.gz > python/lib/python3.10/http/server.py  |  47 KB  |  script  |  3b91d9b7a7c7e58a
+stringrolled/gamedata.tar.gz > python/lib/python3.10/http/cookies.py  |  20 KB  |  script  |  a4712e985f8d892e
+stringrolled/gamedata.tar.gz > python/lib/python3.10/http/cookiejar.py  |  76 KB  |  script  |  03a8c15b1c5a5419
+stringrolled/gamedata.tar.gz > python/lib/python3.10/http/client.py  |  55 KB  |  script  |  1d724c7d2242957d
+stringrolled/gamedata.tar.gz > python/lib/python3.10/base64.py  |  20 KB  |  script  |  108aaee81d7b9d1c
+stringrolled/gamedata.tar.gz > python/lib/python3.10/imp.py  |  10 KB  |  script  |  bf581d7c70e2682e
+stringrolled/gamedata.tar.gz > python/lib/python3.10/_bootsubprocess.py  |  3 KB  |  script  |  dd8afc4a86131491
+stringrolled/gamedata.tar.gz > python/lib/python3.10/bz2.py  |  12 KB  |  script  |  76ab3252924e71e8
+stringrolled/gamedata.tar.gz > python/lib/python3.10/sunau.py  |  18 KB  |  script  |  6163b749f5a2afd7
+stringrolled/gamedata.tar.gz > python/lib/python3.10/tabnanny.py  |  11 KB  |  script  |  73bc1829f1063472
+stringrolled/gamedata.tar.gz > python/lib/python3.10/zoneinfo/_zoneinfo.py  |  24 KB  |  script  |  98e19a55b4fc33dc
+stringrolled/gamedata.tar.gz > python/lib/python3.10/zoneinfo/__init__.py  |  703 bytes  |  script  |  ac7fb403e4371d07
+stringrolled/gamedata.tar.gz > python/lib/python3.10/zoneinfo/_tzpath.py  |  5 KB  |  script  |  3896a3dfd0d7d6e1
+stringrolled/gamedata.tar.gz > python/lib/python3.10/zoneinfo/_common.py  |  5 KB  |  script  |  f05e4665baa1b3a2
+stringrolled/gamedata.tar.gz > python/lib/python3.10/__phello__.foo.py  |  64 bytes  |  script  |  586d9bf9b42fadd3
+stringrolled/gamedata.tar.gz > python/lib/python3.10/_sysconfigdata__linux_aarch64-linux-gnu.py  |  23 KB  |  script  |  9d755c01c19bbbfc
+stringrolled/gamedata.tar.gz > python/lib/python3.10/colorsys.py  |  4 KB  |  script  |  ab78926242b393e0
+stringrolled/gamedata.tar.gz > python/lib/python3.10/pty.py  |  5 KB  |  script  |  eded59f53eb5c3cc
+stringrolled/gamedata.tar.gz > python/lib/python3.10/pstats.py  |  29 KB  |  script  |  21497bb01230584b
+stringrolled/gamedata.tar.gz > python/lib/python3.10/cProfile.py  |  6 KB  |  script  |  60421977dca84f29
+stringrolled/gamedata.tar.gz > python/lib/python3.10/fractions.py  |  28 KB  |  script  |  c98b837e35c0ed2d
+stringrolled/gamedata.tar.gz > python/lib/python3.10/cgitb.py  |  12 KB  |  script  |  8fbd49c0c9fad05e
+stringrolled/gamedata.tar.gz > python/lib/python3.10/asyncore.py  |  20 KB  |  script  |  a16d3244eb6d2987
+stringrolled/gamedata.tar.gz > python/lib/python3.10/_compression.py  |  6 KB  |  script  |  3ad5d60627477a60
+stringrolled/gamedata.tar.gz > python/lib/python3.10/zipimport.py  |  30 KB  |  script  |  b85d7c16a559c7ca
+stringrolled/gamedata.tar.gz > python/lib/python3.10/cgi.py  |  33 KB  |  script  |  ecd78445816fcd84
+stringrolled/gamedata.tar.gz > python/lib/python3.10/compileall.py  |  20 KB  |  script  |  6ab668e2660cc54a
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site.py  |  22 KB  |  script  |  a92fc1de9082615b
+stringrolled/gamedata.tar.gz > python/lib/python3.10/locale.py  |  76 KB  |  script  |  5f7e28c368751d37
+stringrolled/gamedata.tar.gz > python/lib/python3.10/shlex.py  |  13 KB  |  script  |  42ab6060f316e121
+stringrolled/gamedata.tar.gz > python/lib/python3.10/__future__.py  |  5 KB  |  script  |  7923cdce02f46d71
+stringrolled/gamedata.tar.gz > python/lib/python3.10/imghdr.py  |  4 KB  |  script  |  653ad8d50f1c3cb3
+stringrolled/gamedata.tar.gz > python/lib/python3.10/timeit.py  |  13 KB  |  script  |  86b8a277862aaa9d
+stringrolled/gamedata.tar.gz > python/lib/python3.10/webbrowser.py  |  24 KB  |  script  |  92c5336973260f37
+stringrolled/gamedata.tar.gz > python/lib/python3.10/sysconfig.py  |  27 KB  |  script  |  d626dd7e5560cf7e
+stringrolled/gamedata.tar.gz > python/lib/python3.10/imaplib.py  |  54 KB  |  script  |  6793eee3515221c6
+stringrolled/gamedata.tar.gz > python/lib/python3.10/trace.py  |  29 KB  |  script  |  e18581573c2b0e98
+stringrolled/gamedata.tar.gz > python/lib/python3.10/tokenize.py  |  25 KB  |  script  |  b76fe3cc91541b87
+stringrolled/gamedata.tar.gz > python/lib/python3.10/pkgutil.py  |  24 KB  |  script  |  1dac904eeefb7336
+stringrolled/gamedata.tar.gz > python/lib/python3.10/sre_parse.py  |  40 KB  |  script  |  dad10892e970f3b9
+stringrolled/gamedata.tar.gz > python/lib/python3.10/plistlib.py  |  28 KB  |  script  |  974c0acf063616c8
+stringrolled/gamedata.tar.gz > python/lib/python3.10/copyreg.py  |  7 KB  |  script  |  65cc0a30e07e9768
+stringrolled/gamedata.tar.gz > python/lib/python3.10/textwrap.py  |  19 KB  |  script  |  e1541a31ac906294
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/punycode.py  |  7 KB  |  script  |  34edc8fb1c50e4d1
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp874.py  |  12 KB  |  script  |  fe4752fa2e65741e
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/hp_roman8.py  |  13 KB  |  script  |  c43cce763d12e8f7
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/palmos.py  |  13 KB  |  script  |  eccf7418adefcc2a
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp857.py  |  33 KB  |  script  |  8d1b769058bfccdb
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/__init__.py  |  5 KB  |  script  |  05f07fc2a0fbd9a9
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/iso8859_11.py  |  12 KB  |  script  |  ed5a964470a241b4
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/utf_16_be.py  |  1 KB  |  script  |  3357196f3fa52433
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp437.py  |  34 KB  |  script  |  5c2a5015cd36cf7f
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp1140.py  |  13 KB  |  script  |  3379d78b244aa905
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/undefined.py  |  1 KB  |  script  |  85bba5c5e1007cd8
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/raw_unicode_escape.py  |  1 KB  |  script  |  fa6328486b8f5a5c
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/gbk.py  |  1015 bytes  |  script  |  eff9b8cbc9ad2ef2
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/iso8859_5.py  |  13 KB  |  script  |  9961d96cc7b9fdf0
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/shift_jisx0213.py  |  1 KB  |  script  |  2c8d0b93bb36edf3
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/gb18030.py  |  1 KB  |  script  |  6c10b4dc49bc6372
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/iso2022_jp_2.py  |  1 KB  |  script  |  5d4248181548b0fc
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/iso8859_2.py  |  13 KB  |  script  |  2b57cab6111cae90
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/mac_turkish.py  |  13 KB  |  script  |  99758a5cad2825cb
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp775.py  |  34 KB  |  script  |  e0dba85b99329d7f
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp1026.py  |  13 KB  |  script  |  f5227237dd7ce500
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp1250.py  |  13 KB  |  script  |  ebcec1adf9167863
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/mac_farsi.py  |  15 KB  |  script  |  f5763c38fb4ab042
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/iso8859_10.py  |  13 KB  |  script  |  54c886b41819ebb7
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp1006.py  |  13 KB  |  script  |  eaded38b427841bd
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp858.py  |  33 KB  |  script  |  a24930c4a6ad0ff6
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/oem.py  |  1019 bytes  |  script  |  481656d3a35f792d
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/iso8859_3.py  |  13 KB  |  script  |  4ffdf89004bf0c52
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/iso2022_jp_1.py  |  1 KB  |  script  |  63bacad13a979a55
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp1254.py  |  13 KB  |  script  |  06517ec2f74f1c65
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/tis_620.py  |  12 KB  |  script  |  647c4719e2c1a737
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/euc_jp.py  |  1 KB  |  script  |  b453a439787b0efa
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/koi8_r.py  |  13 KB  |  script  |  4d4e353aee8039bb
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp860.py  |  34 KB  |  script  |  2dfae7e31d3d9aa3
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp1255.py  |  12 KB  |  script  |  54a1b5087578fa78
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/idna.py  |  9 KB  |  script  |  4fc5a79f53d60fd0
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/utf_7.py  |  946 bytes  |  script  |  9ff32314f4f1fa07
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp424.py  |  12 KB  |  script  |  30414c2186ea0802
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/quopri_codec.py  |  1 KB  |  script  |  502a213c34c05a94
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp273.py  |  14 KB  |  script  |  6c6aec3b213ea3ae
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/euc_jisx0213.py  |  1 KB  |  script  |  e28315910da20218
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/iso8859_13.py  |  13 KB  |  script  |  7312237e8e5d201d
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/ascii.py  |  1 KB  |  script  |  578aa1173f7cc60d
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/big5hkscs.py  |  1 KB  |  script  |  21d051a00fb5c6a8
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp863.py  |  33 KB  |  script  |  a3d57f61fce1b98f
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/iso2022_jp_ext.py  |  1 KB  |  script  |  f4c9ed8f3031995f
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp852.py  |  34 KB  |  script  |  cc6faaa9dc4a9331
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp720.py  |  13 KB  |  script  |  395496001271b92e
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/mac_roman.py  |  13 KB  |  script  |  230367d96aef8e8d
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp737.py  |  34 KB  |  script  |  be3ca1785a3970ec
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/koi8_t.py  |  13 KB  |  script  |  9c9043814abdbe7d
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/shift_jis.py  |  1 KB  |  script  |  ad4ac50ebf582943
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/gb2312.py  |  1 KB  |  script  |  3d2d567d8d079b78
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/iso8859_4.py  |  13 KB  |  script  |  87bd130daa0eaef3
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp1256.py  |  13 KB  |  script  |  ad3768ac2fef2a64
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp1252.py  |  13 KB  |  script  |  19aa5bee667f5fb3
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/iso8859_16.py  |  13 KB  |  script  |  b5ac8f5a5d8f84c0
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp869.py  |  32 KB  |  script  |  52582d9fb769b24e
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/hex_codec.py  |  1 KB  |  script  |  fc5f0a31b59efe99
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/utf_32.py  |  5 KB  |  script  |  2072eece5f6026ad
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/iso2022_jp_2004.py  |  1 KB  |  script  |  b4d1468bcd608b46
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/iso8859_7.py  |  13 KB  |  script  |  b352eca3b819488f
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/mac_iceland.py  |  13 KB  |  script  |  753cc1ac635caa7e
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/bz2_codec.py  |  2 KB  |  script  |  1181a2a89102a2b1
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/hz.py  |  1011 bytes  |  script  |  025a9531e3046e52
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp865.py  |  34 KB  |  script  |  bdbaded987242ed2
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp866.py  |  34 KB  |  script  |  9efcc8e85bbd1687
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp862.py  |  33 KB  |  script  |  15a2844b6ed9544c
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/iso8859_9.py  |  13 KB  |  script  |  84d9b15263e81685
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/iso8859_8.py  |  11 KB  |  script  |  4cf9e8a8bbe04acc
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp850.py  |  33 KB  |  script  |  257e29f235e2a879
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp856.py  |  12 KB  |  script  |  2e52ec5cb1eafa67
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/iso8859_14.py  |  13 KB  |  script  |  82778b995a0ee87c
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp037.py  |  13 KB  |  script  |  fda6ca994d710e4e
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/ptcp154.py  |  14 KB  |  script  |  0eabcb2c287d335e
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp1258.py  |  13 KB  |  script  |  672e05b51952a82c
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/rot_13.py  |  2 KB  |  script  |  14767f475acdc0bf
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp932.py  |  1023 bytes  |  script  |  99748e28113d2d49
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/aliases.py  |  15 KB  |  script  |  6fdcc49ba23a0203
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/shift_jis_2004.py  |  1 KB  |  script  |  d21c5930f21063ea
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/utf_16.py  |  5 KB  |  script  |  6c36257f7b8d2144
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/iso2022_jp.py  |  1 KB  |  script  |  461a0e7f72eccb8b
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp861.py  |  34 KB  |  script  |  701930d77a217749
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp855.py  |  33 KB  |  script  |  7b25c61c9e8c47b2
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/iso8859_1.py  |  13 KB  |  script  |  b5cebd515e057d67
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp1257.py  |  13 KB  |  script  |  d9149d2925b3f719
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/zlib_codec.py  |  2 KB  |  script  |  6ef01e8d3a5fe1cc
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/base64_codec.py  |  1 KB  |  script  |  cf9ac7a464f54149
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/iso8859_6.py  |  11 KB  |  script  |  4840e68014346517
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp949.py  |  1023 bytes  |  script  |  950a7d29467ce059
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/utf_16_le.py  |  1 KB  |  script  |  3aedaf3eb4976928
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/uu_codec.py  |  3 KB  |  script  |  45ba92000718abf8
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/koi8_u.py  |  13 KB  |  script  |  d449f9858e357fa8
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/latin_1.py  |  1 KB  |  script  |  b75503e532a27c63
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/big5.py  |  1019 bytes  |  script  |  98fac6f86a20dd05
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/mbcs.py  |  1 KB  |  script  |  f6ed445ed537c9f8
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/unicode_escape.py  |  1 KB  |  script  |  507e7ca8f18df639
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp950.py  |  1023 bytes  |  script  |  27811178b450731f
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/charmap.py  |  2 KB  |  script  |  1b8b5fdb36ce3bec
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/iso8859_15.py  |  13 KB  |  script  |  01976a81811873dc
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/mac_romanian.py  |  13 KB  |  script  |  49630cf035c19e89
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/mac_croatian.py  |  13 KB  |  script  |  a880cd05c82a8d11
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp864.py  |  33 KB  |  script  |  15ad8f1fdfdd842c
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/kz1048.py  |  13 KB  |  script  |  76beb30e98a911f7
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/iso2022_jp_3.py  |  1 KB  |  script  |  3aceaa5661909de1
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/mac_greek.py  |  13 KB  |  script  |  63016a323ddf98cb
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/utf_32_be.py  |  930 bytes  |  script  |  cbba20e1f6d0879c
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp875.py  |  13 KB  |  script  |  2fe72632015db2cb
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp1125.py  |  34 KB  |  script  |  f84c7d30ce222e6a
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/iso2022_kr.py  |  1 KB  |  script  |  1c86362e17944f0b
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/mac_arabic.py  |  36 KB  |  script  |  5eafd9a3136abfbd
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp500.py  |  13 KB  |  script  |  630f503f9110d98e
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/euc_kr.py  |  1 KB  |  script  |  633a1a5504bfad04
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/utf_32_le.py  |  930 bytes  |  script  |  9134b91047d85b44
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/johab.py  |  1023 bytes  |  script  |  9586615917afd3d8
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/utf_8_sig.py  |  4 KB  |  script  |  1ef3da8d8aa08149
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/mac_latin2.py  |  14 KB  |  script  |  31670da18ce8b539
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/utf_8.py  |  1005 bytes  |  script  |  ba0cac0602695835
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/euc_jis_2004.py  |  1 KB  |  script  |  9fa426cd9f17629f
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp1253.py  |  13 KB  |  script  |  8c27696dcfb6894b
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/mac_cyrillic.py  |  13 KB  |  script  |  83616786a1c6308b
+stringrolled/gamedata.tar.gz > python/lib/python3.10/encodings/cp1251.py  |  13 KB  |  script  |  d57f8cfa34494c5a
+stringrolled/gamedata.tar.gz > python/lib/python3.10/configparser.py  |  53 KB  |  script  |  df56496e25906c42
+stringrolled/gamedata.tar.gz > python/lib/python3.10/collections/__init__.py  |  50 KB  |  script  |  5d7b9d899fb1407a
+stringrolled/gamedata.tar.gz > python/lib/python3.10/collections/abc.py  |  119 bytes  |  script  |  9cb4208f99128a04
+stringrolled/gamedata.tar.gz > python/lib/python3.10/heapq.py  |  22 KB  |  script  |  0351667ed3afd331
+stringrolled/gamedata.tar.gz > python/lib/python3.10/nturl2path.py  |  3 KB  |  script  |  980982ba66cc403d
+stringrolled/gamedata.tar.gz > python/lib/python3.10/difflib.py  |  81 KB  |  script  |  0c6afc23568d55b3
+stringrolled/gamedata.tar.gz > python/lib/python3.10/tarfile.py  |  103 KB  |  script  |  0e34c08a14bdbc92
+stringrolled/gamedata.tar.gz > python/lib/python3.10/enum.py  |  39 KB  |  script  |  59a62af0e129ae68
+stringrolled/gamedata.tar.gz > python/lib/python3.10/symtable.py  |  10 KB  |  script  |  c0d1e1dc50c420d1
+stringrolled/gamedata.tar.gz > python/lib/python3.10/asynchat.py  |  11 KB  |  script  |  375c501c0dc3138c
+stringrolled/gamedata.tar.gz > python/lib/python3.10/datetime.py  |  86 KB  |  script  |  92cdb4ad1ed39492
+stringrolled/gamedata.tar.gz > python/lib/python3.10/uu.py  |  7 KB  |  script  |  11c44d6915c8c76c
+stringrolled/gamedata.tar.gz > python/lib/python3.10/getopt.py  |  7 KB  |  script  |  efafb88c7c978e96
+stringrolled/gamedata.tar.gz > python/lib/python3.10/mailcap.py  |  9 KB  |  script  |  b0ce7d29e8233ec4
+stringrolled/gamedata.tar.gz > python/lib/python3.10/poplib.py  |  15 KB  |  script  |  7b341e6adb4e4341
+stringrolled/gamedata.tar.gz > python/lib/python3.10/telnetlib.py  |  23 KB  |  script  |  ea39572ed5af1440
+stringrolled/gamedata.tar.gz > python/lib/python3.10/mailbox.py  |  77 KB  |  script  |  e695a76d936f009d
+stringrolled/gamedata.tar.gz > python/lib/python3.10/py_compile.py  |  8 KB  |  script  |  3464f04938b57a7a
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lzma.py  |  13 KB  |  script  |  58fb9d2fdc8a8af7
+stringrolled/gamedata.tar.gz > python/lib/python3.10/optparse.py  |  59 KB  |  script  |  07d224301cba312f
+stringrolled/gamedata.tar.gz > python/lib/python3.10/urllib/__init__.py  |  0 bytes  |  script  |  e3b0c44298fc1c14
+stringrolled/gamedata.tar.gz > python/lib/python3.10/urllib/parse.py  |  42 KB  |  script  |  90d563f67191c87a
+stringrolled/gamedata.tar.gz > python/lib/python3.10/urllib/request.py  |  100 KB  |  script  |  427cf0739626d581
+stringrolled/gamedata.tar.gz > python/lib/python3.10/urllib/response.py  |  2 KB  |  script  |  7e6c3b6d7a95f0d7
+stringrolled/gamedata.tar.gz > python/lib/python3.10/urllib/error.py  |  2 KB  |  script  |  d12b3cc66af3f42a
+stringrolled/gamedata.tar.gz > python/lib/python3.10/urllib/robotparser.py  |  9 KB  |  script  |  389b811835f9a3ba
+stringrolled/gamedata.tar.gz > python/lib/python3.10/sched.py  |  6 KB  |  script  |  edfb309483d7cb05
+stringrolled/gamedata.tar.gz > python/lib/python3.10/cmd.py  |  15 KB  |  script  |  1b18b978b7f2e2a5
+stringrolled/gamedata.tar.gz > python/lib/python3.10/xmlrpc/__init__.py  |  38 bytes  |  script  |  87ad5c8954dd56fb
+stringrolled/gamedata.tar.gz > python/lib/python3.10/xmlrpc/server.py  |  36 KB  |  script  |  7a0f492dccca9cc8
+stringrolled/gamedata.tar.gz > python/lib/python3.10/xmlrpc/client.py  |  48 KB  |  script  |  2e6d11a76a1d1f36
+stringrolled/gamedata.tar.gz > python/lib/python3.10/platform.py  |  41 KB  |  script  |  4f9cff340e455b67
+stringrolled/gamedata.tar.gz > python/lib/python3.10/html/__init__.py  |  5 KB  |  script  |  923d82d821e75e8d
+stringrolled/gamedata.tar.gz > python/lib/python3.10/html/entities.py  |  74 KB  |  script  |  282b7cdd567bbbf3
+stringrolled/gamedata.tar.gz > python/lib/python3.10/html/parser.py  |  17 KB  |  script  |  16aaf2af5459e50e
+stringrolled/gamedata.tar.gz > python/lib/python3.10/nntplib.py  |  40 KB  |  script  |  4ff3d30528c355d9
+stringrolled/gamedata.tar.gz > python/lib/python3.10/uuid.py  |  27 KB  |  script  |  75bdfdbbb57c7a50
+stringrolled/gamedata.tar.gz > python/lib/python3.10/ast.py  |  58 KB  |  script  |  2bacf018a141dd55
+stringrolled/gamedata.tar.gz > python/lib/python3.10/importlib/__init__.py  |  6 KB  |  script  |  49ad4fdc8139026f
+stringrolled/gamedata.tar.gz > python/lib/python3.10/importlib/_abc.py  |  2 KB  |  script  |  e24fa90513d1fd6e
+stringrolled/gamedata.tar.gz > python/lib/python3.10/importlib/readers.py  |  4 KB  |  script  |  1162c32e66cc667f
+stringrolled/gamedata.tar.gz > python/lib/python3.10/importlib/machinery.py  |  831 bytes  |  script  |  b7b47efe3d95ae81
+stringrolled/gamedata.tar.gz > python/lib/python3.10/importlib/_bootstrap.py  |  40 KB  |  script  |  11125bbe628d2f82
+stringrolled/gamedata.tar.gz > python/lib/python3.10/importlib/resources.py  |  6 KB  |  script  |  ac7824f7f6847dbe
+stringrolled/gamedata.tar.gz > python/lib/python3.10/importlib/_adapters.py  |  2 KB  |  script  |  c6990a3ce5601e27
+stringrolled/gamedata.tar.gz > python/lib/python3.10/importlib/metadata/__init__.py  |  30 KB  |  script  |  cbdafd8f6361fab1
+stringrolled/gamedata.tar.gz > python/lib/python3.10/importlib/metadata/_text.py  |  2 KB  |  script  |  f0e01097af597034
+stringrolled/gamedata.tar.gz > python/lib/python3.10/importlib/metadata/_itertools.py  |  607 bytes  |  script  |  e53523fc03c91ead
+stringrolled/gamedata.tar.gz > python/lib/python3.10/importlib/metadata/_meta.py  |  1 KB  |  script  |  39a4210c5a7a366a
+stringrolled/gamedata.tar.gz > python/lib/python3.10/importlib/metadata/_adapters.py  |  2 KB  |  script  |  07a7c28b9fbc98b5
+stringrolled/gamedata.tar.gz > python/lib/python3.10/importlib/metadata/_collections.py  |  743 bytes  |  script  |  089d0e4c21c88d60
+stringrolled/gamedata.tar.gz > python/lib/python3.10/importlib/metadata/_functools.py  |  3 KB  |  script  |  3ec636fb8aeb297e
+stringrolled/gamedata.tar.gz > python/lib/python3.10/importlib/util.py  |  11 KB  |  script  |  de645b9f6d595f5e
+stringrolled/gamedata.tar.gz > python/lib/python3.10/importlib/_bootstrap_external.py  |  63 KB  |  script  |  51eca63c5ee15e96
+stringrolled/gamedata.tar.gz > python/lib/python3.10/importlib/_common.py  |  3 KB  |  script  |  12d117b6545421b4
+stringrolled/gamedata.tar.gz > python/lib/python3.10/importlib/abc.py  |  14 KB  |  script  |  d35fb80460981eed
+stringrolled/gamedata.tar.gz > python/lib/python3.10/smtplib.py  |  44 KB  |  script  |  b154e27998d0ef0b
+stringrolled/gamedata.tar.gz > python/lib/python3.10/_compat_pickle.py  |  9 KB  |  script  |  71248216fb1cc2b9
+stringrolled/gamedata.tar.gz > python/lib/python3.10/typing.py  |  90 KB  |  script  |  ec7b7f73fc92827c
+stringrolled/gamedata.tar.gz > python/lib/python3.10/runpy.py  |  13 KB  |  script  |  fa52a1f6a3cc484d
+stringrolled/gamedata.tar.gz > python/lib/python3.10/threading.py  |  56 KB  |  script  |  a21926e636bec8c2
+stringrolled/gamedata.tar.gz > python/lib/python3.10/contextlib.py  |  25 KB  |  script  |  2e17d45cf3da698c
+stringrolled/gamedata.tar.gz > python/lib/python3.10/modulefinder.py  |  24 KB  |  script  |  eccfc7972b42dc30
+stringrolled/gamedata.tar.gz > python/lib/python3.10/glob.py  |  8 KB  |  script  |  bfedf57df8753377
+stringrolled/gamedata.tar.gz > python/lib/python3.10/keyword.py  |  1 KB  |  script  |  afbe73afb68d32fa
+stringrolled/gamedata.tar.gz > python/lib/python3.10/posixpath.py  |  16 KB  |  script  |  2c770bac0680a5a1
+stringrolled/gamedata.tar.gz > python/lib/python3.10/random.py  |  32 KB  |  script  |  ce80a2471965e64a
+stringrolled/gamedata.tar.gz > python/lib/python3.10/copy.py  |  8 KB  |  script  |  27dcfc53a4b9d4fb
+stringrolled/gamedata.tar.gz > python/lib/python3.10/decimal.py  |  320 bytes  |  script  |  000c00bad31d126b
+stringrolled/gamedata.tar.gz > python/lib/python3.10/secrets.py  |  2 KB  |  script  |  695195792d0f738b
+stringrolled/gamedata.tar.gz > python/lib/python3.10/subprocess.py  |  83 KB  |  script  |  53bb0d0780e166ef
+stringrolled/gamedata.tar.gz > python/lib/python3.10/_osx_support.py  |  21 KB  |  script  |  6a99e8c9ff67c891
+stringrolled/gamedata.tar.gz > python/lib/python3.10/graphlib.py  |  9 KB  |  script  |  c903f32178ae8205
+stringrolled/gamedata.tar.gz > python/lib/python3.10/ipaddress.py  |  73 KB  |  script  |  7868f0b3f2127071
+stringrolled/gamedata.tar.gz > python/lib/python3.10/weakref.py  |  21 KB  |  script  |  dd8e03473ee5667c
+stringrolled/gamedata.tar.gz > python/lib/python3.10/wave.py  |  18 KB  |  script  |  2d6ddc0c5e408bb9
+stringrolled/gamedata.tar.gz > python/lib/python3.10/crypt.py  |  4 KB  |  script  |  5905d010f274b893
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/zlib.cpython-310-aarch64-linux-gnu.so  |  40 KB  |  program, aarch64  |  67d542ba7caa5ee0
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/spwd.cpython-310-aarch64-linux-gnu.so  |  14 KB  |  program, aarch64  |  8b3ed9dcd14066f2
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/array.cpython-310-aarch64-linux-gnu.so  |  57 KB  |  program, aarch64  |  60d33bdd01b13156
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/_socket.cpython-310-aarch64-linux-gnu.so  |  98 KB  |  program, aarch64  |  762521a64eccce2a
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/_queue.cpython-310-aarch64-linux-gnu.so  |  19 KB  |  program, aarch64  |  9dae8e13e70a8b95
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/_json.cpython-310-aarch64-linux-gnu.so  |  36 KB  |  program, aarch64  |  56957ecae03b703d
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/grp.cpython-310-aarch64-linux-gnu.so  |  15 KB  |  program, aarch64  |  b39018d6b49a53aa
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/cmath.cpython-310-aarch64-linux-gnu.so  |  31 KB  |  program, aarch64  |  140328d8e0e21aac
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/_blake2.cpython-310-aarch64-linux-gnu.so  |  39 KB  |  program, aarch64  |  92ad9f4b694d8842
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/_contextvars.cpython-310-aarch64-linux-gnu.so  |  6 KB  |  program, aarch64  |  4476b51edd16be8f
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/_zoneinfo.cpython-310-aarch64-linux-gnu.so  |  31 KB  |  program, aarch64  |  09a6ba94d65737c6
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/unicodedata.cpython-310-aarch64-linux-gnu.so  |  1.1 MB  |  program, aarch64  |  9a9e35c19502eb29
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/binascii.cpython-310-aarch64-linux-gnu.so  |  35 KB  |  program, aarch64  |  94390f85b2d34194
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/_heapq.cpython-310-aarch64-linux-gnu.so  |  18 KB  |  program, aarch64  |  d3d0f2235abd8226
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/pyexpat.cpython-310-aarch64-linux-gnu.so  |  216 KB  |  program, aarch64  |  9df03fd8f5443074
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/_sha3.cpython-310-aarch64-linux-gnu.so  |  64 KB  |  program, aarch64  |  60f961c79088ecd1
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/_bisect.cpython-310-aarch64-linux-gnu.so  |  15 KB  |  program, aarch64  |  e7fa88c4a207d0aa
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/_struct.cpython-310-aarch64-linux-gnu.so  |  49 KB  |  program, aarch64  |  ef0f7f695ab36305
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/_sha1.cpython-310-aarch64-linux-gnu.so  |  15 KB  |  program, aarch64  |  549932623d12b6da
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/select.cpython-310-aarch64-linux-gnu.so  |  32 KB  |  program, aarch64  |  45de0401b914701b
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/_random.cpython-310-aarch64-linux-gnu.so  |  15 KB  |  program, aarch64  |  f6ff709e8316ac62
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/_md5.cpython-310-aarch64-linux-gnu.so  |  15 KB  |  program, aarch64  |  4a6f47e5437cc5ae
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/termios.cpython-310-aarch64-linux-gnu.so  |  30 KB  |  program, aarch64  |  6d5cd70356e846ae
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/_pickle.cpython-310-aarch64-linux-gnu.so  |  107 KB  |  program, aarch64  |  0a4e857382cbcad3
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/_statistics.cpython-310-aarch64-linux-gnu.so  |  10 KB  |  program, aarch64  |  e1f8ccd078c002e1
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/fcntl.cpython-310-aarch64-linux-gnu.so  |  18 KB  |  program, aarch64  |  ed21ec14be43ff4c
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/mmap.cpython-310-aarch64-linux-gnu.so  |  28 KB  |  program, aarch64  |  6efeabca92095e0e
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/syslog.cpython-310-aarch64-linux-gnu.so  |  14 KB  |  program, aarch64  |  1b98cf0bccba3818
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/resource.cpython-310-aarch64-linux-gnu.so  |  15 KB  |  program, aarch64  |  583d02b2a0d5d9dd
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/_sha512.cpython-310-aarch64-linux-gnu.so  |  27 KB  |  program, aarch64  |  f6fb2db24204aa88
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/_csv.cpython-310-aarch64-linux-gnu.so  |  36 KB  |  program, aarch64  |  9d8fa7382cd8d03b
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/_posixsubprocess.cpython-310-aarch64-linux-gnu.so  |  18 KB  |  program, aarch64  |  c9fc6fa54dd2e143
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/_sha256.cpython-310-aarch64-linux-gnu.so  |  23 KB  |  program, aarch64  |  2daeccc3cf889d0c
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/_opcode.cpython-310-aarch64-linux-gnu.so  |  10 KB  |  program, aarch64  |  07d244b0a6ac384f
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/_datetime.cpython-310-aarch64-linux-gnu.so  |  98 KB  |  program, aarch64  |  8aaf41aa4d4a0292
+stringrolled/gamedata.tar.gz > python/lib/python3.10/lib-dynload/math.cpython-310-aarch64-linux-gnu.so  |  56 KB  |  program, aarch64  |  19e35d777d13ab92
+stringrolled/gamedata.tar.gz > python/lib/python3.10/filecmp.py  |  10 KB  |  script  |  178f19895fdd43d5
+stringrolled/gamedata.tar.gz > python/lib/python3.10/pipes.py  |  9 KB  |  script  |  58e152ce03c6429b
+stringrolled/gamedata.tar.gz > python/lib/python3.10/stringprep.py  |  13 KB  |  script  |  60b6c83581093029
+stringrolled/gamedata.tar.gz > python/lib/python3.10/this.py  |  1003 bytes  |  script  |  481d0cb3de511eae
+stringrolled/gamedata.tar.gz > python/lib/python3.10/hmac.py  |  8 KB  |  script  |  a4790b3cfd1b5887
+stringrolled/gamedata.tar.gz > python/lib/python3.10/selectors.py  |  19 KB  |  script  |  b16e673c110fd6a3
+stringrolled/gamedata.tar.gz > python/lib/python3.10/tempfile.py  |  28 KB  |  script  |  50065da96ff74371
+stringrolled/gamedata.tar.gz > python/lib/python3.10/rlcompleter.py  |  8 KB  |  script  |  6cb81b6458eba5bf
+stringrolled/gamedata.tar.gz > python/lib/python3.10/statistics.py  |  42 KB  |  script  |  88678d0406c9b3a1
+stringrolled/gamedata.tar.gz > python/lib/python3.10/gzip.py  |  21 KB  |  script  |  fb131d4bbe711c41
+stringrolled/gamedata.tar.gz > python/lib/python3.10/queue.py  |  11 KB  |  script  |  f6c37fc37cd74409
+stringrolled/gamedata.tar.gz > python/lib/python3.10/_sitebuiltins.py  |  3 KB  |  script  |  b9388bc1d6d12ed6
+stringrolled/gamedata.tar.gz > python/lib/python3.10/codecs.py  |  36 KB  |  script  |  166ffd0f0fe40631
+stringrolled/gamedata.tar.gz > python/lib/python3.10/operator.py  |  10 KB  |  script  |  fd931e2bf493ddd2
+stringrolled/gamedata.tar.gz > python/lib/python3.10/numbers.py  |  10 KB  |  script  |  6d70991643a109e9
+stringrolled/gamedata.tar.gz > python/lib/python3.10/warnings.py  |  19 KB  |  script  |  b8e7748e4c67eb65
+stringrolled/gamedata.tar.gz > python/lib/python3.10/mimetypes.py  |  22 KB  |  script  |  1c2ce66381de7f67
+stringrolled/gamedata.tar.gz > python/lib/python3.10/functools.py  |  37 KB  |  script  |  1604a69d2d609215
+stringrolled/gamedata.tar.gz > python/lib/python3.10/socket.py  |  36 KB  |  script  |  a11ad8b558a58696
+stringrolled/gamedata.tar.gz > python/lib/python3.10/tty.py  |  879 bytes  |  script  |  066a541e6d38ead9
+stringrolled/gamedata.tar.gz > python/lib/python3.10/chunk.py  |  5 KB  |  script  |  34a5d2cde2e00a03
+stringrolled/gamedata.tar.gz > python/lib/python3.10/doctest.py  |  103 KB  |  script  |  e6cb29d6207195f5
+stringrolled/gamedata.tar.gz > python/lib/python3.10/types.py  |  10 KB  |  script  |  5e6c3b3380332249
+stringrolled/gamedata.tar.gz > python/lib/python3.10/pathlib.py  |  48 KB  |  script  |  936f14a3ecc4ac5e
+stringrolled/gamedata.tar.gz > python/lib/python3.10/xdrlib.py  |  6 KB  |  script  |  5bae885a7da49c1f
+stringrolled/gamedata.tar.gz > python/lib/python3.10/shutil.py  |  53 KB  |  script  |  d96cf3b8b17c717f
+stringrolled/gamedata.tar.gz > python/lib/python3.10/email/__init__.py  |  2 KB  |  script  |  14eeb17ae40c6cc1
+stringrolled/gamedata.tar.gz > python/lib/python3.10/email/policy.py  |  10 KB  |  script  |  ca1b94f27db71109
+stringrolled/gamedata.tar.gz > python/lib/python3.10/email/quoprimime.py  |  10 KB  |  script  |  3b892900fd55b57d
+stringrolled/gamedata.tar.gz > python/lib/python3.10/email/headerregistry.py  |  20 KB  |  script  |  c6732dcb9473c45c
+stringrolled/gamedata.tar.gz > python/lib/python3.10/email/_encoded_words.py  |  8 KB  |  script  |  4178321600c0a19c
+stringrolled/gamedata.tar.gz > python/lib/python3.10/email/contentmanager.py  |  10 KB  |  script  |  2b3adab3d945d156
+stringrolled/gamedata.tar.gz > python/lib/python3.10/email/base64mime.py  |  3 KB  |  script  |  508aa55b77f042a8
+stringrolled/gamedata.tar.gz > python/lib/python3.10/email/charset.py  |  17 KB  |  script  |  115cc9aad570643b
+stringrolled/gamedata.tar.gz > python/lib/python3.10/email/parser.py  |  5 KB  |  script  |  eab481ca55902fae
+stringrolled/gamedata.tar.gz > python/lib/python3.10/email/feedparser.py  |  22 KB  |  script  |  6f8faf3d77fbdc20
+stringrolled/gamedata.tar.gz > python/lib/python3.10/email/iterators.py  |  2 KB  |  script  |  7ebca15c9f5889b9
+stringrolled/gamedata.tar.gz > python/lib/python3.10/email/utils.py  |  13 KB  |  script  |  151a5736d6be70f9
+stringrolled/gamedata.tar.gz > python/lib/python3.10/email/_parseaddr.py  |  17 KB  |  script  |  4308932872acbf4a
+stringrolled/gamedata.tar.gz > python/lib/python3.10/email/_header_value_parser.py  |  104 KB  |  script  |  f4fe84dcd279f58e
+stringrolled/gamedata.tar.gz > python/lib/python3.10/email/header.py  |  24 KB  |  script  |  99921e2aa7ae5ae1
+stringrolled/gamedata.tar.gz > python/lib/python3.10/email/errors.py  |  4 KB  |  script  |  33fc889cbff57bb7
+stringrolled/gamedata.tar.gz > python/lib/python3.10/email/message.py  |  46 KB  |  script  |  1b125a3f94289c3f
+stringrolled/gamedata.tar.gz > python/lib/python3.10/email/generator.py  |  20 KB  |  script  |  696404ca67a6d917
+stringrolled/gamedata.tar.gz > python/lib/python3.10/email/encoders.py  |  2 KB  |  script  |  1e05b3ee30c62c60
+stringrolled/gamedata.tar.gz > python/lib/python3.10/email/_policybase.py  |  15 KB  |  script  |  967a41672b54f344
+stringrolled/gamedata.tar.gz > python/lib/python3.10/email/mime/__init__.py  |  0 bytes  |  script  |  e3b0c44298fc1c14
+stringrolled/gamedata.tar.gz > python/lib/python3.10/email/mime/nonmultipart.py  |  691 bytes  |  script  |  1f6fdedb5ba3e0a6
+stringrolled/gamedata.tar.gz > python/lib/python3.10/email/mime/base.py  |  916 bytes  |  script  |  8e1014770d0d5e9f
+stringrolled/gamedata.tar.gz > python/lib/python3.10/email/mime/multipart.py  |  2 KB  |  script  |  53730a1a7807d8af
+stringrolled/gamedata.tar.gz > python/lib/python3.10/email/mime/audio.py  |  3 KB  |  script  |  5c1566e6fbf12bb9
+stringrolled/gamedata.tar.gz > python/lib/python3.10/email/mime/text.py  |  1 KB  |  script  |  aa903b8248020e92
+stringrolled/gamedata.tar.gz > python/lib/python3.10/email/mime/application.py  |  1 KB  |  script  |  b82a944ccba03e7e
+stringrolled/gamedata.tar.gz > python/lib/python3.10/email/mime/image.py  |  2 KB  |  script  |  9346e718eac589fc
+stringrolled/gamedata.tar.gz > python/lib/python3.10/email/mime/message.py  |  1 KB  |  script  |  0553e0365eb7e58b
+stringrolled/gamedata.tar.gz > python/lib/python3.10/smtpd.py  |  34 KB  |  script  |  1789da8d39e12e65
+stringrolled/gamedata.tar.gz > python/lib/python3.10/codeop.py  |  5 KB  |  script  |  32799ec2d30e2792
+stringrolled/gamedata.tar.gz > python/lib/python3.10/re.py  |  15 KB  |  script  |  018b1a2c70e8ef53
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/ftfont.py  |  6 KB  |  script  |  c09783bf387d5d3d
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/draw.cpython-310-aarch64-linux-gnu.so  |  51 KB  |  program, aarch64  |  160a5f17d9447ca1
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/__init__.py  |  9 KB  |  script  |  71f93c9924fa6335
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/newbuffer.cpython-310-aarch64-linux-gnu.so  |  24 KB  |  program, aarch64  |  93cd665556697c02
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/constants.cpython-310-aarch64-linux-gnu.so  |  54 KB  |  program, aarch64  |  80b955acb5a83685
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/mouse.py  |  432 bytes  |  script  |  4b0a63758cb4b259
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/colordict.py  |  25 KB  |  script  |  c52fa6c13c5ab685
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/surflock.py  |  435 bytes  |  script  |  9b3701ee1d3b54f3
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/rect.cpython-310-aarch64-linux-gnu.so  |  53 KB  |  program, aarch64  |  db920537aa111eec
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/sprite.py  |  61 KB  |  script  |  51a6ace5b9f66bce
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/time.py  |  431 bytes  |  script  |  6203d0d46137fae6
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/scrap.cpython-310-aarch64-linux-gnu.so  |  15 KB  |  program, aarch64  |  eac958d0c2f8ae5c
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/pixelcopy.py  |  436 bytes  |  script  |  0ec741955a42ee3f
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/surflock.cpython-310-aarch64-linux-gnu.so  |  10 KB  |  program, aarch64  |  19606a31f0535fb7
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/scrap.py  |  432 bytes  |  script  |  bf283ecc5ee8d3b1
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/base.py  |  431 bytes  |  script  |  ec0dbd46d48f0e35
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/rwobject.cpython-310-aarch64-linux-gnu.so  |  18 KB  |  program, aarch64  |  e15b59eadc60f0c6
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/base.cpython-310-aarch64-linux-gnu.so  |  31 KB  |  program, aarch64  |  d8b0e10c4efdb346
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/locals.py  |  1 KB  |  script  |  20edbf0fe7776791
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/draw_py.py  |  18 KB  |  script  |  304fba3c227b4d1b
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/draw.py  |  431 bytes  |  script  |  c4d848d84329fb10
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/pkgdata.py  |  2 KB  |  script  |  4533e03fcb8468f2
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/joystick.py  |  435 bytes  |  script  |  c4b5cfd788fa5383
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/bufferproxy.py  |  438 bytes  |  script  |  b3fbe16479f97b23
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/mixer_music.py  |  438 bytes  |  script  |  6c64ce9fb1ce84a6
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/font.py  |  431 bytes  |  script  |  a3dafee9fb0acd94
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/gfxdraw.py  |  434 bytes  |  script  |  3147ebff8fceb694
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/threads/__init__.py  |  8 KB  |  script  |  9a438b9befb51b9e
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/_freetype.cpython-310-aarch64-linux-gnu.so  |  94 KB  |  program, aarch64  |  6a02c35cfb7d46f5
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/mixer_music.cpython-310-aarch64-linux-gnu.so  |  23 KB  |  program, aarch64  |  dcd7752a41a4313d
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/mask.py  |  431 bytes  |  script  |  4494c6e472097d97
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/bufferproxy.cpython-310-aarch64-linux-gnu.so  |  19 KB  |  program, aarch64  |  07e65688f332526f
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/event.cpython-310-aarch64-linux-gnu.so  |  48 KB  |  program, aarch64  |  426ba250adb9fe75
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/_sdl2/__init__.py  |  248 bytes  |  script  |  8264a1ddc5f2c47a
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/_sdl2/touch.py  |  432 bytes  |  script  |  ff5e207cc30f0c6c
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/_sdl2/video.cpython-310-aarch64-linux-gnu.so  |  256 KB  |  program, aarch64  |  74a9bd8556a6111b
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/_sdl2/audio.py  |  432 bytes  |  script  |  f640abeb3a16acfb
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/_sdl2/touch.cpython-310-aarch64-linux-gnu.so  |  10 KB  |  program, aarch64  |  44e052b263536004
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/_sdl2/controller.py  |  437 bytes  |  script  |  28fba1feadb9c24d
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/_sdl2/sdl2.py  |  431 bytes  |  script  |  5e613580783d9a99
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/_sdl2/mixer.py  |  432 bytes  |  script  |  e6b983f735cc01f5
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/_sdl2/mixer.cpython-310-aarch64-linux-gnu.so  |  156 KB  |  program, aarch64  |  c00501e69647351e
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/_sdl2/controller.cpython-310-aarch64-linux-gnu.so  |  114 KB  |  program, aarch64  |  0ec6b45c9682ea09
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/_sdl2/audio.cpython-310-aarch64-linux-gnu.so  |  177 KB  |  program, aarch64  |  30469b74ad0421fd
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/_sdl2/video.py  |  432 bytes  |  script  |  da07de32474ab268
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/_sdl2/sdl2.cpython-310-aarch64-linux-gnu.so  |  44 KB  |  program, aarch64  |  54bf01cbb81ef1db
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/color.py  |  432 bytes  |  script  |  a071c08ac239d8b8
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/mouse.cpython-310-aarch64-linux-gnu.so  |  19 KB  |  program, aarch64  |  d9f900ce37fe6826
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/joystick.cpython-310-aarch64-linux-gnu.so  |  24 KB  |  program, aarch64  |  975a98c43e909701
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/_sprite.py  |  434 bytes  |  script  |  518dbb26c376427f
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/time.cpython-310-aarch64-linux-gnu.so  |  19 KB  |  program, aarch64  |  eff1be435b0519bd
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/display.py  |  434 bytes  |  script  |  29fe0173aef8246c
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/imageext.cpython-310-aarch64-linux-gnu.so  |  18 KB  |  program, aarch64  |  c1b3d289b723488f
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/cursors.py  |  18 KB  |  script  |  9300e1547fcb785c
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/surface.cpython-310-aarch64-linux-gnu.so  |  237 KB  |  program, aarch64  |  44488e8b16252c1a
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/image.py  |  432 bytes  |  script  |  e1b67b40917315e4
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/_sprite.cpython-310-aarch64-linux-gnu.so  |  358 KB  |  program, aarch64  |  316be222ad2675b7
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/pixelarray.cpython-310-aarch64-linux-gnu.so  |  48 KB  |  program, aarch64  |  a7811bcc1d57b78a
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/mixer.py  |  432 bytes  |  script  |  e6b983f735cc01f5
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/color.cpython-310-aarch64-linux-gnu.so  |  36 KB  |  program, aarch64  |  bb8373469ae2b9fb
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/mask.cpython-310-aarch64-linux-gnu.so  |  56 KB  |  program, aarch64  |  7748779856c13048
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/sndarray.py  |  4 KB  |  script  |  8493139d00446ce0
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/fastevent.py  |  2 KB  |  script  |  34e5465f7780bd01
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/math.py  |  431 bytes  |  script  |  804f9ba57340117b
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/freetype.py  |  2 KB  |  script  |  3b22dc8ca9595f28
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/newbuffer.py  |  436 bytes  |  script  |  ef800b8378c6e9ca
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/key.cpython-310-aarch64-linux-gnu.so  |  23 KB  |  program, aarch64  |  e5660a5f359ad082
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/version.py  |  2 KB  |  script  |  a5523c1c6aa21771
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/sysfont.py  |  15 KB  |  script  |  f3ea7d5eaa0f3f5e
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/pixelarray.py  |  437 bytes  |  script  |  d71fc7dbb072668c
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/mixer.cpython-310-aarch64-linux-gnu.so  |  45 KB  |  program, aarch64  |  ed35491332e19363
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/surface.py  |  434 bytes  |  script  |  14200c5f612805fa
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/display.cpython-310-aarch64-linux-gnu.so  |  53 KB  |  program, aarch64  |  7f2362c478b09527
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/pixelcopy.cpython-310-aarch64-linux-gnu.so  |  26 KB  |  program, aarch64  |  33a69e4aefa00dd2
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/constants.py  |  436 bytes  |  script  |  2f6532078777adc3
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/image.cpython-310-aarch64-linux-gnu.so  |  31 KB  |  program, aarch64  |  8b9bdd532557323e
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/event.py  |  432 bytes  |  script  |  85520c3e27b6f169
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/rect.py  |  431 bytes  |  script  |  1241cac1e2624dbf
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/transform.cpython-310-aarch64-linux-gnu.so  |  59 KB  |  program, aarch64  |  59fba2b88c842e89
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/key.py  |  430 bytes  |  script  |  5b742457fbe09c2c
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/surfarray.py  |  14 KB  |  script  |  c6529956aca82fc0
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/gfxdraw.cpython-310-aarch64-linux-gnu.so  |  67 KB  |  program, aarch64  |  70f563d8c5cca12d
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/font.cpython-310-aarch64-linux-gnu.so  |  28 KB  |  program, aarch64  |  01babb14ef789377
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/transform.py  |  436 bytes  |  script  |  5e967c0e84df0069
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/math.cpython-310-aarch64-linux-gnu.so  |  85 KB  |  program, aarch64  |  4e47e334c6cd22a3
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/_freetype.py  |  436 bytes  |  script  |  82f25c5cea875733
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/rwobject.py  |  435 bytes  |  script  |  2240b393219a92b0
+stringrolled/gamedata.tar.gz > python/lib/python3.10/site-packages/pygame/imageext.py  |  435 bytes  |  script  |  ddd9cbbe24c9a5d1
+stringrolled/gamedata.tar.gz > python/lib/python3.10/zipfile.py  |  87 KB  |  script  |  ed791415638c69c8
+stringrolled/gamedata.tar.gz > python/lib/python3.10/_pydecimal.py  |  223 KB  |  script  |  8b8d83314c282428
+stringrolled/gamedata.tar.gz > python/lib/python3.10/json/__init__.py  |  14 KB  |  script  |  d5d41e2c29049515
+stringrolled/gamedata.tar.gz > python/lib/python3.10/json/tool.py  |  3 KB  |  script  |  d5174b728b376a12
+stringrolled/gamedata.tar.gz > python/lib/python3.10/json/decoder.py  |  12 KB  |  script  |  9f02654649816145
+stringrolled/gamedata.tar.gz > python/lib/python3.10/json/scanner.py  |  2 KB  |  script  |  8604d9d03786d0d5
+stringrolled/gamedata.tar.gz > python/lib/python3.10/json/encoder.py  |  16 KB  |  script  |  06b881b824f71e95
+stringrolled/gamedata.tar.gz > python/lib/python3.10/struct.py  |  257 bytes  |  script  |  9c231f9497caf513
+stringrolled/gamedata.tar.gz > python/lib/python3.10/genericpath.py  |  5 KB  |  script  |  9d58ad64056a89f1
+stringrolled/gamedata.tar.gz > python/lib/python3.10/fileinput.py  |  16 KB  |  script  |  82aaa7e7f62fca7a
+stringrolled/gamedata.tar.gz > python/lib/python3.10/contextvars.py  |  129 bytes  |  script  |  5ed260be8d1f4fe9
+stringrolled/gamedata.tar.gz > python/lib/python3.10/ssl.py  |  51 KB  |  script  |  5b7a8fb5d727e2b0
+stringrolled/gamedata.tar.gz > python/lib/python3.10/csv.py  |  16 KB  |  script  |  6c68a5186e3b85e6
+stringrolled/gamedata.tar.gz > python/lib/python3.10/signal.py  |  2 KB  |  script  |  6ae9e49fe09b607b
+stringrolled/gamedata.tar.gz > python/lib/python3.10/sre_constants.py  |  7 KB  |  script  |  6d5f1ff40e42f4be
+stringrolled/gamedata.tar.gz > python/lib/python3.10/_weakrefset.py  |  6 KB  |  script  |  49fb432325ef836f
+stringrolled/gamedata.tar.gz > python/lib/python3.10/gettext.py  |  27 KB  |  script  |  46c4d4e2e72bcd57
+stringrolled/gamedata.tar.gz > python/lib/python3.10/io.py  |  4 KB  |  script  |  ee094fcf87d17a3a
+stringrolled/gamedata.tar.gz > python/lib/python3.10/linecache.py  |  6 KB  |  script  |  e814839fc75010db
+stringrolled/gamedata.tar.gz > python/lib/python3.10/antigravity.py  |  500 bytes  |  script  |  8a5ee63e1b79ba27
+stringrolled/gamedata.tar.gz > python/lib/python3.10/os.py  |  39 KB  |  script  |  70e420e105d021d5
+stringrolled/gamedata.tar.gz > python/lib/python3.10/ctypes/_aix.py  |  12 KB  |  script  |  3aaaa326d9c45e11
+stringrolled/gamedata.tar.gz > python/lib/python3.10/ctypes/__init__.py  |  18 KB  |  script  |  9b99fa34cb2c4544
+stringrolled/gamedata.tar.gz > python/lib/python3.10/ctypes/macholib/__init__.py  |  154 bytes  |  script  |  1e77c01eec8f167e
+stringrolled/gamedata.tar.gz > python/lib/python3.10/ctypes/macholib/fetch_macholib  |  84 bytes  |  script  |  a9f6faacdb1aa00a
+stringrolled/gamedata.tar.gz > python/lib/python3.10/ctypes/macholib/fetch_macholib.bat  |  75 bytes  |  script  |  7497fbdbb98afca4
+stringrolled/gamedata.tar.gz > python/lib/python3.10/ctypes/macholib/framework.py  |  2 KB  |  script  |  bf15187b7ea40c02
+stringrolled/gamedata.tar.gz > python/lib/python3.10/ctypes/macholib/dyld.py  |  5 KB  |  script  |  754a8829c67d0609
+stringrolled/gamedata.tar.gz > python/lib/python3.10/ctypes/macholib/dylib.py  |  2 KB  |  script  |  17de9f3d36c6ccbd
+stringrolled/gamedata.tar.gz > python/lib/python3.10/ctypes/wintypes.py  |  5 KB  |  script  |  c8f29e6cb1b05223
+stringrolled/gamedata.tar.gz > python/lib/python3.10/ctypes/util.py  |  14 KB  |  script  |  f24c68eecc8b57f0
+stringrolled/gamedata.tar.gz > python/lib/python3.10/ctypes/_endian.py  |  2 KB  |  script  |  4c9944875236d422
+stringrolled/gamedata.tar.gz > python/lib/python3.10/_collections_abc.py  |  32 KB  |  script  |  48560945f0f48a36
+stringrolled/gamedata.tar.gz > python/lib/python3.10/bisect.py  |  3 KB  |  script  |  e5b2ff166f48a06e
+stringrolled/gamedata.tar.gz > python/lib/python3.10/abc.py  |  6 KB  |  script  |  c702f783a7e81f9c
+stringrolled/gamedata.tar.gz > python/lib/python3.10/pprint.py  |  24 KB  |  script  |  1f7c72d37dca932c
+stringrolled/gamedata.tar.gz > python/lib/python3.10/sndhdr.py  |  7 KB  |  script  |  50770b17429ae138
+stringrolled/gamedata.tar.gz > python/lib/python3.10/_strptime.py  |  25 KB  |  script  |  065e6597af214f79
+stringrolled/gamedata.tar.gz > python/lib/python3.10/token.py  |  2 KB  |  script  |  2cabb6a81cafa84b
+stringrolled/gamedata.tar.gz > python/lib/python3.10/socketserver.py  |  27 KB  |  script  |  59007916cf2f5401
+stringrolled/gamedata.tar.gz > python/lib/python3.10/getpass.py  |  6 KB  |  script  |  e74fd445337ff503
+stringrolled/gamedata.tar.gz > python/lib/python3.10/_aix_support.py  |  3 KB  |  script  |  d46a626c4160dcfd
+stringrolled/gamedata.tar.gz > python/lib/python3.10/calendar.py  |  24 KB  |  script  |  69bce110ecb19bf0
+stringrolled/gamedata.tar.gz > python/lib/python3.10/_pyio.py  |  92 KB  |  script  |  6c059e6f9800fc08
+stringrolled/gamedata.tar.gz > python/lib/python3.10/opcode.py  |  6 KB  |  script  |  042223e56632d8ff
+stringrolled/gamedata.tar.gz > python/lib/python3.10/pickletools.py  |  91 KB  |  script  |  bcc8d00ebadd684a
+stringrolled/gamedata.tar.gz > python/lib/python3.10/dataclasses.py  |  55 KB  |  script  |  fa2e3728d8184954
+stringrolled/gamedata.tar.gz > python/lib/python3.10/ftplib.py  |  35 KB  |  script  |  672300f448249dfd
+stringrolled/gamedata.tar.gz > python/lib/python3.10/logging/__init__.py  |  78 KB  |  script  |  9069cd43c7a8aa81
+stringrolled/gamedata.tar.gz > python/lib/python3.10/logging/config.py  |  36 KB  |  script  |  90b3442116d65340
+stringrolled/gamedata.tar.gz > python/lib/python3.10/logging/handlers.py  |  60 KB  |  script  |  6712cc3a6fc313fa
+stringrolled/gamedata.tar.gz > python/lib/python3.10/ntpath.py  |  29 KB  |  script  |  ad0799b417b2d024
+stringrolled/gamedata.tar.gz > python/lib/python3.10/xml/__init__.py  |  557 bytes  |  script  |  34296f728e7fe68c
+stringrolled/gamedata.tar.gz > python/lib/python3.10/xml/sax/__init__.py  |  4 KB  |  script  |  4cf987c524aaa6ca
+stringrolled/gamedata.tar.gz > python/lib/python3.10/xml/sax/handler.py  |  15 KB  |  script  |  64c7aae49f1dd382
+stringrolled/gamedata.tar.gz > python/lib/python3.10/xml/sax/_exceptions.py  |  5 KB  |  script  |  cfa45778e457731e
+stringrolled/gamedata.tar.gz > python/lib/python3.10/xml/sax/expatreader.py  |  15 KB  |  script  |  c4e4a910430b7f44
+stringrolled/gamedata.tar.gz > python/lib/python3.10/xml/sax/xmlreader.py  |  12 KB  |  script  |  922a6e2995952366
+stringrolled/gamedata.tar.gz > python/lib/python3.10/xml/sax/saxutils.py  |  12 KB  |  script  |  3fe2cdb6386e0c4d
+stringrolled/gamedata.tar.gz > python/lib/python3.10/xml/parsers/__init__.py  |  167 bytes  |  script  |  b88497adc30d5d5e
+stringrolled/gamedata.tar.gz > python/lib/python3.10/xml/parsers/expat.py  |  248 bytes  |  script  |  64e1947747c28741
+stringrolled/gamedata.tar.gz > python/lib/python3.10/xml/etree/__init__.py  |  2 KB  |  script  |  91950edfb196c105
+stringrolled/gamedata.tar.gz > python/lib/python3.10/xml/etree/cElementTree.py  |  82 bytes  |  script  |  d0f57acab07fe4f9
+stringrolled/gamedata.tar.gz > python/lib/python3.10/xml/etree/ElementTree.py  |  72 KB  |  script  |  1c6570383703b110
+stringrolled/gamedata.tar.gz > python/lib/python3.10/xml/etree/ElementPath.py  |  14 KB  |  script  |  b98742c79365ce62
+stringrolled/gamedata.tar.gz > python/lib/python3.10/xml/etree/ElementInclude.py  |  7 KB  |  script  |  97b513db52e9d838
+stringrolled/gamedata.tar.gz > python/lib/python3.10/xml/dom/__init__.py  |  4 KB  |  script  |  b415a6f3d3663c3a
+stringrolled/gamedata.tar.gz > python/lib/python3.10/xml/dom/expatbuilder.py  |  35 KB  |  script  |  40ebc018d1f1d7f1
+stringrolled/gamedata.tar.gz > python/lib/python3.10/xml/dom/NodeFilter.py  |  936 bytes  |  script  |  9bfacbbb64e239a7
+stringrolled/gamedata.tar.gz > python/lib/python3.10/xml/dom/minicompat.py  |  3 KB  |  script  |  42974c4c67803dfe
+stringrolled/gamedata.tar.gz > python/lib/python3.10/xml/dom/pulldom.py  |  12 KB  |  script  |  99dd807c260c3bfa
+stringrolled/gamedata.tar.gz > python/lib/python3.10/xml/dom/xmlbuilder.py  |  12 KB  |  script  |  d4f33a8f01875562
+stringrolled/gamedata.tar.gz > python/lib/python3.10/xml/dom/minidom.py  |  67 KB  |  script  |  af4ee09b06efc54e
+stringrolled/gamedata.tar.gz > python/lib/python3.10/xml/dom/domreg.py  |  3 KB  |  script  |  826b02a803930834
+stringrolled/gamedata.tar.gz > python/lib/python3.10/hashlib.py  |  10 KB  |  script  |  9d56ebad0263a48a
+stringrolled/gamedata.tar.gz > python/lib/python3.10/string.py  |  10 KB  |  script  |  bc57c407a8397ee2
+stringrolled/gamedata.tar.gz > python/lib/python3.10/aifc.py  |  32 KB  |  script  |  bb1a32c21c6ce68e
+stringrolled/gamedata.tar.gz > python/lib/python3.10/zipapp.py  |  7 KB  |  script  |  776078e89fd7dadb
+stringrolled/gamedata.tar.gz > python/lib/python3.10/inspect.py  |  121 KB  |  script  |  98cc184ae793fa1c
+stringrolled/gamedata.tar.gz > python/lib/python3.10/argparse.py  |  96 KB  |  script  |  a238b700513237e1
+stringrolled/gamedata.tar.gz > python/lib/python3.10/fnmatch.py  |  7 KB  |  script  |  8a47ad23c243c6af
+stringrolled/gamedata.tar.gz > gamelib/__init__.py  |  0 bytes  |  script  |  e3b0c44298fc1c14
+stringrolled/gamedata.tar.gz > gamelib/edit.py  |  10 KB  |  script  |  4b145fa6d83faf47
+stringrolled/gamedata.tar.gz > gamelib/main.py  |  1 KB  |  script  |  959f2d8ca7d7b295
+stringrolled/gamedata.tar.gz > gamelib/menu.py  |  14 KB  |  script  |  201b4985d37a1579
+stringrolled/gamedata.tar.gz > gamelib/graph.py  |  6 KB  |  script  |  afb0c1cb5f560a8c
+stringrolled/gamedata.tar.gz > gamelib/data.py  |  633 bytes  |  script  |  89ec46b6b4a30e2b
+stringrolled/gamedata.tar.gz > gamelib/game.py  |  77 KB  |  script  |  62af8b25d6cae403
+stringrolled/gamedata.tar.gz > stringrolled.py  |  62 bytes  |  script  |  57c18755ec8ffa0f
+stringrolled/patches/glibc-compat.h  |  264 bytes  |  h  |  699f08cc0dc229fe

@@ -1,0 +1,15 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+breakhack/assets.pack  |  14.1 MB  |  archive of 171 files  |  733a93ef5ef5f9ab
+breakhack/breakhack.aarch64  |  1.4 MB  |  program, aarch64  |  18a9ed09804e347f
+breakhack/data.pack  |  13 KB  |  archive of 11 files  |  16851ec593273e35
+breakhack/data.pack > mapgen.lua  |  5 KB  |  lua  |  fe6f050ab0f18331
+breakhack/data.pack > maproombuilder.lua  |  17 KB  |  lua  |  39a6489605c8430a
+breakhack/data.pack > menumapgen.lua  |  670 bytes  |  lua  |  e2b73138d249d5c2
+breakhack/data.pack > monstergen.lua  |  13 KB  |  lua  |  028788e4cb495ab3
+breakhack/data.pack > trapgen.lua  |  2 KB  |  lua  |  cb82a8f34b3b0b88
+breakhack/data.pack > chestgen.lua  |  1 KB  |  lua  |  a1fe6ffd3330ea41
+breakhack/data.pack > layoutparser.lua  |  13 KB  |  lua  |  c13294916410ec16
+breakhack/data.pack > pitlayouts.dat  |  4 KB  |  dat  |  ae7b00ce28b550a5
+breakhack/data.pack > walllayouts.dat  |  1 KB  |  dat  |  b7f9fd9eb5a1eab8
+breakhack/data.pack > shoplayouts.dat  |  1 KB  |  dat  |  5d903159b2baccf0
+breakhack/data.pack > lockedroomlayouts.dat  |  1 KB  |  dat  |  47c2ae8e9256e6cc

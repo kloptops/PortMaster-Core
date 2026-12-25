@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+rednukem-WWII/conf/rednukem/rednukem.cfg.480  |  2 KB  |  480  |  3bbae54b2072655e
+rednukem-WWII/conf/rednukem/rednukem.cfg.480.2analogs  |  2 KB  |  2analogs  |  4539d1c5e3fc4aad
+rednukem-WWII/conf/rednukem/rednukem.cfg.640  |  2 KB  |  640  |  06b122aa9e9aa6af
+rednukem-WWII/conf/rednukem/rednukem.cfg.640.2analogs  |  2 KB  |  2analogs  |  cb259348d9e65e6b
+rednukem-WWII/gamedata/place your WW2GI.GRP and WW2GI.RTS and .CON files here  |  0 bytes  |  con files here  |  e3b0c44298fc1c14
+rednukem-WWII/lib/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+rednukem-WWII/lib/libatomic.so.1  |  30 KB  |  program, aarch64  |  c20e32ba1b22f3ed
+rednukem-WWII/lib/libogg.so.0  |  30 KB  |  program, aarch64  |  44490dd63c36d867
+rednukem-WWII/rednukem  |  2.2 MB  |  program, aarch64  |  18ae565cf6e4a8cd

@@ -1,0 +1,20 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+xga/game.zip  |  48.1 MB  |  archive of 1 file  |  8f66892488dc1e1e
+xga/game.zip > game.port  |  126.9 MB  |  archive of 139 files  |  1328778cf820fa7a
+xga/game.zip > game.port > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  3508fdf5ee5a9b1e
+xga/game.zip > game.port > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  ed4b8c8f8e07a9e8
+xga/game.zip > game.port > lib/arm64-v8a/libyoyo.so  |  6.4 MB  |  program, aarch64  |  371d54e3965f9a50
+xga/game.zip > game.port > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  2e83be42eda730ec
+xga/game.zip > game.port > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  dba37eaed921f95f
+xga/game.zip > game.port > lib/armeabi-v7a/libyoyo.so  |  5.7 MB  |  program, armhf  |  1ac19979fa72beed
+xga/game.zip > game.port > lib/x86/libc++_shared.so  |  1.0 MB  |  program, x86  |  f3fc6e90813a7881
+xga/game.zip > game.port > lib/x86/liboboe.so  |  234 KB  |  program, x86  |  55f1e8f9fad5a544
+xga/game.zip > game.port > lib/x86/libyoyo.so  |  6.4 MB  |  program, x86  |  8b811e0c51dff4fb
+xga/game.zip > game.port > lib/x86_64/libc++_shared.so  |  1.1 MB  |  program, x86_64  |  8bc8608b29022739
+xga/game.zip > game.port > lib/x86_64/liboboe.so  |  258 KB  |  program, x86_64  |  4f575c79c9e74063
+xga/game.zip > game.port > lib/x86_64/libyoyo.so  |  6.6 MB  |  program, x86_64  |  7379350b003f8b3f
+xga/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+xga/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+xga/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+xga/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+xga/licences/r2rPermission.png  |  92 KB  |  png  |  c450575c214e6769

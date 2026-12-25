@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+bnbtourn/bnbtourn.apk  |  7.1 MB  |  archive of 338 files  |  7b4467acaac7a506
+bnbtourn/bnbtourn.apk > lib/armeabi-v7a/libc++_shared.so  |  596 KB  |  program, armhf  |  4d48066957347b44
+bnbtourn/bnbtourn.apk > lib/armeabi-v7a/libyoyo.so  |  7.6 MB  |  program, armhf  |  ec08a533a3ba13cc
+bnbtourn/gamedata/game.droid  |  5.3 MB  |  droid  |  99ea4e0a4f8342eb
+bnbtourn/gamedata/splash.png  |  28 KB  |  png  |  60f32da92a38d4cf
+bnbtourn/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+bnbtourn/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+bnbtourn/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+bnbtourn/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f

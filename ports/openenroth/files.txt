@@ -1,0 +1,18 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+openenroth/OpenEnroth  |  251.4 MB  |  program, aarch64  |  b0af31b468c95cd9
+openenroth/libs.aarch64/libavcodec.so.61  |  12.3 MB  |  program, aarch64  |  8be2dc7464ead27a
+openenroth/libs.aarch64/libavformat.so.61  |  2.6 MB  |  program, aarch64  |  5f457437ff7e56eb
+openenroth/libs.aarch64/libavutil.so.59  |  835 KB  |  program, aarch64  |  85fa55d263e094a4
+openenroth/libs.aarch64/libdw.so.1  |  644 KB  |  program, aarch64  |  a4e01c4fef2554a8
+openenroth/libs.aarch64/libelf.so.1  |  130 KB  |  program, aarch64  |  5f3bc2af809b39c7
+openenroth/libs.aarch64/liblzma.so.5  |  142 KB  |  program, aarch64  |  310e963b9e7a0d66
+openenroth/libs.aarch64/libswresample.so.5  |  130 KB  |  program, aarch64  |  be5d3e9f84cb4e0a
+openenroth/libs.aarch64/libswscale.so.8  |  514 KB  |  program, aarch64  |  32d4fcea9f134905
+openenroth/licenses/LICENSE.innoextract  |  886 bytes  |  innoextract  |  7cd6f3bf0c83f2c3
+openenroth/licenses/LICENSE.openenroth  |  7 KB  |  openenroth  |  a5e6ce857b3a4c0d
+openenroth/pointer.pcx  |  551 bytes  |  pcx  |  9fe8a47338046fd4
+openenroth/tools/innoextract  |  579 KB  |  program, aarch64  |  ad24725b055fc417
+openenroth/tools/libs.aarch64/libboost_filesystem.so.1.83.0  |  130 KB  |  program, aarch64  |  4a7b727453767d9e
+openenroth/tools/libs.aarch64/libboost_iostreams.so.1.83.0  |  130 KB  |  program, aarch64  |  4f1defb60bdac86e
+openenroth/tools/libs.aarch64/libboost_program_options.so.1.83.0  |  258 KB  |  program, aarch64  |  f09053780410bc40
+openenroth/tools/libs.aarch64/liblzma.so.5  |  142 KB  |  program, aarch64  |  39295b2a71893ae0

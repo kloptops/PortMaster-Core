@@ -1,0 +1,77 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+counter-strike/cstrike/addons/yapb/bin/yapb_arm64.so  |  1.2 MB  |  program, aarch64  |  61bc94d13518ba9c
+counter-strike/cstrike/addons/yapb/data/graph/as_oilrig.graph  |  39 KB  |  graph  |  25bef284c03d1fc6
+counter-strike/cstrike/addons/yapb/data/graph/cs_747.graph  |  20 KB  |  graph  |  61127a2933cae5dc
+counter-strike/cstrike/addons/yapb/data/graph/cs_assault.graph  |  48 KB  |  graph  |  47d13ca014691ab8
+counter-strike/cstrike/addons/yapb/data/graph/cs_backalley.graph  |  21 KB  |  graph  |  56753faa95f818ed
+counter-strike/cstrike/addons/yapb/data/graph/cs_downed_cz.graph  |  31 KB  |  graph  |  cbea5f9c20b59f2e
+counter-strike/cstrike/addons/yapb/data/graph/cs_estate.graph  |  24 KB  |  graph  |  b0c6bd446778675d
+counter-strike/cstrike/addons/yapb/data/graph/cs_havana.graph  |  41 KB  |  graph  |  628686e9cdeea5a0
+counter-strike/cstrike/addons/yapb/data/graph/cs_havana_cz.graph  |  23 KB  |  graph  |  201d25f2a0042c74
+counter-strike/cstrike/addons/yapb/data/graph/cs_italy.graph  |  40 KB  |  graph  |  a6b66fc5b35bbe80
+counter-strike/cstrike/addons/yapb/data/graph/cs_italy_cz.graph  |  30 KB  |  graph  |  ff8bae2c3ea8dc52
+counter-strike/cstrike/addons/yapb/data/graph/cs_militia.graph  |  45 KB  |  graph  |  3634824e9d4a48f1
+counter-strike/cstrike/addons/yapb/data/graph/cs_militia_cz.graph  |  38 KB  |  graph  |  bd3d4d909e034b40
+counter-strike/cstrike/addons/yapb/data/graph/cs_office.graph  |  61 KB  |  graph  |  e9c936188fee916d
+counter-strike/cstrike/addons/yapb/data/graph/cs_office_cz.graph  |  32 KB  |  graph  |  663b8f6202fb9f73
+counter-strike/cstrike/addons/yapb/data/graph/cs_siege.graph  |  40 KB  |  graph  |  613af413bde2000f
+counter-strike/cstrike/addons/yapb/data/graph/de_airstrip.graph  |  49 KB  |  graph  |  7a3956de097a5b5f
+counter-strike/cstrike/addons/yapb/data/graph/de_airstrip_cz.graph  |  40 KB  |  graph  |  3338ba0f70d4deaa
+counter-strike/cstrike/addons/yapb/data/graph/de_aztec.graph  |  51 KB  |  graph  |  2c71376f2d471ebc
+counter-strike/cstrike/addons/yapb/data/graph/de_aztec_cz.graph  |  46 KB  |  graph  |  b1e998961b96c6cb
+counter-strike/cstrike/addons/yapb/data/graph/de_cbble.graph  |  55 KB  |  graph  |  73d718582d778f7b
+counter-strike/cstrike/addons/yapb/data/graph/de_cbble_cz.graph  |  52 KB  |  graph  |  b74f763adba2e5f2
+counter-strike/cstrike/addons/yapb/data/graph/de_chateau.graph  |  24 KB  |  graph  |  f75923a01e854772
+counter-strike/cstrike/addons/yapb/data/graph/de_chateau_cz.graph  |  35 KB  |  graph  |  743aa844113ff504
+counter-strike/cstrike/addons/yapb/data/graph/de_corruption_cz.graph  |  22 KB  |  graph  |  9d95fec4d2ae4327
+counter-strike/cstrike/addons/yapb/data/graph/de_dust.graph  |  53 KB  |  graph  |  e1a8dd8023eb0749
+counter-strike/cstrike/addons/yapb/data/graph/de_dust2.graph  |  63 KB  |  graph  |  215f7fa0a08c55c9
+counter-strike/cstrike/addons/yapb/data/graph/de_dust2_cz.graph  |  47 KB  |  graph  |  ec6d3f67beabc56c
+counter-strike/cstrike/addons/yapb/data/graph/de_dust_cz.graph  |  49 KB  |  graph  |  1c9680424744bdaa
+counter-strike/cstrike/addons/yapb/data/graph/de_fastline_cz.graph  |  34 KB  |  graph  |  1b1ed78bd1f5a760
+counter-strike/cstrike/addons/yapb/data/graph/de_inferno.graph  |  45 KB  |  graph  |  f4c71927bcc8ef12
+counter-strike/cstrike/addons/yapb/data/graph/de_inferno_cz.graph  |  43 KB  |  graph  |  42f2cb8ceb618114
+counter-strike/cstrike/addons/yapb/data/graph/de_nuke.graph  |  61 KB  |  graph  |  bb6da7451bd140ef
+counter-strike/cstrike/addons/yapb/data/graph/de_piranesi.graph  |  39 KB  |  graph  |  db1e43a720bd0390
+counter-strike/cstrike/addons/yapb/data/graph/de_piranesi_cz.graph  |  39 KB  |  graph  |  db1e43a720bd0390
+counter-strike/cstrike/addons/yapb/data/graph/de_prodigy.graph  |  35 KB  |  graph  |  5751f0c72899487c
+counter-strike/cstrike/addons/yapb/data/graph/de_prodigy_cz.graph  |  31 KB  |  graph  |  95c0be8a0505b1f3
+counter-strike/cstrike/addons/yapb/data/graph/de_sienna_cz.graph  |  24 KB  |  graph  |  791272ed443aa584
+counter-strike/cstrike/addons/yapb/data/graph/de_stadium_cz.graph  |  34 KB  |  graph  |  7695d62a3c7f6e3d
+counter-strike/cstrike/addons/yapb/data/graph/de_storm.graph  |  38 KB  |  graph  |  c7f2e5f610ac3b57
+counter-strike/cstrike/addons/yapb/data/graph/de_survivor.graph  |  59 KB  |  graph  |  1fce6cfcee22857e
+counter-strike/cstrike/addons/yapb/data/graph/de_tides_cz.graph  |  22 KB  |  graph  |  519031129ca38050
+counter-strike/cstrike/addons/yapb/data/graph/de_torn.graph  |  54 KB  |  graph  |  9f43020201ebbffd
+counter-strike/cstrike/addons/yapb/data/graph/de_torn_cz.graph  |  57 KB  |  graph  |  24ff41106d07a360
+counter-strike/cstrike/addons/yapb/data/graph/de_train.graph  |  60 KB  |  graph  |  afec48acabd7f94d
+counter-strike/cstrike/addons/yapb/data/graph/de_truth_cz.graph  |  27 KB  |  graph  |  80b6ebbceadef190
+counter-strike/cstrike/addons/yapb/data/graph/de_vertigo.graph  |  46 KB  |  graph  |  9df62aa8eea26023
+counter-strike/cstrike/addons/yapb/data/graph/de_vostok_cz.graph  |  35 KB  |  graph  |  369d9b162748c534
+counter-strike/cstrike/addons/yapb/data/graph/tr_1.graph  |  7 KB  |  graph  |  0166e1a5f140ffa5
+counter-strike/cstrike/addons/yapb/data/graph/tr_3.graph  |  14 KB  |  graph  |  b2bca03881c3aa2c
+counter-strike/cstrike/addons/yapb/data/train/cs_backalley.pmx  |  531 KB  |  pmx  |  e39b55612793b8c8
+counter-strike/cstrike/addons/yapb/data/train/cs_backalley.prc  |  150 bytes  |  prc  |  1a78846848fecb28
+counter-strike/cstrike/addons/yapb/data/train/cs_backalley.vis  |  11 KB  |  vis  |  2854ac19de193d03
+counter-strike/cstrike/addons/yapb/data/train/cs_estate.pmx  |  591 KB  |  pmx  |  667e41d17388a6e2
+counter-strike/cstrike/addons/yapb/data/train/cs_estate.prc  |  145 bytes  |  prc  |  12f3774122f3acca
+counter-strike/cstrike/addons/yapb/data/train/cs_office.prc  |  43 bytes  |  prc  |  8b1bb6767d707ead
+counter-strike/cstrike/addons/yapb/data/train/de_vertigo.pmx  |  2.1 MB  |  pmx  |  2fb8f12fc0a6849d
+counter-strike/cstrike/addons/yapb/data/train/tr_1.pmx  |  41 KB  |  pmx  |  df51eb959612980f
+counter-strike/cstrike/addons/yapb/data/train/tr_1.prc  |  128 bytes  |  prc  |  88523fdd98968475
+counter-strike/cstrike/addons/yapb/data/train/tr_1.vis  |  4 KB  |  vis  |  9d66c4fe1e0f7451
+counter-strike/cstrike/addons/yapb/data/train/tr_3.pmx  |  269 KB  |  pmx  |  40f14408a3b556c6
+counter-strike/cstrike/addons/yapb/data/train/tr_3.vis  |  9 KB  |  vis  |  943a11929a629884
+counter-strike/cstrike/cl_dlls/client_arm64.so  |  983 KB  |  program, aarch64  |  74dcb1ffbfd85d8c
+counter-strike/cstrike/dlls/cs_arm64.so  |  3.2 MB  |  program, aarch64  |  47265564fdbe3f86
+counter-strike/cstrike/extras.pk3  |  1.4 MB  |  archive of 118 files  |  24e3d0ba54a0e4b0
+counter-strike/cstrike/liblist.gam  |  376 bytes  |  gam  |  4f56871058438f4b
+counter-strike/gfx/fonts/FiraSans-Regular.ttf  |  394 KB  |  ttf  |  a389cef71891df12
+counter-strike/gfx/fonts/tahoma.ttf  |  342 KB  |  ttf  |  e5b0af421ea2bfbc
+counter-strike/libs.aarch64/filesystem_stdio.so  |  887 KB  |  program, aarch64  |  7da355e2a65434c6
+counter-strike/libs.aarch64/libmenu.so  |  823 KB  |  program, aarch64  |  523c16b6b6762e1b
+counter-strike/libs.aarch64/libref_gl.so  |  2.3 MB  |  program, aarch64  |  a634924c9f6d5027
+counter-strike/libs.aarch64/libref_gl4es.so  |  9.2 MB  |  program, aarch64  |  b98ef188fd8b823a
+counter-strike/libs.aarch64/libref_gles2.so  |  2.2 MB  |  program, aarch64  |  5aacc8e301cec768
+counter-strike/libs.aarch64/libref_soft.so  |  1.7 MB  |  program, aarch64  |  bad560d4402e42c0
+counter-strike/libs.aarch64/libxash.so  |  15.2 MB  |  program, aarch64  |  890c5e17fa358ec1
+counter-strike/xash3d.aarch64  |  30 KB  |  program, aarch64  |  5905d9f2f4db90f0

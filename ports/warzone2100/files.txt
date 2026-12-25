@@ -1,0 +1,212 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+warzone2100/conf/sequences.wz  |  323.5 MB  |  archive of 181 files  |  b3ef15e6effc2540
+warzone2100/game/bin/warzone2100  |  15.4 MB  |  program, aarch64  |  dfa809a58e0f179f
+warzone2100/game/share/applications/net.wz2100.warzone2100.desktop  |  2 KB  |  desktop  |  5c64393b5adb7690
+warzone2100/game/share/doc/warzone2100/COPYING.NONGPL  |  6 KB  |  nongpl  |  a8d88276aa5809da
+warzone2100/game/share/doc/warzone2100/COPYING.README  |  4 KB  |  readme  |  3f0ff94d5e06172b
+warzone2100/game/share/doc/warzone2100/ChangeLog  |  426 KB  |  data  |  9231a5533ce4af76
+warzone2100/game/share/doc/warzone2100/ScriptingManual.htm  |  201 KB  |  htm  |  9e1ba7d6a8b456f3
+warzone2100/game/share/doc/warzone2100/docbook-xsl.css  |  5 KB  |  css  |  de59d83d65c7b964
+warzone2100/game/share/doc/warzone2100/hosting/linux_scripts/wz2100host_sample.service  |  289 bytes  |  service  |  b61390e7ed61ee1f
+warzone2100/game/share/doc/warzone2100/images/artillery-far-away.jpg  |  42 KB  |  jpg  |  61790a39b1e6423b
+warzone2100/game/share/doc/warzone2100/images/artillery-sensor.jpg  |  49 KB  |  jpg  |  3bef8b4c0af5b931
+warzone2100/game/share/doc/warzone2100/images/attackrange.jpg  |  5 KB  |  jpg  |  9998082a3d67a84f
+warzone2100/game/share/doc/warzone2100/images/awaymission.jpg  |  55 KB  |  jpg  |  32f4257323326a4b
+warzone2100/game/share/doc/warzone2100/images/building-select.jpg  |  53 KB  |  jpg  |  f86c3eb6b1dbe217
+warzone2100/game/share/doc/warzone2100/images/building.jpg  |  51 KB  |  jpg  |  9a4ccd70c331aae6
+warzone2100/game/share/doc/warzone2100/images/cb-sensor-vtol.png  |  2 KB  |  png  |  5f960ae633503cdf
+warzone2100/game/share/doc/warzone2100/images/cb-sensor.png  |  2 KB  |  png  |  529805980216f026
+warzone2100/game/share/doc/warzone2100/images/cheapweapon.png  |  2 KB  |  png  |  6ac199097c839b9a
+warzone2100/game/share/doc/warzone2100/images/commander-factory-assignment.jpg  |  6 KB  |  jpg  |  879a2eb244a99219
+warzone2100/game/share/doc/warzone2100/images/commander-panel.jpg  |  66 KB  |  jpg  |  d62b4a80d1fc2cdf
+warzone2100/game/share/doc/warzone2100/images/commander.png  |  1 KB  |  png  |  7ade402bcb1c7319
+warzone2100/game/share/doc/warzone2100/images/commandpanel.png  |  13 KB  |  png  |  e09f3a30e4118f02
+warzone2100/game/share/doc/warzone2100/images/design-bars.jpg  |  22 KB  |  jpg  |  de9a88acc3ff61cd
+warzone2100/game/share/doc/warzone2100/images/design-more.png  |  46 KB  |  png  |  51d08e1d1527edce
+warzone2100/game/share/doc/warzone2100/images/design-screen.jpg  |  32 KB  |  jpg  |  a942fae3e66d1b97
+warzone2100/game/share/doc/warzone2100/images/design-unit.jpg  |  14 KB  |  jpg  |  b220d7b186e20772
+warzone2100/game/share/doc/warzone2100/images/design.jpg  |  12 KB  |  jpg  |  a70230adcfb36afa
+warzone2100/game/share/doc/warzone2100/images/expensiveweapon.png  |  2 KB  |  png  |  1087a97178a4ae31
+warzone2100/game/share/doc/warzone2100/images/firing.jpg  |  5 KB  |  jpg  |  fe58933eb825ff89
+warzone2100/game/share/doc/warzone2100/images/hq.png  |  2 KB  |  png  |  7f5fc56bf8a71382
+warzone2100/game/share/doc/warzone2100/images/indirect-fire-support.jpg  |  4 KB  |  jpg  |  689db42213aa9eea
+warzone2100/game/share/doc/warzone2100/images/intelligencedisplay.jpg  |  46 KB  |  jpg  |  45c2653ef4e26fb5
+warzone2100/game/share/doc/warzone2100/images/interface.jpg  |  116 KB  |  jpg  |  4cfc7f541fe0635c
+warzone2100/game/share/doc/warzone2100/images/logo.png  |  230 KB  |  png  |  9bc3ab7d22e08cbf
+warzone2100/game/share/doc/warzone2100/images/manufacture-select.jpg  |  45 KB  |  jpg  |  254be3c1dd7507e8
+warzone2100/game/share/doc/warzone2100/images/manufacture.jpg  |  45 KB  |  jpg  |  ec89f13e54967667
+warzone2100/game/share/doc/warzone2100/images/minimap.jpg  |  31 KB  |  jpg  |  e0a20b7a4402d1b8
+warzone2100/game/share/doc/warzone2100/images/movement.jpg  |  6 KB  |  jpg  |  68a47711329684b8
+warzone2100/game/share/doc/warzone2100/images/oilresource.jpg  |  16 KB  |  jpg  |  d3d8b3840bda09d2
+warzone2100/game/share/doc/warzone2100/images/powerbar.jpg  |  23 KB  |  jpg  |  0136e4797e802e64
+warzone2100/game/share/doc/warzone2100/images/powerupgrade.png  |  2 KB  |  png  |  3d6ba3cb16955d34
+warzone2100/game/share/doc/warzone2100/images/rallypoints.jpg  |  28 KB  |  jpg  |  2b754c513ae7178d
+warzone2100/game/share/doc/warzone2100/images/recycling.jpg  |  4 KB  |  jpg  |  bc598c8105a010da
+warzone2100/game/share/doc/warzone2100/images/research-select.jpg  |  44 KB  |  jpg  |  73e4d921dcb6566a
+warzone2100/game/share/doc/warzone2100/images/research.jpg  |  45 KB  |  jpg  |  c28abe644ad72d9a
+warzone2100/game/share/doc/warzone2100/images/retreatthreshold.jpg  |  5 KB  |  jpg  |  86895ae5dad2fcca
+warzone2100/game/share/doc/warzone2100/images/return.jpg  |  5 KB  |  jpg  |  234e13b65193801d
+warzone2100/game/share/doc/warzone2100/images/satellite-uplink.png  |  2 KB  |  png  |  dbec9e3196181b58
+warzone2100/game/share/doc/warzone2100/images/sensor-tower.png  |  2 KB  |  png  |  2806c41464a05063
+warzone2100/game/share/doc/warzone2100/images/sensor.png  |  1 KB  |  png  |  1669cfaddce7e71c
+warzone2100/game/share/doc/warzone2100/images/transport.jpg  |  62 KB  |  jpg  |  e5aed0d03d2394ae
+warzone2100/game/share/doc/warzone2100/images/unitordersmenu.jpg  |  64 KB  |  jpg  |  86b7d0d9bd81bc51
+warzone2100/game/share/doc/warzone2100/images/wss.png  |  2 KB  |  png  |  292b21098aa45d86
+warzone2100/game/share/doc/warzone2100/images/www.png  |  687 bytes  |  png  |  5eedfc95a628ae69
+warzone2100/game/share/doc/warzone2100/quickstartguide.html  |  104 KB  |  html  |  6a2c4ed3476fca6e
+warzone2100/game/share/doc/warzone2100/warzone2100.6.html  |  35 KB  |  html  |  8885c6b2d55fa0e1
+warzone2100/game/share/icons/net.wz2100.warzone2100.png  |  35 KB  |  png  |  ccee2855764f0c5d
+warzone2100/game/share/locale/ar_SA/LC_MESSAGES/warzone2100.mo  |  301 KB  |  mo  |  7e616b9e0c68a283
+warzone2100/game/share/locale/bg_BG/LC_MESSAGES/warzone2100.mo  |  105 KB  |  mo  |  1fe5a01cacef8528
+warzone2100/game/share/locale/ca_ES/LC_MESSAGES/warzone2100.mo  |  318 KB  |  mo  |  c77f2d299071cb5e
+warzone2100/game/share/locale/ca_ES/LC_MESSAGES/warzone2100_guide.mo  |  48 KB  |  mo  |  1ebb8b1e48807447
+warzone2100/game/share/locale/cs/LC_MESSAGES/warzone2100.mo  |  61 KB  |  mo  |  f75cdc7ba878aa08
+warzone2100/game/share/locale/cs/LC_MESSAGES/warzone2100_guide.mo  |  47 KB  |  mo  |  9773c2670573b372
+warzone2100/game/share/locale/da/LC_MESSAGES/warzone2100.mo  |  46 KB  |  mo  |  80e4063a62bd5436
+warzone2100/game/share/locale/de/LC_MESSAGES/warzone2100.mo  |  306 KB  |  mo  |  43d31370aa0e6e2c
+warzone2100/game/share/locale/de/LC_MESSAGES/warzone2100_guide.mo  |  915 bytes  |  mo  |  de2ed452512757fb
+warzone2100/game/share/locale/el/LC_MESSAGES/warzone2100.mo  |  337 KB  |  mo  |  2fa6e0d14c09ca87
+warzone2100/game/share/locale/en_GB/LC_MESSAGES/warzone2100.mo  |  20 KB  |  mo  |  ca7e8dd0759a7852
+warzone2100/game/share/locale/eo/LC_MESSAGES/warzone2100.mo  |  2 KB  |  mo  |  5753a4e47d3afcf9
+warzone2100/game/share/locale/es/LC_MESSAGES/warzone2100.mo  |  308 KB  |  mo  |  9857549670958c5e
+warzone2100/game/share/locale/es/LC_MESSAGES/warzone2100_guide.mo  |  5 KB  |  mo  |  7ed5337567090ae5
+warzone2100/game/share/locale/et_EE/LC_MESSAGES/warzone2100.mo  |  184 KB  |  mo  |  c10860720655e08f
+warzone2100/game/share/locale/fa_IR/LC_MESSAGES/warzone2100.mo  |  5 KB  |  mo  |  98c549bac2614b22
+warzone2100/game/share/locale/fi/LC_MESSAGES/warzone2100.mo  |  14 KB  |  mo  |  5d74a2316f9b200d
+warzone2100/game/share/locale/fr/LC_MESSAGES/warzone2100.mo  |  351 KB  |  mo  |  dda714f7589f95a0
+warzone2100/game/share/locale/fr/LC_MESSAGES/warzone2100_guide.mo  |  72 KB  |  mo  |  c308da4f55c9a417
+warzone2100/game/share/locale/fy/LC_MESSAGES/warzone2100.mo  |  9 KB  |  mo  |  f7932abc3fac4870
+warzone2100/game/share/locale/ga/LC_MESSAGES/warzone2100.mo  |  2 KB  |  mo  |  e9bbf7f8dd537a85
+warzone2100/game/share/locale/he_IL/LC_MESSAGES/warzone2100.mo  |  47 KB  |  mo  |  2aa3fa3a27f15f9b
+warzone2100/game/share/locale/hr/LC_MESSAGES/warzone2100.mo  |  129 KB  |  mo  |  abba634fd30503d5
+warzone2100/game/share/locale/hu/LC_MESSAGES/warzone2100.mo  |  320 KB  |  mo  |  bc675a870a276fe0
+warzone2100/game/share/locale/hu/LC_MESSAGES/warzone2100_guide.mo  |  2 KB  |  mo  |  79b175c7d63ed6a5
+warzone2100/game/share/locale/id/LC_MESSAGES/warzone2100.mo  |  285 KB  |  mo  |  724a7be48ae618ec
+warzone2100/game/share/locale/it/LC_MESSAGES/warzone2100.mo  |  316 KB  |  mo  |  de99e39869d49af7
+warzone2100/game/share/locale/it/LC_MESSAGES/warzone2100_guide.mo  |  4 KB  |  mo  |  157f14a6c8f160e4
+warzone2100/game/share/locale/ja_JP/LC_MESSAGES/warzone2100.mo  |  324 KB  |  mo  |  199de8d254ff07dc
+warzone2100/game/share/locale/ja_JP/LC_MESSAGES/warzone2100_guide.mo  |  34 KB  |  mo  |  b56f403d7b9de2ac
+warzone2100/game/share/locale/ko/LC_MESSAGES/warzone2100.mo  |  254 KB  |  mo  |  aaaadb1ab67e8b4b
+warzone2100/game/share/locale/la/LC_MESSAGES/warzone2100.mo  |  5 KB  |  mo  |  2665a2b546aee8d8
+warzone2100/game/share/locale/lt/LC_MESSAGES/warzone2100.mo  |  4 KB  |  mo  |  842a5ff2042a2b20
+warzone2100/game/share/locale/my_MM/LC_MESSAGES/warzone2100.mo  |  631 bytes  |  mo  |  03fda2c3c5e39ce4
+warzone2100/game/share/locale/nb/LC_MESSAGES/warzone2100.mo  |  42 KB  |  mo  |  1af7e89d1cb9a7f4
+warzone2100/game/share/locale/nl/LC_MESSAGES/warzone2100.mo  |  221 KB  |  mo  |  653c1ae87fd00994
+warzone2100/game/share/locale/nl/LC_MESSAGES/warzone2100_guide.mo  |  11 KB  |  mo  |  5c84dd5eecd199d9
+warzone2100/game/share/locale/pl/LC_MESSAGES/warzone2100.mo  |  249 KB  |  mo  |  b443cc6ca1bd73b4
+warzone2100/game/share/locale/pl/LC_MESSAGES/warzone2100_guide.mo  |  968 bytes  |  mo  |  4cf2d4a806bbee08
+warzone2100/game/share/locale/pt/LC_MESSAGES/warzone2100.mo  |  285 KB  |  mo  |  13cb54f20183b3e6
+warzone2100/game/share/locale/pt_BR/LC_MESSAGES/warzone2100.mo  |  311 KB  |  mo  |  12e2b7f13b90f10a
+warzone2100/game/share/locale/pt_BR/LC_MESSAGES/warzone2100_guide.mo  |  49 KB  |  mo  |  6ebdc36d404ccd10
+warzone2100/game/share/locale/ro/LC_MESSAGES/warzone2100.mo  |  232 KB  |  mo  |  7771433fb26b0f8a
+warzone2100/game/share/locale/ru/LC_MESSAGES/warzone2100.mo  |  425 KB  |  mo  |  3439785ff3c29d8b
+warzone2100/game/share/locale/ru/LC_MESSAGES/warzone2100_guide.mo  |  67 KB  |  mo  |  d1907d7ec20ba3c0
+warzone2100/game/share/locale/sk/LC_MESSAGES/warzone2100.mo  |  72 KB  |  mo  |  14c6fdf2b9b52376
+warzone2100/game/share/locale/sl/LC_MESSAGES/warzone2100.mo  |  237 KB  |  mo  |  f726301c0e0aa67d
+warzone2100/game/share/locale/tr/LC_MESSAGES/warzone2100.mo  |  292 KB  |  mo  |  8ad5e0eccd932ad6
+warzone2100/game/share/locale/tr/LC_MESSAGES/warzone2100_guide.mo  |  12 KB  |  mo  |  56faec778369ae77
+warzone2100/game/share/locale/tt_RU/LC_MESSAGES/warzone2100.mo  |  7 KB  |  mo  |  20f17fe2ec852052
+warzone2100/game/share/locale/uk_UA/LC_MESSAGES/warzone2100.mo  |  372 KB  |  mo  |  c1489c322b414d77
+warzone2100/game/share/locale/zh_CN/LC_MESSAGES/warzone2100.mo  |  300 KB  |  mo  |  5aeff4ef1e3266a4
+warzone2100/game/share/locale/zh_CN/LC_MESSAGES/warzone2100_guide.mo  |  42 KB  |  mo  |  5bdeb9537ff637ed
+warzone2100/game/share/locale/zh_TW/LC_MESSAGES/warzone2100.mo  |  287 KB  |  mo  |  a03acb23479f5f0b
+warzone2100/game/share/locale/zh_TW/LC_MESSAGES/warzone2100_guide.mo  |  2 KB  |  mo  |  72a3b8aaa5a21e3f
+warzone2100/game/share/man/man6/warzone2100.6.gz  |  2 KB  |  archive of 1 file  |  aecb19ea4af5e4a5
+warzone2100/game/share/man/man6/warzone2100.6.gz > warzone2100.6  |  4 KB  |  6  |  fafecf4b65d9b668
+warzone2100/game/share/warzone2100/base.wz  |  233.1 MB  |  archive of 3191 files  |  43a3e52507312de5
+warzone2100/game/share/warzone2100/fonts/DejaVuSans-Bold.ttf  |  689 KB  |  ttf  |  e6476c1b80502924
+warzone2100/game/share/warzone2100/fonts/DejaVuSans.ttf  |  739 KB  |  ttf  |  7da195a74c55bef9
+warzone2100/game/share/warzone2100/fonts/NotoSansCJK-VF.otf.ttc  |  31.2 MB  |  ttc  |  d3d8256cdec8dbcb
+warzone2100/game/share/warzone2100/mods/campaign/fractured_kingdom.wz  |  14.0 MB  |  archive of 254 files  |  096e57b2d69bab98
+warzone2100/game/share/warzone2100/mods/campaign/reclamation.wz  |  5.8 MB  |  archive of 317 files  |  439728290c001dd8
+warzone2100/game/share/warzone2100/mods/campaign/wz2100_camclassic.wz  |  37 KB  |  archive of 12 files  |  5904aa262471af73
+warzone2100/game/share/warzone2100/mods/campaign/wz2100_camclassic.wz > mod-info.json  |  3 KB  |  json  |  e5b576af3f39836c
+warzone2100/game/share/warzone2100/mods/campaign/wz2100_camclassic.wz > stats/templates.json  |  33 KB  |  json  |  b1d62c62d07bb285
+warzone2100/game/share/warzone2100/mods/campaign/wz2100_camclassic.wz > stats/structure.json  |  53 KB  |  json  |  124b210a4680caa5
+warzone2100/game/share/warzone2100/mods/campaign/wz2100_camclassic.wz > stats/weapons.json  |  79 KB  |  json  |  0df8226e858fe45d
+warzone2100/game/share/warzone2100/mods/campaign/wz2100_camclassic.wz > stats/propulsion.json  |  5 KB  |  json  |  ec8ebeaa3679178a
+warzone2100/game/share/warzone2100/mods/campaign/wz2100_camclassic.wz > stats/structuremodifier.json  |  506 bytes  |  json  |  39fda21e5719da5c
+warzone2100/game/share/warzone2100/mods/campaign/wz2100_camclassic.wz > stats/body.json  |  21 KB  |  json  |  8a189caf666a4509
+warzone2100/game/share/warzone2100/mods/campaign/wz2100_camclassic.wz > stats/repair.json  |  547 bytes  |  json  |  2b403d2f403bac8e
+warzone2100/game/share/warzone2100/mods/campaign/wz2100_camclassic.wz > stats/weaponmodifier.json  |  880 bytes  |  json  |  0408408acca3c479
+warzone2100/game/share/warzone2100/mods/campaign/wz2100_camclassic.wz > stats/brain.json  |  655 bytes  |  json  |  cc7457e1858ded89
+warzone2100/game/share/warzone2100/mods/campaign/wz2100_camclassic.wz > stats/research.json  |  210 KB  |  json  |  85e2876ed261b70c
+warzone2100/game/share/warzone2100/mods/campaign/wz2100_camclassic.wz > stats/construction.json  |  389 bytes  |  json  |  e101abd5e33d0ff0
+warzone2100/game/share/warzone2100/mp.wz  |  9.5 MB  |  archive of 542 files  |  c1998685e7eeecad
+warzone2100/game/share/warzone2100/music/albums/aftermath_soundtrack/albumcover.png  |  89 KB  |  png  |  4f618a0696c1a047
+warzone2100/game/share/warzone2100/music/albums/aftermath_soundtrack/menu_enhanced.opus  |  3.6 MB  |  opus  |  a9d5cb75073ec1e3
+warzone2100/game/share/warzone2100/music/albums/aftermath_soundtrack/track17.opus  |  2.7 MB  |  opus  |  878f44ac1bcce058
+warzone2100/game/share/warzone2100/music/albums/aftermath_soundtrack/track18.opus  |  3.5 MB  |  opus  |  9c4d6ab6294e050d
+warzone2100/game/share/warzone2100/music/albums/aftermath_soundtrack/track19.opus  |  2.0 MB  |  opus  |  cf7e609fc7d21cc1
+warzone2100/game/share/warzone2100/music/albums/aftermath_soundtrack/track20.opus  |  3.3 MB  |  opus  |  14022d68a5805033
+warzone2100/game/share/warzone2100/music/albums/aftermath_soundtrack/track21.opus  |  3.6 MB  |  opus  |  30c7066e4031a594
+warzone2100/game/share/warzone2100/music/albums/aftermath_soundtrack/track22.opus  |  3.4 MB  |  opus  |  084c5266bf80ce8a
+warzone2100/game/share/warzone2100/music/albums/aftermath_soundtrack/track23.opus  |  4.2 MB  |  opus  |  3275e1a81b01e968
+warzone2100/game/share/warzone2100/music/albums/aftermath_soundtrack/track24.opus  |  3.1 MB  |  opus  |  aa00d6ea7799b61f
+warzone2100/game/share/warzone2100/music/albums/aftermath_soundtrack/track25.opus  |  3.3 MB  |  opus  |  c451881f63c1ef57
+warzone2100/game/share/warzone2100/music/albums/aftermath_soundtrack/track26.opus  |  4.8 MB  |  opus  |  1c2a5b3c29e293a0
+warzone2100/game/share/warzone2100/music/albums/aftermath_soundtrack/track27.opus  |  2.4 MB  |  opus  |  27dcc84dd541d1c6
+warzone2100/game/share/warzone2100/music/albums/aftermath_soundtrack/track3_enhanced.opus  |  1.7 MB  |  opus  |  a8837fe39a36cc1f
+warzone2100/game/share/warzone2100/music/albums/legacy_soundtrack/albumcover.png  |  85 KB  |  png  |  4f772f8b9dd699f1
+warzone2100/game/share/warzone2100/music/albums/legacy_soundtrack/track10.opus  |  4.2 MB  |  opus  |  0bc55937502b6d89
+warzone2100/game/share/warzone2100/music/albums/legacy_soundtrack/track11.opus  |  2.2 MB  |  opus  |  93ff9b979ce023b4
+warzone2100/game/share/warzone2100/music/albums/legacy_soundtrack/track12.opus  |  2.3 MB  |  opus  |  776d3c0ee0bb0f4f
+warzone2100/game/share/warzone2100/music/albums/legacy_soundtrack/track13.opus  |  2.4 MB  |  opus  |  b65dd40908de8aa1
+warzone2100/game/share/warzone2100/music/albums/legacy_soundtrack/track14.opus  |  2.1 MB  |  opus  |  61ffe9d2e1ff8bc0
+warzone2100/game/share/warzone2100/music/albums/legacy_soundtrack/track15.opus  |  2.0 MB  |  opus  |  a13c23162a7b5426
+warzone2100/game/share/warzone2100/music/albums/legacy_soundtrack/track16.opus  |  2.8 MB  |  opus  |  eb14c9e9da334680
+warzone2100/game/share/warzone2100/music/albums/legacy_soundtrack/track4.opus  |  3.7 MB  |  opus  |  0ad2dbd5c0bfbff0
+warzone2100/game/share/warzone2100/music/albums/legacy_soundtrack/track5.opus  |  2.3 MB  |  opus  |  67637923ba732c86
+warzone2100/game/share/warzone2100/music/albums/legacy_soundtrack/track6.opus  |  1.8 MB  |  opus  |  cff41a827be0b00d
+warzone2100/game/share/warzone2100/music/albums/legacy_soundtrack/track7.opus  |  2.7 MB  |  opus  |  95d8ba6409cfb8d9
+warzone2100/game/share/warzone2100/music/albums/legacy_soundtrack/track8.opus  |  2.3 MB  |  opus  |  2faff0ef1f4c937b
+warzone2100/game/share/warzone2100/music/albums/legacy_soundtrack/track9.opus  |  2.8 MB  |  opus  |  d4e80979f131556d
+warzone2100/game/share/warzone2100/music/albums/original_soundtrack/albumcover.png  |  62 KB  |  png  |  bd2ab14b8e980429
+warzone2100/game/share/warzone2100/music/albums/original_soundtrack/track1.opus  |  2.3 MB  |  opus  |  8d5ad61a36a7cc2f
+warzone2100/game/share/warzone2100/music/albums/original_soundtrack/track2.opus  |  2.8 MB  |  opus  |  512ac3c83ed53a66
+warzone2100/game/share/warzone2100/music/albums/original_soundtrack/track3.opus  |  1.7 MB  |  opus  |  54d3c08027c06e94
+warzone2100/game/share/warzone2100/music/menu.opus  |  1.1 MB  |  opus  |  8ddd2c78405a0c3d
+warzone2100/game/share/warzone2100/terrain_overrides/classic.wz  |  836 KB  |  archive of 245 files  |  410e00942fb24207
+warzone2100/game/share/warzone2100/terrain_overrides/high.wz  |  190.0 MB  |  archive of 590 files  |  c23cb3d95ad6185a
+warzone2100/libs.aarch64/libasn1.so.8  |  597 KB  |  program, aarch64  |  abb8a846b142ce64
+warzone2100/libs.aarch64/libbrotlicommon.so.1  |  130 KB  |  program, aarch64  |  5f23fdbe6de8f67e
+warzone2100/libs.aarch64/libbrotlidec.so.1  |  42 KB  |  program, aarch64  |  9c34295aa778cc22
+warzone2100/libs.aarch64/libcrypt.so.1  |  194 KB  |  program, aarch64  |  be793443aec05058
+warzone2100/libs.aarch64/libcurl-gnutls.so.4  |  522 KB  |  program, aarch64  |  5a4948a3e284ac57
+warzone2100/libs.aarch64/libgssapi.so.3  |  251 KB  |  program, aarch64  |  2535d001659e128b
+warzone2100/libs.aarch64/libhcrypto.so.4  |  216 KB  |  program, aarch64  |  2024eb349a81cdc3
+warzone2100/libs.aarch64/libheimbase.so.1  |  59 KB  |  program, aarch64  |  a8d7ba3c1ae8a105
+warzone2100/libs.aarch64/libheimntlm.so.0  |  38 KB  |  program, aarch64  |  e8b3b1dd4369834e
+warzone2100/libs.aarch64/libhogweed.so.5  |  215 KB  |  program, aarch64  |  65c63b864a1ddde3
+warzone2100/libs.aarch64/libhx509.so.5  |  293 KB  |  program, aarch64  |  883f6b8ca69454c3
+warzone2100/libs.aarch64/libkrb5.so.26  |  559 KB  |  program, aarch64  |  939788a5aea0e4b8
+warzone2100/libs.aarch64/liblber-2.4.so.2  |  58 KB  |  program, aarch64  |  56000e78ae9e0856
+warzone2100/libs.aarch64/libldap_r-2.4.so.2  |  319 KB  |  program, aarch64  |  82990c47b08de8fa
+warzone2100/libs.aarch64/libnettle.so.7  |  214 KB  |  program, aarch64  |  b4069eee3350923f
+warzone2100/libs.aarch64/libphysfs.so.1  |  150 KB  |  program, aarch64  |  ce5695c3102ab10d
+warzone2100/libs.aarch64/libprotobuf.so.17  |  2.7 MB  |  program, aarch64  |  14951c5094102f2a
+warzone2100/libs.aarch64/libpsl.so.5  |  66 KB  |  program, aarch64  |  ebe03d65472de990
+warzone2100/libs.aarch64/libroken.so.18  |  87 KB  |  program, aarch64  |  c5c8068ab438b590
+warzone2100/libs.aarch64/librtmp.so.1  |  111 KB  |  program, aarch64  |  153ae61aa8704658
+warzone2100/libs.aarch64/libsasl2.so.2  |  107 KB  |  program, aarch64  |  da44196982403f70
+warzone2100/libs.aarch64/libsodium.so.23  |  222 KB  |  program, aarch64  |  c31e9eacaeb97868
+warzone2100/libs.aarch64/libssh.so.4  |  423 KB  |  program, aarch64  |  6dc155ae57c5dd89
+warzone2100/libs.aarch64/libunistring.so.2  |  1.5 MB  |  program, aarch64  |  7dd616369439e726
+warzone2100/libs.aarch64/libwind.so.0  |  162 KB  |  program, aarch64  |  abf8d43afa56e29a
+warzone2100/libs_extra.aarch64/libEGL.so.1  |  37 KB  |  program, aarch64  |  73cefe4d472c3aea
+warzone2100/libs_extra.aarch64/libGL.so.1  |  2.2 MB  |  program, aarch64  |  b2b24ebe56b894e4
+warzone2100/libs_extra.aarch64/libcom_err.so.2  |  14 KB  |  program, aarch64  |  68ec273103986ecb
+warzone2100/libs_extra.aarch64/libcrypto.so.1.1  |  2.5 MB  |  program, aarch64  |  7f78e54add153922
+warzone2100/libs_extra.aarch64/libfreetype.so.6  |  698 KB  |  program, aarch64  |  87a8a74922c37135
+warzone2100/libs_extra.aarch64/libfribidi.so.0  |  106 KB  |  program, aarch64  |  8c829d7202214c30
+warzone2100/libs_extra.aarch64/libgssapi_krb5.so.2  |  286 KB  |  program, aarch64  |  48719bde1d4eb141
+warzone2100/libs_extra.aarch64/libidn2.so.0  |  118 KB  |  program, aarch64  |  d8e281aef2021664
+warzone2100/libs_extra.aarch64/libk5crypto.so.3  |  178 KB  |  program, aarch64  |  fd54a3ff960b4f69
+warzone2100/libs_extra.aarch64/libkeyutils.so.1  |  18 KB  |  program, aarch64  |  26028e2f7b95e8dd
+warzone2100/libs_extra.aarch64/libkrb5.so.3  |  860 KB  |  program, aarch64  |  f0b87b6173cfb228
+warzone2100/libs_extra.aarch64/libkrb5support.so.0  |  51 KB  |  program, aarch64  |  b532a6056455e990
+warzone2100/libs_extra.aarch64/liblzma.so.5  |  142 KB  |  program, aarch64  |  39295b2a71893ae0
+warzone2100/libs_extra.aarch64/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+warzone2100/libs_extra.aarch64/libopus.so.0  |  322 KB  |  program, aarch64  |  29b7d02c15b66536
+warzone2100/libs_extra.aarch64/libsqlite3.so.0  |  1.1 MB  |  program, aarch64  |  7fc3a87247bd2977
+warzone2100/libs_extra.aarch64/libzip.so.5  |  189 KB  |  program, aarch64  |  045add3443e76591

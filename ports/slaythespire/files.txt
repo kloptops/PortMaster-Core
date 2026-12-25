@@ -1,0 +1,80 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+slaythespire/FontSizeAgent.jar  |  773 KB  |  archive of 429 files  |  51de604574ba12eb
+slaythespire/betaPreferences/STSDataVagabond.backUp  |  46 bytes  |  backup  |  b319b93eba41578f
+slaythespire/betaPreferences/STSGameplaySettings.backUp  |  399 bytes  |  backup  |  5c64f28625c4065b
+slaythespire/betaPreferences/STSInputSettings.backUp  |  438 bytes  |  backup  |  b9ae544f86b6db48
+slaythespire/betaPreferences/STSInputSettings_Controller.backUp  |  436 bytes  |  backup  |  42cb02562b6aad45
+slaythespire/betaPreferences/STSPlayer.backUp  |  33 bytes  |  backup  |  8a4f0988c1cc5239
+slaythespire/betaPreferences/STSSaveSlots.backUp  |  52 bytes  |  backup  |  ea70ddd4ef6fbca6
+slaythespire/betaPreferences/STSSeenCards.backUp  |  182 bytes  |  backup  |  2122e131fd6334e9
+slaythespire/betaPreferences/STSSeenRelics.backUp  |  121 bytes  |  backup  |  0f3b6bb87c8385d9
+slaythespire/betaPreferences/STSSound.backUp  |  2 bytes  |  backup  |  44136fa355b3678a
+slaythespire/betaPreferences/STSTips.backUp  |  145 bytes  |  backup  |  d347728853f160be
+slaythespire/controller-injector.jar  |  778 KB  |  archive of 447 files  |  6098a8909b275067
+slaythespire/controller-injector.jar.bak  |  775 KB  |  archive of 446 files  |  9a957eb6347987ab
+slaythespire/info.displayconfig  |  29 bytes  |  displayconfig  |  df5236a498b38f86
+slaythespire/libXrandr.so.2  |  14 KB  |  program, aarch64  |  a7ee823e40765c7c
+slaythespire/libastcenc-neon-shared.so  |  188 KB  |  program, aarch64  |  3cf2163087659357
+slaythespire/libgdx-controllers-desktop.so  |  172 KB  |  program, aarch64  |  8b092cfd7005c037
+slaythespire/libtexcompress.so  |  22 KB  |  program, aarch64  |  06c1102ea30fa2c5
+slaythespire/libwrap.so  |  8 KB  |  program, aarch64  |  4e24fb530a905188
+slaythespire/sendToDevs/betaPreferences/STSInputSettings_Controller.corrupt  |  510 bytes  |  corrupt  |  a4287b78349d914d
+slaythespire/texcompress-agent.jar  |  156 KB  |  archive of 51 files  |  467d66fee85b7e6e
+slaythespire/texcompress-agent.jar > META-INF/MANIFEST.MF  |  258 bytes  |  mf  |  3c0ac035d5cb826d
+slaythespire/texcompress-agent.jar > com/texcompress/NativeCompressor.class  |  1 KB  |  class  |  2b406ae7757293a9
+slaythespire/texcompress-agent.jar > com/texcompress/Patcher.class  |  5 KB  |  class  |  8b5dd24ef389fd06
+slaythespire/texcompress-agent.jar > com/texcompress/TextureCompressAgent$GdxGL20Transformer$1.class  |  788 bytes  |  class  |  026c5797a9035edc
+slaythespire/texcompress-agent.jar > com/texcompress/TextureCompressAgent$GdxGL20Transformer$2.class  |  2 KB  |  class  |  e814c60b40467172
+slaythespire/texcompress-agent.jar > com/texcompress/TextureCompressAgent$GdxGL20Transformer.class  |  2 KB  |  class  |  5aaa72aaf081c621
+slaythespire/texcompress-agent.jar > com/texcompress/TextureCompressAgent$TexImage2DInterceptor.class  |  1 KB  |  class  |  096f9e6696ed8459
+slaythespire/texcompress-agent.jar > com/texcompress/TextureCompressAgent.class  |  14 KB  |  class  |  f08fbcd819b06b81
+slaythespire/texcompress-agent.jar > com/texcompress/TextureLifecycleManager$TextureEntry.class  |  651 bytes  |  class  |  15e73b41c0832065
+slaythespire/texcompress-agent.jar > com/texcompress/TextureLifecycleManager.class  |  4 KB  |  class  |  61eb78e22a1d7e0d
+slaythespire/texcompress-agent.jar > com/texcompress/TexturePatcher$1.class  |  820 bytes  |  class  |  f672db3c67b00a4b
+slaythespire/texcompress-agent.jar > com/texcompress/TexturePatcher$Status.class  |  1 KB  |  class  |  0f46d050216d9554
+slaythespire/texcompress-agent.jar > com/texcompress/TexturePatcher.class  |  12 KB  |  class  |  a219c230cece7611
+slaythespire/texcompress-agent.jar > org/objectweb/asm/AnnotationVisitor.class  |  2 KB  |  class  |  fac326f2fdc5a235
+slaythespire/texcompress-agent.jar > org/objectweb/asm/AnnotationWriter.class  |  9 KB  |  class  |  06d5813172284245
+slaythespire/texcompress-agent.jar > org/objectweb/asm/Attribute$Set.class  |  2 KB  |  class  |  7b3b2b7ce9920f7f
+slaythespire/texcompress-agent.jar > org/objectweb/asm/Attribute.class  |  4 KB  |  class  |  f6dc60d4b3d1698c
+slaythespire/texcompress-agent.jar > org/objectweb/asm/ByteVector.class  |  5 KB  |  class  |  5c1fe87d2f31da97
+slaythespire/texcompress-agent.jar > org/objectweb/asm/ClassReader.class  |  48 KB  |  class  |  62cd87e362c0884a
+slaythespire/texcompress-agent.jar > org/objectweb/asm/ClassTooLargeException.class  |  1 KB  |  class  |  ad0245923f45f4ef
+slaythespire/texcompress-agent.jar > org/objectweb/asm/ClassVisitor.class  |  5 KB  |  class  |  379b5fc27e728d12
+slaythespire/texcompress-agent.jar > org/objectweb/asm/ClassWriter.class  |  18 KB  |  class  |  371c52712cba5c69
+slaythespire/texcompress-agent.jar > org/objectweb/asm/ConstantDynamic.class  |  3 KB  |  class  |  c8f7b74b39d634d7
+slaythespire/texcompress-agent.jar > org/objectweb/asm/Constants.class  |  7 KB  |  class  |  1b40a3408c8dc989
+slaythespire/texcompress-agent.jar > org/objectweb/asm/Context.class  |  1 KB  |  class  |  f9643827c6a06b2c
+slaythespire/texcompress-agent.jar > org/objectweb/asm/CurrentFrame.class  |  904 bytes  |  class  |  7896fa2a03e62e91
+slaythespire/texcompress-agent.jar > org/objectweb/asm/Edge.class  |  583 bytes  |  class  |  de8121dbcbce37ae
+slaythespire/texcompress-agent.jar > org/objectweb/asm/FieldVisitor.class  |  2 KB  |  class  |  60f8206f28b751da
+slaythespire/texcompress-agent.jar > org/objectweb/asm/FieldWriter.class  |  5 KB  |  class  |  abf1cd87ed571c6a
+slaythespire/texcompress-agent.jar > org/objectweb/asm/Frame.class  |  19 KB  |  class  |  5ff6bc09a5d81696
+slaythespire/texcompress-agent.jar > org/objectweb/asm/Handle.class  |  2 KB  |  class  |  e273cef27b60a814
+slaythespire/texcompress-agent.jar > org/objectweb/asm/Handler.class  |  2 KB  |  class  |  e3fedb4a18c50acc
+slaythespire/texcompress-agent.jar > org/objectweb/asm/Label.class  |  6 KB  |  class  |  b726680b829fd236
+slaythespire/texcompress-agent.jar > org/objectweb/asm/MethodTooLargeException.class  |  2 KB  |  class  |  5be196086bd65a6e
+slaythespire/texcompress-agent.jar > org/objectweb/asm/MethodVisitor.class  |  9 KB  |  class  |  1f1b742b2b10ab4c
+slaythespire/texcompress-agent.jar > org/objectweb/asm/MethodWriter.class  |  33 KB  |  class  |  90750bc1a6c40773
+slaythespire/texcompress-agent.jar > org/objectweb/asm/ModuleVisitor.class  |  3 KB  |  class  |  d6ad9edc7b5d159f
+slaythespire/texcompress-agent.jar > org/objectweb/asm/ModuleWriter.class  |  4 KB  |  class  |  5869f40f8d0bb113
+slaythespire/texcompress-agent.jar > org/objectweb/asm/Opcodes.class  |  8 KB  |  class  |  528fa6ce19ecf1c8
+slaythespire/texcompress-agent.jar > org/objectweb/asm/RecordComponentVisitor.class  |  2 KB  |  class  |  efec668a89600258
+slaythespire/texcompress-agent.jar > org/objectweb/asm/RecordComponentWriter.class  |  4 KB  |  class  |  3296b5af25c96563
+slaythespire/texcompress-agent.jar > org/objectweb/asm/Symbol.class  |  2 KB  |  class  |  8d4894e7fb381286
+slaythespire/texcompress-agent.jar > org/objectweb/asm/SymbolTable$Entry.class  |  1 KB  |  class  |  3974ecd5a2d8e474
+slaythespire/texcompress-agent.jar > org/objectweb/asm/SymbolTable$LabelEntry.class  |  587 bytes  |  class  |  d7fb8869b57b6ba0
+slaythespire/texcompress-agent.jar > org/objectweb/asm/SymbolTable.class  |  21 KB  |  class  |  b39c6c8c63d6e08a
+slaythespire/texcompress-agent.jar > org/objectweb/asm/Type.class  |  12 KB  |  class  |  2701ce9a8f1a6e83
+slaythespire/texcompress-agent.jar > org/objectweb/asm/TypePath.class  |  3 KB  |  class  |  0e59bfadedc2f55a
+slaythespire/texcompress-agent.jar > org/objectweb/asm/TypeReference.class  |  4 KB  |  class  |  e097e7cd600b7a16
+slaythespire/texcompress-agent.jar > org/objectweb/asm/signature/SignatureReader.class  |  3 KB  |  class  |  76b28bad5f2b6ad8
+slaythespire/texcompress-agent.jar > org/objectweb/asm/signature/SignatureVisitor.class  |  3 KB  |  class  |  aae88158ef945590
+slaythespire/texcompress-agent.jar > org/objectweb/asm/signature/SignatureWriter.class  |  3 KB  |  class  |  4dc64c82c36013b6
+slaythespire/tools/libs/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+slaythespire/tools/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+slaythespire/tools/libs/libvorbis.so.0  |  162 KB  |  program, aarch64  |  9fa2ef36b894c4fc
+slaythespire/tools/libs/libvorbisenc.so.2  |  638 KB  |  program, aarch64  |  d0584b63037a885a
+slaythespire/tools/oggdec  |  18 KB  |  program, aarch64  |  ede5c9be81eef6c6
+slaythespire/tools/oggenc  |  72 KB  |  program, aarch64  |  77451fde8dd8f7b3
+slaythespire/tools/steam.xdelta  |  14.6 MB  |  xdelta  |  55130f38c0a78619

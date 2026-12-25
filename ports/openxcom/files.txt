@@ -1,0 +1,340 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+openxcom/data/common/Language/Font.dat  |  95 KB  |  dat  |  7b5e15a45521a9a6
+openxcom/data/common/Language/FontBig.png  |  9 KB  |  png  |  88d1ac6ee65dfe5c
+openxcom/data/common/Language/FontBig_jp.png  |  184 KB  |  png  |  eeca9ada75924f30
+openxcom/data/common/Language/FontBig_ko.png  |  59 KB  |  png  |  c0446f140857fe59
+openxcom/data/common/Language/FontGeoBig.png  |  2 KB  |  png  |  588c98ce6e0267d3
+openxcom/data/common/Language/FontGeoBig_jp.png  |  53 KB  |  png  |  a510d8a268e21486
+openxcom/data/common/Language/FontGeoBig_ko.png  |  22 KB  |  png  |  cbf733a427c8bc99
+openxcom/data/common/Language/FontGeoSmall.png  |  870 bytes  |  png  |  b8bc0bef53aac15c
+openxcom/data/common/Language/FontGeoSmall_jp.png  |  51 KB  |  png  |  b35b6ebed1ce44b4
+openxcom/data/common/Language/FontGeoSmall_ko.png  |  23 KB  |  png  |  25a77f7527d5dfe7
+openxcom/data/common/Language/FontSmall.png  |  4 KB  |  png  |  354c923c647de5be
+openxcom/data/common/Language/FontSmall_jp.png  |  66 KB  |  png  |  88743c25b1027010
+openxcom/data/common/Language/FontSmall_ko.png  |  65 KB  |  png  |  c0f7c2a82f93f898
+openxcom/data/common/Palettes/TFTD-ACT-SAFE/PAL_BACKGROUND_SAFE.act  |  768 bytes  |  act  |  8bd7bda801cd402e
+openxcom/data/common/Palettes/TFTD-ACT-SAFE/PAL_BASESCAPE_SAFE.act  |  772 bytes  |  act  |  a3a8cfc6af2f3d5d
+openxcom/data/common/Palettes/TFTD-ACT-SAFE/PAL_BATTLESCAPE_1_SAFE.act  |  772 bytes  |  act  |  360d55924474a2e1
+openxcom/data/common/Palettes/TFTD-ACT-SAFE/PAL_BATTLESCAPE_2_SAFE.act  |  772 bytes  |  act  |  97aa8c81a7ba24bf
+openxcom/data/common/Palettes/TFTD-ACT-SAFE/PAL_BATTLESCAPE_3_SAFE.act  |  772 bytes  |  act  |  91e9679d53ae96b2
+openxcom/data/common/Palettes/TFTD-ACT-SAFE/PAL_BATTLESCAPE_SAFE.act  |  772 bytes  |  act  |  91893d7fa36802dd
+openxcom/data/common/Palettes/TFTD-ACT-SAFE/PAL_GEOSCAPE_SAFE.act  |  772 bytes  |  act  |  ca6dc41f41536c3b
+openxcom/data/common/Palettes/TFTD-ACT-SAFE/PAL_GRAPHS_SAFE.act  |  772 bytes  |  act  |  4cd15452ad1ea34b
+openxcom/data/common/Palettes/TFTD-JASC-SAFE/PAL_BACKGROUND_SAFE.pal  |  2 KB  |  pal  |  b587fa88c137cb3f
+openxcom/data/common/Palettes/TFTD-JASC-SAFE/PAL_BASESCAPE_SAFE.pal  |  3 KB  |  pal  |  e714912282a6b2d8
+openxcom/data/common/Palettes/TFTD-JASC-SAFE/PAL_BATTLESCAPE_1_SAFE.pal  |  3 KB  |  pal  |  0f9fe9336e64fc28
+openxcom/data/common/Palettes/TFTD-JASC-SAFE/PAL_BATTLESCAPE_2_SAFE.pal  |  2 KB  |  pal  |  b4b71c3202ee45c5
+openxcom/data/common/Palettes/TFTD-JASC-SAFE/PAL_BATTLESCAPE_3_SAFE.pal  |  2 KB  |  pal  |  b5025773344affd2
+openxcom/data/common/Palettes/TFTD-JASC-SAFE/PAL_BATTLESCAPE_SAFE.pal  |  2 KB  |  pal  |  dae4a11ee80de70b
+openxcom/data/common/Palettes/TFTD-JASC-SAFE/PAL_GEOSCAPE_SAFE.pal  |  2 KB  |  pal  |  992b0344db8adaaa
+openxcom/data/common/Palettes/TFTD-JASC-SAFE/PAL_GRAPHS_SAFE.pal  |  2 KB  |  pal  |  94990ee79a4ead25
+openxcom/data/common/Palettes/TFTD-JASC/BACKPALS.DAT.pal  |  2 KB  |  pal  |  38db5688ed92a804
+openxcom/data/common/Palettes/TFTD-JASC/PAL_BASESCAPE.pal  |  3 KB  |  pal  |  88e4942c497d8485
+openxcom/data/common/Palettes/TFTD-JASC/PAL_BATTLESCAPE.pal  |  2 KB  |  pal  |  cb41f331ad33eccd
+openxcom/data/common/Palettes/TFTD-JASC/PAL_BATTLESCAPE_1.pal  |  3 KB  |  pal  |  ce63df583bd976bf
+openxcom/data/common/Palettes/TFTD-JASC/PAL_BATTLESCAPE_2.pal  |  2 KB  |  pal  |  e5fc313e0f844b01
+openxcom/data/common/Palettes/TFTD-JASC/PAL_BATTLESCAPE_3.pal  |  2 KB  |  pal  |  be15f5d7f8423354
+openxcom/data/common/Palettes/TFTD-JASC/PAL_GEOSCAPE.pal  |  2 KB  |  pal  |  4f32b5aa146c7eee
+openxcom/data/common/Palettes/TFTD-JASC/PAL_GRAPHS.pal  |  2 KB  |  pal  |  2f7792fbe959f022
+openxcom/data/common/Palettes/TFTD-RIFF-SAFE/PAL_BACKGROUND_SAFE.pal  |  1 KB  |  pal  |  7b74555b7b3bd8dc
+openxcom/data/common/Palettes/TFTD-RIFF-SAFE/PAL_BASESCAPE_SAFE.pal  |  1 KB  |  pal  |  3f4edfddc669e628
+openxcom/data/common/Palettes/TFTD-RIFF-SAFE/PAL_BATTLESCAPE_1_SAFE.pal  |  1 KB  |  pal  |  0001e7d3cd5c1bf6
+openxcom/data/common/Palettes/TFTD-RIFF-SAFE/PAL_BATTLESCAPE_2_SAFE.pal  |  1 KB  |  pal  |  448476b01e1a509f
+openxcom/data/common/Palettes/TFTD-RIFF-SAFE/PAL_BATTLESCAPE_3_SAFE.pal  |  1 KB  |  pal  |  9d63497cd8fdbda1
+openxcom/data/common/Palettes/TFTD-RIFF-SAFE/PAL_BATTLESCAPE_SAFE.pal  |  1 KB  |  pal  |  a36176264c38c8f9
+openxcom/data/common/Palettes/TFTD-RIFF-SAFE/PAL_GEOSCAPE_SAFE.pal  |  1 KB  |  pal  |  e37d4d14301c8e0a
+openxcom/data/common/Palettes/TFTD-RIFF-SAFE/PAL_GRAPHS_SAFE.pal  |  1 KB  |  pal  |  4884201c316cc6a4
+openxcom/data/common/Palettes/UFO-ACT-SAFE/PAL_BACKGROUND_SAFE.act  |  768 bytes  |  act  |  997ba5aaa894b9d8
+openxcom/data/common/Palettes/UFO-ACT-SAFE/PAL_BASESCAPE_SAFE.act  |  772 bytes  |  act  |  6fcdef6b36b9662e
+openxcom/data/common/Palettes/UFO-ACT-SAFE/PAL_BATTLEPEDIA_SAFE.act  |  772 bytes  |  act  |  e4beb69ee4d9b60b
+openxcom/data/common/Palettes/UFO-ACT-SAFE/PAL_BATTLESCAPE_SAFE.act  |  772 bytes  |  act  |  fae556b74a68127f
+openxcom/data/common/Palettes/UFO-ACT-SAFE/PAL_BATTLE_COMMON_SAFE.act  |  772 bytes  |  act  |  8af48d7dd733ecee
+openxcom/data/common/Palettes/UFO-ACT-SAFE/PAL_GEOSCAPE_SAFE.act  |  772 bytes  |  act  |  264eb028b8c3190d
+openxcom/data/common/Palettes/UFO-ACT-SAFE/PAL_GRAPHS_SAFE.act  |  772 bytes  |  act  |  7bd826784040c162
+openxcom/data/common/Palettes/UFO-ACT-SAFE/PAL_UFOPAEDIA_SAFE.act  |  772 bytes  |  act  |  4d00adaaca81da3b
+openxcom/data/common/Palettes/UFO-JASC-SAFE/PAL_BACKGROUND_SAFE.pal  |  3 KB  |  pal  |  65252b77efa36860
+openxcom/data/common/Palettes/UFO-JASC-SAFE/PAL_BASESCAPE_SAFE.pal  |  3 KB  |  pal  |  e3df1a57d4deeb44
+openxcom/data/common/Palettes/UFO-JASC-SAFE/PAL_BATTLEPEDIA_SAFE.pal  |  3 KB  |  pal  |  70fcfab9df18494a
+openxcom/data/common/Palettes/UFO-JASC-SAFE/PAL_BATTLESCAPE_SAFE.pal  |  2 KB  |  pal  |  12763a6cc391e3e4
+openxcom/data/common/Palettes/UFO-JASC-SAFE/PAL_BATTLE_COMMON_SAFE.pal  |  2 KB  |  pal  |  f60e55c8882617db
+openxcom/data/common/Palettes/UFO-JASC-SAFE/PAL_GEOSCAPE_SAFE.pal  |  2 KB  |  pal  |  d954e68b7dbb2fbb
+openxcom/data/common/Palettes/UFO-JASC-SAFE/PAL_GRAPHS_SAFE.pal  |  2 KB  |  pal  |  fa1e954a1f4bcc91
+openxcom/data/common/Palettes/UFO-JASC-SAFE/PAL_UFOPAEDIA_SAFE.pal  |  3 KB  |  pal  |  dd0dbf5efd3d963b
+openxcom/data/common/Palettes/UFO-JASC/BACKPALS.DAT.pal  |  2 KB  |  pal  |  97e4f92149e73a39
+openxcom/data/common/Palettes/UFO-JASC/PAL_BASESCAPE.pal  |  3 KB  |  pal  |  8887e44c0b9fce70
+openxcom/data/common/Palettes/UFO-JASC/PAL_BATTLEPEDIA.pal  |  3 KB  |  pal  |  021428fb37406085
+openxcom/data/common/Palettes/UFO-JASC/PAL_BATTLESCAPE.pal  |  2 KB  |  pal  |  87e1e90ed943dab2
+openxcom/data/common/Palettes/UFO-JASC/PAL_BATTLE_COMMON.pal  |  2 KB  |  pal  |  4d4f55b51a05c7d2
+openxcom/data/common/Palettes/UFO-JASC/PAL_GEOSCAPE.pal  |  2 KB  |  pal  |  fe1a19e210180216
+openxcom/data/common/Palettes/UFO-JASC/PAL_GRAPHS.pal  |  2 KB  |  pal  |  9c0163f09ac2f6de
+openxcom/data/common/Palettes/UFO-JASC/PAL_UFOPAEDIA.pal  |  3 KB  |  pal  |  89d9a103ef37dcf7
+openxcom/data/common/Palettes/UFO-RIFF-SAFE/PAL_BACKGROUND_SAFE.pal  |  1 KB  |  pal  |  fda7a572c80a7cd8
+openxcom/data/common/Palettes/UFO-RIFF-SAFE/PAL_BASESCAPE_SAFE.pal  |  1 KB  |  pal  |  c15267908ed2b940
+openxcom/data/common/Palettes/UFO-RIFF-SAFE/PAL_BATTLEPEDIA_SAFE.pal  |  1 KB  |  pal  |  b54262c6a3db093f
+openxcom/data/common/Palettes/UFO-RIFF-SAFE/PAL_BATTLESCAPE_SAFE.pal  |  1 KB  |  pal  |  ea1237147dc59790
+openxcom/data/common/Palettes/UFO-RIFF-SAFE/PAL_BATTLE_COMMON_SAFE.pal  |  1 KB  |  pal  |  2d6ea0847a7e9796
+openxcom/data/common/Palettes/UFO-RIFF-SAFE/PAL_GEOSCAPE_SAFE.pal  |  1 KB  |  pal  |  15f7aa3fa6ede5e4
+openxcom/data/common/Palettes/UFO-RIFF-SAFE/PAL_GRAPHS_SAFE.pal  |  1 KB  |  pal  |  9ff43fd7f718527d
+openxcom/data/common/Palettes/UFO-RIFF-SAFE/PAL_UFOPAEDIA_SAFE.pal  |  1 KB  |  pal  |  9a28d96f29e64ac9
+openxcom/data/common/Resources/Extended/TinyRanks.png  |  871 bytes  |  png  |  25fd117b198035a2
+openxcom/data/common/Resources/Pathfinding/Pathfinding.png  |  2 KB  |  png  |  e3ce27e359edc953
+openxcom/data/common/Resources/UI/WpnActive.png  |  919 bytes  |  png  |  dae88e0eed8849b7
+openxcom/data/common/Shaders/5xBR_Rounded.OpenGL.shader  |  7 KB  |  shader  |  0a76191c05806a96
+openxcom/data/common/Shaders/5xBR_Semi-Rounded.OpenGL.shader  |  7 KB  |  shader  |  0fac535ad2c15dfd
+openxcom/data/common/Shaders/5xBR_Squared.OpenGL.shader  |  7 KB  |  shader  |  b58270a4f18e795b
+openxcom/data/common/Shaders/CRT-Lottes-Warp.OpenGL.shader  |  12 KB  |  shader  |  0d9ce9d985597aeb
+openxcom/data/common/Shaders/CRT-Lottes.OpenGL.shader  |  11 KB  |  shader  |  8c3064a11d140910
+openxcom/data/common/Shaders/CRT-interlaced.OpenGL.shader  |  14 KB  |  shader  |  d87b55dde34ce606
+openxcom/data/common/Shaders/CRT-simple.OpenGL.shader  |  7 KB  |  shader  |  fa1ae7af3f7aef69
+openxcom/data/common/Shaders/CRT.OpenGL.shader  |  14 KB  |  shader  |  f716169140e21965
+openxcom/data/common/Shaders/Curvature.OpenGL.shader  |  531 bytes  |  shader  |  174b3e0b363ce8f5
+openxcom/data/common/Shaders/HQ2x.OpenGL.shader  |  3 KB  |  shader  |  45e8bd234c0ee443
+openxcom/data/common/Shaders/Openxcom.OpenGL.shader  |  10 KB  |  shader  |  36733ff4c78ad8d3
+openxcom/data/common/Shaders/Phosphor-simple.OpenGL.shader  |  1 KB  |  shader  |  21e37e436de8cb2e
+openxcom/data/common/Shaders/Pixellate.OpenGL.shader  |  2 KB  |  shader  |  3d5b506d86d43ecc
+openxcom/data/common/Shaders/Quilez.OpenGL.shader  |  864 bytes  |  shader  |  f9862a11ba2f762e
+openxcom/data/common/Shaders/Raw.OpenGL.shader  |  270 bytes  |  shader  |  af577200894cc249
+openxcom/data/common/Shaders/SABR-XCOMified.OpenGL.shader  |  19 KB  |  shader  |  68c6eec2411d671b
+openxcom/data/common/Shaders/SABR.OpenGL.shader  |  11 KB  |  shader  |  8fc13542fe0e058f
+openxcom/data/common/Shaders/Scale2x.OpenGL.shader  |  2 KB  |  shader  |  49da0d574955403e
+openxcom/data/common/Shaders/Scale4xHQ.OpenGL.shader  |  5 KB  |  shader  |  2a0c20c640f05977
+openxcom/data/common/Shaders/dot_n_bloom.OpenGL.shader  |  3 KB  |  shader  |  a0cf039d1c56100e
+openxcom/data/common/Shaders/heavybloom.OpenGL.shader  |  2 KB  |  shader  |  9a77c653d455f097
+openxcom/data/common/Shaders/scanline-3x.OpenGL.shader  |  1 KB  |  shader  |  7baa264d6ccd7b35
+openxcom/data/common/Shaders/scanline-4x.OpenGL.shader  |  1 KB  |  shader  |  412b5a0c578b7917
+openxcom/data/common/Shaders/simplebloom.OpenGL.shader  |  2 KB  |  shader  |  6428cce13343ba03
+openxcom/data/common/SoldierName/American.nam  |  2 KB  |  nam  |  a55e6ae26e9cf0f3
+openxcom/data/common/SoldierName/Arabic.nam  |  776 bytes  |  nam  |  1e23a975d6bc2734
+openxcom/data/common/SoldierName/Argentina.nam  |  3 KB  |  nam  |  f8304645fc518fbc
+openxcom/data/common/SoldierName/Belgium.nam  |  1 KB  |  nam  |  94e8943c8d613eb1
+openxcom/data/common/SoldierName/British.nam  |  3 KB  |  nam  |  8eb87e7ad0b1e78d
+openxcom/data/common/SoldierName/Bulgarian.nam  |  3 KB  |  nam  |  303aaea2978eeaa7
+openxcom/data/common/SoldierName/Chinese.nam  |  9 KB  |  nam  |  42042bd86847082a
+openxcom/data/common/SoldierName/Congolese.nam  |  6 KB  |  nam  |  8c0f1db61b5da6d1
+openxcom/data/common/SoldierName/Czech.nam  |  5 KB  |  nam  |  5ec7953e658adc1f
+openxcom/data/common/SoldierName/Danish.nam  |  9 KB  |  nam  |  736c41ec626d9a53
+openxcom/data/common/SoldierName/Dutch.nam  |  872 bytes  |  nam  |  2903cc2d0b5c3964
+openxcom/data/common/SoldierName/Ethiopian.nam  |  2 KB  |  nam  |  b9453e87e19493ea
+openxcom/data/common/SoldierName/Finnish.nam  |  2 KB  |  nam  |  fee33ebd72c5dfab
+openxcom/data/common/SoldierName/French.nam  |  2 KB  |  nam  |  bc8d9a15d03a3d9c
+openxcom/data/common/SoldierName/German.nam  |  842 bytes  |  nam  |  5c46634cbed5b321
+openxcom/data/common/SoldierName/Greek.nam  |  14 KB  |  nam  |  483635d157eebdc9
+openxcom/data/common/SoldierName/Hindi.nam  |  906 bytes  |  nam  |  849376573eee9e52
+openxcom/data/common/SoldierName/Hungarian.nam  |  5 KB  |  nam  |  7a213ecc044e23d3
+openxcom/data/common/SoldierName/Irish.nam  |  1 KB  |  nam  |  5a169e4cdc65cbeb
+openxcom/data/common/SoldierName/Italian.nam  |  1 KB  |  nam  |  eac1993c22f3fb1e
+openxcom/data/common/SoldierName/Japanese.nam  |  1 KB  |  nam  |  d10f8c109dcbbe91
+openxcom/data/common/SoldierName/Kenyan.nam  |  8 KB  |  nam  |  fa4a2fbd0796a305
+openxcom/data/common/SoldierName/Korean.nam  |  2 KB  |  nam  |  6356ed9c3a095e92
+openxcom/data/common/SoldierName/Nigerian.nam  |  5 KB  |  nam  |  dec80d654d6cc142
+openxcom/data/common/SoldierName/Norwegian.nam  |  6 KB  |  nam  |  b76b3f5188cff169
+openxcom/data/common/SoldierName/Polish.nam  |  2 KB  |  nam  |  8f4f1fcc60c87244
+openxcom/data/common/SoldierName/Polynesia.nam  |  9 KB  |  nam  |  7ab2dfcb1a8f534b
+openxcom/data/common/SoldierName/Portuguese.nam  |  4 KB  |  nam  |  08294130099bb637
+openxcom/data/common/SoldierName/Romanian.nam  |  1 KB  |  nam  |  da78e173ef10783a
+openxcom/data/common/SoldierName/Russian.nam  |  2 KB  |  nam  |  93a55df63940757a
+openxcom/data/common/SoldierName/Slovak.nam  |  2 KB  |  nam  |  45b4bbd59b79372d
+openxcom/data/common/SoldierName/Spanish.nam  |  3 KB  |  nam  |  a15c3dda0e320d45
+openxcom/data/common/SoldierName/Swedish.nam  |  1 KB  |  nam  |  3415a5adc208e5de
+openxcom/data/common/SoldierName/Turkish.nam  |  4 KB  |  nam  |  af7256f294a90ebb
+openxcom/data/common/openxcom.png  |  2 KB  |  png  |  ab5e0806b3b0cefd
+openxcom/data/standard/Aliens_Pick_Up_Weapons/Aliens_Pick_Up_Weapons.rul  |  704 bytes  |  rul  |  e63dfcc43eb78957
+openxcom/data/standard/Aliens_Pick_Up_Weapons_TFTD/Aliens_Pick_Up_Weapons.rul  |  1 KB  |  rul  |  03a67f961e7c5e0e
+openxcom/data/standard/Limit_Craft_Item_Capacities/Limit_Craft_Item_Capacities.rul  |  365 bytes  |  rul  |  fa218a0f5e1d45e0
+openxcom/data/standard/Limit_Craft_Item_Capacities_TFTD/Limit_Craft_Item_Capacities.rul  |  250 bytes  |  rul  |  c82433de970e34ec
+openxcom/data/standard/OpenXCom_Unlimited_Waypoints/OpenXCom_Unlimited_Waypoints.rul  |  106 bytes  |  rul  |  8cc0cfab0bbb8c5a
+openxcom/data/standard/OpenXCom_Unlimited_Waypoints_TFTD/OpenXCom_Unlimited_Waypoints.rul  |  109 bytes  |  rul  |  b13bb29f8c199010
+openxcom/data/standard/PSX_Static_Cydonia_Map/PSX_Static_Cydonia_Map.rul  |  1 KB  |  rul  |  82fba1a3d8b9b688
+openxcom/data/standard/StrategyCore_Swap_Small_USOs_TFTD/StrategyCore_Swap_Small_USOs_TFTD.rul  |  806 bytes  |  rul  |  2062972130e08218
+openxcom/data/standard/TFTD_Damage/TFTD_Damage.rul  |  70 bytes  |  rul  |  b5e967810c709065
+openxcom/data/standard/UFOextender_Gun_Melee/UFOextender_Gun_Melee.rul  |  1 KB  |  rul  |  5a685633bea8dad4
+openxcom/data/standard/UFOextender_Gun_Melee_TFTD/UFOextender_Gun_Melee.rul  |  1 KB  |  rul  |  923f8890c4330c97
+openxcom/data/standard/UFOextender_Psionic_Line_Of_Fire/UFOextender_Psionic_Line_Of_Fire.rul  |  188 bytes  |  rul  |  952248fb55e00ea7
+openxcom/data/standard/UFOextender_Psionic_Line_Of_Fire_TFTD/UFOextender_Psionic_Line_Of_Fire.rul  |  193 bytes  |  rul  |  dd44719658e6281b
+openxcom/data/standard/UFOextender_Starting_Avalanches/UFOextender_Starting_Avalanches.rul  |  1 KB  |  rul  |  4239dbfdf82a8f4c
+openxcom/data/standard/XCOM_Damage/XCOM_Damage.rul  |  70 bytes  |  rul  |  d5d3f21cc12be705
+openxcom/data/standard/XcomUtil_Always_Daytime/XcomUtil_Always_Daytime.rul  |  604 bytes  |  rul  |  977f663263089c68
+openxcom/data/standard/XcomUtil_Always_Daytime_TFTD/XcomUtil_Always_Daytime.rul  |  950 bytes  |  rul  |  5b18c35a4f76c132
+openxcom/data/standard/XcomUtil_Always_Nighttime/XcomUtil_Always_Nighttime.rul  |  617 bytes  |  rul  |  a7e4ad83fb06e4a2
+openxcom/data/standard/XcomUtil_Always_Nighttime_TFTD/XcomUtil_Always_Nighttime.rul  |  972 bytes  |  rul  |  d927a0cb9174c52f
+openxcom/data/standard/XcomUtil_Fighter_Transports/XcomUtil_Fighter_Transports.rul  |  764 bytes  |  rul  |  57bd943a99de1876
+openxcom/data/standard/XcomUtil_Fighter_Transports_TFTD/XcomUtil_Fighter_Transports_TFTD.rul  |  881 bytes  |  rul  |  d5a6aea90e6810d8
+openxcom/data/standard/XcomUtil_High_Explosive_Damage/XcomUtil_High_Explosive_Damage.rul  |  124 bytes  |  rul  |  e0d5ea2e0b66a110
+openxcom/data/standard/XcomUtil_High_Explosive_Damage_TFTD/XcomUtil_High_Explosive_Damage.rul  |  131 bytes  |  rul  |  ec1ee39c9b139a3b
+openxcom/data/standard/XcomUtil_Improved_Gauss/TFTD_Improved_Gauss.rul  |  170 bytes  |  rul  |  dabdfa9190d38a3b
+openxcom/data/standard/XcomUtil_Improved_Ground_Tanks/XcomUtil_Improved_Ground_Tanks.rul  |  960 bytes  |  rul  |  e67f66df9fe32424
+openxcom/data/standard/XcomUtil_Improved_Heavy_Laser/XcomUtil_Improved_Heavy_Laser.rul  |  176 bytes  |  rul  |  1eb17474524b7272
+openxcom/data/standard/XcomUtil_Infinite_Gauss/TFTD_Infinite_Gauss.rul  |  1 KB  |  rul  |  9e7baff2401a3221
+openxcom/data/standard/XcomUtil_No_Psionics/XcomUtil_No_Psionics.rul  |  969 bytes  |  rul  |  3021256d852fc9de
+openxcom/data/standard/XcomUtil_No_Psionics_TFTD/XcomUtil_No_Psionics.rul  |  1022 bytes  |  rul  |  dee2c0ace6b73789
+openxcom/data/standard/XcomUtil_Pistol_Auto_Shot/XcomUtil_Pistol_Auto_Shot.rul  |  117 bytes  |  rul  |  7f864158cb42957a
+openxcom/data/standard/XcomUtil_Pistol_Auto_Shot_TFTD/XcomUtil_Pistol_Auto_Shot.rul  |  123 bytes  |  rul  |  fbfd052eb956c846
+openxcom/data/standard/XcomUtil_Skyranger_Weapon_Slot/XcomUtil_Skyranger_Weapon_Slot.rul  |  100 bytes  |  rul  |  9119202c281f8276
+openxcom/data/standard/XcomUtil_Starting_Defensive_Base/XcomUtil_Starting_Defensive_Base.rul  |  580 bytes  |  rul  |  5286744244690477
+openxcom/data/standard/XcomUtil_Starting_Defensive_Base_TFTD/XcomUtil_Starting_Defensive_Base.rul  |  577 bytes  |  rul  |  b2548d48e22410f3
+openxcom/data/standard/XcomUtil_Starting_Defensive_Improved_Base/XcomUtil_Starting_Defensive_Improved_Base.rul  |  735 bytes  |  rul  |  5e2a794d15736adb
+openxcom/data/standard/XcomUtil_Starting_Defensive_Improved_Base_TFTD/XcomUtil_Starting_Defensive_Improved_Base.rul  |  734 bytes  |  rul  |  eced9b5436ea969f
+openxcom/data/standard/XcomUtil_Starting_Improved_Base/XcomUtil_Starting_Improved_Base.rul  |  735 bytes  |  rul  |  c6a40509d6a6401a
+openxcom/data/standard/XcomUtil_Starting_Improved_Base_TFTD/XcomUtil_Starting_Improved_Base.rul  |  734 bytes  |  rul  |  f167513ef5732904
+openxcom/data/standard/XcomUtil_Statstrings/XcomUtil_Statstrings.rul  |  1004 bytes  |  rul  |  48b1b32ca649b8a0
+openxcom/data/standard/XcomUtil_Statstrings_TFTD/XcomUtil_Statstrings.rul  |  1004 bytes  |  rul  |  48b1b32ca649b8a0
+openxcom/data/standard/XcomUtil_Triton_Weapon_Slot/XcomUtil_Triton_Weapon_Slot.rul  |  97 bytes  |  rul  |  519d14aac677dbb0
+openxcom/data/standard/xcom1/Language/bg.yml  |  103 KB  |  yml  |  99f108c9222a3013
+openxcom/data/standard/xcom1/Language/el.yml  |  107 KB  |  yml  |  f784f777b1e7b9e4
+openxcom/data/standard/xcom1/Language/ru.yml  |  119 KB  |  yml  |  d8e712f9985df25d
+openxcom/data/standard/xcom1/Language/uk.yml  |  116 KB  |  yml  |  e3bc6706c9ea8946
+openxcom/data/standard/xcom1/MAPS/FIRES.MAP  |  1 KB  |  map  |  fcb50d7b9c42ae84
+openxcom/data/standard/xcom1/MAPS/INTERC.MAP  |  1 KB  |  map  |  ff2ce894f78d3bcb
+openxcom/data/standard/xcom1/ROUTES/FIRES.RMP  |  24 bytes  |  rmp  |  d806400412cbeced
+openxcom/data/standard/xcom1/ROUTES/INTERC.RMP  |  96 bytes  |  rmp  |  399d52105220185a
+openxcom/data/standard/xcom1/Resources/BulletSprites/BulletSprites.png  |  1 KB  |  png  |  9b6a90d5fc43bace
+openxcom/data/standard/xcom1/Resources/Extended/Pedia/PAL_BASESCAPE/background-ufo.png  |  2 KB  |  png  |  c6e687bb6671cac8
+openxcom/data/standard/xcom1/Resources/Extended/Pedia/PAL_BASESCAPE/info-button-ufo.png  |  1 KB  |  png  |  68772a1b1eb528ba
+openxcom/data/standard/xcom1/Resources/Extended/Pedia/PAL_BATTLEPEDIA/background-ufo.png  |  2 KB  |  png  |  00a2d4cc05eeeae4
+openxcom/data/standard/xcom1/Resources/Extended/Pedia/PAL_BATTLEPEDIA/info-button-ufo.png  |  1 KB  |  png  |  0beb048b86ee671c
+openxcom/data/standard/xcom1/Resources/Extended/Pedia/PAL_GEOSCAPE/background-ufo.png  |  2 KB  |  png  |  73157b26f183fa27
+openxcom/data/standard/xcom1/Resources/Extended/Pedia/PAL_GEOSCAPE/info-button-ufo.png  |  1023 bytes  |  png  |  2eead1627d61956c
+openxcom/data/standard/xcom1/Resources/Extended/Pedia/PAL_UFOPAEDIA/background-ufo.png  |  2 KB  |  png  |  ab28b9d16a0ef779
+openxcom/data/standard/xcom1/Resources/Extended/Pedia/PAL_UFOPAEDIA/info-button-ufo.png  |  1 KB  |  png  |  c09f3905ffdbc87e
+openxcom/data/standard/xcom1/Resources/Extended/Touch/Touch_UFOEU.png  |  2 KB  |  png  |  1027143af7246d4e
+openxcom/data/standard/xcom1/Resources/Extended/oxceLinks.png  |  4 KB  |  png  |  4f36f4ce14884ee6
+openxcom/data/standard/xcom1/Resources/Extended/oxceLinksInv.png  |  4 KB  |  png  |  b300d24081cfd69d
+openxcom/data/standard/xcom1/Resources/UI/globe_ufo.png  |  15 KB  |  png  |  722f12d8afb87ed6
+openxcom/data/standard/xcom1/Resources/UI/invcopy.png  |  1 KB  |  png  |  360e394192ddabb8
+openxcom/data/standard/xcom1/Resources/UI/invcopy_active.png  |  1 KB  |  png  |  e1bb3620a1c16ca8
+openxcom/data/standard/xcom1/Resources/UI/invpaste.png  |  1 KB  |  png  |  7b9ae15b05a901ee
+openxcom/data/standard/xcom1/Resources/UI/invpaste_empty.png  |  1 KB  |  png  |  e62952f71d344051
+openxcom/data/standard/xcom1/Resources/UI/kneelButton.png  |  1 KB  |  png  |  e31ef4c3916d0169
+openxcom/data/standard/xcom1/Resources/UI/reserve.png  |  1 KB  |  png  |  c0d13aaf2732e58c
+openxcom/data/standard/xcom1/Resources/Weapons/Terror.png  |  3 KB  |  png  |  ff2cd3e947c7f854
+openxcom/data/standard/xcom1/Resources/Weapons/Zombie.png  |  2 KB  |  png  |  355b98dad4a8e8d1
+openxcom/data/standard/xcom1/alienDeployments.rul  |  34 KB  |  rul  |  0f85355fe297ade5
+openxcom/data/standard/xcom1/alienItemLevels.rul  |  366 bytes  |  rul  |  0aa966d67b3a10df
+openxcom/data/standard/xcom1/alienMissions.rul  |  7 KB  |  rul  |  216fe5f4b984b8ba
+openxcom/data/standard/xcom1/alienRaces.rul  |  2 KB  |  rul  |  d764b005ab51eb4f
+openxcom/data/standard/xcom1/armors.rul  |  11 KB  |  rul  |  a764f2c22d85ce62
+openxcom/data/standard/xcom1/converter.rul  |  12 KB  |  rul  |  df27904894619610
+openxcom/data/standard/xcom1/countries.rul  |  3 KB  |  rul  |  fabc6663a081db3c
+openxcom/data/standard/xcom1/craftWeapons.rul  |  2 KB  |  rul  |  418f2baea5f6cd65
+openxcom/data/standard/xcom1/crafts.rul  |  3 KB  |  rul  |  67749bdf8c1a7522
+openxcom/data/standard/xcom1/cutscenes.rul  |  1 KB  |  rul  |  fda7d143e48defe9
+openxcom/data/standard/xcom1/difficulty.rul  |  685 bytes  |  rul  |  a24171b9d517dace
+openxcom/data/standard/xcom1/extraSprites.rul  |  3 KB  |  rul  |  095ad8f90e861e33
+openxcom/data/standard/xcom1/facilities.rul  |  4 KB  |  rul  |  74620b743ede27f2
+openxcom/data/standard/xcom1/globe.rul  |  4 KB  |  rul  |  6997f57a230f7a80
+openxcom/data/standard/xcom1/interfaces.rul  |  56 KB  |  rul  |  6f7eaba45ce1e7cb
+openxcom/data/standard/xcom1/inventories.rul  |  3 KB  |  rul  |  07a4fec51d71d825
+openxcom/data/standard/xcom1/items.rul  |  28 KB  |  rul  |  d1cdc6021ee5ad27
+openxcom/data/standard/xcom1/manufacture.rul  |  7 KB  |  rul  |  40c272738d1bf937
+openxcom/data/standard/xcom1/mapScripts.rul  |  3 KB  |  rul  |  882eb0f3b42e9790
+openxcom/data/standard/xcom1/mcdPatches.rul  |  6 KB  |  rul  |  5ac5d08ca9fcfbd4
+openxcom/data/standard/xcom1/missionScripts.rul  |  5 KB  |  rul  |  3f1a48684a86fd13
+openxcom/data/standard/xcom1/music.rul  |  1 KB  |  rul  |  6d78be49b4ea452f
+openxcom/data/standard/xcom1/regions.rul  |  21 KB  |  rul  |  0f2c119b2834e9cf
+openxcom/data/standard/xcom1/research.rul  |  18 KB  |  rul  |  3c6092eb2aae8a79
+openxcom/data/standard/xcom1/soldiers.rul  |  899 bytes  |  rul  |  82cdb947acc9783d
+openxcom/data/standard/xcom1/startingBase.rul  |  2 KB  |  rul  |  33a40741e6e900e0
+openxcom/data/standard/xcom1/terrains.rul  |  10 KB  |  rul  |  72b7db8703e92bfb
+openxcom/data/standard/xcom1/ufoTrajectories.rul  |  2 KB  |  rul  |  ac07ffb8591a12bd
+openxcom/data/standard/xcom1/ufopaedia.rul  |  19 KB  |  rul  |  064a7706661eced8
+openxcom/data/standard/xcom1/ufos.rul  |  3 KB  |  rul  |  3caeeeabb4176ba7
+openxcom/data/standard/xcom1/units.rul  |  16 KB  |  rul  |  e2b50eba384c48aa
+openxcom/data/standard/xcom1/vars.rul  |  363 bytes  |  rul  |  aba93297c5d2aa82
+openxcom/data/standard/xcom2/Language/fr.yml  |  102 KB  |  yml  |  653839d8d44a1e65
+openxcom/data/standard/xcom2/Language/ja.yml  |  100 KB  |  yml  |  b22bb465b7959207
+openxcom/data/standard/xcom2/Language/ko.yml  |  101 KB  |  yml  |  cdf7b4721abae757
+openxcom/data/standard/xcom2/Language/ru.yml  |  148 KB  |  yml  |  9fc3f475b1427cd9
+openxcom/data/standard/xcom2/MAPS/BARRACUD.MAP  |  803 bytes  |  map  |  21e1aed927965c55
+openxcom/data/standard/xcom2/MAPS/MANTA.MAP  |  803 bytes  |  map  |  3870ef9e49237dc6
+openxcom/data/standard/xcom2/ROUTES/BARRACUD.RMP  |  72 bytes  |  rmp  |  8fa191350703b547
+openxcom/data/standard/xcom2/ROUTES/MANTA.RMP  |  48 bytes  |  rmp  |  6f5ad19d922447dc
+openxcom/data/standard/xcom2/Resources/BulletSprites/TFTD-LAND.png  |  1 KB  |  png  |  a3e663251502a904
+openxcom/data/standard/xcom2/Resources/BulletSprites/TFTD-UNDERWATER.png  |  1 KB  |  png  |  edf5215704db15de
+openxcom/data/standard/xcom2/Resources/Extended/Pedia/info-button-tftd.png  |  1022 bytes  |  png  |  894840cf286eed01
+openxcom/data/standard/xcom2/Resources/Extended/Touch/Touch_TFTD.png  |  2 KB  |  png  |  dd20bd47f6642658
+openxcom/data/standard/xcom2/Resources/Extended/oxceLinks.png  |  4 KB  |  png  |  b5970161c4529c30
+openxcom/data/standard/xcom2/Resources/Extended/oxceLinksInv.png  |  4 KB  |  png  |  246846d9645ab9cc
+openxcom/data/standard/xcom2/Resources/Sprite/missing_arm.png  |  4 KB  |  png  |  c7ac51814522ab23
+openxcom/data/standard/xcom2/Resources/UI/globe_tftd.png  |  902 bytes  |  png  |  c9765ca1c487a24e
+openxcom/data/standard/xcom2/Resources/UI/invcopy_TFTD.png  |  1 KB  |  png  |  f379c532fdb88345
+openxcom/data/standard/xcom2/Resources/UI/invcopy_active_TFTD.png  |  1 KB  |  png  |  bf4e7f7c38a90364
+openxcom/data/standard/xcom2/Resources/UI/invpaste_TFTD.png  |  1 KB  |  png  |  17cbf066c7d7f471
+openxcom/data/standard/xcom2/Resources/UI/invpaste_empty_TFTD.png  |  1 KB  |  png  |  3bc9dd3cadf3597f
+openxcom/data/standard/xcom2/Resources/Weapons/Terror.png  |  9 KB  |  png  |  a8dfc0604f474fc9
+openxcom/data/standard/xcom2/alienDeployments.rul  |  70 KB  |  rul  |  b68567bc67c3ab65
+openxcom/data/standard/xcom2/alienItemLevels.rul  |  373 bytes  |  rul  |  c7d763257831a77d
+openxcom/data/standard/xcom2/alienMissions.rul  |  8 KB  |  rul  |  49d1be30cfb71b31
+openxcom/data/standard/xcom2/alienRaces.rul  |  4 KB  |  rul  |  08fce9fac9e285d1
+openxcom/data/standard/xcom2/armors.rul  |  10 KB  |  rul  |  2d9d4e6604aeed08
+openxcom/data/standard/xcom2/converter.rul  |  13 KB  |  rul  |  fb34f138191a6bbd
+openxcom/data/standard/xcom2/countries.rul  |  3 KB  |  rul  |  dc29095677abb6df
+openxcom/data/standard/xcom2/craftWeapons.rul  |  2 KB  |  rul  |  d95c81e88213e7ce
+openxcom/data/standard/xcom2/crafts.rul  |  3 KB  |  rul  |  bafb420e99f3a986
+openxcom/data/standard/xcom2/cutscenes.rul  |  9 KB  |  rul  |  8b2ad72b489e151d
+openxcom/data/standard/xcom2/difficulty.rul  |  684 bytes  |  rul  |  5546f1a900c594bf
+openxcom/data/standard/xcom2/extraSprites.rul  |  2 KB  |  rul  |  5fc0a49d7a033f65
+openxcom/data/standard/xcom2/facilities.rul  |  4 KB  |  rul  |  2a18d12269909724
+openxcom/data/standard/xcom2/globe.rul  |  4 KB  |  rul  |  1936ab4b40b54b39
+openxcom/data/standard/xcom2/interfaces.rul  |  52 KB  |  rul  |  897609d072c12ca2
+openxcom/data/standard/xcom2/inventories.rul  |  3 KB  |  rul  |  07a4fec51d71d825
+openxcom/data/standard/xcom2/items.rul  |  33 KB  |  rul  |  3df0bc408bea0fdf
+openxcom/data/standard/xcom2/manufacture.rul  |  9 KB  |  rul  |  c03718c9933521f3
+openxcom/data/standard/xcom2/mapScripts.rul  |  6 KB  |  rul  |  741aeadcf89d6cf0
+openxcom/data/standard/xcom2/mcdPatches.rul  |  13 KB  |  rul  |  350712574e475dd6
+openxcom/data/standard/xcom2/missionScripts.rul  |  6 KB  |  rul  |  2dac56c45bd6100e
+openxcom/data/standard/xcom2/music.rul  |  920 bytes  |  rul  |  5795815e03120b04
+openxcom/data/standard/xcom2/regions.rul  |  23 KB  |  rul  |  5788c720ded19731
+openxcom/data/standard/xcom2/research.rul  |  18 KB  |  rul  |  659a53bfc1b73f63
+openxcom/data/standard/xcom2/soldiers.rul  |  1 KB  |  rul  |  b6dda316d818cbc6
+openxcom/data/standard/xcom2/startingBase.rul  |  3 KB  |  rul  |  20b17bb012a0ced3
+openxcom/data/standard/xcom2/terrains.rul  |  21 KB  |  rul  |  6d2d9e60966e5db2
+openxcom/data/standard/xcom2/ufoTrajectories.rul  |  2 KB  |  rul  |  0725f74f973374e6
+openxcom/data/standard/xcom2/ufopaedia.rul  |  22 KB  |  rul  |  100b164ff9ef09da
+openxcom/data/standard/xcom2/ufos.rul  |  4 KB  |  rul  |  c86ebdb3f6962225
+openxcom/data/standard/xcom2/units.rul  |  15 KB  |  rul  |  484ea53b52e65805
+openxcom/data/standard/xcom2/vars.rul  |  2 KB  |  rul  |  45362f542ef02a61
+openxcom/gl4es.aarch64/libGL.so.1  |  966 KB  |  program, aarch64  |  0acdf377f36fc8f5
+openxcom/libs.aarch64/2/libSDL-1.2.so  |  244 KB  |  program, aarch64  |  98e6b247cd32564d
+openxcom/libs.aarch64/2/libSDL-1.2.so.0  |  244 KB  |  program, aarch64  |  98e6b247cd32564d
+openxcom/libs.aarch64/2/libSDL-1.2.so.1.2.50  |  244 KB  |  program, aarch64  |  98e6b247cd32564d
+openxcom/libs.aarch64/libFLAC.so.8  |  202 KB  |  program, aarch64  |  deeee45c3c58949a
+openxcom/libs.aarch64/libGLU.so.1  |  399 KB  |  program, aarch64  |  615ba7311fdfc49a
+openxcom/libs.aarch64/libGLX.so.0  |  70 KB  |  program, aarch64  |  31d71e863a13c873
+openxcom/libs.aarch64/libGLdispatch.so.0  |  1018 KB  |  program, aarch64  |  1c8ab011ee154fbe
+openxcom/libs.aarch64/libSDL-1.2.so.0  |  260 KB  |  program, aarch64  |  b152883b465a53ac
+openxcom/libs.aarch64/libSDL_gfx.so.15  |  85 KB  |  program, aarch64  |  8ed16d1a00bd8a1a
+openxcom/libs.aarch64/libSDL_image-1.2.so.0  |  58 KB  |  program, aarch64  |  4d1b85df8e423657
+openxcom/libs.aarch64/libSDL_mixer-1.2.so.0  |  190 KB  |  program, aarch64  |  2a1108dd714c7ca0
+openxcom/libs.aarch64/libX11.so.6  |  1.2 MB  |  program, aarch64  |  4e3e2e37c1fedf2a
+openxcom/libs.aarch64/libXau.so.6  |  10 KB  |  program, aarch64  |  433de0cc7381b16e
+openxcom/libs.aarch64/libXdmcp.so.6  |  22 KB  |  program, aarch64  |  cff589ca553d3391
+openxcom/libs.aarch64/libXext.so.6  |  63 KB  |  program, aarch64  |  f205981e2e44ea47
+openxcom/libs.aarch64/libbsd.so.0  |  82 KB  |  program, aarch64  |  5958b4bb068c251e
+openxcom/libs.aarch64/libfluidsynth.so.1  |  333 KB  |  program, aarch64  |  ddf87754b767d8b2
+openxcom/libs.aarch64/libjack.so.0  |  292 KB  |  program, aarch64  |  66bd63a54c1c07e4
+openxcom/libs.aarch64/libjbig.so.0  |  53 KB  |  program, aarch64  |  53918b1db0ed7002
+openxcom/libs.aarch64/libjpeg.so.62  |  254 KB  |  program, aarch64  |  8025515784b5ceee
+openxcom/libs.aarch64/liblzma.so.5  |  147 KB  |  program, aarch64  |  1693b36bda61f60a
+openxcom/libs.aarch64/libmad.so.0  |  122 KB  |  program, aarch64  |  49b3eaa47de1c555
+openxcom/libs.aarch64/libmikmod.so.3  |  239 KB  |  program, aarch64  |  e896df38571bbd16
+openxcom/libs.aarch64/libogg.so.0  |  30 KB  |  program, aarch64  |  44490dd63c36d867
+openxcom/libs.aarch64/libopus.so.0  |  310 KB  |  program, aarch64  |  4c4e877b2b39f975
+openxcom/libs.aarch64/libreadline.so.7  |  290 KB  |  program, aarch64  |  13b39df52c87fb9e
+openxcom/libs.aarch64/libsndfile.so.1  |  468 KB  |  program, aarch64  |  4a901163b72100ca
+openxcom/libs.aarch64/libtiff.so.5  |  490 KB  |  program, aarch64  |  f0d62f835a2e26f2
+openxcom/libs.aarch64/libtinfo.so.6  |  183 KB  |  program, aarch64  |  b509b40b7de377c9
+openxcom/libs.aarch64/libwebp.so.6  |  319 KB  |  program, aarch64  |  98b4b128ca21e92b
+openxcom/libs.aarch64/libxcb.so.1  |  155 KB  |  program, aarch64  |  2211a1981a5ba0fb
+openxcom/libs.aarch64/libyaml-cpp.so.0.6  |  380 KB  |  program, aarch64  |  fca9bad18da4a929
+openxcom/libs.aarch64/libzstd.so.1  |  538 KB  |  program, aarch64  |  08167a57e99d72d6
+openxcom/libs.x86_64/libSDL-1.2.so.0  |  166 KB  |  program, x86_64  |  b82090085ba665c8
+openxcom/libs.x86_64/libSDL_gfx.so.15  |  84 KB  |  program, x86_64  |  87af1a76f18f2e56
+openxcom/libs.x86_64/libSDL_image-1.2.so.0  |  58 KB  |  program, x86_64  |  90cb1ce5bece7a96
+openxcom/libs.x86_64/libSDL_mixer-1.2.so.0  |  190 KB  |  program, x86_64  |  08061821f5cb69b3
+openxcom/libs.x86_64/libmad.so.0  |  134 KB  |  program, x86_64  |  40d8f818c44c6706
+openxcom/libs.x86_64/libmikmod.so.3  |  287 KB  |  program, x86_64  |  a9939aec007f4266
+openxcom/libs.x86_64/libyaml-cpp.so.0.8  |  287 KB  |  program, x86_64  |  55749fdb0a78969c
+openxcom/openxcom.aarch64  |  14.3 MB  |  program, aarch64  |  771b8871fe0cd38a
+openxcom/openxcom.x86_64  |  6.2 MB  |  program, x86_64  |  ccd68cfca230e312
+openxcom/src/Options.cpp  |  53 KB  |  cpp  |  4a633c14cf5f6fb4
+openxcom/src/Options.cpp.orig  |  53 KB  |  orig  |  4cc8883bc9cb1cab

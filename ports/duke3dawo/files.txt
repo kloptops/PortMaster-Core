@@ -1,0 +1,123 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+duke3dawo/E32WT.CON  |  178 bytes  |  con  |  b9e11de901e43dea
+duke3dawo/E32WT_CODE.CON  |  76 KB  |  con  |  9360464839a6827d
+duke3dawo/E32WT_OLD.CON  |  672 bytes  |  con  |  c75344de6b0187c9
+duke3dawo/SEHELP.HLP  |  897 bytes  |  hlp  |  6d3985c5f70b8acd
+duke3dawo/STHELP.HLP  |  631 bytes  |  hlp  |  b8696f74fb94f6f9
+duke3dawo/duke3d.def.sample  |  2 KB  |  sample  |  2e1d0b3f9aded775
+duke3dawo/e32wt.def  |  181 bytes  |  def  |  ba59b57d50e312e5
+duke3dawo/e32wt.grp  |  37 bytes  |  grp  |  4631ba9243156e39
+duke3dawo/e32wt.grpinfo  |  465 bytes  |  grpinfo  |  c3f15f1d137337aa
+duke3dawo/e32wt_content.def  |  7 KB  |  def  |  740204909ff839c2
+duke3dawo/e32wt_normalmaps.def  |  54 KB  |  def  |  14f40ce5994f1da7
+duke3dawo/eduke32.aarch64  |  2.1 MB  |  program, aarch64  |  154110eda829c2c7
+duke3dawo/eduke32.x86_64  |  2.3 MB  |  program, x86_64  |  39be1e4c8bfa3b89
+duke3dawo/enhance.con.sample  |  14 KB  |  sample  |  f4786bbf7970ca7f
+duke3dawo/libs.aarch64/libFLAC.so.8  |  202 KB  |  program, aarch64  |  fb84a504580e16a6
+duke3dawo/libs.aarch64/libogg.so.0  |  30 KB  |  program, aarch64  |  44490dd63c36d867
+duke3dawo/libs.x86_64/libFLAC.so.8  |  474 KB  |  program, x86_64  |  2662af5c1459ef97
+duke3dawo/libs.x86_64/libogg.so.0  |  34 KB  |  program, x86_64  |  cf609408d756a71d
+duke3dawo/libs.x86_64/libvpx.so.5  |  2.3 MB  |  program, x86_64  |  2c42fce29215dd78
+duke3dawo/samples/_clipshape0.map  |  23 KB  |  map  |  5c5e76b3a52072af
+duke3dawo/samples/a.m32  |  46 KB  |  m32  |  03e1616939e9571d
+duke3dawo/samples/aspect.map  |  1 KB  |  map  |  fec018e0878c3607
+duke3dawo/samples/duke3d.def.sample  |  2 KB  |  sample  |  22039627176a8104
+duke3dawo/samples/dump_used_assets.m32  |  10 KB  |  m32  |  6caf086be056e326
+duke3dawo/samples/enhance.con.sample  |  10 KB  |  sample  |  ea75c2a852333df6
+duke3dawo/samples/m32script_ex.map  |  49 KB  |  map  |  1f52bd5b091327ca
+duke3dawo/samples/r_usenewshading.map  |  8 KB  |  map  |  c850522a0dd246f6
+duke3dawo/samples/ror.map  |  3 KB  |  map  |  cf7472e8f47bbc6d
+duke3dawo/samples/splitscr.con  |  9 KB  |  con  |  f60e413358e585d2
+duke3dawo/samples/startpos.m32  |  6 KB  |  m32  |  2037faa118c30aa0
+duke3dawo/samples/test_tileoffsets.map  |  12 KB  |  map  |  8a25daa5c5626e0a
+duke3dawo/samples/tests.m32  |  6 KB  |  m32  |  c020d096a8448063
+duke3dawo/samples/trueror1.map  |  48 KB  |  map  |  8dcfb7db66e22cfc
+duke3dawo/samples/weapons.con.sample  |  39 KB  |  sample  |  3e8f3b0fab067515
+duke3dawo/samples/weapons.sample.con  |  38 KB  |  con  |  53322b80aadddb18
+duke3dawo/stopgap/USER.CON  |  53 KB  |  con  |  07e1f7746222cc4f
+duke3dawo/stopgap/e32wt-20210115.zip  |  24 KB  |  archive of 14 files  |  852350763edf8f4c
+duke3dawo/stopgap/e32wt-20210115.zip > e32wt-master/.gitignore  |  20 bytes  |  data  |  86e57744fe844c0d
+duke3dawo/stopgap/e32wt-20210115.zip > e32wt-master/E32WT.CON  |  178 bytes  |  con  |  b9e11de901e43dea
+duke3dawo/stopgap/e32wt-20210115.zip > e32wt-master/E32WT_CODE.CON  |  76 KB  |  con  |  9360464839a6827d
+duke3dawo/stopgap/e32wt-20210115.zip > e32wt-master/E32WT_OLD.CON  |  672 bytes  |  con  |  c75344de6b0187c9
+duke3dawo/stopgap/e32wt-20210115.zip > e32wt-master/LICENSE.txt  |  1 KB  |  txt  |  4d4a7f4138f356b9
+duke3dawo/stopgap/e32wt-20210115.zip > e32wt-master/README.md  |  2 KB  |  md  |  39113cbb8b274294
+duke3dawo/stopgap/e32wt-20210115.zip > e32wt-master/e32wt.def  |  181 bytes  |  def  |  ba59b57d50e312e5
+duke3dawo/stopgap/e32wt-20210115.zip > e32wt-master/e32wt.grp  |  37 bytes  |  grp  |  4631ba9243156e39
+duke3dawo/stopgap/e32wt-20210115.zip > e32wt-master/e32wt.grpinfo  |  465 bytes  |  grpinfo  |  c3f15f1d137337aa
+duke3dawo/stopgap/e32wt-20210115.zip > e32wt-master/e32wt_content.def  |  7 KB  |  def  |  740204909ff839c2
+duke3dawo/stopgap/e32wt-20210115.zip > e32wt-master/e32wt_normalmaps.def  |  54 KB  |  def  |  14f40ce5994f1da7
+duke3dawo/stopgap/e32wt-20210115.zip > e32wt-master/package.bat  |  380 bytes  |  script  |  428aa0ff0514e8e7
+duke3dawo/stopgap/e32wt-20210115.zip > e32wt-master/package.sh  |  317 bytes  |  script  |  30fee2e50c5a3087
+duke3dawo/stopgap/e32wt-20210115.zip > e32wt-master/version_e32wt.txt  |  104 bytes  |  txt  |  0f91ef13247844f1
+duke3dawo/stopgap/e32wt_20170409.zip  |  109 KB  |  archive of 32 files  |  2fa71be1b39e9d38
+duke3dawo/stopgap/e32wt_20170409.zip > buildlic.txt  |  3 KB  |  txt  |  54856ef1e01f294f
+duke3dawo/stopgap/e32wt_20170409.zip > E32WT.CON  |  178 bytes  |  con  |  b9e11de901e43dea
+duke3dawo/stopgap/e32wt_20170409.zip > e32wt.def  |  181 bytes  |  def  |  ba59b57d50e312e5
+duke3dawo/stopgap/e32wt_20170409.zip > e32wt.grp  |  37 bytes  |  grp  |  4631ba9243156e39
+duke3dawo/stopgap/e32wt_20170409.zip > e32wt.grpinfo  |  465 bytes  |  grpinfo  |  c3f15f1d137337aa
+duke3dawo/stopgap/e32wt_20170409.zip > E32WT_CODE.CON  |  77 KB  |  con  |  a599129b9232336e
+duke3dawo/stopgap/e32wt_20170409.zip > e32wt_content.def  |  7 KB  |  def  |  6b1bec5a89601fb3
+duke3dawo/stopgap/e32wt_20170409.zip > E32WT_HUD.CON  |  41 KB  |  con  |  1b7e76ba8102b982
+duke3dawo/stopgap/e32wt_20170409.zip > e32wt_normalmaps.def  |  54 KB  |  def  |  b64d47e56150d26f
+duke3dawo/stopgap/e32wt_20170409.zip > E32WT_OLD.CON  |  672 bytes  |  con  |  c75344de6b0187c9
+duke3dawo/stopgap/e32wt_20170409.zip > gpl-2.0.txt  |  18 KB  |  txt  |  8177f97513213526
+duke3dawo/stopgap/e32wt_20170409.zip > names.h  |  18 KB  |  h  |  704aef53f9bff22d
+duke3dawo/stopgap/e32wt_20170409.zip > readme_e32wt.txt  |  476 bytes  |  txt  |  1b243db7acbdafbb
+duke3dawo/stopgap/e32wt_20170409.zip > samples/_clipshape0.map  |  23 KB  |  map  |  5c5e76b3a52072af
+duke3dawo/stopgap/e32wt_20170409.zip > samples/a.m32  |  46 KB  |  m32  |  03e1616939e9571d
+duke3dawo/stopgap/e32wt_20170409.zip > samples/aspect.map  |  1 KB  |  map  |  fec018e0878c3607
+duke3dawo/stopgap/e32wt_20170409.zip > samples/dump_used_assets.m32  |  10 KB  |  m32  |  6caf086be056e326
+duke3dawo/stopgap/e32wt_20170409.zip > samples/m32script_ex.map  |  49 KB  |  map  |  1f52bd5b091327ca
+duke3dawo/stopgap/e32wt_20170409.zip > samples/r_usenewshading.map  |  8 KB  |  map  |  c850522a0dd246f6
+duke3dawo/stopgap/e32wt_20170409.zip > samples/ror.map  |  3 KB  |  map  |  cf7472e8f47bbc6d
+duke3dawo/stopgap/e32wt_20170409.zip > samples/splitscr.con  |  9 KB  |  con  |  f60e413358e585d2
+duke3dawo/stopgap/e32wt_20170409.zip > samples/spriteclip.txt  |  3 KB  |  txt  |  04bfeaadcbe714a0
+duke3dawo/stopgap/e32wt_20170409.zip > samples/startpos.m32  |  6 KB  |  m32  |  2037faa118c30aa0
+duke3dawo/stopgap/e32wt_20170409.zip > samples/test_tileoffsets.map  |  12 KB  |  map  |  8a25daa5c5626e0a
+duke3dawo/stopgap/e32wt_20170409.zip > samples/tests.m32  |  6 KB  |  m32  |  c020d096a8448063
+duke3dawo/stopgap/e32wt_20170409.zip > samples/trueror1.map  |  48 KB  |  map  |  8dcfb7db66e22cfc
+duke3dawo/stopgap/e32wt_20170409.zip > samples/weapons.sample.con  |  39 KB  |  con  |  96ab25ccfcea247c
+duke3dawo/stopgap/e32wt_20170409.zip > tiles.cfg  |  6 KB  |  cfg  |  87c367686181a10b
+duke3dawo/stopgap/e32wt_20170409.zip > TILES023.ART  |  3 KB  |  art  |  f2f1f83c8f2c38a0
+duke3dawo/stopgap/e32wt_20170409.zip > TILES024.ART  |  12 KB  |  art  |  6f0b2b9efdcb059f
+duke3dawo/stopgap/e32wt_20170409.zip > TILES025.ART  |  193 bytes  |  art  |  20f57eada6f41c81
+duke3dawo/stopgap/e32wt_20170409.zip > TILES026.ART  |  228 bytes  |  art  |  d5b8a23156463111
+duke3dawo/stopgap/e32wt_20190425.zip  |  24 KB  |  archive of 10 files  |  34bf2db551b84f0d
+duke3dawo/stopgap/e32wt_20190425.zip > E32WT.CON  |  178 bytes  |  con  |  b9e11de901e43dea
+duke3dawo/stopgap/e32wt_20190425.zip > E32WT_CODE.CON  |  77 KB  |  con  |  a599129b9232336e
+duke3dawo/stopgap/e32wt_20190425.zip > E32WT_HUD.CON  |  41 KB  |  con  |  1b7e76ba8102b982
+duke3dawo/stopgap/e32wt_20190425.zip > E32WT_OLD.CON  |  672 bytes  |  con  |  c75344de6b0187c9
+duke3dawo/stopgap/e32wt_20190425.zip > e32wt.def  |  181 bytes  |  def  |  ba59b57d50e312e5
+duke3dawo/stopgap/e32wt_20190425.zip > e32wt_content.def  |  7 KB  |  def  |  740204909ff839c2
+duke3dawo/stopgap/e32wt_20190425.zip > e32wt_normalmaps.def  |  54 KB  |  def  |  14f40ce5994f1da7
+duke3dawo/stopgap/e32wt_20190425.zip > e32wt.grpinfo  |  465 bytes  |  grpinfo  |  c3f15f1d137337aa
+duke3dawo/stopgap/e32wt_20190425.zip > readme_e32wt.txt  |  476 bytes  |  txt  |  3824b6d7253d1152
+duke3dawo/stopgap/e32wt_20190425.zip > e32wt.grp  |  37 bytes  |  grp  |  4631ba9243156e39
+duke3dawo/stopgap/e32wt_20190627.zip  |  30 KB  |  archive of 14 files  |  a91a285c22283eba
+duke3dawo/stopgap/e32wt_20190627.zip > e32wt-master/.gitignore  |  20 bytes  |  data  |  86e57744fe844c0d
+duke3dawo/stopgap/e32wt_20190627.zip > e32wt-master/E32WT.CON  |  178 bytes  |  con  |  b9e11de901e43dea
+duke3dawo/stopgap/e32wt_20190627.zip > e32wt-master/E32WT_CODE.CON  |  77 KB  |  con  |  a599129b9232336e
+duke3dawo/stopgap/e32wt_20190627.zip > e32wt-master/E32WT_HUD.CON  |  41 KB  |  con  |  1b7e76ba8102b982
+duke3dawo/stopgap/e32wt_20190627.zip > e32wt-master/E32WT_OLD.CON  |  672 bytes  |  con  |  c75344de6b0187c9
+duke3dawo/stopgap/e32wt_20190627.zip > e32wt-master/LICENSE.txt  |  1 KB  |  txt  |  5553824a5b14181c
+duke3dawo/stopgap/e32wt_20190627.zip > e32wt-master/README.md  |  2 KB  |  md  |  9cb7f5051f8730eb
+duke3dawo/stopgap/e32wt_20190627.zip > e32wt-master/e32wt.def  |  181 bytes  |  def  |  ba59b57d50e312e5
+duke3dawo/stopgap/e32wt_20190627.zip > e32wt-master/e32wt.grp  |  37 bytes  |  grp  |  4631ba9243156e39
+duke3dawo/stopgap/e32wt_20190627.zip > e32wt-master/e32wt.grpinfo  |  465 bytes  |  grpinfo  |  c3f15f1d137337aa
+duke3dawo/stopgap/e32wt_20190627.zip > e32wt-master/e32wt_content.def  |  7 KB  |  def  |  740204909ff839c2
+duke3dawo/stopgap/e32wt_20190627.zip > e32wt-master/e32wt_normalmaps.def  |  54 KB  |  def  |  14f40ce5994f1da7
+duke3dawo/stopgap/e32wt_20190627.zip > e32wt-master/package.bat  |  380 bytes  |  script  |  428aa0ff0514e8e7
+duke3dawo/stopgap/e32wt_20190627.zip > e32wt-master/version_e32wt.txt  |  108 bytes  |  txt  |  e4d1b1525f9a264e
+duke3dawo/stopgap/e32wt_20200329.zip  |  20 KB  |  archive of 11 files  |  cfbd4909060e691c
+duke3dawo/stopgap/e32wt_20200329.zip > E32WT.CON  |  178 bytes  |  con  |  b9e11de901e43dea
+duke3dawo/stopgap/e32wt_20200329.zip > E32WT_CODE.CON  |  76 KB  |  con  |  267dc9716a962942
+duke3dawo/stopgap/e32wt_20200329.zip > E32WT_OLD.CON  |  672 bytes  |  con  |  c75344de6b0187c9
+duke3dawo/stopgap/e32wt_20200329.zip > e32wt.def  |  181 bytes  |  def  |  ba59b57d50e312e5
+duke3dawo/stopgap/e32wt_20200329.zip > e32wt_content.def  |  7 KB  |  def  |  740204909ff839c2
+duke3dawo/stopgap/e32wt_20200329.zip > e32wt_normalmaps.def  |  54 KB  |  def  |  14f40ce5994f1da7
+duke3dawo/stopgap/e32wt_20200329.zip > e32wt.grpinfo  |  465 bytes  |  grpinfo  |  c3f15f1d137337aa
+duke3dawo/stopgap/e32wt_20200329.zip > LICENSE.txt  |  1 KB  |  txt  |  4d4a7f4138f356b9
+duke3dawo/stopgap/e32wt_20200329.zip > version_e32wt.txt  |  104 bytes  |  txt  |  0f91ef13247844f1
+duke3dawo/stopgap/e32wt_20200329.zip > e32wt.grp  |  37 bytes  |  grp  |  4631ba9243156e39
+duke3dawo/stopgap/e32wt_20200329.zip > README.md  |  2 KB  |  md  |  39113cbb8b274294

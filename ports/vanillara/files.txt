@@ -1,0 +1,5 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+vanillara/demo/vanillara/MAIN.MIX  |  12.1 MB  |  mix  |  d54336e1b721a05a
+vanillara/demo/vanillara/REDALERT.MIX  |  11.2 MB  |  mix  |  5471b50ab05ce449
+vanillara/vanillara.aarch64  |  2.4 MB  |  program, aarch64  |  f2bc4b0d2f0e69c2
+vanillara/vanillara.armhf  |  2.1 MB  |  program, armhf  |  cd79d8fcbb83be92

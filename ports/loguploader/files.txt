@@ -1,0 +1,11 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+loguploader/UI/assets/background.png  |  9 KB  |  png  |  a18b88a84e0db0fe
+loguploader/UI/assets/background2.png  |  48 KB  |  png  |  8c5f20a5c1f1fa51
+loguploader/UI/assets/font.otf  |  93 KB  |  otf  |  3930b63f1ad11d9d
+loguploader/UI/assets/music.mp3  |  6.9 MB  |  mp3  |  37ec3a721145dcab
+loguploader/UI/splash/boat.png  |  19 KB  |  png  |  51f41b783c74ab9a
+loguploader/UI/splash/handy-andy.otf  |  26 KB  |  otf  |  1eb45880f719846d
+loguploader/UI/splash/heart.png  |  4 KB  |  png  |  f5b862276b6cb823
+loguploader/UI/splash/logo-mask.png  |  21 KB  |  png  |  e35033ae8c685f8a
+loguploader/UI/splash/logo.png  |  7 KB  |  png  |  636313ce104f8de6
+loguploader/bin/7za  |  1.3 MB  |  program, aarch64  |  157248681a238b9d

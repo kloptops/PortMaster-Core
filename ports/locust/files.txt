@@ -1,0 +1,16 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+locust/game.apk  |  13.6 MB  |  archive of 6 files  |  0430735c380e9a56
+locust/game.apk > assets/options.ini  |  456 bytes  |  ini  |  f179284bac0e92bf
+locust/game.apk > assets/portrait_splash.png  |  20 KB  |  png  |  41d4675db796874e
+locust/game.apk > assets/splash.png  |  14 KB  |  png  |  6d8340c5fa35ee79
+locust/game.apk > lib/arm64-v8a/libc++_shared.so  |  1003 KB  |  program, aarch64  |  dfdbbc6d633d7d77
+locust/game.apk > lib/arm64-v8a/libyoyo.so  |  8.7 MB  |  program, aarch64  |  46c42206c42fe490
+locust/game.apk > assets/audiogroup1.dat  |  10.1 MB  |  dat  |  a172258af76fca8e
+locust/game.droid  |  1.6 MB  |  droid  |  e43088728428b3d5
+locust/gmloadernext  |  717 KB  |  program, aarch64  |  440b6f200e98fc75
+locust/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+locust/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+locust/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+locust/libs/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+locust/libs/libopenal.so.1  |  716 KB  |  program, aarch64  |  8f7842c6ca2316b1
+locust/libs/libzip.so.5  |  99 KB  |  program, aarch64  |  5f10f33e2bfb2e4c

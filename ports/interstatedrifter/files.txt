@@ -1,0 +1,12 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+interstatedrifter/gmloadernext.aarch64  |  823 KB  |  program, aarch64  |  436e242761117651
+interstatedrifter/interstatedrifter.port  |  6.8 MB  |  archive of 2 files  |  9fa32cd7285219b5
+interstatedrifter/interstatedrifter.port > lib/arm64-v8a/libc++_shared.so  |  1003 KB  |  program, aarch64  |  28e7a3a306d7fc22
+interstatedrifter/interstatedrifter.port > lib/arm64-v8a/libyoyo.so  |  5.8 MB  |  program, aarch64  |  a9e86e97f8f3723c
+interstatedrifter/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+interstatedrifter/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+interstatedrifter/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+interstatedrifter/libs.aarch64/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+interstatedrifter/libs.aarch64/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+interstatedrifter/libs.aarch64/libzip.so.4  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+interstatedrifter/tools/7zzs  |  3.0 MB  |  program, aarch64  |  2b8bd8073b0d4327

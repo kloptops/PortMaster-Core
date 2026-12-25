@@ -1,0 +1,14 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+ichorous/game.apk  |  12.5 MB  |  archive of 2 files  |  dc34df60eb8b9d59
+ichorous/game.apk > assets/splash.png  |  14 KB  |  png  |  6d8340c5fa35ee79
+ichorous/game.apk > lib/arm64-v8a/libyoyo.so  |  12.5 MB  |  program, aarch64  |  d034e1758ff48d65
+ichorous/gamedata/Place data.win here  |  0 bytes  |  win here  |  e3b0c44298fc1c14
+ichorous/gmloadernext  |  714 KB  |  program, aarch64  |  2cdd59af73248d3d
+ichorous/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+ichorous/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+ichorous/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+ichorous/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+ichorous/lib/libopenal.so.1  |  716 KB  |  program, aarch64  |  8f7842c6ca2316b1
+ichorous/lib/libzip.so.5  |  99 KB  |  program, aarch64  |  5f10f33e2bfb2e4c
+ichorous/splash.png  |  125 KB  |  png  |  4983f8a38d6a9762
+ichorous/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

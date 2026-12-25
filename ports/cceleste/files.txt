@@ -1,0 +1,32 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+ccleste/ccleste  |  267 KB  |  program, aarch64  |  46ff898de828a18f
+ccleste/data/font.bmp  |  1 KB  |  bmp  |  380f7204a05b7871
+ccleste/data/gfx.bmp  |  4 KB  |  bmp  |  66d991b6f6133121
+ccleste/data/mus0.ogg  |  211 KB  |  ogg  |  6632ea2535895729
+ccleste/data/mus10.ogg  |  206 KB  |  ogg  |  91d5bcff95c11d12
+ccleste/data/mus20.ogg  |  340 KB  |  ogg  |  f65f9b553ed849b4
+ccleste/data/mus30.ogg  |  148 KB  |  ogg  |  991f3f1f1981e1cb
+ccleste/data/mus40.ogg  |  44 KB  |  ogg  |  8bb98a6b78fba0fc
+ccleste/data/snd0.wav  |  23 KB  |  wav  |  700980ae7bb1def5
+ccleste/data/snd1.wav  |  23 KB  |  wav  |  3d3173743a952d1b
+ccleste/data/snd13.wav  |  46 KB  |  wav  |  bc1efec18a9d02bb
+ccleste/data/snd14.wav  |  46 KB  |  wav  |  7b649aac4969335d
+ccleste/data/snd15.wav  |  34 KB  |  wav  |  5b8138f2829a04fe
+ccleste/data/snd16.wav  |  183 KB  |  wav  |  1e5f7b749708fe1e
+ccleste/data/snd2.wav  |  34 KB  |  wav  |  c8bc6ab418e1c5b6
+ccleste/data/snd23.wav  |  69 KB  |  wav  |  fb88bbe7c5b77a32
+ccleste/data/snd3.wav  |  23 KB  |  wav  |  5664cc80cc91e95a
+ccleste/data/snd35.wav  |  46 KB  |  wav  |  53ceb97b2679dff5
+ccleste/data/snd37.wav  |  183 KB  |  wav  |  9c62f106fafb9116
+ccleste/data/snd38.wav  |  137 KB  |  wav  |  41d2d6a7f2c7eb29
+ccleste/data/snd4.wav  |  46 KB  |  wav  |  88b79eeae7ef8808
+ccleste/data/snd40.wav  |  183 KB  |  wav  |  85e50bb1036bfddd
+ccleste/data/snd5.wav  |  34 KB  |  wav  |  af534fe0b6388dce
+ccleste/data/snd50.wav  |  92 KB  |  wav  |  deb32afd9a0a75e7
+ccleste/data/snd51.wav  |  57 KB  |  wav  |  c776093c04609f66
+ccleste/data/snd54.wav  |  34 KB  |  wav  |  f999b456a0ccd563
+ccleste/data/snd55.wav  |  126 KB  |  wav  |  3ca673e972a878ce
+ccleste/data/snd6.wav  |  34 KB  |  wav  |  c2dab7e1408d9a54
+ccleste/data/snd7.wav  |  23 KB  |  wav  |  9d8e027e0d321849
+ccleste/data/snd8.wav  |  34 KB  |  wav  |  fe5b4bcc0afabaf5
+ccleste/data/snd9.wav  |  34 KB  |  wav  |  d5d9039bc51d0015

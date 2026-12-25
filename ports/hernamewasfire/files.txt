@@ -1,0 +1,5 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+hernamewasfire/conf/HNWF/settings.dat  |  300 bytes  |  dat  |  abdc31cc18783d82
+hernamewasfire/cursor.bmp  |  7 KB  |  bmp  |  ba283eec0aac8e8b
+hernamewasfire/gamedata/place HNWF.pck file here  |  0 bytes  |  pck file here  |  e3b0c44298fc1c14
+hernamewasfire/lib/libcrusty.so  |  54 KB  |  program, aarch64  |  bc291480bd2d3f30

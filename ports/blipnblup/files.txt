@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+blipnblup/blipnblup.aarch64  |  12.3 MB  |  program, aarch64  |  0ecedb08650b35d6
+blipnblup/data.tar.gz  |  50.9 MB  |  archive of 368 files  |  ae17e95ce3a533bb

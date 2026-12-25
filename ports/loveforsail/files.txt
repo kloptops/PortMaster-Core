@@ -1,0 +1,68 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+loveforsail/TimGM6mb.sf2  |  5.7 MB  |  sf2  |  c5378b62028c920c
+loveforsail/libsdl2bridge.so  |  14 KB  |  program, aarch64  |  f60a5a031d2aec32
+loveforsail/licenses/TimGM6mb.GPL-2  |  18 KB  |  gpl-2  |  8177f97513213526
+loveforsail/licenses/TimGM6mb.copyright  |  2 KB  |  copyright  |  6ef01652619cf29b
+loveforsail/licenses/loveforsail-port.LICENSE  |  1 KB  |  license  |  4c20fa3bf3a19af8
+loveforsail/lovesail-portmaster.jar  |  98 KB  |  archive of 61 files  |  f018c59bd5deb08d
+loveforsail/lovesail-portmaster.jar > META-INF/MANIFEST.MF  |  84 bytes  |  mf  |  847fc3e7c6e716a7
+loveforsail/lovesail-portmaster.jar > GameLoader.class  |  2 KB  |  class  |  540c8e339a914deb
+loveforsail/lovesail-portmaster.jar > GameProfile.class  |  9 KB  |  class  |  a916d417096323c6
+loveforsail/lovesail-portmaster.jar > LarryPortmaster.class  |  14 KB  |  class  |  46cde351689fa950
+loveforsail/lovesail-portmaster.jar > ResourcePatches$Section.class  |  485 bytes  |  class  |  88d529fa3a87c579
+loveforsail/lovesail-portmaster.jar > ResourcePatches.class  |  11 KB  |  class  |  60e27a759494e3ee
+loveforsail/lovesail-portmaster.jar > SDL2Bridge.class  |  604 bytes  |  class  |  180f3c69e83c83f3
+loveforsail/lovesail-portmaster.jar > com/nokia/mid/sound/NokiaTone$Midi.class  |  6 KB  |  class  |  b8e62297b054f2e7
+loveforsail/lovesail-portmaster.jar > com/nokia/mid/sound/NokiaTone$Out.class  |  263 bytes  |  class  |  f96fc7614b7ba451
+loveforsail/lovesail-portmaster.jar > com/nokia/mid/sound/NokiaTone$Pcm.class  |  2 KB  |  class  |  9ed4e06e7f7ad6e3
+loveforsail/lovesail-portmaster.jar > com/nokia/mid/sound/NokiaTone$State.class  |  456 bytes  |  class  |  67ecd9b9d80fd6fd
+loveforsail/lovesail-portmaster.jar > com/nokia/mid/sound/NokiaTone.class  |  5 KB  |  class  |  2ca983d0b2e7a2db
+loveforsail/lovesail-portmaster.jar > com/nokia/mid/sound/ShimTone.class  |  1 KB  |  class  |  ce8ab108fa0b4f45
+loveforsail/lovesail-portmaster.jar > com/nokia/mid/sound/Sound.class  |  6 KB  |  class  |  1ff93312e31f2b00
+loveforsail/lovesail-portmaster.jar > com/nokia/mid/sound/SoundListener.class  |  189 bytes  |  class  |  d0b97c3de8baa9d4
+loveforsail/lovesail-portmaster.jar > com/nokia/mid/ui/DeviceControl.class  |  451 bytes  |  class  |  ee092cb96d1d303b
+loveforsail/lovesail-portmaster.jar > com/nokia/mid/ui/DirectGraphics.class  |  1 KB  |  class  |  0971584e5fd6ded8
+loveforsail/lovesail-portmaster.jar > com/nokia/mid/ui/DirectUtils.class  |  784 bytes  |  class  |  051f7dc02d6f97cd
+loveforsail/lovesail-portmaster.jar > com/nokia/mid/ui/FullCanvas.class  |  572 bytes  |  class  |  a5f215b13d9a0764
+loveforsail/lovesail-portmaster.jar > com/samsung/util/AudioClip.class  |  3 KB  |  class  |  0cc190fd9a2344a2
+loveforsail/lovesail-portmaster.jar > com/samsung/util/LCDLight.class  |  367 bytes  |  class  |  92276911787a0032
+loveforsail/lovesail-portmaster.jar > com/samsung/util/Vibration.class  |  374 bytes  |  class  |  9341cbdae8ec7058
+loveforsail/lovesail-portmaster.jar > javax/microedition/io/ConnectionNotFoundException.class  |  339 bytes  |  class  |  3463b883b24bc321
+loveforsail/lovesail-portmaster.jar > javax/microedition/lcdui/Canvas$FrameSink.class  |  255 bytes  |  class  |  93f018045024f878
+loveforsail/lovesail-portmaster.jar > javax/microedition/lcdui/Canvas.class  |  6 KB  |  class  |  359575bc50652541
+loveforsail/lovesail-portmaster.jar > javax/microedition/lcdui/DirectGraphicsImpl.class  |  6 KB  |  class  |  e19623cff8d8dc20
+loveforsail/lovesail-portmaster.jar > javax/microedition/lcdui/Display.class  |  2 KB  |  class  |  f3296ff7ca3a0e7d
+loveforsail/lovesail-portmaster.jar > javax/microedition/lcdui/Displayable.class  |  629 bytes  |  class  |  724082bea330c343
+loveforsail/lovesail-portmaster.jar > javax/microedition/lcdui/Font.class  |  3 KB  |  class  |  b1e1c30a5fc88aaa
+loveforsail/lovesail-portmaster.jar > javax/microedition/lcdui/Graphics.class  |  9 KB  |  class  |  d3f044b93d1688df
+loveforsail/lovesail-portmaster.jar > javax/microedition/lcdui/Image.class  |  5 KB  |  class  |  4597a2f50b9a847e
+loveforsail/lovesail-portmaster.jar > javax/microedition/lcdui/ShimAccess.class  |  2 KB  |  class  |  b32c2b3dd6c6ba13
+loveforsail/lovesail-portmaster.jar > javax/microedition/lcdui/game/GameCanvas.class  |  2 KB  |  class  |  db1da6d6c0961656
+loveforsail/lovesail-portmaster.jar > javax/microedition/media/BasePlayer.class  |  4 KB  |  class  |  665c7bce09fd2b65
+loveforsail/lovesail-portmaster.jar > javax/microedition/media/Control.class  |  120 bytes  |  class  |  5e8553daa9a3fd33
+loveforsail/lovesail-portmaster.jar > javax/microedition/media/Controllable.class  |  270 bytes  |  class  |  78d4fbbd5baa8e8a
+loveforsail/lovesail-portmaster.jar > javax/microedition/media/Manager.class  |  3 KB  |  class  |  c3916b0293bd81bd
+loveforsail/lovesail-portmaster.jar > javax/microedition/media/MediaException.class  |  316 bytes  |  class  |  445b1b29b434837b
+loveforsail/lovesail-portmaster.jar > javax/microedition/media/MidiPlayer.class  |  12 KB  |  class  |  706a690e5d4e42c4
+loveforsail/lovesail-portmaster.jar > javax/microedition/media/Player.class  |  897 bytes  |  class  |  750caa46827f325c
+loveforsail/lovesail-portmaster.jar > javax/microedition/media/PlayerListener.class  |  1 KB  |  class  |  43db1ffbb49e5e73
+loveforsail/lovesail-portmaster.jar > javax/microedition/media/ShimMidi.class  |  405 bytes  |  class  |  61c5018d6da3881f
+loveforsail/lovesail-portmaster.jar > javax/microedition/media/SilentPlayer$1.class  |  783 bytes  |  class  |  1bc42b10e7c0f938
+loveforsail/lovesail-portmaster.jar > javax/microedition/media/SilentPlayer.class  |  2 KB  |  class  |  9c970027fc119ba8
+loveforsail/lovesail-portmaster.jar > javax/microedition/media/WavPlayer.class  |  5 KB  |  class  |  c86a6b30c4813340
+loveforsail/lovesail-portmaster.jar > javax/microedition/media/control/VolumeControl.class  |  280 bytes  |  class  |  72114cb95ee5edb3
+loveforsail/lovesail-portmaster.jar > javax/microedition/midlet/MIDlet$LarryHost.class  |  1 KB  |  class  |  baa5954328e0d82e
+loveforsail/lovesail-portmaster.jar > javax/microedition/midlet/MIDlet.class  |  3 KB  |  class  |  e552dee02efaeb78
+loveforsail/lovesail-portmaster.jar > javax/microedition/midlet/MIDletStateChangeException.class  |  341 bytes  |  class  |  5b656834dafdb2ef
+loveforsail/lovesail-portmaster.jar > javax/microedition/rms/InvalidRecordIDException.class  |  358 bytes  |  class  |  33f31fb19e439e3f
+loveforsail/lovesail-portmaster.jar > javax/microedition/rms/RecordComparator.class  |  281 bytes  |  class  |  3bc847b4ab20c3cc
+loveforsail/lovesail-portmaster.jar > javax/microedition/rms/RecordEnumeration.class  |  658 bytes  |  class  |  6dbf9d5050651960
+loveforsail/lovesail-portmaster.jar > javax/microedition/rms/RecordFilter.class  |  154 bytes  |  class  |  2b7f60c340555742
+loveforsail/lovesail-portmaster.jar > javax/microedition/rms/RecordListener.class  |  245 bytes  |  class  |  c9027b57db84f51b
+loveforsail/lovesail-portmaster.jar > javax/microedition/rms/RecordStore.class  |  12 KB  |  class  |  623578eefb3283f5
+loveforsail/lovesail-portmaster.jar > javax/microedition/rms/RecordStoreException.class  |  326 bytes  |  class  |  806c9dc1f7d279c9
+loveforsail/lovesail-portmaster.jar > javax/microedition/rms/RecordStoreFullException.class  |  358 bytes  |  class  |  75dd9286dbf48244
+loveforsail/lovesail-portmaster.jar > javax/microedition/rms/RecordStoreNotFoundException.class  |  366 bytes  |  class  |  82a23768d6aedc0b
+loveforsail/lovesail-portmaster.jar > javax/microedition/rms/RecordStoreNotOpenException.class  |  364 bytes  |  class  |  11a28d543e60415c
+loveforsail/lovesail-portmaster.jar > javax/microedition/rms/SimpleRecordEnumeration.class  |  3 KB  |  class  |  ca0ee4c89a16be3f
+loveforsail/lovesail-portmaster.jar > patches/text.txt  |  11 KB  |  txt  |  d7154673a2f59237

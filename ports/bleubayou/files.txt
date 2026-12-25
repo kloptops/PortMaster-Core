@@ -1,0 +1,9 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+bleubayou/assets/PUT_FULL_GAME_data.win_FROM_STEAM_HERE  |  0 bytes  |  win_from_steam_here  |  e3b0c44298fc1c14
+bleubayou/bleubayou.port  |  53.6 MB  |  archive of 490 files  |  0c075eaaa35bc092
+bleubayou/bleubayou.port > lib/arm64-v8a/libyoyo.so  |  13.6 MB  |  program, aarch64  |  c8fef083be4fc2c0
+bleubayou/bleubayou.port > lib/armeabi-v7a/libyoyo.so  |  11.9 MB  |  program, armhf  |  7307e8b020dfdde8
+bleubayou/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+bleubayou/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+bleubayou/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+bleubayou/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de

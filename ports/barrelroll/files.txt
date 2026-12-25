@@ -1,0 +1,12 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+barrelroll/game.port  |  13.6 MB  |  archive of 1 file  |  fe23da8ea69ea578
+barrelroll/game.port > lib/arm64-v8a/libyoyo.so  |  13.6 MB  |  program, aarch64  |  d1ff73752aa82cbf
+barrelroll/gmloadernext.aarch64  |  940 KB  |  program, aarch64  |  11d6ed6a951fe973
+barrelroll/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+barrelroll/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+barrelroll/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+barrelroll/license/bionic.LICENSE  |  11 KB  |  license  |  51c76f796b6f621d
+barrelroll/license/gmloader-next.LICENSE  |  17 KB  |  license  |  5d05a329bdd65bc1
+barrelroll/splash.png  |  3 KB  |  png  |  7fc5423270c09fcf
+barrelroll/tools/barrelroll.xdelta  |  25 KB  |  xdelta  |  09ccf08ab9f0928d
+barrelroll/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

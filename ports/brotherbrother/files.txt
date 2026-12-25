@@ -1,0 +1,17 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+brotherbrother/game.port  |  13.9 MB  |  archive of 8 files  |  e997d76fb83b0857
+brotherbrother/game.port > lib/arm64-v8a/libc++_shared.so  |  1003 KB  |  program, aarch64  |  dfdbbc6d633d7d77
+brotherbrother/game.port > lib/arm64-v8a/libyoyo.so  |  8.7 MB  |  program, aarch64  |  46c42206c42fe490
+brotherbrother/game.port > lib/armeabi-v7a/libc++_shared.so  |  587 KB  |  program, armhf  |  7fd089d33cb1ec18
+brotherbrother/game.port > lib/armeabi-v7a/libyoyo.so  |  7.4 MB  |  program, armhf  |  0f0a6b0442fb9340
+brotherbrother/game.port > lib/x86/libc++_shared.so  |  961 KB  |  program, x86  |  50eecf85e0f84fae
+brotherbrother/game.port > lib/x86/libyoyo.so  |  8.5 MB  |  program, x86  |  e8bab3770771190e
+brotherbrother/game.port > lib/x86_64/libc++_shared.so  |  1015 KB  |  program, x86_64  |  4061e37d076ca6b6
+brotherbrother/game.port > lib/x86_64/libyoyo.so  |  9.0 MB  |  program, x86_64  |  13b978122fd1aaa7
+brotherbrother/gmloadernext.aarch64  |  823 KB  |  program, aarch64  |  436e242761117651
+brotherbrother/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+brotherbrother/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+brotherbrother/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+brotherbrother/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+brotherbrother/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+brotherbrother/lib/libzip.so.4  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51

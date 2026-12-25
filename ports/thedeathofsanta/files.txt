@@ -1,0 +1,13 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+thedeathofsanta/deadsanta.port  |  41.7 MB  |  archive of 3 files  |  0528b33d968a4aa1
+thedeathofsanta/deadsanta.port > assets/game.droid  |  35.7 MB  |  droid  |  5d72d2a537297de4
+thedeathofsanta/deadsanta.port > assets/options.ini  |  40 bytes  |  ini  |  d2b6d2ed327bcec3
+thedeathofsanta/deadsanta.port > lib/arm64-v8a/libyoyo.so  |  13.4 MB  |  program, aarch64  |  2ce20249a300baa6
+thedeathofsanta/gmloadernext.aarch64  |  823 KB  |  program, aarch64  |  436e242761117651
+thedeathofsanta/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+thedeathofsanta/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+thedeathofsanta/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+thedeathofsanta/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+thedeathofsanta/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+thedeathofsanta/lib/libzip.so.4  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+thedeathofsanta/license/License_to_distribute.jpg  |  70 KB  |  jpg  |  e0ba58004731b59b

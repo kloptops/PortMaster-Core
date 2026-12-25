@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+skautfoldinsanity/assets/Roboto_SemiCondensed-ExtraBold.ttf  |  143 KB  |  ttf  |  ca88620e3e45de4d
+skautfoldinsanity/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+skautfoldinsanity/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+skautfoldinsanity/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+skautfoldinsanity/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+skautfoldinsanity/skautfoldinsanity.port  |  2.6 MB  |  archive of 2 files  |  27a53946b271eb42
+skautfoldinsanity/skautfoldinsanity.port > lib/arm64-v8a/libc++_shared.so  |  969 KB  |  program, aarch64  |  01011d4bc0de289a
+skautfoldinsanity/skautfoldinsanity.port > lib/arm64-v8a/libyoyo.so  |  6.4 MB  |  program, aarch64  |  d82b3307f7597af4
+skautfoldinsanity/tools/patch.xdelta  |  63 KB  |  xdelta  |  e8bb48d8edce0b15

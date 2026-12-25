@@ -1,0 +1,4 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+cannonball/cannonball_libretro.so  |  518 KB  |  program, aarch64  |  3220e2a76d353dee
+cannonball/gamedata/res/tilemap.bin  |  3 KB  |  bin  |  0c6a490157702668
+cannonball/gamedata/res/tilepatch.bin  |  2 KB  |  bin  |  211c5443b21a51b7

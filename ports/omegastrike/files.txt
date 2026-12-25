@@ -1,0 +1,8 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+omegastrike/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+omegastrike/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+omegastrike/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+omegastrike/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+omegastrike/omegastrike.apk  |  4.1 MB  |  archive of 2 files  |  e5eb405383ad8ed9
+omegastrike/omegastrike.apk > assets/splash.png  |  2.3 MB  |  png  |  dc4ebc51c96cd2ab
+omegastrike/omegastrike.apk > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  ad2c9de9def225d6

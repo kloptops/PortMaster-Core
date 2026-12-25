@@ -1,0 +1,14 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+rite/game.port  |  5.2 MB  |  archive of 6 files  |  a50cf3877139712d
+rite/game.port > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  3508fdf5ee5a9b1e
+rite/game.port > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  ed4b8c8f8e07a9e8
+rite/game.port > lib/arm64-v8a/libyoyo.so  |  6.4 MB  |  program, aarch64  |  371d54e3965f9a50
+rite/game.port > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  2e83be42eda730ec
+rite/game.port > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  dba37eaed921f95f
+rite/game.port > lib/armeabi-v7a/libyoyo.so  |  5.7 MB  |  program, armhf  |  1ac19979fa72beed
+rite/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+rite/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+rite/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+rite/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+rite/tools/patch-itch.xdelta  |  163 KB  |  xdelta  |  221fa14b28453f01
+rite/tools/patch-steam.xdelta  |  2.2 MB  |  xdelta  |  01f0581b6dd6aa6f

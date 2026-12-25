@@ -1,0 +1,82 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+chromium_bsu/bin/chromium-bsu.aarch64  |  1.3 MB  |  program, aarch64  |  254cafad54170e72
+chromium_bsu/data/png/check.png  |  255 bytes  |  png  |  b207e9b0ffe005fe
+chromium_bsu/data/png/chrome.jpg  |  3 KB  |  jpg  |  6ae8a47f8682d720
+chromium_bsu/data/png/cursor.png  |  174 bytes  |  png  |  7ef7d066b08be478
+chromium_bsu/data/png/darken.png  |  1 KB  |  png  |  508e1c3f577ab591
+chromium_bsu/data/png/elect.png  |  9 KB  |  png  |  d527447570862d83
+chromium_bsu/data/png/electric.png  |  2 KB  |  png  |  ae2f92a11468226b
+chromium_bsu/data/png/enemy00.png  |  9 KB  |  png  |  ac578b6732dc0981
+chromium_bsu/data/png/enemy01-extra.png  |  4 KB  |  png  |  8260f9c1b32660a2
+chromium_bsu/data/png/enemy01-rot.png  |  2 KB  |  png  |  7edce995337c9013
+chromium_bsu/data/png/enemy01.png  |  7 KB  |  png  |  225b493e085f7fb1
+chromium_bsu/data/png/enemy02.png  |  8 KB  |  png  |  bf28546f190b48ff
+chromium_bsu/data/png/enemy03-extra.png  |  3 KB  |  png  |  ad7efa8e094c4f8b
+chromium_bsu/data/png/enemy03.png  |  30 KB  |  png  |  e5598ac43984c6c4
+chromium_bsu/data/png/enemy04.png  |  8 KB  |  png  |  f02663aca83e03aa
+chromium_bsu/data/png/enemy05.png  |  47 KB  |  png  |  a6e8e7cb9ca1e051
+chromium_bsu/data/png/enemy06.png  |  54 KB  |  png  |  b32816c250ca4ac8
+chromium_bsu/data/png/enemyAmmo00.png  |  3 KB  |  png  |  8f7210b14675732e
+chromium_bsu/data/png/enemyAmmo01.png  |  946 bytes  |  png  |  2cf018cb1e2a7ec1
+chromium_bsu/data/png/enemyAmmo02.png  |  2 KB  |  png  |  2c51ca915ce8e0ae
+chromium_bsu/data/png/enemyAmmo03.png  |  2 KB  |  png  |  b4f8bcc4bf8f951e
+chromium_bsu/data/png/enemyAmmo04.png  |  2 KB  |  png  |  2b62d58741f99070
+chromium_bsu/data/png/enemyAmmoExplo00.png  |  3 KB  |  png  |  5b58f206053a5cd1
+chromium_bsu/data/png/enemyAmmoExplo01.png  |  1 KB  |  png  |  0a7c4e68224d438e
+chromium_bsu/data/png/enemyAmmoExplo02.png  |  3 KB  |  png  |  114f509395def047
+chromium_bsu/data/png/enemyAmmoExplo03.png  |  12 KB  |  png  |  d794fb0f13d7c9b8
+chromium_bsu/data/png/enemyAmmoExplo04.png  |  8 KB  |  png  |  cff344e5df9dc62b
+chromium_bsu/data/png/enemyExplo.png  |  11 KB  |  png  |  8ae23f815694e1c6
+chromium_bsu/data/png/explo.png  |  3 KB  |  png  |  85e3bce63cf0e2e9
+chromium_bsu/data/png/glitter.png  |  1 KB  |  png  |  2965989f496a4d45
+chromium_bsu/data/png/gndBaseSea.png  |  8 KB  |  png  |  567a1095dcdef038
+chromium_bsu/data/png/gndMetalBase00.png  |  52 KB  |  png  |  4409ffcf477d4de4
+chromium_bsu/data/png/gndMetalBase01.png  |  58 KB  |  png  |  5372cbb9f69e75a5
+chromium_bsu/data/png/gndMetalBase02.png  |  48 KB  |  png  |  5fba8732eb2f2a1c
+chromium_bsu/data/png/gndMetalBlip.png  |  303 bytes  |  png  |  f3111f58ce9046a0
+chromium_bsu/data/png/hero.png  |  5 KB  |  png  |  65ad76bc352c2b8d
+chromium_bsu/data/png/heroAmmo00.png  |  372 bytes  |  png  |  6ed15acf7f684c49
+chromium_bsu/data/png/heroAmmo01.png  |  369 bytes  |  png  |  2f082ea293d76ab0
+chromium_bsu/data/png/heroAmmo02.png  |  2 KB  |  png  |  ba7650728aa5ebb3
+chromium_bsu/data/png/heroAmmoExplo00.png  |  962 bytes  |  png  |  074932058a91d647
+chromium_bsu/data/png/heroAmmoExplo01.png  |  4 KB  |  png  |  6d300fd08ca7df7e
+chromium_bsu/data/png/heroAmmoExplo02.png  |  3 KB  |  png  |  57ce3339d98cfe49
+chromium_bsu/data/png/heroAmmoFlash00.png  |  652 bytes  |  png  |  15dec7da88a3e364
+chromium_bsu/data/png/heroAmmoFlash01.png  |  751 bytes  |  png  |  0c31e3ba39675e9e
+chromium_bsu/data/png/heroAmmoFlash02.png  |  844 bytes  |  png  |  4228f7ab3278e61a
+chromium_bsu/data/png/heroExplo00.png  |  962 bytes  |  png  |  0d1a4d6ae6702644
+chromium_bsu/data/png/heroExplo01.png  |  4 KB  |  png  |  cf9c68943947fc1c
+chromium_bsu/data/png/heroExplo02.png  |  3 KB  |  png  |  442189c52b2c3b09
+chromium_bsu/data/png/heroShields.png  |  3 KB  |  png  |  24720542f75b9407
+chromium_bsu/data/png/heroSuper.png  |  3 KB  |  png  |  dcb6a0a1b7281c3c
+chromium_bsu/data/png/icon32.png  |  4 KB  |  png  |  6aeb959e6bb23117
+chromium_bsu/data/png/life.png  |  1 KB  |  png  |  799d7eb5fbc1b091
+chromium_bsu/data/png/menu_back.png  |  8 KB  |  png  |  7a7314687b8924d2
+chromium_bsu/data/png/menu_updown.png  |  321 bytes  |  png  |  eead009f9eab8e79
+chromium_bsu/data/png/powerUpAmmo.png  |  3 KB  |  png  |  1858683f8927a90b
+chromium_bsu/data/png/powerUpShield.png  |  3 KB  |  png  |  c29053ed3a17f3f7
+chromium_bsu/data/png/powerUpTex.png  |  12 KB  |  png  |  9b5cd6a09fe7ecf8
+chromium_bsu/data/png/reflect-blend.png  |  7 KB  |  png  |  32d49662039f3af9
+chromium_bsu/data/png/reflect-gnd.png  |  6 KB  |  png  |  7e7a85c44c0e315c
+chromium_bsu/data/png/reflect.png  |  10 KB  |  png  |  1802b12ac60ee9f6
+chromium_bsu/data/png/shields.png  |  969 bytes  |  png  |  2a6ed34baf63d4a4
+chromium_bsu/data/png/stat-top.png  |  181 bytes  |  png  |  688b6616861d0669
+chromium_bsu/data/png/statBar.png  |  318 bytes  |  png  |  becfb24a56771f03
+chromium_bsu/data/png/superBomb.png  |  49 KB  |  png  |  7be403e821042fd7
+chromium_bsu/data/png/useFocus.png  |  258 bytes  |  png  |  10d2c5cd468159b2
+chromium_bsu/data/png/useItem00.png  |  2 KB  |  png  |  6064cc3bde730192
+chromium_bsu/data/png/useItem01.png  |  8 KB  |  png  |  d29d2853e92c0c09
+chromium_bsu/data/wav/boom.wav  |  18 KB  |  wav  |  9a4de9cfc9b9026a
+chromium_bsu/data/wav/exploBig.wav  |  118 KB  |  wav  |  28dd08603624b7a5
+chromium_bsu/data/wav/exploPop.wav  |  71 KB  |  wav  |  be2106ad48f14f65
+chromium_bsu/data/wav/exploStd.wav  |  23 KB  |  wav  |  5e39515a345c08dc
+chromium_bsu/data/wav/life_add.wav  |  17 KB  |  wav  |  e5d511e1f498f40e
+chromium_bsu/data/wav/life_lose.wav  |  38 KB  |  wav  |  f87377dbfaf099e5
+chromium_bsu/data/wav/music_game.wav  |  281 KB  |  wav  |  b54b5952d54a06b7
+chromium_bsu/data/wav/music_menu.wav  |  171 KB  |  wav  |  22016a0e0035970b
+chromium_bsu/data/wav/power.wav  |  45 KB  |  wav  |  659cd4763232f395
+chromium_bsu/gl4es.aarch64/libGL.so.1  |  2.2 MB  |  program, aarch64  |  2233612b6ce13a6c
+chromium_bsu/libs.aarch64/libGLC.so.0  |  119 KB  |  program, aarch64  |  175f19f3605e6ab5
+chromium_bsu/libs.aarch64/libGLEWmx.so.1.13  |  578 KB  |  program, aarch64  |  e9974d6a035a646e
+chromium_bsu/libs.aarch64/libGLU.so.1  |  399 KB  |  program, aarch64  |  615ba7311fdfc49a
+chromium_bsu/libs.aarch64/libfribidi.so.0  |  106 KB  |  program, aarch64  |  8c829d7202214c30

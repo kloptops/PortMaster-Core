@@ -1,0 +1,12 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+motionrec/assets/splash.png  |  51 KB  |  png  |  894150272221c7a8
+motionrec/gmloadernext.aarch64  |  1.1 MB  |  program, aarch64  |  d3bfc09c77aacf8d
+motionrec/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+motionrec/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+motionrec/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+motionrec/license/bionic.LICENSE  |  11 KB  |  license  |  51c76f796b6f621d
+motionrec/license/gmloader-next.LICENSE  |  17 KB  |  license  |  5d05a329bdd65bc1
+motionrec/motionrec.port  |  13.6 MB  |  archive of 1 file  |  fe23da8ea69ea578
+motionrec/motionrec.port > lib/arm64-v8a/libyoyo.so  |  13.6 MB  |  program, aarch64  |  d1ff73752aa82cbf
+motionrec/tools/gmtoolkit.aarch64  |  18.5 MB  |  program, aarch64  |  8bbae132e2a366d5
+motionrec/tools/patch.xdelta  |  17.3 MB  |  xdelta  |  c972233848ef2e7d

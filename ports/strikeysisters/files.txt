@@ -1,0 +1,16 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+strikeysisters/game.port  |  4.6 MB  |  archive of 4 files  |  c8a193687742c0cd
+strikeysisters/game.port > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  1d3551513b78695a
+strikeysisters/game.port > lib/arm64-v8a/libyoyo.so  |  5.9 MB  |  program, aarch64  |  8aa7a48cf3e2ac2a
+strikeysisters/game.port > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  27e29db36ef5010c
+strikeysisters/game.port > lib/armeabi-v7a/libyoyo.so  |  5.3 MB  |  program, armhf  |  bfc1d8f11580e6ae
+strikeysisters/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+strikeysisters/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+strikeysisters/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+strikeysisters/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+strikeysisters/splash.png  |  271 KB  |  png  |  c27ed41823dfb96e
+strikeysisters/tools/patch/audiogroup1.itch.xdelta  |  1.2 MB  |  xdelta  |  5d4d334b42fdcbdd
+strikeysisters/tools/patch/audiogroup2.itch.xdelta  |  1.1 MB  |  xdelta  |  f9e2886f73643756
+strikeysisters/tools/patch/game.itch.xdelta  |  10.0 MB  |  xdelta  |  956da8f67af61f00
+strikeysisters/tools/patch/game.steam.xdelta  |  157 KB  |  xdelta  |  1204923f5fffe002
+strikeysisters/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

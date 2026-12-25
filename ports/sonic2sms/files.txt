@@ -1,0 +1,100 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+sonic2sms/gmloader  |  294 KB  |  program, armhf  |  044edf0c881e3132
+sonic2sms/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+sonic2sms/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+sonic2sms/libs/libssl.so.1.1  |  332 KB  |  program, armhf  |  b0a354dd088c8916
+sonic2sms/libs/libzip.so.4  |  62 KB  |  program, armhf  |  a4a8e57589e9dcab
+sonic2sms/sonic2sms.apk  |  48.9 MB  |  archive of 93 files  |  ae0f1398064aa82c
+sonic2sms/sonic2sms.apk > assets/splash.png  |  124 KB  |  png  |  86892d73e61d08be
+sonic2sms/sonic2sms.apk > assets/game.droid  |  7.9 MB  |  droid  |  47f49c2ca5d76826
+sonic2sms/sonic2sms.apk > assets/portrait_splash.png  |  2 KB  |  png  |  ae380aa5b040b80d
+sonic2sms/sonic2sms.apk > assets/sfx_badnik.ogg  |  16 KB  |  ogg  |  89ae3c56770ae9cd
+sonic2sms/sonic2sms.apk > assets/sfx_badnik_12_explosao.ogg  |  11 KB  |  ogg  |  437736ca27321e3c
+sonic2sms/sonic2sms.apk > assets/sfx_boss_attack.ogg  |  15 KB  |  ogg  |  5b502164b111190f
+sonic2sms/sonic2sms.apk > assets/sfx_bubble_out.ogg  |  13 KB  |  ogg  |  acb5c260d7baa7e8
+sonic2sms/sonic2sms.apk > assets/sfx_bumper.ogg  |  15 KB  |  ogg  |  c6d1309e78c1a830
+sonic2sms/sonic2sms.apk > assets/sfx_clique.ogg  |  7 KB  |  ogg  |  455c1049dff7a651
+sonic2sms/sonic2sms.apk > assets/sfx_clique_2.ogg  |  11 KB  |  ogg  |  40e14ec796b5e563
+sonic2sms/sonic2sms.apk > assets/sfx_explosao.ogg  |  12 KB  |  ogg  |  591b6e38e4618e90
+sonic2sms/sonic2sms.apk > assets/sfx_go.ogg  |  15 KB  |  ogg  |  51dd05b8cbd35730
+sonic2sms/sonic2sms.apk > assets/sfx_lab_lanca.ogg  |  16 KB  |  ogg  |  52c5c5c6cfd7f4fc
+sonic2sms/sonic2sms.apk > assets/sfx_level_bomba.ogg  |  13 KB  |  ogg  |  1453f32d83ed3871
+sonic2sms/sonic2sms.apk > assets/sfx_level_fogo.ogg  |  49 KB  |  ogg  |  5644d5ae318ebac3
+sonic2sms/sonic2sms.apk > assets/sfx_level_grass.ogg  |  22 KB  |  ogg  |  06a7cd64c1a9d157
+sonic2sms/sonic2sms.apk > assets/sfx_level_obj_destruir.ogg  |  19 KB  |  ogg  |  5a3b62d906e74346
+sonic2sms/sonic2sms.apk > assets/sfx_level_obj_frozen.ogg  |  9 KB  |  ogg  |  1725ac6105ebfef0
+sonic2sms/sonic2sms.apk > assets/sfx_level_plat_subir.ogg  |  18 KB  |  ogg  |  bdf846e494c38461
+sonic2sms/sonic2sms.apk > assets/sfx_level_ponte_caindo.ogg  |  28 KB  |  ogg  |  3776a29d6494d06a
+sonic2sms/sonic2sms.apk > assets/sfx_level_porta.ogg  |  19 KB  |  ogg  |  aedbec75d38932c2
+sonic2sms/sonic2sms.apk > assets/sfx_level_raio.ogg  |  31 KB  |  ogg  |  f0248133abdf3192
+sonic2sms/sonic2sms.apk > assets/sfx_level_raio_boss.ogg  |  10 KB  |  ogg  |  cb086017a8414bfd
+sonic2sms/sonic2sms.apk > assets/sfx_level_tiro.ogg  |  12 KB  |  ogg  |  20e904b1f5249261
+sonic2sms/sonic2sms.apk > assets/sfx_placa_giro.ogg  |  801 KB  |  ogg  |  04afa081eb189e6b
+sonic2sms/sonic2sms.apk > assets/sfx_placa_no_chao.ogg  |  17 KB  |  ogg  |  29e9a6d149b28b63
+sonic2sms/sonic2sms.apk > assets/sfx_player_menu_next.ogg  |  25 KB  |  ogg  |  7d4d88c78de516df
+sonic2sms/sonic2sms.apk > assets/sfx_rings.ogg  |  12 KB  |  ogg  |  5451ba349e1f1d9b
+sonic2sms/sonic2sms.apk > assets/sfx_score.ogg  |  6 KB  |  ogg  |  83d12eddcf7dd0d5
+sonic2sms/sonic2sms.apk > assets/sfx_sonic_agua.ogg  |  13 KB  |  ogg  |  943a1378400568fa
+sonic2sms/sonic2sms.apk > assets/sfx_sonic_air_bubble.ogg  |  12 KB  |  ogg  |  bc5d64f05156e3af
+sonic2sms/sonic2sms.apk > assets/sfx_sonic_break.ogg  |  13 KB  |  ogg  |  e3bcac97292c3d92
+sonic2sms/sonic2sms.apk > assets/sfx_sonic_giro.ogg  |  27 KB  |  ogg  |  4db6b517c3697951
+sonic2sms/sonic2sms.apk > assets/sfx_sonic_lost_rings.ogg  |  18 KB  |  ogg  |  f2e87cdf676e011c
+sonic2sms/sonic2sms.apk > assets/sfx_sonic_mola.ogg  |  18 KB  |  ogg  |  096a3d4e8098f158
+sonic2sms/sonic2sms.apk > assets/sfx_sonic_pulo.ogg  |  13 KB  |  ogg  |  2786e2d2e4055e9d
+sonic2sms/sonic2sms.apk > assets/sfx_sonic_super_jump.ogg  |  19 KB  |  ogg  |  f9104fe6a2e2af7b
+sonic2sms/sonic2sms.apk > assets/sfx_vida.ogg  |  24 KB  |  ogg  |  f63bee90a9683167
+sonic2sms/sonic2sms.apk > assets/snd_act_start.ogg  |  59 KB  |  ogg  |  bf4688afca2c86ba
+sonic2sms/sonic2sms.apk > assets/snd_alz.ogg  |  1.9 MB  |  ogg  |  4528e875d8a8a73d
+sonic2sms/sonic2sms.apk > assets/snd_bonus.ogg  |  1.1 MB  |  ogg  |  9bef91f6ce76b014
+sonic2sms/sonic2sms.apk > assets/snd_boss.ogg  |  1.6 MB  |  ogg  |  fa80e9e439a1be5f
+sonic2sms/sonic2sms.apk > assets/snd_boss_final.ogg  |  909 KB  |  ogg  |  c17bcd63eeff00cf
+sonic2sms/sonic2sms.apk > assets/snd_cez.ogg  |  1.9 MB  |  ogg  |  75d8f37d341c907d
+sonic2sms/sonic2sms.apk > assets/snd_ending.ogg  |  2.1 MB  |  ogg  |  329bb8abfdf20b5f
+sonic2sms/sonic2sms.apk > assets/snd_esmeralda.ogg  |  63 KB  |  ogg  |  8c2c69a8b9d5f263
+sonic2sms/sonic2sms.apk > assets/snd_fm_act_start.ogg  |  61 KB  |  ogg  |  0c10cb1a9a8fdc5a
+sonic2sms/sonic2sms.apk > assets/snd_fm_alz.ogg  |  1.6 MB  |  ogg  |  98662243394afadd
+sonic2sms/sonic2sms.apk > assets/snd_fm_bonus.ogg  |  893 KB  |  ogg  |  764920c38419f8bb
+sonic2sms/sonic2sms.apk > assets/snd_fm_boss.ogg  |  1.2 MB  |  ogg  |  20c2fe43b135f7d9
+sonic2sms/sonic2sms.apk > assets/snd_fm_boss_final.ogg  |  1.1 MB  |  ogg  |  3a71d0b8cdecae01
+sonic2sms/sonic2sms.apk > assets/snd_fm_cez.ogg  |  1.3 MB  |  ogg  |  3c98d094dd2d056e
+sonic2sms/sonic2sms.apk > assets/snd_fm_ending.ogg  |  1.8 MB  |  ogg  |  60138400d488afa3
+sonic2sms/sonic2sms.apk > assets/snd_fm_esmeralda.ogg  |  60 KB  |  ogg  |  07d1a4269e21708b
+sonic2sms/sonic2sms.apk > assets/snd_fm_game_over.ogg  |  96 KB  |  ogg  |  a99803eb00dc7b35
+sonic2sms/sonic2sms.apk > assets/snd_fm_gmz.ogg  |  1.6 MB  |  ogg  |  7de316d4146d5bdc
+sonic2sms/sonic2sms.apk > assets/snd_fm_hcz.ogg  |  980 KB  |  ogg  |  cc974c37c0e84d35
+sonic2sms/sonic2sms.apk > assets/snd_fm_home.ogg  |  287 KB  |  ogg  |  899db1350d835d91
+sonic2sms/sonic2sms.apk > assets/snd_fm_hyper_sonic.ogg  |  958 KB  |  ogg  |  12af48ef7dee7c8b
+sonic2sms/sonic2sms.apk > assets/snd_fm_morte.ogg  |  60 KB  |  ogg  |  b806a67eebe22055
+sonic2sms/sonic2sms.apk > assets/snd_fm_ooz.ogg  |  785 KB  |  ogg  |  8bf0bf1cf9d1cfb4
+sonic2sms/sonic2sms.apk > assets/snd_fm_placa_act_clear.ogg  |  61 KB  |  ogg  |  cd8f984ccc15b108
+sonic2sms/sonic2sms.apk > assets/snd_fm_player_select.ogg  |  525 KB  |  ogg  |  cb7bc3844d6eb823
+sonic2sms/sonic2sms.apk > assets/snd_fm_sez.ogg  |  1.6 MB  |  ogg  |  ddb5684ce36eecb0
+sonic2sms/sonic2sms.apk > assets/snd_fm_shz.ogg  |  749 KB  |  ogg  |  87ffe7a619883c50
+sonic2sms/sonic2sms.apk > assets/snd_fm_super_sonic.ogg  |  470 KB  |  ogg  |  4069c9e9498f7e8d
+sonic2sms/sonic2sms.apk > assets/snd_fm_thz_a.ogg  |  1.3 MB  |  ogg  |  7a246bfcd703eb71
+sonic2sms/sonic2sms.apk > assets/snd_fm_thz_b.ogg  |  536 KB  |  ogg  |  35d2362d7dc6c120
+sonic2sms/sonic2sms.apk > assets/snd_fm_try_again.ogg  |  69 KB  |  ogg  |  7bf9ebd3d0303e71
+sonic2sms/sonic2sms.apk > assets/snd_fm_uz.ogg  |  1.3 MB  |  ogg  |  e1f9184be8f68c68
+sonic2sms/sonic2sms.apk > assets/snd_game_over.ogg  |  105 KB  |  ogg  |  85b280c89989af86
+sonic2sms/sonic2sms.apk > assets/snd_gmz.ogg  |  1.8 MB  |  ogg  |  6f98dfcd1e989ed3
+sonic2sms/sonic2sms.apk > assets/snd_hcz.ogg  |  1.1 MB  |  ogg  |  5ac64d1bb558374c
+sonic2sms/sonic2sms.apk > assets/snd_home.ogg  |  347 KB  |  ogg  |  a501e95fdd199c60
+sonic2sms/sonic2sms.apk > assets/snd_hyper_sonic.ogg  |  278 KB  |  ogg  |  a1b6a09674e3d081
+sonic2sms/sonic2sms.apk > assets/snd_incrivel.ogg  |  436 KB  |  ogg  |  4ba5ba83e1561dd8
+sonic2sms/sonic2sms.apk > assets/snd_morte.ogg  |  72 KB  |  ogg  |  98350b9fbb2e6eb6
+sonic2sms/sonic2sms.apk > assets/snd_now_hyper_sonic.ogg  |  61 KB  |  ogg  |  872e1e60b6e10bcf
+sonic2sms/sonic2sms.apk > assets/snd_ooz.ogg  |  874 KB  |  ogg  |  5cf6f4b300368d0a
+sonic2sms/sonic2sms.apk > assets/snd_placa_act_clear.ogg  |  74 KB  |  ogg  |  7c6857e1b8189f8d
+sonic2sms/sonic2sms.apk > assets/snd_player_select.ogg  |  395 KB  |  ogg  |  78b5e222e57da4c9
+sonic2sms/sonic2sms.apk > assets/snd_sez.ogg  |  1.5 MB  |  ogg  |  3b9916499a314382
+sonic2sms/sonic2sms.apk > assets/snd_shz.ogg  |  852 KB  |  ogg  |  286068bbc91b9048
+sonic2sms/sonic2sms.apk > assets/snd_super_sonic.ogg  |  865 KB  |  ogg  |  5efa6b552c4e25f1
+sonic2sms/sonic2sms.apk > assets/snd_super_sonic_trans.ogg  |  107 KB  |  ogg  |  243aafaf7d3c7c06
+sonic2sms/sonic2sms.apk > assets/snd_thz_a.ogg  |  1.6 MB  |  ogg  |  c698bebb7753cca6
+sonic2sms/sonic2sms.apk > assets/snd_thz_b.ogg  |  784 KB  |  ogg  |  46d4eadd727d1841
+sonic2sms/sonic2sms.apk > assets/snd_try_again.ogg  |  72 KB  |  ogg  |  6652bc4a7d62cb79
+sonic2sms/sonic2sms.apk > assets/snd_uz.ogg  |  1.5 MB  |  ogg  |  df00d8bf81c501df
+sonic2sms/sonic2sms.apk > lib/armeabi/libopenal.so  |  306 KB  |  program, armhf  |  65c4c4a14b567793
+sonic2sms/sonic2sms.apk > lib/armeabi/libyoyo.so  |  4.8 MB  |  program, armhf  |  20261d5e933cf96e
+sonic2sms/sonic2sms.apk > lib/armeabi-v7a/libopenal.so  |  282 KB  |  program, armhf  |  1be397415ad16652
+sonic2sms/sonic2sms.apk > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  9ac3d40119c773e9

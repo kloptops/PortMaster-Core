@@ -1,0 +1,41 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+sawa/dlls/FNA.NetStub.dll  |  86 KB  |  Windows program  |  f037b2f7ee2c8b3d
+sawa/dlls/FNA.NetStub.dll.mdb  |  38 KB  |  mdb  |  f2b0b01832d9a3b3
+sawa/dlls/FNA.dll  |  801 KB  |  Windows program  |  2ee3874661798f4c
+sawa/dlls/FNA.dll.config  |  637 bytes  |  config  |  f9c22a8fa140d5ea
+sawa/dlls/FNA.dll.mdb  |  305 KB  |  mdb  |  e36b179c04c57ae1
+sawa/dlls/FNA.dll.so  |  2.0 MB  |  program, aarch64  |  b2a565737babef9c
+sawa/dlls/Microsoft.Xna.Framework.Game.dll  |  4 KB  |  Windows program  |  d19349e0acf1ddcc
+sawa/dlls/Microsoft.Xna.Framework.Game.dll.mdb  |  358 bytes  |  mdb  |  43e2310980d141cc
+sawa/dlls/Microsoft.Xna.Framework.GamerServices.dll  |  4 KB  |  Windows program  |  994c64ae7a245ae7
+sawa/dlls/Microsoft.Xna.Framework.GamerServices.dll.mdb  |  367 bytes  |  mdb  |  f1652d01487f7c60
+sawa/dlls/Microsoft.Xna.Framework.Graphics.dll  |  6 KB  |  Windows program  |  a8b5c65c462175b2
+sawa/dlls/Microsoft.Xna.Framework.Graphics.dll.mdb  |  362 bytes  |  mdb  |  f2de9de70ff4c5b0
+sawa/dlls/Microsoft.Xna.Framework.Input.Touch.dll  |  4 KB  |  Windows program  |  434cbb7444754ed9
+sawa/dlls/Microsoft.Xna.Framework.Input.Touch.dll.mdb  |  365 bytes  |  mdb  |  0d6ba500e86aef3f
+sawa/dlls/Microsoft.Xna.Framework.Net.dll  |  4 KB  |  Windows program  |  424520b1c80fb11f
+sawa/dlls/Microsoft.Xna.Framework.Net.dll.mdb  |  357 bytes  |  mdb  |  2d2b47661937249d
+sawa/dlls/Microsoft.Xna.Framework.Storage.dll  |  3 KB  |  Windows program  |  0cef21fe95c61c32
+sawa/dlls/Microsoft.Xna.Framework.Storage.dll.mdb  |  361 bytes  |  mdb  |  cf2c2501a9bc5083
+sawa/dlls/Microsoft.Xna.Framework.Video.dll  |  3 KB  |  Windows program  |  ab0a1a4b9302a486
+sawa/dlls/Microsoft.Xna.Framework.Video.dll.mdb  |  359 bytes  |  mdb  |  8c9e83809e3b993c
+sawa/dlls/Microsoft.Xna.Framework.Xact.dll  |  4 KB  |  Windows program  |  7aaa8904bf59792e
+sawa/dlls/Microsoft.Xna.Framework.Xact.dll.mdb  |  358 bytes  |  mdb  |  059dcc9dbbde3c0b
+sawa/dlls/Microsoft.Xna.Framework.dll  |  6 KB  |  Windows program  |  1fc57f32125c7268
+sawa/dlls/Microsoft.Xna.Framework.dll.mdb  |  353 bytes  |  mdb  |  e595c5e6dfc2ff23
+sawa/dlls/SDL2-CS.dll  |  138 KB  |  Windows program  |  9f331921d3768501
+sawa/dlls/SDL2-CS.dll.config  |  1 KB  |  config  |  bf214a501150b341
+sawa/dlls/SDL2-CS.dll.so  |  148 KB  |  program, aarch64  |  4195a0cc56aab13d
+sawa/libs/libFAudio.so  |  1.1 MB  |  program, aarch64  |  4631c144eae7303a
+sawa/libs/libFAudio.so.0  |  1.1 MB  |  program, aarch64  |  4631c144eae7303a
+sawa/libs/libFAudio.so.0.22.03  |  1.1 MB  |  program, aarch64  |  4631c144eae7303a
+sawa/libs/libFNA3D.so  |  2.8 MB  |  program, aarch64  |  1b5dbeaca0d02549
+sawa/libs/libFNA3D.so.0  |  2.8 MB  |  program, aarch64  |  1b5dbeaca0d02549
+sawa/libs/libFNA3D.so.0.22.03  |  2.8 MB  |  program, aarch64  |  1b5dbeaca0d02549
+sawa/licenses/fna.LICENSE  |  3 KB  |  license  |  956883a4e1fb2402
+sawa/licenses/libogg.LICENSE  |  1 KB  |  license  |  4556caac1f48b1de
+sawa/licenses/libtheora.LICENSE  |  1 KB  |  license  |  93cc9628ee8d9d99
+sawa/licenses/libvorbis.LICENSE  |  1 KB  |  license  |  45a08be0c9721d6f
+sawa/licenses/lzxdecoder.LICENSE  |  1 KB  |  license  |  7a53e82fccc27ee1
+sawa/licenses/mono.LICENSE  |  72 KB  |  license  |  844242559dbdb96c
+sawa/licenses/monoxna.LICENSE  |  1 KB  |  license  |  96fd21a0b6a9c3cd

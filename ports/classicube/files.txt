@@ -1,0 +1,5 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+classicube/ClassiCube  |  3.9 MB  |  program, aarch64  |  06cd09dbec2fbadb
+classicube/gl4es.aarch64/libEGL.so.1  |  37 KB  |  program, aarch64  |  c99f64fb3eea2c2b
+classicube/gl4es.aarch64/libGL.so.1  |  2.2 MB  |  program, aarch64  |  2233612b6ce13a6c
+classicube/src/Core.h.diff  |  382 bytes  |  diff  |  5d316815a6e74920

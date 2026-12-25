@@ -1,0 +1,18 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+hellfire/gmloadernext.aarch64  |  875 KB  |  program, aarch64  |  70ab3acb64bdd7df
+hellfire/hellfire.port  |  40.5 MB  |  archive of 9 files  |  10e9aa8074f19cb9
+hellfire/hellfire.port > lib/arm64-v8a/libc++_shared.so  |  1003 KB  |  program, aarch64  |  28e7a3a306d7fc22
+hellfire/hellfire.port > lib/arm64-v8a/libyoyo.so  |  9.0 MB  |  program, aarch64  |  5b24a1cadf75df19
+hellfire/hellfire.port > lib/armeabi-v7a/libc++_shared.so  |  596 KB  |  program, armhf  |  b216ebebe5303bbd
+hellfire/hellfire.port > lib/armeabi-v7a/libyoyo.so  |  7.8 MB  |  program, armhf  |  7555f451ffb6f186
+hellfire/hellfire.port > lib/x86_64/libc++_shared.so  |  1021 KB  |  program, x86_64  |  5db2cfb8e41bb0f7
+hellfire/hellfire.port > lib/x86_64/libyoyo.so  |  9.6 MB  |  program, x86_64  |  0f10ecb1e5a9c08e
+hellfire/hellfire.port > assets/game.droid  |  29.9 MB  |  droid  |  cae748a0d4e9b47f
+hellfire/hellfire.port > assets/options.ini  |  40 bytes  |  ini  |  d2b6d2ed327bcec3
+hellfire/hellfire.port > assets/place all game files here.txt  |  0 bytes  |  txt  |  e3b0c44298fc1c14
+hellfire/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+hellfire/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+hellfire/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+hellfire/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+hellfire/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+hellfire/lib/libzip.so.5  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51

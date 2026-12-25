@@ -1,0 +1,6 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+candleprick/conf/godot/app_userdata/Candle Prick/saves/save.tres  |  1 KB  |  tres  |  59de9d687a30857e
+candleprick/gamedata/Candle Prick Patched.pck  |  2.1 MB  |  pck  |  c25e2d024ece29d6
+candleprick/gamedata/Put 'Candle Prick.pck' Here & Delete Current PCK for full Steam game  |  0 bytes  |  pck' here & delete current pck for full steam game  |  e3b0c44298fc1c14
+candleprick/licenses/R2Rpermission.png  |  111 KB  |  png  |  b1dfe438ce7fc567
+candleprick/patch/Candle Prick.pck.xdelta3  |  23 KB  |  xdelta3  |  575aa1a34616573b

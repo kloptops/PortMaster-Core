@@ -1,0 +1,2 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+queueit/tools/patch  |  166 KB  |  program, aarch64  |  e238ea03e8bd5e96

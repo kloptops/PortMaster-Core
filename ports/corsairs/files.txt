@@ -1,0 +1,29 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+corsairs/corsairs-portmaster.jar  |  35 KB  |  archive of 26 files  |  07e23e6dcebd0767
+corsairs/corsairs-portmaster.jar > META-INF/MANIFEST.MF  |  96 bytes  |  mf  |  d3df99376f09388e
+corsairs/corsairs-portmaster.jar > CorsairsPortmaster$1$1.class  |  574 bytes  |  class  |  5925bfe94d78b118
+corsairs/corsairs-portmaster.jar > CorsairsPortmaster$1.class  |  1018 bytes  |  class  |  0ddd49981e4dd2d8
+corsairs/corsairs-portmaster.jar > CorsairsPortmaster$2.class  |  2 KB  |  class  |  94e32fdb1ac39a5a
+corsairs/corsairs-portmaster.jar > CorsairsPortmaster.class  |  5 KB  |  class  |  04b638c27cd97076
+corsairs/corsairs-portmaster.jar > SDL2Bridge.class  |  600 bytes  |  class  |  8171d49554293952
+corsairs/corsairs-portmaster.jar > com/nokia/mid/ui/FullCanvas.class  |  230 bytes  |  class  |  2636baf6e097079b
+corsairs/corsairs-portmaster.jar > javax/microedition/lcdui/Canvas.class  |  2 KB  |  class  |  cdeae8576d5d887e
+corsairs/corsairs-portmaster.jar > javax/microedition/lcdui/Display.class  |  1 KB  |  class  |  31f526d6046f8587
+corsairs/corsairs-portmaster.jar > javax/microedition/lcdui/Displayable.class  |  422 bytes  |  class  |  032c6b0669ec6ec3
+corsairs/corsairs-portmaster.jar > javax/microedition/lcdui/Font.class  |  2 KB  |  class  |  0e8f96666897e060
+corsairs/corsairs-portmaster.jar > javax/microedition/lcdui/Graphics.class  |  3 KB  |  class  |  cea725e383cf5cfa
+corsairs/corsairs-portmaster.jar > javax/microedition/lcdui/Image.class  |  3 KB  |  class  |  d97837e0b13151b0
+corsairs/corsairs-portmaster.jar > javax/microedition/lcdui/game/GameCanvas.class  |  250 bytes  |  class  |  d559752256eb6b67
+corsairs/corsairs-portmaster.jar > javax/microedition/lcdui/game/Layer.class  |  858 bytes  |  class  |  adbcdfbaa0ee1795
+corsairs/corsairs-portmaster.jar > javax/microedition/lcdui/game/Sprite.class  |  2 KB  |  class  |  cd34e40d6196747d
+corsairs/corsairs-portmaster.jar > javax/microedition/lcdui/game/TiledLayer.class  |  2 KB  |  class  |  cdc47683b3ef634d
+corsairs/corsairs-portmaster.jar > javax/microedition/media/Manager.class  |  498 bytes  |  class  |  786b3638aaed998c
+corsairs/corsairs-portmaster.jar > javax/microedition/media/MediaException.class  |  316 bytes  |  class  |  16d881cbf7461208
+corsairs/corsairs-portmaster.jar > javax/microedition/media/MidiPlayer.class  |  2 KB  |  class  |  86720b6ad2e79382
+corsairs/corsairs-portmaster.jar > javax/microedition/media/Player.class  |  308 bytes  |  class  |  1e1aef5d44dd150f
+corsairs/corsairs-portmaster.jar > javax/microedition/midlet/MIDlet.class  |  447 bytes  |  class  |  b6efbcf6f935537b
+corsairs/corsairs-portmaster.jar > javax/microedition/rms/RecordStore.class  |  4 KB  |  class  |  2ca0cd3c346bb9d7
+corsairs/corsairs-portmaster.jar > javax/microedition/rms/RecordStoreException.class  |  326 bytes  |  class  |  d5488cd023a80891
+corsairs/corsairs-portmaster.jar > txt/ru.mo  |  25 KB  |  mo  |  c57105ce1ca5b1fe
+corsairs/corsairs-portmaster.jar > img/sprite9.png  |  5 KB  |  png  |  2f42285f7df24c24
+corsairs/libs.aarch64/libsdl2bridge.so  |  69 KB  |  program, aarch64  |  94c25d3d9ddf9b0d

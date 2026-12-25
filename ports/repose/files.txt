@@ -1,0 +1,11 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+repose/assets/fusion-pixel-12px-monospaced-kr-latin-400-normal.ttf  |  5.6 MB  |  ttf  |  c7a427652c5229b0
+repose/game.port  |  13.4 MB  |  archive of 1 file  |  f381c3f329287a10
+repose/game.port > lib/arm64-v8a/libyoyo.so  |  13.4 MB  |  program, aarch64  |  2ce20249a300baa6
+repose/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+repose/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+repose/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+repose/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+repose/tools/patchgog.xdelta  |  130 KB  |  xdelta  |  283cb3c492ac4178
+repose/tools/patchitch.xdelta  |  33 KB  |  xdelta  |  05fa19abe7f1ac3f
+repose/tools/patchsteam.xdelta  |  132 KB  |  xdelta  |  253ed3ae2774a76d

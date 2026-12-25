@@ -1,0 +1,4 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+riseofthepenguinsgb/gamedata/addons/godot_boy/godot_boy.gdextension  |  302 bytes  |  gdextension  |  9674c631c3267a1a
+riseofthepenguinsgb/gamedata/addons/godot_boy/libgodot_boy.linux.aarch64.so  |  4.5 MB  |  program, aarch64  |  8169b6fab6aec515
+riseofthepenguinsgb/gamedata/riseofthepenguinsgb.pck  |  82.2 MB  |  pck with a program in it  |  452841a50b60705d

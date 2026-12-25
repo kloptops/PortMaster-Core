@@ -1,0 +1,9 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+ot/LICENSE.ot.png  |  199 KB  |  png  |  460a47eaa67fa34d
+ot/ot.love/Ot_Linux.zip  |  30.1 MB  |  archive of 4 files  |  39895781e29f7ca2
+ot/ot.love/Ot_Linux.zip > Ot_Linux/credits.txt  |  428 bytes  |  txt  |  1645cbe4304cefb1
+ot/ot.love/Ot_Linux.zip > Ot_Linux/Ot.love  |  30.1 MB  |  archive of 219 files  |  efb427144f9d6308
+ot/ot.love/Ot_Linux.zip > Ot_Linux/Ot.love > .test_floor.png-autosave.kra  |  107 KB  |  archive in an archive in an archive, NOT LOOKED INTO: that's deep enough  |  afd4e7efaa840721
+ot/ot.love/Ot_Linux.zip > Ot_Linux/Ot.love > release/Ot.love  |  15.1 MB  |  archive in an archive in an archive, NOT LOOKED INTO: that's deep enough  |  22e07bd1c7138f23
+ot/ot.love/Ot_Linux.zip > Ot_Linux/instructions  |  712 bytes  |  data  |  4d76f42b925734c0
+ot/ot.love/Ot_Linux.zip > Ot_Linux/Ot.png  |  2 KB  |  png  |  8f9ad54bae14d60b

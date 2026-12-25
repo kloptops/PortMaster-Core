@@ -1,0 +1,33 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+noiz2sa/images/title_2.bmp  |  920 bytes  |  bmp  |  60a7cd5185267ce6
+noiz2sa/images/title_a.bmp  |  920 bytes  |  bmp  |  2d11ae889f892721
+noiz2sa/images/title_i.bmp  |  884 bytes  |  bmp  |  3ce11dac5e069732
+noiz2sa/images/title_n.bmp  |  916 bytes  |  bmp  |  cf2b1c433e3d830e
+noiz2sa/images/title_o.bmp  |  920 bytes  |  bmp  |  d63b339e85a5ebc8
+noiz2sa/images/title_s.bmp  |  920 bytes  |  bmp  |  29c078c013b92a33
+noiz2sa/images/title_z.bmp  |  900 bytes  |  bmp  |  e9c819c3e056574c
+noiz2sa/libs.aarch64/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+noiz2sa/libs.aarch64/libSDL2_mixer-2.0.so.0  |  960 KB  |  program, aarch64  |  af05f842d1c33dad
+noiz2sa/libs.aarch64/libbulletml.so.0d2  |  171 KB  |  program, aarch64  |  a725b6b6006f7054
+noiz2sa/libs.aarch64/libfluidsynth.so.2  |  446 KB  |  program, aarch64  |  b73e010fecf9076b
+noiz2sa/libs.aarch64/libinstpatch-1.0.so.2  |  755 KB  |  program, aarch64  |  4f9732032cf53c1a
+noiz2sa/libs.aarch64/libjack.so.0  |  292 KB  |  program, aarch64  |  d3d680f11545428b
+noiz2sa/libs.aarch64/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+noiz2sa/libs.aarch64/libreadline.so.8  |  312 KB  |  program, aarch64  |  170e852880b40c44
+noiz2sa/libs.aarch64/libtinfo.so.6  |  183 KB  |  program, aarch64  |  253a7d8dc1892920
+noiz2sa/noiz2sa  |  167 KB  |  program, aarch64  |  0aeac483e59e94ba
+noiz2sa/noiz2sa.prf  |  464 bytes  |  prf  |  2b790f57882116ee
+noiz2sa/sounds/bonus.wav  |  29 KB  |  wav  |  fcfe60af90a82369
+noiz2sa/sounds/bossdst.wav  |  119 KB  |  wav  |  e98cd7ac106990bc
+noiz2sa/sounds/extend.wav  |  138 KB  |  wav  |  44989239a6a98894
+noiz2sa/sounds/foedst.wav  |  28 KB  |  wav  |  39adc46c7438b423
+noiz2sa/sounds/hit.wav  |  11 KB  |  wav  |  7560ef93a953cdcf
+noiz2sa/sounds/shipdst.wav  |  86 KB  |  wav  |  e720d2115b38b968
+noiz2sa/sounds/shot.wav  |  19 KB  |  wav  |  40e8d3d7647f21e8
+noiz2sa/sounds/stg0.ogg  |  1.0 MB  |  ogg  |  7c05c7cd5dcc504a
+noiz2sa/sounds/stg00.ogg  |  865 KB  |  ogg  |  d8e8e642886279ac
+noiz2sa/sounds/stg1.ogg  |  1.1 MB  |  ogg  |  4f15b00085c56548
+noiz2sa/sounds/stg2.ogg  |  1.2 MB  |  ogg  |  b458ecf74d42af59
+noiz2sa/sounds/stg3.ogg  |  1.7 MB  |  ogg  |  3c656de7c590a17c
+noiz2sa/sounds/stg4.ogg  |  739 KB  |  ogg  |  55cf7f9d38271fdc
+noiz2sa/sounds/stg5.ogg  |  1.4 MB  |  ogg  |  90848a4b664bc603

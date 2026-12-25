@@ -1,0 +1,7 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+magicalbroom/ReadMe.txt  |  7 KB  |  txt  |  f65ed16cae66c331
+magicalbroom/enemy.map  |  1 KB  |  map  |  97093ad8100caddc
+magicalbroom/graphic.lag  |  5.0 MB  |  lag  |  2dc6c45331d307ab
+magicalbroom/magicalbroom  |  265 KB  |  program, aarch64  |  84d9017910fe9411
+magicalbroom/sound.lsd  |  5.5 MB  |  lsd  |  396b6af5554bef33
+magicalbroom/voice.lsd  |  2.0 MB  |  lsd  |  4afab1d6ac2de764

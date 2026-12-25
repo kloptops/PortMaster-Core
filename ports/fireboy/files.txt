@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+fireboy/gamedata/Fire Boy.pck  |  79.4 MB  |  pck  |  796a324e171a8b77
+fireboy/patch.xdelta  |  75 KB  |  xdelta  |  85b6468556a64ae9

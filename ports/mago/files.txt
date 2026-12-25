@@ -1,0 +1,20 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+mago/game.apk  |  3.5 MB  |  archive of 3 files  |  d156fbbd385b64b0
+mago/game.apk > GM 2023.4  |  0 bytes  |  4  |  e3b0c44298fc1c14
+mago/game.apk > lib/arm64-v8a/libc++_shared.so  |  1003 KB  |  program, aarch64  |  28e7a3a306d7fc22
+mago/game.apk > lib/arm64-v8a/libyoyo.so  |  9.1 MB  |  program, aarch64  |  35aa412d9b79035c
+mago/gmloadernext  |  717 KB  |  program, aarch64  |  440b6f200e98fc75
+mago/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+mago/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+mago/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+mago/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+mago/lib/libopenal.so.1  |  716 KB  |  program, aarch64  |  8f7842c6ca2316b1
+mago/lib/libzip.so.5  |  99 KB  |  program, aarch64  |  5f10f33e2bfb2e4c
+mago/patch/mago.xdelta  |  15.4 MB  |  xdelta  |  6614349540675bbb
+mago/tools/libs/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+mago/tools/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+mago/tools/libs/libvorbis.so.0  |  162 KB  |  program, aarch64  |  9fa2ef36b894c4fc
+mago/tools/libs/libvorbisenc.so.2  |  638 KB  |  program, aarch64  |  d0584b63037a885a
+mago/tools/oggenc  |  72 KB  |  program, aarch64  |  77451fde8dd8f7b3
+mago/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829
+mago/tools/xdelta3  |  263 KB  |  program, aarch64  |  74a6cb55ed600b23

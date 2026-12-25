@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+2048/2048_libretro.so.aarch64  |  86 KB  |  program, aarch64  |  fc8e741f46c75121
+2048/2048_libretro.so.armhf  |  63 KB  |  program, armhf  |  b38647220ec8c58b

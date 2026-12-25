@@ -1,0 +1,7 @@
+{
+  "name": "Mono 6.12.0.122",
+  "default": "aarch64",
+  "arch": [
+    "aarch64"
+  ]
+}

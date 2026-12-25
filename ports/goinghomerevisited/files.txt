@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+goinghomerevisited/goinghomerevisited.love  |  6.0 MB  |  archive of 393 files  |  32ff9d77f9256c31
+goinghomerevisited/goinghomerevisited.love > libs/hump/docs/conf.py  |  9 KB  |  script  |  82ad122b88936881

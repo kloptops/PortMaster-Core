@@ -1,0 +1,33 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+cometstrikerdx/dlls/DotNetZip.dll  |  461 KB  |  Windows program  |  8e9c0362e9bfb3c4
+cometstrikerdx/dlls/FNA.dll  |  814 KB  |  Windows program  |  1360b1c4c74277ba
+cometstrikerdx/dlls/FNA.dll.config  |  637 bytes  |  config  |  f9c22a8fa140d5ea
+cometstrikerdx/dlls/FNA.dll.so  |  2.0 MB  |  program, aarch64  |  148742267b9135e1
+cometstrikerdx/dlls/OpenAL-CS.dll  |  19 KB  |  Windows program  |  e40a040556a01982
+cometstrikerdx/dlls/OpenAL-CS.dll.config  |  268 bytes  |  config  |  3ecbe28b6f770ff8
+cometstrikerdx/dlls/SDL2-CS.dll  |  142 KB  |  Windows program  |  b4dbe403f811462d
+cometstrikerdx/dlls/SDL2-CS.dll.config  |  1 KB  |  config  |  bf214a501150b341
+cometstrikerdx/dlls/SDL2-CS.dll.so  |  155 KB  |  program, aarch64  |  499a15970a3ef9ba
+cometstrikerdx/libs/libFAudio.so.0  |  276 KB  |  program, aarch64  |  70cd8a690f99201e
+cometstrikerdx/libs/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+cometstrikerdx/libs/libFNA3D.so.0  |  637 KB  |  program, aarch64  |  988085a3d27763f5
+cometstrikerdx/libs/libogg.so.0  |  66 KB  |  program, aarch64  |  06cdba8cc8ba4d32
+cometstrikerdx/libs/libsteam_api.so  |  20 KB  |  program, aarch64  |  7e5e9c8cd2e01ea6
+cometstrikerdx/libs/libtheorafile.so  |  328 KB  |  program, aarch64  |  6ec294240a10d3aa
+cometstrikerdx/libs/libvorbis.so.0  |  162 KB  |  program, aarch64  |  7a47392715d2868d
+cometstrikerdx/libs/libvorbisfile.so.3  |  34 KB  |  program, aarch64  |  719c0288d8fc1b55
+cometstrikerdx/licenses/fna.LICENSE  |  3 KB  |  license  |  956883a4e1fb2402
+cometstrikerdx/licenses/libogg.LICENSE  |  1 KB  |  license  |  4556caac1f48b1de
+cometstrikerdx/licenses/libtheora.LICENSE  |  1 KB  |  license  |  93cc9628ee8d9d99
+cometstrikerdx/licenses/libvorbis.LICENSE  |  1 KB  |  license  |  45a08be0c9721d6f
+cometstrikerdx/licenses/lzxdecoder.LICENSE  |  1 KB  |  license  |  7a53e82fccc27ee1
+cometstrikerdx/licenses/mono.LICENSE  |  72 KB  |  license  |  844242559dbdb96c
+cometstrikerdx/licenses/monoxna.LICENSE  |  1 KB  |  license  |  96fd21a0b6a9c3cd
+cometstrikerdx/licenses/sdl2.LICENSE  |  956 bytes  |  license  |  065c220998bdc3e4
+cometstrikerdx/licenses/theorafile.LICENSE  |  1 KB  |  license  |  93ff5e4252976322
+cometstrikerdx/tools/CometStrikerDX.exe.config  |  141 bytes  |  config  |  712e36f5117a608b
+cometstrikerdx/tools/oggdec  |  18 KB  |  program, aarch64  |  ede5c9be81eef6c6
+cometstrikerdx/tools/oggenc  |  72 KB  |  program, aarch64  |  77451fde8dd8f7b3
+cometstrikerdx/tools/patch/CecilPatcher.cs  |  13 KB  |  cs  |  fc999f6928705e05
+cometstrikerdx/tools/patch/OeVorbisBridge.cs  |  9 KB  |  cs  |  56977c7cb1f2aa33
+cometstrikerdx/tools/patch/cometstrikerdxexe.xdelta  |  346 KB  |  xdelta  |  4391074cd144b698

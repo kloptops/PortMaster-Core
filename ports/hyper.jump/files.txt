@@ -1,0 +1,2 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+hyperjump/gamedata/HYPER_JUMP.pck  |  2.7 MB  |  pck  |  2af3d6c44fb9442d

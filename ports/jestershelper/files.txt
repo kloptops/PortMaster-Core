@@ -1,0 +1,22 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+jestershelper/gamedata/game.droid  |  3.2 MB  |  droid  |  f3205e271e0162bd
+jestershelper/gamedata/permissionscreenshot.png  |  234 KB  |  png  |  facbfd77fbdbd929
+jestershelper/gamedata/splash.png  |  84 KB  |  png  |  da0e7570b2ba7632
+jestershelper/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+jestershelper/jestershelper.apk  |  5.8 MB  |  archive of 13 files  |  0de3da2c341c1805
+jestershelper/jestershelper.apk > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  ad2c9de9def225d6
+jestershelper/jestershelper.apk > assets/ms_01.ogg  |  369 KB  |  ogg  |  c67168130f96e025
+jestershelper/jestershelper.apk > assets/ms_02.ogg  |  371 KB  |  ogg  |  186fceb8eadaf7ba
+jestershelper/jestershelper.apk > assets/ms_03.ogg  |  415 KB  |  ogg  |  67a47b03527eb387
+jestershelper/jestershelper.apk > assets/ms_04.ogg  |  568 KB  |  ogg  |  4f68324d5da04a26
+jestershelper/jestershelper.apk > assets/ms_05.ogg  |  481 KB  |  ogg  |  7999f6adca531a4f
+jestershelper/jestershelper.apk > assets/ms_06.ogg  |  383 KB  |  ogg  |  98bd8c5f1abcc7ce
+jestershelper/jestershelper.apk > assets/ms_credits.ogg  |  248 KB  |  ogg  |  7c8d088544c23e99
+jestershelper/jestershelper.apk > assets/ms_final.ogg  |  248 KB  |  ogg  |  8d95b6d3b429133e
+jestershelper/jestershelper.apk > assets/ms_go2.ogg  |  463 KB  |  ogg  |  d65715d0fd9f9e5e
+jestershelper/jestershelper.apk > assets/ms_go.ogg  |  23 KB  |  ogg  |  1637ca4cf6a7951d
+jestershelper/jestershelper.apk > assets/ms_title.ogg  |  438 KB  |  ogg  |  61601a4e279c4aaa
+jestershelper/jestershelper.apk > assets/ms_win.ogg  |  62 KB  |  ogg  |  659a6dc1c89e9dcd
+jestershelper/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+jestershelper/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+jestershelper/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f

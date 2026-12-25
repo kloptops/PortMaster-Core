@@ -1,0 +1,76 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+ittledew/box64  |  24.2 MB  |  program, aarch64  |  266d0aa3bc1e2d59
+ittledew/donor.7z  |  7.0 MB  |  archive of 26 files  |  de31720e3ccb7dbc
+ittledew/donor.7z > Placeholder.x86_64  |  17.9 MB  |  program, x86_64  |  aec2f803bad5d4cf
+ittledew/donor.7z > Placeholder_Data/Managed/Assembly-CSharp.dll  |  12 KB  |  Windows program  |  5d9a3bc26d7084a6
+ittledew/donor.7z > Placeholder_Data/Managed/Mono.Security.dll  |  286 KB  |  Windows program  |  9527f8ad955816bc
+ittledew/donor.7z > Placeholder_Data/Managed/System.Core.dll  |  262 KB  |  Windows program  |  267dc18e165d918f
+ittledew/donor.7z > Placeholder_Data/Managed/System.dll  |  1.0 MB  |  Windows program  |  3ea69a8110c6a59a
+ittledew/donor.7z > Placeholder_Data/Managed/UnityEngine.UI.dll  |  172 KB  |  Windows program  |  decbcde4e11f47fa
+ittledew/donor.7z > Placeholder_Data/Managed/UnityEngine.dll  |  600 KB  |  Windows program  |  a20e65c798825717
+ittledew/donor.7z > Placeholder_Data/Managed/UnityEngine.dll.mdb  |  208 KB  |  mdb  |  51b808000f8e864e
+ittledew/donor.7z > Placeholder_Data/Managed/mscorlib.dll  |  2.4 MB  |  Windows program  |  5a12af4b2420b93a
+ittledew/donor.7z > Placeholder_Data/Mono/etc/mono/1.0/DefaultWsdlHelpGenerator.aspx  |  57 KB  |  aspx  |  d87d5196b2ae2abf
+ittledew/donor.7z > Placeholder_Data/Mono/etc/mono/1.0/machine.config  |  17 KB  |  config  |  eded908c507a7a23
+ittledew/donor.7z > Placeholder_Data/Mono/etc/mono/2.0/Browsers/Compat.browser  |  2 KB  |  browser  |  8a1082057ac5681d
+ittledew/donor.7z > Placeholder_Data/Mono/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx  |  59 KB  |  aspx  |  ae044cd9cc2c7c42
+ittledew/donor.7z > Placeholder_Data/Mono/etc/mono/2.0/machine.config  |  27 KB  |  config  |  531d0d5bc30466a8
+ittledew/donor.7z > Placeholder_Data/Mono/etc/mono/2.0/settings.map  |  3 KB  |  map  |  ca89036b7d7f1ae9
+ittledew/donor.7z > Placeholder_Data/Mono/etc/mono/2.0/web.config  |  11 KB  |  config  |  3c1a76a5849074b4
+ittledew/donor.7z > Placeholder_Data/Mono/etc/mono/browscap.ini  |  305 KB  |  ini  |  4ddd50f31fb968f3
+ittledew/donor.7z > Placeholder_Data/Mono/etc/mono/config  |  2 KB  |  data  |  f4ca5338cd4e03b9
+ittledew/donor.7z > Placeholder_Data/Mono/etc/mono/mconfig/config.xml  |  25 KB  |  xml  |  0c56e34c69124510
+ittledew/donor.7z > Placeholder_Data/Mono/x86_64/libmono.so  |  2.7 MB  |  program, x86_64  |  6fa3935a5b7d7c0c
+ittledew/donor.7z > Placeholder_Data/Resources/unity default resources  |  1.5 MB  |  data  |  8180a3b3f4bba93c
+ittledew/donor.7z > Placeholder_Data/Resources/unity_builtin_extra  |  55 KB  |  data  |  f3d9ac10a265c2eb
+ittledew/donor.7z > Placeholder_Data/mainData  |  14 KB  |  data  |  9b3e141ef34e405a
+ittledew/donor.7z > Placeholder_Data/resources.assets  |  380 KB  |  assets  |  3bc4f47825800a92
+ittledew/donor.7z > Placeholder_Data/sharedassets0.assets  |  8 KB  |  assets  |  ff92266e0b151901
+ittledew/donor.7z > controls.ini  |  459 bytes  |  ini  |  5a315c62bd6877bb
+ittledew/gl4es.aarch64/libGL.so.1  |  1.5 MB  |  program, aarch64  |  64cb61bd2c9c663a
+ittledew/libs.aarch64/libGLU.so.1  |  6 KB  |  program, aarch64  |  5d9447550373b1f0
+ittledew/libs.aarch64/libX11.so.6  |  38 KB  |  program, aarch64  |  58aa013eafe6ff53
+ittledew/libs.aarch64/libXcursor.so.1  |  6 KB  |  program, aarch64  |  6fbd1105273cdd16
+ittledew/libs.aarch64/libglxsdl.so  |  79 KB  |  program, aarch64  |  e8bc87ed4f7b5ee4
+ittledew/libs.x64/libgcc_s.so.1  |  175 KB  |  program, x86_64  |  caf944063eb6261b
+ittledew/libs.x64/libstdc++.so.6  |  2.4 MB  |  program, x86_64  |  5b8ad47cced79a8d
+ittledew/tools/innoextract  |  840 KB  |  program, aarch64  |  19ae5d9dde5cd6e3
+ittledew/tools/patch/Assembly-CSharp.xdelta  |  161 bytes  |  xdelta  |  4e6b334ebe2d0725
+ittledew/tools/patch/gog-mac/Assembly-CSharp.xdelta  |  161 bytes  |  xdelta  |  b6dfe854480fdbab
+ittledew/tools/patch/gog-mac/mainData.xdelta  |  95 bytes  |  xdelta  |  94ba43fc49b270c0
+ittledew/tools/patch/gog-mac/resources.xdelta  |  559 KB  |  xdelta  |  e052dbfbfdcf2cc7
+ittledew/tools/patch/gog-windows/Assembly-CSharp.xdelta  |  161 bytes  |  xdelta  |  1aba6813b78f79a0
+ittledew/tools/patch/gog-windows/mainData.xdelta  |  95 bytes  |  xdelta  |  5cbb4a3eb87d2991
+ittledew/tools/patch/gog-windows/resources.xdelta  |  559 KB  |  xdelta  |  253052d64fb19b8e
+ittledew/tools/patch/korean.7z  |  1.7 MB  |  archive of 6 files  |  87ab4adda646bcab
+ittledew/tools/patch/korean.7z > korean-gog-mac.xdelta  |  2.0 MB  |  xdelta  |  44ac56e2b5ba0384
+ittledew/tools/patch/korean.7z > korean-gog-windows.xdelta  |  2.0 MB  |  xdelta  |  df300ed62e046a71
+ittledew/tools/patch/korean.7z > korean-gog.xdelta  |  2.0 MB  |  xdelta  |  e3132f414cea7805
+ittledew/tools/patch/korean.7z > korean-steam-mac.xdelta  |  2.0 MB  |  xdelta  |  8730a26ca3c463f6
+ittledew/tools/patch/korean.7z > korean-steam-windows.xdelta  |  2.0 MB  |  xdelta  |  f2128242c323cd99
+ittledew/tools/patch/korean.7z > korean-steam.xdelta  |  2.0 MB  |  xdelta  |  c11fc60cbf8afa84
+ittledew/tools/patch/level3.xdelta  |  625 bytes  |  xdelta  |  c6b79e02d06ade36
+ittledew/tools/patch/mainData.xdelta  |  96 bytes  |  xdelta  |  9995af8cc73330ee
+ittledew/tools/patch/player.xdelta  |  159 bytes  |  xdelta  |  60daa0e7c898596f
+ittledew/tools/patch/resources.xdelta  |  559 KB  |  xdelta  |  59855a5e0b5d526b
+ittledew/tools/patch/steam-mac/Assembly-CSharp.xdelta  |  168 bytes  |  xdelta  |  ba04d6e22f9d97f4
+ittledew/tools/patch/steam-mac/mainData.xdelta  |  95 bytes  |  xdelta  |  ddd75e587357588e
+ittledew/tools/patch/steam-mac/resources.xdelta  |  559 KB  |  xdelta  |  d1d810bc9f3ba4b5
+ittledew/tools/patch/steam-windows/Assembly-CSharp.xdelta  |  168 bytes  |  xdelta  |  4bfff2204216176f
+ittledew/tools/patch/steam-windows/mainData.xdelta  |  95 bytes  |  xdelta  |  20af0bdcc066369c
+ittledew/tools/patch/steam-windows/resources.xdelta  |  558 KB  |  xdelta  |  6cfc620e44934b02
+ittledew/tools/patch/steam/Assembly-CSharp.xdelta  |  168 bytes  |  xdelta  |  a013fae4616e6204
+ittledew/tools/patch/steam/mainData.xdelta  |  95 bytes  |  xdelta  |  a30c07f4e7fb43cb
+ittledew/tools/patch/steam/player.xdelta  |  155 bytes  |  xdelta  |  add87eb84b18b70c
+ittledew/tools/patch/steam/resources.xdelta  |  558 KB  |  xdelta  |  56e3e5974b6f1c9d
+ittledew/tools/src/unity4convert/u4layouts.inc  |  312 KB  |  inc  |  15add8bdec9440d8
+ittledew/tools/src/unity4convert/unity4convert.c  |  57 KB  |  c  |  0663d5a1adc8ba39
+ittledew/tools/src/unity4shrink/astc_glue.cpp  |  2 KB  |  cpp  |  562ecf02aee587e0
+ittledew/tools/src/unity4shrink/stb_dxt.h  |  28 KB  |  h  |  653632b1757375b0
+ittledew/tools/src/unity4shrink/unity4shrink.c  |  15 KB  |  c  |  91d7d856c9ea99df
+ittledew/tools/src/xstub/astc_dec.cpp  |  1 KB  |  cpp  |  1a3410289d5fdd0a
+ittledew/tools/src/xstub/glxsdl.c  |  31 KB  |  c  |  6e7cdacb9c163d32
+ittledew/tools/src/xstub/stubs.c  |  1 KB  |  c  |  1ad78cb862fcf292
+ittledew/tools/src/xstub/xstub.c  |  34 KB  |  c  |  b5e395ab3a142e5d
+ittledew/tools/unity4convert  |  159 KB  |  program, aarch64  |  24094e2af9c03374
+ittledew/tools/unity4shrink  |  162 KB  |  program, aarch64  |  51961b1c1beb5c19

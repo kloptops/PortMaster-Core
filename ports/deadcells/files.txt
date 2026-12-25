@@ -1,0 +1,43 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+deadcells/libs.aarch64/crt1.o  |  3 KB  |  program, aarch64  |  a470edfb05ae7d1e
+deadcells/libs.aarch64/crti.o  |  2 KB  |  program, aarch64  |  efc284c8dff70fc0
+deadcells/libs.aarch64/crtn.o  |  1 KB  |  program, aarch64  |  e45f00f9fbd4d969
+deadcells/libs.aarch64/fmt.hdll  |  294 KB  |  program, aarch64  |  35db7a779d2673f4
+deadcells/libs.aarch64/heaps.hdll  |  2.4 MB  |  program, aarch64  |  dfdbd7cf4c51a085
+deadcells/libs.aarch64/libFLAC.so.8  |  206 KB  |  program, aarch64  |  4d09a9553f953293
+deadcells/libs.aarch64/libaot_runtime.a  |  266 KB  |  a  |  69d3a1d36e309778
+deadcells/libs.aarch64/libc_nonshared.a  |  7 KB  |  a with a program in it  |  bd3e29226059a0b7
+deadcells/libs.aarch64/libgcc_s.so.1  |  78 KB  |  program, aarch64  |  4fe749ef03239678
+deadcells/libs.aarch64/libhl.so.1  |  1.7 MB  |  program, aarch64  |  982abad7a13a064e
+deadcells/libs.aarch64/libmbedcrypto.so.3  |  391 KB  |  program, aarch64  |  6d5d53da2a94fc1d
+deadcells/libs.aarch64/libmbedtls.so.12  |  178 KB  |  program, aarch64  |  38640962a2974e54
+deadcells/libs.aarch64/libmbedx509.so.0  |  122 KB  |  program, aarch64  |  b2d76cd64fe0caa1
+deadcells/libs.aarch64/libogg.so.0  |  38 KB  |  program, aarch64  |  00267b9f4cd0e651
+deadcells/libs.aarch64/libturbojpeg.so.0  |  322 KB  |  program, aarch64  |  28ed315f7fe9988a
+deadcells/libs.aarch64/libuv.so.1  |  178 KB  |  program, aarch64  |  690178ba303912fe
+deadcells/libs.aarch64/libvorbis.so.0  |  162 KB  |  program, aarch64  |  7a47392715d2868d
+deadcells/libs.aarch64/libvorbisenc.so.2  |  638 KB  |  program, aarch64  |  8393e8bb008aa47e
+deadcells/libs.aarch64/libvorbisfile.so.3  |  34 KB  |  program, aarch64  |  719c0288d8fc1b55
+deadcells/libs.aarch64/libz.so.1  |  102 KB  |  program, aarch64  |  7fb37d1568085015
+deadcells/libs.aarch64/openal.hdll  |  157 KB  |  program, aarch64  |  8420d7eff0227c56
+deadcells/libs.aarch64/sdl.hdll  |  273 KB  |  program, aarch64  |  9b67f32ff16f5d08
+deadcells/libs.aarch64/sqlite.hdll  |  3.3 MB  |  program, aarch64  |  de2fdfa0a290eccf
+deadcells/libs.aarch64/ssl.hdll  |  78 KB  |  program, aarch64  |  eb5f83cccecde111
+deadcells/libs.aarch64/steam.hdll  |  29 KB  |  program, aarch64  |  14bca60fb39634ef
+deadcells/libs.aarch64/ui.hdll  |  22 KB  |  program, aarch64  |  97a7082db029ea72
+deadcells/libs.aarch64/uv.hdll  |  48 KB  |  program, aarch64  |  9ad44668c4bf0557
+deadcells/patch/detect_hw.bash  |  880 bytes  |  script  |  80b16f06a4c4d0cc
+deadcells/patch/guides.7z.split.001  |  49.0 MB  |  archive of 2088 files  |  5abfaacbb0ec6a9a
+deadcells/patch/guides.7z.split.002  |  49.0 MB  |  002  |  87fe9a47afb9503c
+deadcells/patch/guides.7z.split.003  |  33.3 MB  |  003  |  879af7f0b0f01460
+deadcells/patch/patch.bash  |  24 KB  |  script  |  b093263923023d6a
+deadcells/tools/PortMaster.png  |  43 KB  |  png  |  7ebbee474cc38690
+deadcells/tools/astcenc-batch  |  1.4 MB  |  program, aarch64  |  71b1fa4cbf30c838
+deadcells/tools/dc-combine-textures  |  2.1 MB  |  program, aarch64  |  203d846dba613b7b
+deadcells/tools/dc-paktool  |  361 KB  |  program, aarch64  |  549889c326cc9b58
+deadcells/tools/dc-patch-all  |  577 KB  |  program, aarch64  |  1860ac18c775f65c
+deadcells/tools/dc_patches.hl  |  245 KB  |  hl  |  7c3e670fd733ad14
+deadcells/tools/hl-substitute  |  1.0 MB  |  program, aarch64  |  05d2ee1a99c4600e
+deadcells/tools/hl2llvm  |  49.4 MB  |  program, aarch64  |  d824cf8508ce0815
+deadcells/tools/oggdec  |  18 KB  |  program, aarch64  |  e2d733fa6cab6943
+deadcells/tools/oggenc  |  72 KB  |  program, aarch64  |  9423a73a99a0a35c

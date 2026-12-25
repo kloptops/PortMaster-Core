@@ -1,0 +1,2 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+clayman/clayman.pck  |  63.4 MB  |  pck  |  a32e613d9b6309ff

@@ -1,0 +1,2 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+longspear/patch.xdelta  |  4 KB  |  xdelta  |  c44c9611d16d334b

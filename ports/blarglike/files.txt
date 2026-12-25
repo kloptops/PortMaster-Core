@@ -1,0 +1,13 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+blarglike/blarglike.port  |  13.6 MB  |  archive of 4 files  |  59b0b0a7fa3709e8
+blarglike/blarglike.port > lib/arm64-v8a/libyoyo.so  |  12.7 MB  |  program, aarch64  |  dd7a8218c60b79d5
+blarglike/blarglike.port > assets/options.ini  |  40 bytes  |  ini  |  d2b6d2ed327bcec3
+blarglike/blarglike.port > assets/snd_wall.ogg  |  4 KB  |  ogg  |  9df1e16ec6bc6715
+blarglike/blarglike.port > assets/game.droid  |  897 KB  |  droid  |  e0163e2d68768b4d
+blarglike/gmloadernext.aarch64  |  914 KB  |  program, aarch64  |  67aca16eb0c30d58
+blarglike/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+blarglike/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+blarglike/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+blarglike/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+blarglike/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+blarglike/lib/libzip.so.4  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51

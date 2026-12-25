@@ -1,0 +1,14 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+zeroptianinvasion/game.apk  |  12.5 MB  |  archive of 2 files  |  dc34df60eb8b9d59
+zeroptianinvasion/game.apk > assets/splash.png  |  14 KB  |  png  |  6d8340c5fa35ee79
+zeroptianinvasion/game.apk > lib/arm64-v8a/libyoyo.so  |  12.5 MB  |  program, aarch64  |  d034e1758ff48d65
+zeroptianinvasion/gamedata/patch_itch.xdelta3  |  21 KB  |  xdelta3  |  88e87b6c6322cd36
+zeroptianinvasion/gamedata/patch_steam.xdelta3  |  24 KB  |  xdelta3  |  a91cb0fea43c0e3f
+zeroptianinvasion/gmloadernext  |  714 KB  |  program, aarch64  |  2cdd59af73248d3d
+zeroptianinvasion/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+zeroptianinvasion/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+zeroptianinvasion/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+zeroptianinvasion/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+zeroptianinvasion/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+zeroptianinvasion/lib/libzip.so.5  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+zeroptianinvasion/splash.png  |  3 KB  |  png  |  5c8780ab954ff96c

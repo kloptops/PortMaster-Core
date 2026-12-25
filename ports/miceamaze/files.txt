@@ -1,0 +1,109 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+miceamaze/data/fonts/DejaVuSans.ttf  |  703 KB  |  ttf  |  2e108a6d8a628e51
+miceamaze/data/images/drill_mouse.png  |  3 KB  |  png  |  8e032ec9192e076e
+miceamaze/data/images/eagle.png  |  10 KB  |  png  |  f33301065ca15ca5
+miceamaze/data/images/eagle2.png  |  4 KB  |  png  |  23c0a8c8389525ef
+miceamaze/data/images/first.png  |  544 bytes  |  png  |  5381bccaf8b1ba0d
+miceamaze/data/images/house.png  |  719 bytes  |  png  |  6c7fe8a1aa18e9e2
+miceamaze/data/images/icon.ico  |  17 KB  |  ico  |  7b8a41eee8f30a9b
+miceamaze/data/images/icon32.bmp  |  2 KB  |  bmp  |  68a07f2ae3662bd8
+miceamaze/data/images/mouse.png  |  2 KB  |  png  |  367fd5c553fee84c
+miceamaze/data/images/originals.zip  |  240 KB  |  archive of 11 files  |  83541d8aa29246e4
+miceamaze/data/images/originals.zip > drill_mouse.png  |  56 KB  |  png  |  d8253681ae71728b
+miceamaze/data/images/originals.zip > eagle.png  |  103 KB  |  png  |  fa68903ac56e07e7
+miceamaze/data/images/originals.zip > eagle2.png  |  26 KB  |  png  |  a2eb6d932ee66cd1
+miceamaze/data/images/originals.zip > first.png  |  7 KB  |  png  |  93adb0939f36e8f7
+miceamaze/data/images/originals.zip > house.png  |  3 KB  |  png  |  60546bdcb4c46881
+miceamaze/data/images/originals.zip > icon.ico  |  17 KB  |  ico  |  7b8a41eee8f30a9b
+miceamaze/data/images/originals.zip > icon32.bmp  |  2 KB  |  bmp  |  68a07f2ae3662bd8
+miceamaze/data/images/originals.zip > mouse.png  |  18 KB  |  png  |  866da7adb6ef023e
+miceamaze/data/images/originals.zip > sick_mouse.png  |  19 KB  |  png  |  da17c17e6ef3be6a
+miceamaze/data/images/originals.zip > snake.png  |  6 KB  |  png  |  73512c384ad691a8
+miceamaze/data/images/originals.zip > spawner.png  |  9 KB  |  png  |  81bc50b0c0e6df39
+miceamaze/data/images/sick_mouse.png  |  3 KB  |  png  |  0392e31ad3ee2744
+miceamaze/data/images/snake.png  |  2 KB  |  png  |  ebd77b6417ecd377
+miceamaze/data/images/spawner.png  |  756 bytes  |  png  |  622e98cc42fb980d
+miceamaze/data/music/DST-Azum.ogg  |  4.5 MB  |  ogg  |  03f2d22e60bf1b51
+miceamaze/data/music/DST-DistantMessage.ogg  |  3.0 MB  |  ogg  |  cd4e39a823c10070
+miceamaze/data/music/Dj_Rkod_Pulse_(George_Ellinas_Remix).ogg  |  4.2 MB  |  ogg  |  e31982a29daa7817
+miceamaze/gl4es.aarch64/libEGL.so.1  |  26 KB  |  program, aarch64  |  7de239069552c659
+miceamaze/gl4es.aarch64/libGL.so.1  |  1.4 MB  |  program, aarch64  |  654f646a85f88f0c
+miceamaze/man/miceamaze.6  |  543 bytes  |  6  |  c734f24ff334a550
+miceamaze/miceamaze.6.gz  |  338 bytes  |  archive of 1 file  |  6afbbdcf69a08979
+miceamaze/miceamaze.6.gz > miceamaze.6  |  543 bytes  |  6  |  c734f24ff334a550
+miceamaze/miceamaze.aarch64  |  435 KB  |  program, aarch64  |  1f3e76e28a79a218
+miceamaze/miceamaze.png  |  3 KB  |  png  |  45441682d16c9941
+miceamaze/miceamaze.x86_64  |  1.9 MB  |  program, x86_64  |  a434534937fcbd16
+miceamaze/miceamazesauce.7z  |  97 KB  |  archive of 72 files  |  a8051dabf5a1fde5
+miceamaze/miceamazesauce.7z > .cproject  |  13 KB  |  data  |  cc1c7ffe040a7cae
+miceamaze/miceamazesauce.7z > .project  |  2 KB  |  data  |  ba7a210ea24528b4
+miceamaze/miceamazesauce.7z > ChangeLog.txt  |  2 KB  |  txt  |  ddbbdebea36906d9
+miceamaze/miceamazesauce.7z > INSTALL.txt  |  790 bytes  |  txt  |  95c9940362428f42
+miceamaze/miceamazesauce.7z > LICENSE.txt  |  2 KB  |  txt  |  067aa8c74390a564
+miceamaze/miceamazesauce.7z > Makefile  |  1 KB  |  data  |  422388ca9dc2cd55
+miceamaze/miceamazesauce.7z > README.md  |  549 bytes  |  md  |  3ee83c07d6d5ff2d
+miceamaze/miceamazesauce.7z > README.txt  |  358 bytes  |  txt  |  0eb67546f1702b60
+miceamaze/miceamazesauce.7z > man/miceamaze.6  |  543 bytes  |  6  |  c734f24ff334a550
+miceamaze/miceamazesauce.7z > miceamaze.desktop  |  191 bytes  |  desktop  |  f14545777f0b8e12
+miceamaze/miceamazesauce.7z > miceamaze.png  |  3 KB  |  png  |  45441682d16c9941
+miceamaze/miceamazesauce.7z > miceamaze.xpm  |  4 KB  |  xpm  |  96d5df782b8f4a70
+miceamaze/miceamazesauce.7z > src/AI.cpp  |  13 KB  |  cpp  |  45cc3e6252999884
+miceamaze/miceamazesauce.7z > src/AI.h  |  3 KB  |  h  |  57c61832ab865ff3
+miceamaze/miceamazesauce.7z > src/AIVertex.h  |  2 KB  |  h  |  a03c24119cba1cf7
+miceamaze/miceamazesauce.7z > src/AIVertexHeap.cpp  |  3 KB  |  cpp  |  9c4e377cc0b765e3
+miceamaze/miceamazesauce.7z > src/AIVertexHeap.h  |  2 KB  |  h  |  d897b26c60991a76
+miceamaze/miceamazesauce.7z > src/Animal.cpp  |  7 KB  |  cpp  |  1bf9262cc7e5c64a
+miceamaze/miceamazesauce.7z > src/Animal.h  |  2 KB  |  h  |  69c7ad5a36286ed9
+miceamaze/miceamazesauce.7z > src/AnimalWithDistance.h  |  2 KB  |  h  |  2e079d3fb1024592
+miceamaze/miceamazesauce.7z > src/Arrow.cpp  |  2 KB  |  cpp  |  291d93a45cbd2475
+miceamaze/miceamazesauce.7z > src/Arrow.h  |  2 KB  |  h  |  644a4f60ea69cf1a
+miceamaze/miceamazesauce.7z > src/Button.cpp  |  3 KB  |  cpp  |  ddfbe8d0a9462180
+miceamaze/miceamazesauce.7z > src/Button.h  |  2 KB  |  h  |  92259215c78d1ead
+miceamaze/miceamazesauce.7z > src/Color.h  |  2 KB  |  h  |  0755de892a4485f9
+miceamaze/miceamazesauce.7z > src/Config.cpp  |  5 KB  |  cpp  |  291828231b37ba57
+miceamaze/miceamazesauce.7z > src/Config.h  |  2 KB  |  h  |  bec9e5d0a48bd6a4
+miceamaze/miceamazesauce.7z > src/Cursor.cpp  |  3 KB  |  cpp  |  af501b1fa29ae3e3
+miceamaze/miceamazesauce.7z > src/Cursor.h  |  2 KB  |  h  |  e40885aff223475b
+miceamaze/miceamazesauce.7z > src/FPS.cpp  |  3 KB  |  cpp  |  555ad85c4fad312f
+miceamaze/miceamazesauce.7z > src/FPS.h  |  2 KB  |  h  |  4c51bf3512445179
+miceamaze/miceamazesauce.7z > src/FloatXY.h  |  2 KB  |  h  |  9589c2ecdd679e5b
+miceamaze/miceamazesauce.7z > src/Functions.cpp  |  5 KB  |  cpp  |  9f33fae6294369ee
+miceamaze/miceamazesauce.7z > src/Functions.h  |  8 KB  |  h  |  b0e180a817b816c9
+miceamaze/miceamazesauce.7z > src/Game.cpp  |  17 KB  |  cpp  |  5bcb8920dfe32a3e
+miceamaze/miceamazesauce.7z > src/Game.h  |  2 KB  |  h  |  63e5aa52d7e85216
+miceamaze/miceamazesauce.7z > src/House.cpp  |  4 KB  |  cpp  |  e602a0f97ba4ffbc
+miceamaze/miceamazesauce.7z > src/House.h  |  2 KB  |  h  |  cd14a070dbfd1710
+miceamaze/miceamazesauce.7z > src/HowToPlay.cpp  |  10 KB  |  cpp  |  4a6d7af35b55d16e
+miceamaze/miceamazesauce.7z > src/HowToPlay.h  |  2 KB  |  h  |  351031bc08a9a081
+miceamaze/miceamazesauce.7z > src/Images.cpp  |  3 KB  |  cpp  |  3eeb863c3c39f03a
+miceamaze/miceamazesauce.7z > src/Images.h  |  2 KB  |  h  |  1d613f45484ca7dc
+miceamaze/miceamazesauce.7z > src/IntXY.h  |  1 KB  |  h  |  24e8fd35112d7bd3
+miceamaze/miceamazesauce.7z > src/Maze.cpp  |  12 KB  |  cpp  |  45bf54931b50183c
+miceamaze/miceamazesauce.7z > src/Maze.h  |  2 KB  |  h  |  ed5c468df0cad8de
+miceamaze/miceamazesauce.7z > src/MenuAbout.cpp  |  6 KB  |  cpp  |  522fa7d6396d9238
+miceamaze/miceamazesauce.7z > src/MenuAbout.h  |  2 KB  |  h  |  bfdfeb418eba43d1
+miceamaze/miceamazesauce.7z > src/MenuMain.cpp  |  8 KB  |  cpp  |  da15c372205f092a
+miceamaze/miceamazesauce.7z > src/MenuMain.h  |  2 KB  |  h  |  2eacecb7b1840555
+miceamaze/miceamazesauce.7z > src/MenuOptions.cpp  |  8 KB  |  cpp  |  6d841e29bfb02cc1
+miceamaze/miceamazesauce.7z > src/MenuOptions.h  |  2 KB  |  h  |  7cdb8c6e5bd33f1f
+miceamaze/miceamazesauce.7z > src/MenuPlayers.cpp  |  7 KB  |  cpp  |  ffe1876519011aa4
+miceamaze/miceamazesauce.7z > src/MenuPlayers.h  |  2 KB  |  h  |  5508ba57027ad059
+miceamaze/miceamazesauce.7z > src/MenuSelectMaze.cpp  |  8 KB  |  cpp  |  0d6089f641c6a6ea
+miceamaze/miceamazesauce.7z > src/MenuSelectMaze.h  |  2 KB  |  h  |  26666331b3c1e2b7
+miceamaze/miceamazesauce.7z > src/Mouse.cpp  |  4 KB  |  cpp  |  15d74eefa987710d
+miceamaze/miceamazesauce.7z > src/Mouse.h  |  2 KB  |  h  |  f9bb172e97689b8e
+miceamaze/miceamazesauce.7z > src/Program.cpp  |  13 KB  |  cpp  |  a9115f14b4b2f0c2
+miceamaze/miceamazesauce.7z > src/Program.h  |  3 KB  |  h  |  6beeace8e29cb90f
+miceamaze/miceamazesauce.7z > src/RenderFlatText.cpp  |  8 KB  |  cpp  |  7c5935438bbd6b90
+miceamaze/miceamazesauce.7z > src/RenderFlatText.h  |  2 KB  |  h  |  01513677730fa1e3
+miceamaze/miceamazesauce.7z > src/Snake.cpp  |  3 KB  |  cpp  |  4609aca78f047219
+miceamaze/miceamazesauce.7z > src/Snake.h  |  2 KB  |  h  |  903bd6914b38f258
+miceamaze/miceamazesauce.7z > src/Sound.cpp  |  2 KB  |  cpp  |  b3fd3093a9352ce0
+miceamaze/miceamazesauce.7z > src/Sound.h  |  2 KB  |  h  |  797c9c722dd1e75f
+miceamaze/miceamazesauce.7z > src/Spawner.cpp  |  4 KB  |  cpp  |  1a0c1b9a500f3f6d
+miceamaze/miceamazesauce.7z > src/Spawner.h  |  2 KB  |  h  |  cbfc0404ef785292
+miceamaze/miceamazesauce.7z > src/Version.h  |  24 bytes  |  h  |  f44dcb9e13df149f
+miceamaze/miceamazesauce.7z > src/Wall.h  |  1 KB  |  h  |  52bf7ffb32c766a2
+miceamaze/miceamazesauce.7z > src/main.cpp  |  2 KB  |  cpp  |  c6feb9038ea2d3bc
+miceamaze/miceamazesauce.7z > src/stb_image.h  |  276 KB  |  h  |  594c2fe35d49488b
+miceamaze/miceamazesauce.7z > src/windows.rc  |  645 bytes  |  rc  |  045596981f3305a7

@@ -1,0 +1,2 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+doddgoestothemuseum/gamedata/DoddGoesTotheMuseum.pck  |  297.8 MB  |  pck  |  a85181142d3e0312

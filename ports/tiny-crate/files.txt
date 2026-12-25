@@ -1,0 +1,2 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+tiny-crate/Tiny-Crate.pck  |  8.5 MB  |  pck  |  ec547cfdf1d81fdd

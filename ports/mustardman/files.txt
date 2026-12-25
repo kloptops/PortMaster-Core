@@ -1,0 +1,86 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+mustardman/gmloadernext.aarch64  |  823 KB  |  program, aarch64  |  436e242761117651
+mustardman/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+mustardman/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+mustardman/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+mustardman/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+mustardman/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+mustardman/lib/libzip.so.4  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+mustardman/license/permissionR2R.png  |  10 KB  |  png  |  8905c8bf4da6d856
+mustardman/mustard.port  |  56.3 MB  |  archive of 76 files  |  11621c40e298f105
+mustardman/mustard.port > lib/arm64-v8a/libyoyo.so  |  13.4 MB  |  program, aarch64  |  2ce20249a300baa6
+mustardman/mustard.port > assets/options.ini  |  40 bytes  |  ini  |  d2b6d2ed327bcec3
+mustardman/mustard.port > assets/A01caves.ogg  |  1.4 MB  |  ogg  |  f9a226c01c30cdd5
+mustardman/mustard.port > assets/A01_Alligator.ogg  |  96 KB  |  ogg  |  950f11fa1aa129dd
+mustardman/mustard.port > assets/A01_Battle2.ogg  |  1.7 MB  |  ogg  |  4f64a5cb7ff2140a
+mustardman/mustard.port > assets/A01_BoatHed.ogg  |  103 KB  |  ogg  |  e0dd861a97182e30
+mustardman/mustard.port > assets/A01_Burger.ogg  |  99 KB  |  ogg  |  6107d3fa9b8f4879
+mustardman/mustard.port > assets/A01_Corndog.ogg  |  96 KB  |  ogg  |  372a85de67caaaf2
+mustardman/mustard.port > assets/A01_Crawl.ogg  |  1.5 MB  |  ogg  |  6c3df3d994c1a33d
+mustardman/mustard.port > assets/A01_Dijon.ogg  |  92 KB  |  ogg  |  e790be418c2f7ec0
+mustardman/mustard.port > assets/A01_docktown.ogg  |  903 KB  |  ogg  |  504a4ed29651bf20
+mustardman/mustard.port > assets/A01_Durf.ogg  |  89 KB  |  ogg  |  ebeb8d9521a7bd03
+mustardman/mustard.port > assets/A01_Entropy.ogg  |  2.0 MB  |  ogg  |  3f985cff560a37fa
+mustardman/mustard.port > assets/A01_Flashlight.ogg  |  94 KB  |  ogg  |  faf26098d105b106
+mustardman/mustard.port > assets/A01_flying.ogg  |  133 KB  |  ogg  |  bbf2dd047b8dcb75
+mustardman/mustard.port > assets/A01_getoutofmysky.ogg  |  1.2 MB  |  ogg  |  e540e4ff3f418b45
+mustardman/mustard.port > assets/A01_Honey.ogg  |  99 KB  |  ogg  |  85a89fd538c927a2
+mustardman/mustard.port > assets/A01_ketchup.ogg  |  109 KB  |  ogg  |  19aa64e86a8f95b4
+mustardman/mustard.port > assets/A01_melmap.ogg  |  234 KB  |  ogg  |  86bc7ea11511a24f
+mustardman/mustard.port > assets/A01_Mustard.ogg  |  96 KB  |  ogg  |  ae6e6cf2c237ac00
+mustardman/mustard.port > assets/A01_Pants.ogg  |  85 KB  |  ogg  |  4eed3c1812b8606d
+mustardman/mustard.port > assets/A01_PartyBot.ogg  |  98 KB  |  ogg  |  1827eb1406be5048
+mustardman/mustard.port > assets/A01_password.ogg  |  1.8 MB  |  ogg  |  03a1119ce1601338
+mustardman/mustard.port > assets/A01_Pepperica.ogg  |  100 KB  |  ogg  |  bad7f0fd2dabe278
+mustardman/mustard.port > assets/A01_Pete.ogg  |  97 KB  |  ogg  |  9b1e651f6b1cd1d3
+mustardman/mustard.port > assets/A01_Salt.ogg  |  100 KB  |  ogg  |  babe9fbfa7e17049
+mustardman/mustard.port > assets/A01_Saturday.ogg  |  1.8 MB  |  ogg  |  a765439aa20754e1
+mustardman/mustard.port > assets/A01_SpaceGirl.ogg  |  99 KB  |  ogg  |  f574a32c583a9c88
+mustardman/mustard.port > assets/A01_starfall.ogg  |  1.2 MB  |  ogg  |  97e1a4c2c467264a
+mustardman/mustard.port > assets/A01_Title.ogg  |  362 KB  |  ogg  |  c08b4d523a9b6420
+mustardman/mustard.port > assets/A01_Unparkables.ogg  |  106 KB  |  ogg  |  5641151b1acd68e8
+mustardman/mustard.port > assets/A01_ZombieBob.ogg  |  93 KB  |  ogg  |  e48347274b4fb1c4
+mustardman/mustard.port > assets/Boss01.ogg  |  1.0 MB  |  ogg  |  40dc265049d6c5b0
+mustardman/mustard.port > assets/C01_BossDoorExterior.ogg  |  722 KB  |  ogg  |  1d13cab4a500fab2
+mustardman/mustard.port > assets/C01_CactusPhone.ogg  |  425 KB  |  ogg  |  1e93f460f1f128a1
+mustardman/mustard.port > assets/C01_CliffTown.ogg  |  2.4 MB  |  ogg  |  bfc93abcc6464841
+mustardman/mustard.port > assets/C01_CowboyFrog.ogg  |  799 KB  |  ogg  |  05dae816c95b9a8a
+mustardman/mustard.port > assets/C01_Credits01.ogg  |  1.4 MB  |  ogg  |  b433dd357804c0ed
+mustardman/mustard.port > assets/C01_DesertHighway.ogg  |  900 KB  |  ogg  |  e5e003a010bc1057
+mustardman/mustard.port > assets/C01_DreamIsland.ogg  |  1.4 MB  |  ogg  |  8be4b6b4d99cb863
+mustardman/mustard.port > assets/C01_EvilForest.ogg  |  1.2 MB  |  ogg  |  fa00e0d292436ae7
+mustardman/mustard.port > assets/C01_FalseWallSecret.ogg  |  476 KB  |  ogg  |  a93d5374e98a43fa
+mustardman/mustard.port > assets/C01_FlyingRocket.ogg  |  675 KB  |  ogg  |  2862d499be913122
+mustardman/mustard.port > assets/C01_Greensleeves.ogg  |  498 KB  |  ogg  |  4100acdcdae0d81d
+mustardman/mustard.port > assets/C01_HamburgerHouseBETTER.ogg  |  457 KB  |  ogg  |  bdfccb1898bf2be2
+mustardman/mustard.port > assets/C01_HamburgerHouse_MAYBE.ogg  |  335 KB  |  ogg  |  05358c8d5feb7b21
+mustardman/mustard.port > assets/C01_IceCaves.ogg  |  720 KB  |  ogg  |  e41faaec1a0dd8a8
+mustardman/mustard.port > assets/C01_IceMountainExterior.ogg  |  351 KB  |  ogg  |  168cb5be59366110
+mustardman/mustard.port > assets/C01_KetchupBattleChallenge.ogg  |  296 KB  |  ogg  |  97d910588dc9943f
+mustardman/mustard.port > assets/C01_LostSeaNcactusDance.ogg  |  541 KB  |  ogg  |  e7b3f0ea453a8ffd
+mustardman/mustard.port > assets/C01_MoonLaserAlt.ogg  |  176 KB  |  ogg  |  df23b5a99f2d438d
+mustardman/mustard.port > assets/C01_PinkCity.ogg  |  974 KB  |  ogg  |  3bfe61b1e1f3a189
+mustardman/mustard.port > assets/C01_SailingShip.ogg  |  1.3 MB  |  ogg  |  b3cbd80805a8b76a
+mustardman/mustard.port > assets/C01_WhataTwist.ogg  |  359 KB  |  ogg  |  4af87b0504868ec7
+mustardman/mustard.port > assets/LevelTheme.ogg  |  371 KB  |  ogg  |  af15d518d2aaf658
+mustardman/mustard.port > assets/MapMusic.ogg  |  463 KB  |  ogg  |  01195e8a96e7f025
+mustardman/mustard.port > assets/NewPrelude.ogg  |  491 KB  |  ogg  |  295096fe0a50b662
+mustardman/mustard.port > assets/PinkCityBETTER.ogg  |  1.6 MB  |  ogg  |  d48fdda61f72d6ff
+mustardman/mustard.port > assets/Prelude.ogg  |  450 KB  |  ogg  |  debffc961f76c4f6
+mustardman/mustard.port > assets/sfx_boss_attack.ogg  |  12 KB  |  ogg  |  66e68b13a157a2ba
+mustardman/mustard.port > assets/sfx_damage_enemy.ogg  |  6 KB  |  ogg  |  cc7cf1eea306d477
+mustardman/mustard.port > assets/sfx_Defeat_Boss.ogg  |  31 KB  |  ogg  |  f30af6b08efb6874
+mustardman/mustard.port > assets/sfx_jump.ogg  |  6 KB  |  ogg  |  f4cc892871dbcd94
+mustardman/mustard.port > assets/sfx_level_select.ogg  |  14 KB  |  ogg  |  d1fa0d2c2964d4f2
+mustardman/mustard.port > assets/sfx_newattack.ogg  |  9 KB  |  ogg  |  64acdbb9322cf220
+mustardman/mustard.port > assets/sfx_ouch.ogg  |  8 KB  |  ogg  |  09225599046b0b64
+mustardman/mustard.port > assets/sfx_rocket.ogg  |  25 KB  |  ogg  |  953a415ca89ed0e8
+mustardman/mustard.port > assets/sfx_shoot.ogg  |  5 KB  |  ogg  |  dd86c522fc73d0f6
+mustardman/mustard.port > assets/sfx_spreadattack.ogg  |  9 KB  |  ogg  |  28d6ceffddc4cefd
+mustardman/mustard.port > assets/sfx_stairs.ogg  |  10 KB  |  ogg  |  1211069bf56b1644
+mustardman/mustard.port > assets/sfx_SuperFall.ogg  |  13 KB  |  ogg  |  0a3c51cf4b9845b0
+mustardman/mustard.port > assets/sfx_SuperJump.ogg  |  17 KB  |  ogg  |  d6e3f271952c2058
+mustardman/mustard.port > assets/sfx_text_prompt.ogg  |  7 KB  |  ogg  |  a2ba2925525f5463
+mustardman/mustard.port > assets/sfx_twirl.ogg  |  9 KB  |  ogg  |  7995a4706a04266f
+mustardman/mustard.port > assets/Sound2.ogg  |  1.7 MB  |  ogg  |  1b2dc2e90cf3dd51
+mustardman/mustard.port > assets/game.droid  |  4.8 MB  |  droid  |  50a15ec02c7b0ae9

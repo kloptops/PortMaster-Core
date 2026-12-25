@@ -1,0 +1,7 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+deponia/box64/box64  |  24.5 MB  |  program, aarch64  |  581d7bb63001264d
+deponia/box64/x64/libgcc_s.so.1  |  175 KB  |  program, x86_64  |  caf944063eb6261b
+deponia/box64/x64/libstdc++.so.6  |  2.4 MB  |  program, x86_64  |  5b8ad47cced79a8d
+deponia/gl4es.aarch64/libEGL.so.1  |  26 KB  |  program, aarch64  |  097dbee07749484d
+deponia/gl4es.aarch64/libGL.so.1  |  1.4 MB  |  program, aarch64  |  c3eb22c676ad60bb
+deponia/libs.aarch64/libopus.so.0  |  326 KB  |  program, aarch64  |  411d7d9e17e94a73

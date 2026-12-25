@@ -1,0 +1,32 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+superrobotninjagirl/gamedata/splash.png  |  6 KB  |  png  |  4fc006cc8e1d9067
+superrobotninjagirl/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+superrobotninjagirl/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+superrobotninjagirl/libs/libcrypto.so.1.1  |  1.7 MB  |  program, armhf  |  beb539437ad90e6c
+superrobotninjagirl/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+superrobotninjagirl/superrobotninjagirl.apk  |  10.1 MB  |  archive of 24 files  |  e773e3e2767e708b
+superrobotninjagirl/superrobotninjagirl.apk > AndroidManifest.xml  |  6 KB  |  xml  |  1c221f7ffd94995c
+superrobotninjagirl/superrobotninjagirl.apk > classes.dex  |  1.3 MB  |  dex  |  6144da2192b8032c
+superrobotninjagirl/superrobotninjagirl.apk > lib/armeabi/libopenal.so  |  306 KB  |  program, armhf  |  65c4c4a14b567793
+superrobotninjagirl/superrobotninjagirl.apk > lib/armeabi/libyoyo.so  |  4.8 MB  |  program, armhf  |  66d8ca12447010ff
+superrobotninjagirl/superrobotninjagirl.apk > lib/armeabi-v7a/libopenal.so  |  282 KB  |  program, armhf  |  1be397415ad16652
+superrobotninjagirl/superrobotninjagirl.apk > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  0301111c209d2840
+superrobotninjagirl/superrobotninjagirl.apk > lib/mips/libopenal.so  |  405 KB  |  program, mips  |  5a534ddb6c87bf9d
+superrobotninjagirl/superrobotninjagirl.apk > lib/mips/libyoyo.so  |  6.9 MB  |  program, mips  |  6bdba964416891ec
+superrobotninjagirl/superrobotninjagirl.apk > lib/x86/libopenal.so  |  310 KB  |  program, x86  |  13d4439cbd77fc44
+superrobotninjagirl/superrobotninjagirl.apk > lib/x86/libyoyo.so  |  6.1 MB  |  program, x86  |  c96e10289db44c18
+superrobotninjagirl/superrobotninjagirl.apk > res/drawable/icon.png  |  1 KB  |  png  |  dd94aa5babc2a4fe
+superrobotninjagirl/superrobotninjagirl.apk > res/drawable-hdpi-v4/icon.png  |  1 KB  |  png  |  7295c94d0acc9980
+superrobotninjagirl/superrobotninjagirl.apk > res/drawable-ldpi-v4/icon.png  |  734 bytes  |  png  |  d93c4b3e45137797
+superrobotninjagirl/superrobotninjagirl.apk > res/drawable-mdpi-v4/icon.png  |  903 bytes  |  png  |  c2d97acdce5582b6
+superrobotninjagirl/superrobotninjagirl.apk > res/drawable-xhdpi-v4/icon.png  |  1 KB  |  png  |  dd94aa5babc2a4fe
+superrobotninjagirl/superrobotninjagirl.apk > res/drawable-xhdpi-v4/ouya_icon.png  |  529 KB  |  png  |  8bafa3768f7ec10c
+superrobotninjagirl/superrobotninjagirl.apk > res/drawable-xxhdpi-v4/icon.png  |  1 KB  |  png  |  a80c850b34da4ec7
+superrobotninjagirl/superrobotninjagirl.apk > res/drawable-xxxhdpi-v4/icon.png  |  2 KB  |  png  |  58e74eec90e8a8ed
+superrobotninjagirl/superrobotninjagirl.apk > res/layout/download.xml  |  5 KB  |  xml  |  27b100fcc60af09a
+superrobotninjagirl/superrobotninjagirl.apk > res/layout/main.xml  |  804 bytes  |  xml  |  d7524423ddc73630
+superrobotninjagirl/superrobotninjagirl.apk > res/layout/userpasslayout.xml  |  1 KB  |  xml  |  c97c054caab08750
+superrobotninjagirl/superrobotninjagirl.apk > res/xml/preferences.xml  |  1 KB  |  xml  |  a98f7dc40be7cd0c
+superrobotninjagirl/superrobotninjagirl.apk > resources.arsc  |  5 KB  |  arsc  |  374c2b1a276fc4b3
+superrobotninjagirl/superrobotninjagirl.apk > assets/splash.png  |  51 KB  |  png  |  13279283516f84c6
+superrobotninjagirl/superrobotninjagirl.screenshot.png  |  26 KB  |  png  |  d120e906aaea0013

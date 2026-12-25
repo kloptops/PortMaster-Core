@@ -1,0 +1,72 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+dungeonrush/dungeon_rush  |  1.1 MB  |  program, aarch64  |  19ff8acd6e0de14e
+dungeonrush/libs/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+dungeonrush/libs/libSDL2_mixer-2.0.so.0  |  136 KB  |  program, aarch64  |  6377f7bc9e933cba
+dungeonrush/libs/libfluidsynth.so.1  |  333 KB  |  program, aarch64  |  ddf87754b767d8b2
+dungeonrush/libs/libjack.so.0  |  292 KB  |  program, aarch64  |  66bd63a54c1c07e4
+dungeonrush/libs/libmodplug.so.1  |  259 KB  |  program, aarch64  |  54e494273f144cdb
+dungeonrush/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+dungeonrush/libs/libopus.so.0  |  310 KB  |  program, aarch64  |  4c4e877b2b39f975
+dungeonrush/libs/libreadline.so.7  |  290 KB  |  program, aarch64  |  13b39df52c87fb9e
+dungeonrush/libs/libtinfo.so.6  |  183 KB  |  program, aarch64  |  b509b40b7de377c9
+dungeonrush/res/audio/arrow_hit.wav  |  9 KB  |  wav  |  58b86ed58f85a618
+dungeonrush/res/audio/bg1.ogg  |  1.7 MB  |  ogg  |  9053a7e71a7646de
+dungeonrush/res/audio/bg2.ogg  |  1.3 MB  |  ogg  |  739a1b460a46e889
+dungeonrush/res/audio/bg3.ogg  |  2.0 MB  |  ogg  |  a5112376687f9a06
+dungeonrush/res/audio/button1.wav  |  8 KB  |  wav  |  14a95023f297091a
+dungeonrush/res/audio/claw_hit.wav  |  9 KB  |  wav  |  58b86ed58f85a618
+dungeonrush/res/audio/claw_hit_heavy.wav  |  182 KB  |  wav  |  734ea8fcd682b9fd
+dungeonrush/res/audio/coin.wav  |  28 KB  |  wav  |  6ea3335e38d23be6
+dungeonrush/res/audio/fireball_explosion.wav  |  111 KB  |  wav  |  285b1ed1941cb908
+dungeonrush/res/audio/hit_0.5v.wav  |  20 KB  |  wav  |  acfffd6bdaca70ea
+dungeonrush/res/audio/human_death.wav  |  54 KB  |  wav  |  65818407a84b5999
+dungeonrush/res/audio/ice_shoot.wav  |  28 KB  |  wav  |  428f524af62a5694
+dungeonrush/res/audio/ice_shoot_0.5v.wav  |  28 KB  |  wav  |  dfedef71a2587671
+dungeonrush/res/audio/interaction1_0.75v.wav  |  10 KB  |  wav  |  3c07d665404a0e8e
+dungeonrush/res/audio/light_shoot.wav  |  5 KB  |  wav  |  8e401860f409db1c
+dungeonrush/res/audio/lose_2v.wav  |  91 KB  |  wav  |  7ede0434b6e62554
+dungeonrush/res/audio/main_title.ogg  |  2.4 MB  |  ogg  |  0aabb4fdec28192f
+dungeonrush/res/audio/med.wav  |  25 KB  |  wav  |  5633b54fccf3e573
+dungeonrush/res/audio/powerloss.wav  |  65 KB  |  wav  |  79beafbe2b14ece8
+dungeonrush/res/audio/shoot.wav  |  68 KB  |  wav  |  35c9c654a34f4145
+dungeonrush/res/audio/sword_hit.wav  |  25 KB  |  wav  |  85425c21b689e1c5
+dungeonrush/res/audio/thunder_2v.wav  |  149 KB  |  wav  |  3d081e41dac2b2cc
+dungeonrush/res/audio/win.wav  |  602 KB  |  wav  |  b11eb3d575290039
+dungeonrush/res/drawable/0x72_DungeonTilesetII_v1_3.png  |  51 KB  |  png  |  19711fe842f142b8
+dungeonrush/res/drawable/Axe.png  |  282 bytes  |  png  |  7ee2ada7b66bb018
+dungeonrush/res/drawable/BloodBound.png  |  7 KB  |  png  |  968aeda66538ae8a
+dungeonrush/res/drawable/ClawFx.png  |  4 KB  |  png  |  628455d0522a0e29
+dungeonrush/res/drawable/ClawFx2.png  |  4 KB  |  png  |  e0a215b80d93290d
+dungeonrush/res/drawable/HolyShield.png  |  10 KB  |  png  |  790dabed12d70307
+dungeonrush/res/drawable/HpMed.png  |  370 bytes  |  png  |  3b66cf3f62d1bcf9
+dungeonrush/res/drawable/Ice.png  |  43 KB  |  png  |  fe628ac59301422f
+dungeonrush/res/drawable/IcePick.png  |  8 KB  |  png  |  649f3ae4ba487ec9
+dungeonrush/res/drawable/IceShatter.png  |  12 KB  |  png  |  5d4527ba3e48b0ed
+dungeonrush/res/drawable/Shine.png  |  2 KB  |  png  |  65782eac4fad6bbe
+dungeonrush/res/drawable/SolidFx.png  |  8 KB  |  png  |  429d2255d72b5130
+dungeonrush/res/drawable/SolidFx.png.bk  |  16 KB  |  bk  |  d41b7c3116645d27
+dungeonrush/res/drawable/SwordFx.bk  |  20 bytes  |  bk  |  460053a9ab34eec4
+dungeonrush/res/drawable/SwordFx.png  |  3 KB  |  png  |  a2fd5a79b64d1361
+dungeonrush/res/drawable/SwordFx.png.bk  |  233 bytes  |  bk  |  4d9195c19b0ea61d
+dungeonrush/res/drawable/SwordPack.png  |  15 KB  |  png  |  da5d3cd0a32044b4
+dungeonrush/res/drawable/Thunder.png  |  9 KB  |  png  |  b22b531cfdba3e58
+dungeonrush/res/drawable/Thunder_Yellow.png  |  4 KB  |  png  |  fe33bad82201041a
+dungeonrush/res/drawable/arrow.png  |  194 bytes  |  png  |  9bbc611fc5f62df3
+dungeonrush/res/drawable/attack_up.png  |  317 bytes  |  png  |  580258f163f6007e
+dungeonrush/res/drawable/blood.png  |  5 KB  |  png  |  9c476a6b177a383d
+dungeonrush/res/drawable/cross_hit.png  |  2 KB  |  png  |  98c14a93eec2e35b
+dungeonrush/res/drawable/explosion-2.png  |  3 KB  |  png  |  d62a3bf6a21f981c
+dungeonrush/res/drawable/fireball.png  |  581 bytes  |  png  |  b2620c6633c5491c
+dungeonrush/res/drawable/fireball_explosion1.png  |  3 KB  |  png  |  d62a3bf6a21f981c
+dungeonrush/res/drawable/floor_exit.png  |  4 KB  |  png  |  4dfce18bf0b0aa2a
+dungeonrush/res/drawable/floor_spike.png  |  3 KB  |  png  |  0857d2d36a0b7041
+dungeonrush/res/drawable/golden_cross_hit.png  |  5 KB  |  png  |  3db621104cd4ee42
+dungeonrush/res/drawable/halo_explosion1.png  |  3 KB  |  png  |  e582ea36f5feaf04
+dungeonrush/res/drawable/halo_explosion2.png  |  2 KB  |  png  |  1057ed948aa50ddd
+dungeonrush/res/drawable/powerful_bow.png  |  2 KB  |  png  |  23ac83656deabc51
+dungeonrush/res/drawable/purple_ball.png  |  1 KB  |  png  |  1348400b05127b2e
+dungeonrush/res/drawable/purple_exp.png  |  509 bytes  |  png  |  7b41700af8923a75
+dungeonrush/res/drawable/staff.png  |  3 KB  |  png  |  48b9f8422536cdd3
+dungeonrush/res/drawable/title.png  |  13 KB  |  png  |  1899c4fd26d361a7
+dungeonrush/res/drawable/ui.png  |  21 KB  |  png  |  7e44f2d31eb1fe27
+dungeonrush/res/font/m5x7.ttf  |  33 KB  |  ttf  |  47c3f0b01f0fd417

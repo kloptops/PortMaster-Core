@@ -1,0 +1,71 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+tuxpuck/data/arcana/arcana.png  |  10 KB  |  png  |  f7a8e06e8b1e1fce
+tuxpuck/data/arcana_png.c  |  36 KB  |  c  |  bd068675cb2f341d
+tuxpuck/data/arcana_png.o  |  11 KB  |  program, aarch64  |  53f26bf3eb6e34f9
+tuxpuck/data/board_jpg.c  |  273 KB  |  c  |  8451544239e54954
+tuxpuck/data/board_jpg.o  |  78 KB  |  program, aarch64  |  616ed6f111a26357
+tuxpuck/data/crash_ogg.c  |  18 KB  |  c  |  a826ea6f1c41c226
+tuxpuck/data/crash_ogg.o  |  6 KB  |  program, aarch64  |  ab193a8db4b65780
+tuxpuck/data/glass_png.c  |  4 KB  |  c  |  3689497aa1328277
+tuxpuck/data/glass_png.o  |  2 KB  |  program, aarch64  |  03bb779252707909
+tuxpuck/data/icons/tuxpuck.ico  |  3 KB  |  ico  |  7ff6cac9caff21ca
+tuxpuck/data/jpgs/board.jpg  |  77 KB  |  jpg  |  acb966f48abf2b78
+tuxpuck/data/jpgs/logo.jpg  |  35 KB  |  jpg  |  98ec687d3edc7fd7
+tuxpuck/data/jpgs/title.jpg  |  98 KB  |  jpg  |  4e9715e875c0140d
+tuxpuck/data/libdata.a  |  378 KB  |  a with a program in it  |  a73b95918b9ac69a
+tuxpuck/data/logo_jpg.c  |  126 KB  |  c  |  ccbec750f064d69b
+tuxpuck/data/logo_jpg.o  |  36 KB  |  program, aarch64  |  8787ef579e041cad
+tuxpuck/data/monob_fnt.c  |  158 KB  |  c  |  45abed2d9850bd8d
+tuxpuck/data/monob_fnt.o  |  54 KB  |  program, aarch64  |  8b1bc8f2ea8ea268
+tuxpuck/data/monos_fnt.c  |  75 KB  |  c  |  f69e09469cdb95a2
+tuxpuck/data/monos_fnt.o  |  26 KB  |  program, aarch64  |  3706a2f5aae066d6
+tuxpuck/data/mousebar_png.c  |  7 KB  |  c  |  da87e9362cec6f58
+tuxpuck/data/mousebar_png.o  |  3 KB  |  program, aarch64  |  f77163f718ab9bcf
+tuxpuck/data/nock_ogg.c  |  12 KB  |  c  |  19e95320b22c21bd
+tuxpuck/data/nock_ogg.o  |  4 KB  |  program, aarch64  |  d2c609398e88992f
+tuxpuck/data/pad_png.c  |  351 bytes  |  c  |  6f762250726fb3d1
+tuxpuck/data/pad_png.o  |  1 KB  |  program, aarch64  |  3fe0f076aa7c96bb
+tuxpuck/data/piece1_png.c  |  679 bytes  |  c  |  f50219d19c915c9c
+tuxpuck/data/piece1_png.o  |  1 KB  |  program, aarch64  |  09a5ce8828439aac
+tuxpuck/data/piece2_png.c  |  723 bytes  |  c  |  513c659ec8268b08
+tuxpuck/data/piece2_png.o  |  1 KB  |  program, aarch64  |  989a4d3ca3c0d2b8
+tuxpuck/data/piece3_png.c  |  587 bytes  |  c  |  742e9fd7e7ee55f2
+tuxpuck/data/piece3_png.o  |  1 KB  |  program, aarch64  |  c1acd82c8e27016e
+tuxpuck/data/piece4_png.c  |  682 bytes  |  c  |  7764c7c55cffccc0
+tuxpuck/data/piece4_png.o  |  1 KB  |  program, aarch64  |  49f5e4c6d472f363
+tuxpuck/data/piece5_png.c  |  584 bytes  |  c  |  c2287145855e47e8
+tuxpuck/data/piece5_png.o  |  1 KB  |  program, aarch64  |  65f8200cd1359dfa
+tuxpuck/data/pngs/glass.png  |  1 KB  |  png  |  ff7c20be3d52f1f1
+tuxpuck/data/pngs/mousebar.png  |  2 KB  |  png  |  80da65ed47d907f9
+tuxpuck/data/pngs/pad.png  |  100 bytes  |  png  |  b02514d92344dc94
+tuxpuck/data/pngs/piece1.png  |  192 bytes  |  png  |  24bb955f39f3cf60
+tuxpuck/data/pngs/piece2.png  |  207 bytes  |  png  |  1c8301f704acd90f
+tuxpuck/data/pngs/piece3.png  |  164 bytes  |  png  |  33fde82530aeacc0
+tuxpuck/data/pngs/piece4.png  |  198 bytes  |  png  |  fad28c710b6322c1
+tuxpuck/data/pngs/piece5.png  |  165 bytes  |  png  |  ee8390f1d6dc9a25
+tuxpuck/data/pngs/puck.png  |  2 KB  |  png  |  4187187ed4b0951f
+tuxpuck/data/pngs/scoreboard.png  |  5 KB  |  png  |  cff5370a5cb4f64f
+tuxpuck/data/puck_png.c  |  7 KB  |  c  |  ef1a0220697e574b
+tuxpuck/data/puck_png.o  |  3 KB  |  program, aarch64  |  78628375d5cead67
+tuxpuck/data/scoreboard_png.c  |  16 KB  |  c  |  daefcc44bfb4495e
+tuxpuck/data/scoreboard_png.o  |  6 KB  |  program, aarch64  |  4b5e06e5a6fdfc7c
+tuxpuck/data/sounds/crash.ogg  |  5 KB  |  ogg  |  f7e3a2e59fa7325b
+tuxpuck/data/sounds/nock.ogg  |  3 KB  |  ogg  |  a925e9036ea079d8
+tuxpuck/data/title_jpg.c  |  350 KB  |  c  |  667471d99f67a5d0
+tuxpuck/data/title_jpg.o  |  99 KB  |  program, aarch64  |  46a924e29b5491a5
+tuxpuck/data/ttfs/mono.ttf  |  172 KB  |  ttf  |  e85275a40d7efdaf
+tuxpuck/data/tux/apps.ogg  |  13 KB  |  ogg  |  5d0452f968bd462c
+tuxpuck/data/tux/boos.ogg  |  13 KB  |  ogg  |  e6322f7232ce0451
+tuxpuck/data/tux/eyes.ac  |  69 bytes  |  ac  |  6cd9efe749e40a08
+tuxpuck/data/tux/eyes.png  |  736 bytes  |  png  |  5c50dfed5c03d842
+tuxpuck/data/tux/tux.png  |  9 KB  |  png  |  8b4201c856a96b54
+tuxpuck/data/tux_apps_ogg.c  |  48 KB  |  c  |  c996289372344c62
+tuxpuck/data/tux_apps_ogg.o  |  14 KB  |  program, aarch64  |  a58a5338e42dc572
+tuxpuck/data/tux_boos_ogg.c  |  48 KB  |  c  |  ffa0db00f8f5ed00
+tuxpuck/data/tux_boos_ogg.o  |  14 KB  |  program, aarch64  |  415c197cf6956f5b
+tuxpuck/data/tux_eyes_spr.c  |  3 KB  |  c  |  a435d68d91128c55
+tuxpuck/data/tux_eyes_spr.o  |  2 KB  |  program, aarch64  |  bb173f9b9d1200ed
+tuxpuck/data/tux_png.c  |  34 KB  |  c  |  934f210590576b3d
+tuxpuck/data/tux_png.o  |  10 KB  |  program, aarch64  |  b89b765fba46b979
+tuxpuck/libs.aarch64/libSDL-1.2.so.0  |  191 KB  |  program, aarch64  |  988845fe3aae88aa
+tuxpuck/tuxpuck  |  528 KB  |  program, aarch64  |  2c6abac4ef0d9fd5

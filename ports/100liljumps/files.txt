@@ -1,0 +1,4 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+100liljumps/100liljumps.love  |  83.0 MB  |  archive of 414 files  |  35a2202df8035f0b
+100liljumps/100liljumps.love > luasteam.dll  |  422 KB  |  Windows program  |  7e755f68398733fd
+100liljumps/LICENSE.100liljumps.png  |  10 KB  |  png  |  7448a65c2987f088

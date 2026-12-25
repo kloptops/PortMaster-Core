@@ -1,0 +1,14 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+operiusdx/Place operius-dx-windows.zip here  |  0 bytes  |  zip here  |  e3b0c44298fc1c14
+operiusdx/gmloadernext.aarch64  |  940 KB  |  program, aarch64  |  11d6ed6a951fe973
+operiusdx/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+operiusdx/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+operiusdx/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+operiusdx/operiusdxdemo.port  |  36.5 MB  |  archive of 352 files  |  3738350304a7850a
+operiusdx/operiusdxdemo.port > lib/arm64-v8a/libyoyo.so  |  17.1 MB  |  program, aarch64  |  f61b08dcf433d949
+operiusdx/operiusdxdemo.port > lib/armeabi-v7a/libyoyo.so  |  15.3 MB  |  program, armhf  |  07743913303ffb78
+operiusdx/operiusdxdemo.port > lib/x86_64/libyoyo.so  |  18.2 MB  |  program, x86_64  |  4857aef1c9b6d2bc
+operiusdx/splash.png  |  70 KB  |  png  |  e04d767956af1a49
+operiusdx/tools/data.patch  |  21 KB  |  patch  |  86a92c13351b2683
+operiusdx/tools/game.patch  |  6.1 MB  |  patch  |  37b7d28745c4ef7e
+operiusdx/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

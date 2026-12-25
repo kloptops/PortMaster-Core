@@ -1,0 +1,5 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+balatro/.gitignore  |  381 bytes  |  data  |  a5f48443befabcb3
+balatro/bin/7za.aarch64  |  1.3 MB  |  program, aarch64  |  157248681a238b9d
+balatro/bin/7za.armhf  |  1.0 MB  |  program, armhf  |  2bb5a985e1c38fad
+balatro/resources/fonts/Nunito-Black.ttf  |  129 KB  |  ttf  |  781ed063526ea50c

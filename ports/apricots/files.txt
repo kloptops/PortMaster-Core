@@ -1,0 +1,27 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+apricots/apricots  |  311 KB  |  program, aarch64  |  eecef43723d91791
+apricots/libs/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+apricots/libs/libalure.so.1  |  103 KB  |  program, aarch64  |  c1d415d76ee13e35
+apricots/libs/libdumb.so.1  |  185 KB  |  program, aarch64  |  4cbde589a04c492c
+apricots/libs/libfluidsynth.so.1  |  446 KB  |  program, aarch64  |  b73e010fecf9076b
+apricots/libs/libinstpatch-1.0.so.2  |  755 KB  |  program, aarch64  |  4f9732032cf53c1a
+apricots/libs/libjack.so.0  |  292 KB  |  program, aarch64  |  d3d680f11545428b
+apricots/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+apricots/libs/libreadline.so.8  |  312 KB  |  program, aarch64  |  170e852880b40c44
+apricots/libs/libtinfo.so.6  |  183 KB  |  program, aarch64  |  253a7d8dc1892920
+apricots/share/afterburner.wav  |  4 KB  |  wav  |  f302414275fe5c68
+apricots/share/alt-8x16.psf  |  4 KB  |  psf  |  6a4db9d445d74fad
+apricots/share/apricots.shapes  |  98 KB  |  shapes  |  60f538e041087900
+apricots/share/bomb.wav  |  15 KB  |  wav  |  a5a9d0525d27fe60
+apricots/share/engine.wav  |  41 KB  |  wav  |  da016924fbf08880
+apricots/share/explode.wav  |  6 KB  |  wav  |  e97cf802844bd371
+apricots/share/finish.wav  |  70 KB  |  wav  |  5e013fad68574d6a
+apricots/share/fuelexplode.wav  |  25 KB  |  wav  |  3f16d06bd80aa1d6
+apricots/share/groundhit.wav  |  43 KB  |  wav  |  1849dcde43289c26
+apricots/share/gunshot.wav  |  12 KB  |  wav  |  89ed80845a37ef4f
+apricots/share/gunshot2.wav  |  23 KB  |  wav  |  0c46a3d4fc7b0792
+apricots/share/jet.wav  |  27 KB  |  wav  |  f608dd3299cf79fb
+apricots/share/laser.wav  |  18 KB  |  wav  |  96a86d6fa02a257e
+apricots/share/shot.wav  |  11 KB  |  wav  |  4baef4ba07d1d769
+apricots/share/splash.wav  |  4 KB  |  wav  |  f7161403a6422fcf
+apricots/share/stall.wav  |  29 KB  |  wav  |  7488f051eedbc451

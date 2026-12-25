@@ -1,0 +1,82 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+goldenhornet/gamedata/splash.png  |  28 KB  |  png  |  60f32da92a38d4cf
+goldenhornet/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+goldenhornet/goldenhornet.apk  |  9.4 MB  |  archive of 75 files  |  5a3adb5101fb93e4
+goldenhornet/goldenhornet.apk > AndroidManifest.xml  |  6 KB  |  xml  |  a060f41631f2220b
+goldenhornet/goldenhornet.apk > classes.dex  |  1.6 MB  |  dex  |  e1aa556fbe6fdf34
+goldenhornet/goldenhornet.apk > GMS 1.0.0.1804.txt  |  0 bytes  |  txt  |  e3b0c44298fc1c14
+goldenhornet/goldenhornet.apk > lib/armeabi/libopenal.so  |  306 KB  |  program, armhf  |  65c4c4a14b567793
+goldenhornet/goldenhornet.apk > lib/armeabi/libyoyo.so  |  4.7 MB  |  program, armhf  |  9100d734d2b7757d
+goldenhornet/goldenhornet.apk > lib/armeabi-v7a/libopenal.so  |  282 KB  |  program, armhf  |  1be397415ad16652
+goldenhornet/goldenhornet.apk > lib/armeabi-v7a/libyoyo.so  |  4.5 MB  |  program, armhf  |  3bbedd09ad0cc60f
+goldenhornet/goldenhornet.apk > lib/mips/libopenal.so  |  405 KB  |  program, mips  |  5a534ddb6c87bf9d
+goldenhornet/goldenhornet.apk > lib/mips/libyoyo.so  |  6.4 MB  |  program, mips  |  9a698cc78aa680e1
+goldenhornet/goldenhornet.apk > lib/x86/libopenal.so  |  310 KB  |  program, x86  |  13d4439cbd77fc44
+goldenhornet/goldenhornet.apk > lib/x86/libyoyo.so  |  5.7 MB  |  program, x86  |  b6eda9c2fc450fb5
+goldenhornet/goldenhornet.apk > META-INF/CERT.RSA  |  1 KB  |  rsa  |  f0bbc48e9cdae794
+goldenhornet/goldenhornet.apk > META-INF/CERT.SF  |  7 KB  |  sf  |  c6995db70a559c28
+goldenhornet/goldenhornet.apk > META-INF/MANIFEST.MF  |  7 KB  |  mf  |  e01fa97593a46e88
+goldenhornet/goldenhornet.apk > res/drawable/icon.png  |  481 bytes  |  png  |  49b19ab0e077927c
+goldenhornet/goldenhornet.apk > res/drawable/notification_bg.xml  |  644 bytes  |  xml  |  63c523bf681905a0
+goldenhornet/goldenhornet.apk > res/drawable/notification_bg_low.xml  |  644 bytes  |  xml  |  f43c359ed6a74448
+goldenhornet/goldenhornet.apk > res/drawable/notification_icon_background.xml  |  436 bytes  |  xml  |  08e9b4b6ad13eec0
+goldenhornet/goldenhornet.apk > res/drawable/notification_tile_bg.xml  |  380 bytes  |  xml  |  cd7e31ddb9716580
+goldenhornet/goldenhornet.apk > res/drawable-hdpi-v4/icon.png  |  438 bytes  |  png  |  bb1323244d5b3904
+goldenhornet/goldenhornet.apk > res/drawable-hdpi-v4/notification_bg_low_normal.9.png  |  212 bytes  |  png  |  21f0b55280be10b1
+goldenhornet/goldenhornet.apk > res/drawable-hdpi-v4/notification_bg_low_pressed.9.png  |  225 bytes  |  png  |  42aee0b03883e94d
+goldenhornet/goldenhornet.apk > res/drawable-hdpi-v4/notification_bg_normal.9.png  |  212 bytes  |  png  |  0c6328c7b2420570
+goldenhornet/goldenhornet.apk > res/drawable-hdpi-v4/notification_bg_normal_pressed.9.png  |  225 bytes  |  png  |  18b328d8017e677d
+goldenhornet/goldenhornet.apk > res/drawable-hdpi-v4/notify_panel_notification_icon_bg.png  |  93 bytes  |  png  |  a3d6ba61761e3957
+goldenhornet/goldenhornet.apk > res/drawable-ldpi-v4/icon.png  |  390 bytes  |  png  |  551be9a2b1731073
+goldenhornet/goldenhornet.apk > res/drawable-mdpi-v4/icon.png  |  406 bytes  |  png  |  0af6e5d1516ed4a4
+goldenhornet/goldenhornet.apk > res/drawable-mdpi-v4/notification_bg_low_normal.9.png  |  215 bytes  |  png  |  2f7fbda0ba6e53e9
+goldenhornet/goldenhornet.apk > res/drawable-mdpi-v4/notification_bg_low_pressed.9.png  |  223 bytes  |  png  |  e17761ed280edd93
+goldenhornet/goldenhornet.apk > res/drawable-mdpi-v4/notification_bg_normal.9.png  |  215 bytes  |  png  |  a8676a1793ac8310
+goldenhornet/goldenhornet.apk > res/drawable-mdpi-v4/notification_bg_normal_pressed.9.png  |  223 bytes  |  png  |  99c14d6855b8be29
+goldenhornet/goldenhornet.apk > res/drawable-mdpi-v4/notify_panel_notification_icon_bg.png  |  93 bytes  |  png  |  2e28693300c8cd5d
+goldenhornet/goldenhornet.apk > res/drawable-v21/notification_action_background.xml  |  1 KB  |  xml  |  f07912a0edd33929
+goldenhornet/goldenhornet.apk > res/drawable-xhdpi-v4/icon.png  |  481 bytes  |  png  |  49b19ab0e077927c
+goldenhornet/goldenhornet.apk > res/drawable-xhdpi-v4/notification_bg_low_normal.9.png  |  221 bytes  |  png  |  3e09afa21c45372c
+goldenhornet/goldenhornet.apk > res/drawable-xhdpi-v4/notification_bg_low_pressed.9.png  |  252 bytes  |  png  |  20343222f9f79dd5
+goldenhornet/goldenhornet.apk > res/drawable-xhdpi-v4/notification_bg_normal.9.png  |  221 bytes  |  png  |  559bf783d765c023
+goldenhornet/goldenhornet.apk > res/drawable-xhdpi-v4/notification_bg_normal_pressed.9.png  |  247 bytes  |  png  |  d27af435101ca4cb
+goldenhornet/goldenhornet.apk > res/drawable-xhdpi-v4/notify_panel_notification_icon_bg.png  |  99 bytes  |  png  |  6598a6e07bd88769
+goldenhornet/goldenhornet.apk > res/drawable-xxhdpi-v4/icon.png  |  540 bytes  |  png  |  4a89f9774a6e0034
+goldenhornet/goldenhornet.apk > res/drawable-xxxhdpi-v4/icon.png  |  626 bytes  |  png  |  8708b394bc0016f8
+goldenhornet/goldenhornet.apk > res/layout/download.xml  |  5 KB  |  xml  |  9085e614be1aff85
+goldenhornet/goldenhornet.apk > res/layout/main.xml  |  796 bytes  |  xml  |  6b2c2e10e9bdd0d4
+goldenhornet/goldenhornet.apk > res/layout/notification_action.xml  |  1 KB  |  xml  |  a84594acc002979f
+goldenhornet/goldenhornet.apk > res/layout/notification_action_tombstone.xml  |  1 KB  |  xml  |  0e27d80e2a8f94a4
+goldenhornet/goldenhornet.apk > res/layout/notification_media_action.xml  |  616 bytes  |  xml  |  8a7f1a2c68bbc026
+goldenhornet/goldenhornet.apk > res/layout/notification_media_cancel_action.xml  |  792 bytes  |  xml  |  f2ee3c5b9276eeb1
+goldenhornet/goldenhornet.apk > res/layout/notification_template_big_media.xml  |  2 KB  |  xml  |  5a994cb1727ac0fa
+goldenhornet/goldenhornet.apk > res/layout/notification_template_big_media_custom.xml  |  3 KB  |  xml  |  7b8ebb9718d43016
+goldenhornet/goldenhornet.apk > res/layout/notification_template_big_media_narrow.xml  |  2 KB  |  xml  |  032ea87557d5cf7b
+goldenhornet/goldenhornet.apk > res/layout/notification_template_big_media_narrow_custom.xml  |  3 KB  |  xml  |  44cac332b701096e
+goldenhornet/goldenhornet.apk > res/layout/notification_template_icon_group.xml  |  400 bytes  |  xml  |  2abf4b4e8b2d0ddb
+goldenhornet/goldenhornet.apk > res/layout/notification_template_lines_media.xml  |  3 KB  |  xml  |  fd00dc753b650125
+goldenhornet/goldenhornet.apk > res/layout/notification_template_media.xml  |  1 KB  |  xml  |  0879f927953b3b30
+goldenhornet/goldenhornet.apk > res/layout/notification_template_media_custom.xml  |  3 KB  |  xml  |  9d5b5eafd0e6568e
+goldenhornet/goldenhornet.apk > res/layout/notification_template_part_chronometer.xml  |  448 bytes  |  xml  |  32a8bdcba4595b18
+goldenhornet/goldenhornet.apk > res/layout/notification_template_part_time.xml  |  448 bytes  |  xml  |  5ce76f1d00f39158
+goldenhornet/goldenhornet.apk > res/layout/userpasslayout.xml  |  1 KB  |  xml  |  2936c59e0ec04aa7
+goldenhornet/goldenhornet.apk > res/layout-v16/notification_template_custom_big.xml  |  3 KB  |  xml  |  12ef1ec812ce0c07
+goldenhornet/goldenhornet.apk > res/layout-v17/notification_action.xml  |  1 KB  |  xml  |  aa0efdd3812217ce
+goldenhornet/goldenhornet.apk > res/layout-v17/notification_action_tombstone.xml  |  1 KB  |  xml  |  6afd63adf148d89a
+goldenhornet/goldenhornet.apk > res/layout-v17/notification_template_big_media.xml  |  2 KB  |  xml  |  68add3e587fe018f
+goldenhornet/goldenhornet.apk > res/layout-v17/notification_template_big_media_custom.xml  |  3 KB  |  xml  |  c78b5b18a1cb57ba
+goldenhornet/goldenhornet.apk > res/layout-v17/notification_template_big_media_narrow.xml  |  2 KB  |  xml  |  01f4f44c70d39993
+goldenhornet/goldenhornet.apk > res/layout-v17/notification_template_big_media_narrow_custom.xml  |  3 KB  |  xml  |  4d6dddd7b79729b0
+goldenhornet/goldenhornet.apk > res/layout-v17/notification_template_custom_big.xml  |  3 KB  |  xml  |  50e97dbfb076b94c
+goldenhornet/goldenhornet.apk > res/layout-v17/notification_template_lines_media.xml  |  3 KB  |  xml  |  12da229bbeb19875
+goldenhornet/goldenhornet.apk > res/layout-v17/notification_template_media.xml  |  1 KB  |  xml  |  e2ee1b8dd1f716fc
+goldenhornet/goldenhornet.apk > res/layout-v17/notification_template_media_custom.xml  |  3 KB  |  xml  |  f79c84f48b3bf889
+goldenhornet/goldenhornet.apk > res/layout-v21/notification_action.xml  |  1 KB  |  xml  |  a1b025428ce142cc
+goldenhornet/goldenhornet.apk > res/layout-v21/notification_action_tombstone.xml  |  1 KB  |  xml  |  d2901c96ae898f90
+goldenhornet/goldenhornet.apk > res/layout-v21/notification_template_custom_big.xml  |  2 KB  |  xml  |  fee976b695829e15
+goldenhornet/goldenhornet.apk > res/layout-v21/notification_template_icon_group.xml  |  996 bytes  |  xml  |  a99d1eb86a6e57de
+goldenhornet/goldenhornet.apk > res/xml/preferences.xml  |  1 KB  |  xml  |  a4848aed645554c3
+goldenhornet/goldenhornet.apk > resources.arsc  |  32 KB  |  arsc  |  a36a02d7e29f47b2
+goldenhornet/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+goldenhornet/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+goldenhornet/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f

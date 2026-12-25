@@ -1,0 +1,16 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+6feetunder/6feetunder.port  |  2.6 MB  |  archive of 3 files  |  4341bb33914ab5ee
+6feetunder/6feetunder.port > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  3508fdf5ee5a9b1e
+6feetunder/6feetunder.port > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  ed4b8c8f8e07a9e8
+6feetunder/6feetunder.port > lib/arm64-v8a/libyoyo.so  |  6.4 MB  |  program, aarch64  |  371d54e3965f9a50
+6feetunder/assets/data.win  |  6.2 MB  |  win  |  fff1f59d736c529a
+6feetunder/gmloadernext.aarch64  |  940 KB  |  program, aarch64  |  11d6ed6a951fe973
+6feetunder/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+6feetunder/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+6feetunder/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+6feetunder/license/Stoff.LICENSE.png  |  638 KB  |  png  |  292531617277641e
+6feetunder/license/bionic.LICENSE  |  11 KB  |  license  |  51c76f796b6f621d
+6feetunder/license/gmloader-next.LICENSE  |  17 KB  |  license  |  5d05a329bdd65bc1
+6feetunder/splash.png  |  159 KB  |  png  |  a689242fd2378d70
+6feetunder/tools/changeres.csx  |  913 bytes  |  csx  |  bc0b9b3b81d7cca5
+6feetunder/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

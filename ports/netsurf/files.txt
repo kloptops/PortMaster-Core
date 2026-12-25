@@ -1,0 +1,109 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+netsurf/libs.aarch64/libSDL-1.2.so.0  |  214 KB  |  program, aarch64  |  30c7029072cfbb3b
+netsurf/libs.aarch64/libffi.so.8  |  38 KB  |  program, aarch64  |  b0c75d5a51c7ee79
+netsurf/libs.aarch64/libwayland-client.so.0  |  55 KB  |  program, aarch64  |  765caf4b7c2c11d9
+netsurf/libs.aarch64/libwebp.so.7  |  306 KB  |  program, aarch64  |  157d7b17f241cf3f
+netsurf/libs.compat/libSDL-1.2.so.0  |  214 KB  |  program, aarch64  |  30c7029072cfbb3b
+netsurf/libs.compat/libasn1.so.8  |  597 KB  |  program, aarch64  |  abb8a846b142ce64
+netsurf/libs.compat/libbrotlicommon.so.1  |  130 KB  |  program, aarch64  |  5f23fdbe6de8f67e
+netsurf/libs.compat/libbrotlidec.so.1  |  42 KB  |  program, aarch64  |  9c34295aa778cc22
+netsurf/libs.compat/libcom_err.so.2  |  14 KB  |  program, aarch64  |  580a033bf8b838ae
+netsurf/libs.compat/libcrypt.so.1  |  194 KB  |  program, aarch64  |  be793443aec05058
+netsurf/libs.compat/libcrypto.so.1.1  |  2.5 MB  |  program, aarch64  |  58b32a5c60f0f1af
+netsurf/libs.compat/libcurl.so.4  |  534 KB  |  program, aarch64  |  7db81e19aaab8cc2
+netsurf/libs.compat/libgssapi.so.3  |  251 KB  |  program, aarch64  |  2535d001659e128b
+netsurf/libs.compat/libgssapi_krb5.so.2  |  286 KB  |  program, aarch64  |  a7f2a3b3f99c176c
+netsurf/libs.compat/libhcrypto.so.4  |  216 KB  |  program, aarch64  |  2024eb349a81cdc3
+netsurf/libs.compat/libheimbase.so.1  |  59 KB  |  program, aarch64  |  a8d7ba3c1ae8a105
+netsurf/libs.compat/libheimntlm.so.0  |  38 KB  |  program, aarch64  |  e8b3b1dd4369834e
+netsurf/libs.compat/libhogweed.so.5  |  215 KB  |  program, aarch64  |  65c63b864a1ddde3
+netsurf/libs.compat/libhx509.so.5  |  293 KB  |  program, aarch64  |  883f6b8ca69454c3
+netsurf/libs.compat/libk5crypto.so.3  |  178 KB  |  program, aarch64  |  bc1e3b598ab2c93b
+netsurf/libs.compat/libkeyutils.so.1  |  18 KB  |  program, aarch64  |  26028e2f7b95e8dd
+netsurf/libs.compat/libkrb5.so.26  |  559 KB  |  program, aarch64  |  939788a5aea0e4b8
+netsurf/libs.compat/libkrb5.so.3  |  856 KB  |  program, aarch64  |  0d5c20d82afbd1e9
+netsurf/libs.compat/libkrb5support.so.0  |  51 KB  |  program, aarch64  |  b532a6056455e990
+netsurf/libs.compat/liblber-2.4.so.2  |  58 KB  |  program, aarch64  |  56000e78ae9e0856
+netsurf/libs.compat/libldap_r-2.4.so.2  |  319 KB  |  program, aarch64  |  82990c47b08de8fa
+netsurf/libs.compat/libnettle.so.7  |  214 KB  |  program, aarch64  |  b4069eee3350923f
+netsurf/libs.compat/libpsl.so.5  |  66 KB  |  program, aarch64  |  ebe03d65472de990
+netsurf/libs.compat/libroken.so.18  |  87 KB  |  program, aarch64  |  c5c8068ab438b590
+netsurf/libs.compat/librtmp.so.1  |  111 KB  |  program, aarch64  |  153ae61aa8704658
+netsurf/libs.compat/libsasl2.so.2  |  107 KB  |  program, aarch64  |  da44196982403f70
+netsurf/libs.compat/libssh.so.4  |  423 KB  |  program, aarch64  |  6dc155ae57c5dd89
+netsurf/libs.compat/libssl.so.1.1  |  552 KB  |  program, aarch64  |  278540b39ba74524
+netsurf/libs.compat/libunistring.so.2  |  1.5 MB  |  program, aarch64  |  7dd616369439e726
+netsurf/libs.compat/libwayland-client.so.0  |  59 KB  |  program, aarch64  |  e6efd6a627a00b34
+netsurf/libs.compat/libwebp.so.6  |  318 KB  |  program, aarch64  |  700338d5189a1962
+netsurf/libs.compat/libwind.so.0  |  162 KB  |  program, aarch64  |  abf8d43afa56e29a
+netsurf/libs.compat/libxcb-icccm.so.4  |  18 KB  |  program, aarch64  |  aa3a69bb13f6c6d3
+netsurf/libs.compat/libxcb-image.so.0  |  14 KB  |  program, aarch64  |  459d73d6175b0574
+netsurf/libs.compat/libxcb-keysyms.so.1  |  10 KB  |  program, aarch64  |  984059829a45620e
+netsurf/libs.compat/libxcb-shm.so.0  |  10 KB  |  program, aarch64  |  9f158d646c56fb4e
+netsurf/libs.compat/libxcb-util.so.1  |  22 KB  |  program, aarch64  |  9dbc36ad15564b46
+netsurf/nsfb  |  4.2 MB  |  program, aarch64  |  ebe4536962f1facf
+netsurf/nsfb.compat  |  4.3 MB  |  program, aarch64  |  1d6c392201ef49bf
+netsurf/resources/Comic_Sans_MS.ttf  |  132 KB  |  ttf  |  a6f559bc059fe6d0
+netsurf/resources/DejaVuSans-Bold.ttf  |  689 KB  |  ttf  |  e6476c1b80502924
+netsurf/resources/DejaVuSans-BoldOblique.ttf  |  628 KB  |  ttf  |  eb436dca0c2594b7
+netsurf/resources/DejaVuSans-Oblique.ttf  |  621 KB  |  ttf  |  4af75fa16ee6d3ad
+netsurf/resources/DejaVuSans.ttf  |  739 KB  |  ttf  |  7da195a74c55bef9
+netsurf/resources/DejaVuSansMono-Bold.ttf  |  324 KB  |  ttf  |  bce60f1b4421acd9
+netsurf/resources/DejaVuSansMono.ttf  |  333 KB  |  ttf  |  b4a6c3e4faab8773
+netsurf/resources/DejaVuSerif-Bold.ttf  |  348 KB  |  ttf  |  c47b5527bcdc8dcf
+netsurf/resources/DejaVuSerif.ttf  |  371 KB  |  ttf  |  42d1edeb7952f31b
+netsurf/resources/FatMessages  |  421 KB  |  data  |  bcd2ca7735848a50
+netsurf/resources/Impact.ttf  |  46 KB  |  ttf  |  1b2f8c38bcc44097
+netsurf/resources/adblock.css  |  7 KB  |  css  |  bc03e7fc08e3e8d6
+netsurf/resources/ca-bundle  |  221 KB  |  data  |  bcab36109bc201a5
+netsurf/resources/de/welcome.html  |  3 KB  |  html  |  25350d87b68fb738
+netsurf/resources/default.css  |  5 KB  |  css  |  b8a7fa81f485b23d
+netsurf/resources/en/credits.html  |  2 KB  |  html  |  35b2399a737f03b3
+netsurf/resources/en/licence.html  |  90 KB  |  html  |  4faa3b37b554aa58
+netsurf/resources/en/welcome.html  |  3 KB  |  html  |  391d86c8122d9a8f
+netsurf/resources/favicon.png  |  685 bytes  |  png  |  1382a345124b5db9
+netsurf/resources/fr/credits.html  |  2 KB  |  html  |  69be82f6969e73fb
+netsurf/resources/fr/licence.html  |  90 KB  |  html  |  228e4eb0cb23795f
+netsurf/resources/fr/welcome.html  |  4 KB  |  html  |  ee56923adf1d105d
+netsurf/resources/icons/16x16/actions/page-info-insecure.png  |  527 bytes  |  png  |  47be3e9714ceef12
+netsurf/resources/icons/16x16/actions/page-info-internal.png  |  799 bytes  |  png  |  bf96179c9d851f8a
+netsurf/resources/icons/16x16/actions/page-info-local.png  |  456 bytes  |  png  |  b31de24965c023f9
+netsurf/resources/icons/16x16/actions/page-info-secure.png  |  330 bytes  |  png  |  afeee29792b9a09d
+netsurf/resources/icons/16x16/actions/page-info-warning.png  |  552 bytes  |  png  |  db79957715cd16c7
+netsurf/resources/icons/24x24/actions/page-info-insecure.png  |  767 bytes  |  png  |  a64fbb185b2e9d68
+netsurf/resources/icons/24x24/actions/page-info-internal.png  |  1 KB  |  png  |  a8f3a412811a8340
+netsurf/resources/icons/24x24/actions/page-info-local.png  |  672 bytes  |  png  |  9c8694d626a5211f
+netsurf/resources/icons/24x24/actions/page-info-secure.png  |  428 bytes  |  png  |  e8c8f5e0f750c262
+netsurf/resources/icons/24x24/actions/page-info-warning.png  |  781 bytes  |  png  |  4548eb4eb93207fd
+netsurf/resources/icons/48x48/actions/page-info-insecure.png  |  1 KB  |  png  |  136d4e55b9e5c6e4
+netsurf/resources/icons/48x48/actions/page-info-internal.png  |  3 KB  |  png  |  4b455ebcc8c5bf73
+netsurf/resources/icons/48x48/actions/page-info-local.png  |  1 KB  |  png  |  e170765cb2952e75
+netsurf/resources/icons/48x48/actions/page-info-secure.png  |  682 bytes  |  png  |  5e044385c9cc7aa7
+netsurf/resources/icons/48x48/actions/page-info-warning.png  |  1 KB  |  png  |  76fb20489a627716
+netsurf/resources/icons/arrow-l.png  |  284 bytes  |  png  |  cc5677c5f00da765
+netsurf/resources/icons/content.png  |  598 bytes  |  png  |  dffb153e4c6c43bf
+netsurf/resources/icons/directory.png  |  259 bytes  |  png  |  f1d24241246e2190
+netsurf/resources/icons/directory2.png  |  336 bytes  |  png  |  d317e08b32b74d25
+netsurf/resources/icons/hotlist-add.png  |  356 bytes  |  png  |  53556fcc6432aeaf
+netsurf/resources/icons/hotlist-rmv.png  |  610 bytes  |  png  |  be50547bd1fa619a
+netsurf/resources/icons/local-history.png  |  206 bytes  |  png  |  7b4d79c7f54195fc
+netsurf/resources/icons/page-info-insecure.svg  |  6 KB  |  svg  |  9c0058ecc401af10
+netsurf/resources/icons/page-info-internal.svg  |  6 KB  |  svg  |  cd6a5517dd362e71
+netsurf/resources/icons/page-info-local.svg  |  3 KB  |  svg  |  46cd4c1e51589e3d
+netsurf/resources/icons/page-info-secure.svg  |  5 KB  |  svg  |  26801528bc5d5d80
+netsurf/resources/icons/page-info-warning.svg  |  7 KB  |  svg  |  027c87a768b42954
+netsurf/resources/icons/search.png  |  536 bytes  |  png  |  ea3104287106013d
+netsurf/resources/icons/show-cookie.png  |  303 bytes  |  png  |  4f03aa09d06e8324
+netsurf/resources/internal.css  |  6 KB  |  css  |  824bf820a3e2f239
+netsurf/resources/it/credits.html  |  2 KB  |  html  |  7d7caa1eb751778c
+netsurf/resources/it/licence.html  |  90 KB  |  html  |  89a684b842deea78
+netsurf/resources/it/welcome.html  |  4 KB  |  html  |  2711be89759073f8
+netsurf/resources/ja/welcome.html  |  4 KB  |  html  |  4f6d2423c38a160d
+netsurf/resources/netsurf.png  |  16 KB  |  png  |  168ddaf5a2f329a1
+netsurf/resources/nl/credits.html  |  2 KB  |  html  |  a7d9d45c6de0daf9
+netsurf/resources/nl/licence.html  |  90 KB  |  html  |  54741f186aa78e63
+netsurf/resources/nl/welcome.html  |  4 KB  |  html  |  60908af0b7461ecf
+netsurf/resources/quirks.css  |  306 bytes  |  css  |  0fdc04d8b380f630
+netsurf/resources/zh_CN/credits.html  |  2 KB  |  html  |  f08478f36f7d9b6f
+netsurf/resources/zh_CN/licence.html  |  90 KB  |  html  |  318b424fc8798377
+netsurf/resources/zh_CN/welcome.html  |  3 KB  |  html  |  8eea2ac885c1d92c

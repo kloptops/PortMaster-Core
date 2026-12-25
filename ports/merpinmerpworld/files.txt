@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+merpinmerpworld/libcrusty.so  |  19 KB  |  program, aarch64  |  747eb8eb0bd8b9c4
+merpinmerpworld/merpworld.pck  |  87.4 MB  |  pck  |  1055ebed21cae768

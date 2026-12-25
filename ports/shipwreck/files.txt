@@ -1,0 +1,21 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+shipwreck/dlls/FNA.dll  |  817 KB  |  Windows program  |  0c485c853147f1e0
+shipwreck/dlls/FNA.dll.config  |  637 bytes  |  config  |  f9c22a8fa140d5ea
+shipwreck/dlls/SDL2-CS.dll  |  142 KB  |  Windows program  |  b4dbe403f811462d
+shipwreck/dlls/SDL2-CS.dll.config  |  1 KB  |  config  |  bf214a501150b341
+shipwreck/dlls/libvorbis.dll  |  1.5 MB  |  Windows program  |  53ef6f112b27594f
+shipwreck/dlls/libvorbisfile.dll  |  28 KB  |  Windows program  |  19adfe80130557eb
+shipwreck/libs/libFAudio.so.0  |  276 KB  |  program, aarch64  |  70cd8a690f99201e
+shipwreck/libs/libFNA3D.so.0  |  637 KB  |  program, aarch64  |  691880fa59ace2f2
+shipwreck/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+shipwreck/libs/libsteam_api.so  |  174 KB  |  program, aarch64  |  c9e4fb63a70091e6
+shipwreck/libs/libtheorafile.so  |  328 KB  |  program, aarch64  |  6ec294240a10d3aa
+shipwreck/libs/libvorbisfile.so  |  34 KB  |  program, aarch64  |  0d0f1186dbb171ab
+shipwreck/licenses/fna.LICENSE  |  3 KB  |  license  |  956883a4e1fb2402
+shipwreck/licenses/libogg.LICENSE  |  1 KB  |  license  |  89ce280bcfcec3f2
+shipwreck/licenses/libtheora.LICENSE  |  1 KB  |  license  |  dd80d2d8e7a8dc71
+shipwreck/licenses/libvorbis.LICENSE  |  1 KB  |  license  |  6011a60d81d2c185
+shipwreck/licenses/lzxdecoder.LICENSE  |  1 KB  |  license  |  7a53e82fccc27ee1
+shipwreck/licenses/mono.LICENSE  |  72 KB  |  license  |  844242559dbdb96c
+shipwreck/licenses/monoxna.LICENSE  |  1 KB  |  license  |  96fd21a0b6a9c3cd
+shipwreck/licenses/theorafile.LICENSE  |  1 KB  |  license  |  93ff5e4252976322

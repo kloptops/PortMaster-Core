@@ -1,0 +1,76 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+beat2x/beat2x  |  63 KB  |  program, aarch64  |  95f897088e1a639e
+beat2x/data/loading.bmp  |  27 KB  |  bmp  |  3ba03d694dbb58be
+beat2x/data/splash.bmp  |  150 KB  |  bmp  |  789b7ffc2e410b15
+beat2x/libs/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+beat2x/libs/libSDL-1.2.so.0  |  214 KB  |  program, aarch64  |  b65af4cb1576c0de
+beat2x/libs/libSDL_image-1.2.so.0  |  58 KB  |  program, aarch64  |  4d1b85df8e423657
+beat2x/libs/libSDL_mixer-1.2.so.0  |  190 KB  |  program, aarch64  |  2a1108dd714c7ca0
+beat2x/libs/libfluidsynth.so.1  |  378 KB  |  program, aarch64  |  3c9ce0a3a8a740ca
+beat2x/libs/libjack.so.0  |  292 KB  |  program, aarch64  |  d3d680f11545428b
+beat2x/libs/libjbig.so.0  |  53 KB  |  program, aarch64  |  9afaf6ad0b46a0b5
+beat2x/libs/libjpeg.so.62  |  254 KB  |  program, aarch64  |  8025515784b5ceee
+beat2x/libs/liblzma.so.5  |  142 KB  |  program, aarch64  |  39295b2a71893ae0
+beat2x/libs/libmad.so.0  |  122 KB  |  program, aarch64  |  bebe6276f539c0c0
+beat2x/libs/libmikmod.so.3  |  239 KB  |  program, aarch64  |  e896df38571bbd16
+beat2x/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+beat2x/libs/libreadline.so.7  |  290 KB  |  program, aarch64  |  13b39df52c87fb9e
+beat2x/libs/libtiff.so.5  |  486 KB  |  program, aarch64  |  c89665680537ebfe
+beat2x/libs/libtinfo.so.6  |  183 KB  |  program, aarch64  |  253a7d8dc1892920
+beat2x/libs/libwebp.so.6  |  318 KB  |  program, aarch64  |  15eca075cbcc3f3e
+beat2x/libs/libzstd.so.1  |  578 KB  |  program, aarch64  |  2b6c1b1fedc02c64
+beat2x/packs/c64/Bubble Bobble.bxe  |  1 KB  |  bxe  |  8bd2ceece864c6e5
+beat2x/packs/c64/Bubble Bobble.ogg  |  1.8 MB  |  ogg  |  42023ee2205920a5
+beat2x/packs/c64/Commando.bxe  |  5 KB  |  bxe  |  77af2f99b5206673
+beat2x/packs/c64/Commando.ogg  |  5.9 MB  |  ogg  |  781d84b91a5a7e1c
+beat2x/packs/c64/Garfield.bxe  |  4 KB  |  bxe  |  70845c3f505d9472
+beat2x/packs/c64/Garfield.ogg  |  4.5 MB  |  ogg  |  6858874a28865eb6
+beat2x/packs/c64/GhostsnGoblins.bxe  |  3 KB  |  bxe  |  28e5fc68c29efb60
+beat2x/packs/c64/GhostsnGoblins.ogg  |  3.3 MB  |  ogg  |  0125150e943ee096
+beat2x/packs/c64/Krakout.bxe  |  3 KB  |  bxe  |  ca8e1de9842a2318
+beat2x/packs/c64/Krakout.ogg  |  3.5 MB  |  ogg  |  a4b91ace60e29101
+beat2x/packs/c64/Nebulus.bxe  |  1 KB  |  bxe  |  1d256f5d4da38ada
+beat2x/packs/c64/Nebulus.ogg  |  2.0 MB  |  ogg  |  4f177a87a0114d17
+beat2x/packs/c64/mule.bxe  |  2 KB  |  bxe  |  daa0dfa5eb3797df
+beat2x/packs/c64/mule.ogg  |  2.2 MB  |  ogg  |  8b0258cf9332a3f0
+beat2x/packs/c64/settings.dat  |  1 bytes  |  dat  |  4bf5122f344554c5
+beat2x/packs/c64/songlist.bxs  |  68 bytes  |  bxs  |  88a09a475a4213c5
+beat2x/packs/ccMixter/Deshita - Look and Feel Years Younger (Vega Vege Remix) (Radio Edit).bxe  |  3 KB  |  bxe  |  6289dca59d32b829
+beat2x/packs/ccMixter/Deshita - Look and Feel Years Younger (Vega Vege Remix) (Radio Edit).ogg  |  2.7 MB  |  ogg  |  75f60418f123dbbe
+beat2x/packs/ccMixter/PorchCat - Never Get Out (Billyclub Mix).bxe  |  2 KB  |  bxe  |  584c5c869ec1a392
+beat2x/packs/ccMixter/PorchCat - Never Get Out (Billyclub Mix).ogg  |  2.5 MB  |  ogg  |  24e3a2c8ec8c9f06
+beat2x/packs/ccMixter/Voide386 - Dj Void-Propa.bxe  |  2 KB  |  bxe  |  4578935f7f46d379
+beat2x/packs/ccMixter/Voide386 - Dj Void-Propa.ogg  |  3.2 MB  |  ogg  |  b6e7da13eb4d162d
+beat2x/packs/ccMixter/settings.dat  |  1 bytes  |  dat  |  6e340b9cffb37a98
+beat2x/packs/ccMixter/songlist.bxs  |  135 bytes  |  bxs  |  22c0436f8b301d3c
+beat2x/packs/magnatune-electronica/02-After Thought-Memories of Tomorrow.bxe  |  2 KB  |  bxe  |  c569ed4dd250f7a3
+beat2x/packs/magnatune-electronica/02-After Thought-Memories of Tomorrow.ogg  |  2.1 MB  |  ogg  |  2dba1a87f6a6a5cb
+beat2x/packs/magnatune-electronica/05-Transcend (Fate of a DJ)-Memories of Tomorrow.bxe  |  2 KB  |  bxe  |  9eb8a0ccd00ac95c
+beat2x/packs/magnatune-electronica/05-Transcend (Fate of a DJ)-Memories of Tomorrow.ogg  |  1.8 MB  |  ogg  |  aeb52758649848f8
+beat2x/packs/magnatune-electronica/07-Night or Day-Memories of Tomorrow.bxe  |  2 KB  |  bxe  |  4c781c2b93b8c351
+beat2x/packs/magnatune-electronica/07-Night or Day-Memories of Tomorrow.ogg  |  2.1 MB  |  ogg  |  4a2c861843664585
+beat2x/packs/magnatune-electronica/07-Touch of God-Processor.bxe  |  1 KB  |  bxe  |  c1e05626a0a39b5b
+beat2x/packs/magnatune-electronica/07-Touch of God-Processor.ogg  |  1.2 MB  |  ogg  |  16920058921c2547
+beat2x/packs/magnatune-electronica/settings.dat  |  1 bytes  |  dat  |  6e340b9cffb37a98
+beat2x/packs/magnatune-electronica/songlist.bxs  |  150 bytes  |  bxs  |  fd502d88a077580a
+beat2x/themes/default large arrows/buttonset.bmp  |  114 KB  |  bmp  |  be39df1ad87eaec2
+beat2x/themes/default orginal arrows/buttonset.bmp  |  114 KB  |  bmp  |  1c45bc414adc0ca4
+beat2x/themes/default/boardtext.bmp  |  1 KB  |  bmp  |  ad0b5f0a330d576a
+beat2x/themes/default/buttonset.bmp  |  114 KB  |  bmp  |  aa7c74499c4da344
+beat2x/themes/default/charselector.bmp  |  742 bytes  |  bmp  |  97b6a6b6e92204a8
+beat2x/themes/default/cleared.bmp  |  150 KB  |  bmp  |  8b45a21b1b428631
+beat2x/themes/default/combo.bmp  |  5 KB  |  bmp  |  19ed44594b62957d
+beat2x/themes/default/combonumbers.bmp  |  12 KB  |  bmp  |  62b3d0d22bde748d
+beat2x/themes/default/countdown.ogg  |  20 KB  |  ogg  |  1208effb08dad58c
+beat2x/themes/default/energybar.bmp  |  10 KB  |  bmp  |  f0c481ae8d951db3
+beat2x/themes/default/failed.bmp  |  150 KB  |  bmp  |  209acab0069b2877
+beat2x/themes/default/font.bmp  |  16 KB  |  bmp  |  e68889f1b2dc97dd
+beat2x/themes/default/gamebackground.bmp  |  150 KB  |  bmp  |  e478e2cb0e1d0d8d
+beat2x/themes/default/go.ogg  |  30 KB  |  ogg  |  1103feceaa9b919f
+beat2x/themes/default/intro.ogg  |  529 KB  |  ogg  |  efc6b011a77d0cf9
+beat2x/themes/default/mainmenubackground.bmp  |  150 KB  |  bmp  |  10b737f1d61a80d9
+beat2x/themes/default/menubackground.bmp  |  150 KB  |  bmp  |  8a181a73b3b4651c
+beat2x/themes/default/messages.bmp  |  41 KB  |  bmp  |  7583d32408070ec6
+beat2x/themes/default/statistics.ogg  |  289 KB  |  ogg  |  86776f01de92fa8f
+beat2x/themes/default/statisticsbackground.bmp  |  150 KB  |  bmp  |  e478e2cb0e1d0d8d
+beat2x/themes/default/statisticsbars.bmp  |  16 KB  |  bmp  |  f1f0e68b35e231d0

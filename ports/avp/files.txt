@@ -1,0 +1,6 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+avp/avp  |  2.8 MB  |  program, aarch64  |  9159772909333fe8
+avp/conf/User_Profiles/100%.prf  |  44 KB  |  prf  |  a528b5a50f5e31c0
+avp/conf/User_Profiles/Default.prf  |  44 KB  |  prf  |  dff283d0a8ed49d9
+avp/conf/dx_error.log  |  11 KB  |  log  |  b2db7cf762473a63
+avp/language.txt  |  78 KB  |  txt  |  0219f6e1d196b1e8

@@ -1,0 +1,9 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+noskin/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+noskin/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+noskin/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+noskin/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+noskin/noskin-demo.port  |  12.9 MB  |  archive of 1 file  |  70e06eb34ff484de
+noskin/noskin-demo.port > lib/arm64-v8a/libyoyo.so  |  12.9 MB  |  program, aarch64  |  64521dad8fe65ab6
+noskin/noskin.port  |  13.6 MB  |  archive of 1 file  |  a0977f28c078c1e6
+noskin/noskin.port > lib/arm64-v8a/libyoyo.so  |  13.6 MB  |  program, aarch64  |  0a5168c5d850e788

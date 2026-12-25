@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+septuple/gamedata/septuple.x86_64  |  225.7 MB  |  program, x86_64  |  b69b3d5a1fceee73
+septuple/licenses/LICENSE.SEPTUPLE.png  |  272 KB  |  png  |  6b84290c8a69813d

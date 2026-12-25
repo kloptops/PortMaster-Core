@@ -1,0 +1,28 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+halloween3d/7zzs.aarch64  |  1.9 MB  |  program, armhf  |  85a88142d3fc50c3
+halloween3d/7zzs.x86_64  |  3.6 MB  |  program, x86_64  |  c71efffb2beb8da9
+halloween3d/bass.dll  |  109 KB  |  Windows program  |  9ac13f9bc5564fd8
+halloween3d/gl4es.aarch64/libEGL.so.1  |  26 KB  |  program, aarch64  |  b260588d8a4f67f7
+halloween3d/gl4es.aarch64/libGL.so.1  |  1.4 MB  |  program, aarch64  |  a63efb11497978e3
+halloween3d/halloween.aarch64  |  1.0 MB  |  program, aarch64  |  13f3122d37548932
+halloween3d/halloween.x86_64  |  998 KB  |  program, x86_64  |  f9102687a4b71e23
+halloween3d/libs.aarch64/libSDL-1.2.so.0  |  218 KB  |  program, aarch64  |  fc4fad4f4e6a8748
+halloween3d/libs.aarch64/libbass.so  |  231 KB  |  program, aarch64  |  a53b76b87aa76864
+halloween3d/libs.aarch64/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+halloween3d/libs.x86_64/libSDL-1.2.so.0  |  229 KB  |  program, x86_64  |  778c46cd5309127e
+halloween3d/libs.x86_64/libbass.so  |  231 KB  |  program, x86_64  |  e4f98e9357c28db0
+halloween3d/system/gamedata.7z  |  22.1 MB  |  archive of 724 files  |  6676a487735276ed
+halloween3d/system/hconfig.bak  |  2 KB  |  bak  |  db7c8e22d6c15cf7
+halloween3d/system/music/Halloween0.mp3  |  850 KB  |  mp3  |  18031c1c29ef61f6
+halloween3d/system/music/Halloween1.mp3  |  559 KB  |  mp3  |  931d52311d9bc773
+halloween3d/system/music/Halloween2.mp3  |  839 KB  |  mp3  |  1a347e5869c93f90
+halloween3d/system/music/Halloween3.mp3  |  1.0 MB  |  mp3  |  ccc9ca745de6b906
+halloween3d/system/music/Halloween4.mp3  |  719 KB  |  mp3  |  97c450034c43e1a8
+halloween3d/system/music/Halloween5.mp3  |  1.6 MB  |  mp3  |  61c6de31aa11a8de
+halloween3d/system/music/Halloween6.mp3  |  2.1 MB  |  mp3  |  da48a756084f24ca
+halloween3d/system/music/Halloween7.mp3  |  2.5 MB  |  mp3  |  1a424a5b62396c4e
+halloween3d/system/music/partyboy.mp3  |  2.3 MB  |  mp3  |  78de1eaf6300f39d
+halloween3d/system/music/pres_1.mp3  |  1.1 MB  |  mp3  |  bd33f942043575ee
+halloween3d/system/music/pres_2.mp3  |  1.3 MB  |  mp3  |  5a578cd0f667918a
+halloween3d/system/music/pres_3.mp3  |  1.1 MB  |  mp3  |  d01b997f53403339
+halloween3d/system/music/pres_4.mp3  |  1.7 MB  |  mp3  |  f2aafa5d17c063b2

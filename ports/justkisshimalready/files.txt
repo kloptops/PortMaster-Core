@@ -1,0 +1,5 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+justkisshimalready/LicenseforReadytoRun.PNG  |  107 KB  |  png  |  bc0280a7a4658473
+justkisshimalready/game/archive.rpa  |  32.7 MB  |  rpa  |  830a8cac7991cd6e
+justkisshimalready/gl4es/libEGL.so.1  |  37 KB  |  program, aarch64  |  73cefe4d472c3aea
+justkisshimalready/gl4es/libGL.so.1  |  2.2 MB  |  program, aarch64  |  b2b24ebe56b894e4

@@ -1,0 +1,53 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+theforceengine/Fonts/DroidSans-Bold.ttf  |  190 KB  |  ttf  |  2f529a3e60c00797
+theforceengine/Fonts/DroidSans.ttf  |  186 KB  |  ttf  |  f51b88945f4c1b23
+theforceengine/Fonts/DroidSansMono.ttf  |  117 KB  |  ttf  |  12b552de765dc126
+theforceengine/Fonts/NotoSans-Regular.ttf  |  543 KB  |  ttf  |  2ec33f84606cbaa0
+theforceengine/Fonts/OpenSans-Bold.ttf  |  219 KB  |  ttf  |  5894a3649b213cf5
+theforceengine/Fonts/OpenSans-BoldItalic.ttf  |  208 KB  |  ttf  |  3ca680f2444cc9e5
+theforceengine/Fonts/OpenSans-ExtraBold.ttf  |  217 KB  |  ttf  |  0fcbdb5cbeea00ae
+theforceengine/Fonts/OpenSans-ExtraBoldItalic.ttf  |  208 KB  |  ttf  |  0eeca981116621a9
+theforceengine/Fonts/OpenSans-Italic.ttf  |  208 KB  |  ttf  |  a54dc8488f8193bf
+theforceengine/Fonts/OpenSans-Light.ttf  |  217 KB  |  ttf  |  cf5f5184c1441a16
+theforceengine/Fonts/OpenSans-LightItalic.ttf  |  208 KB  |  ttf  |  4482d18b30c4534b
+theforceengine/Fonts/OpenSans-Regular.ttf  |  212 KB  |  ttf  |  e64e508b2aa2880f
+theforceengine/Fonts/OpenSans-Semibold.ttf  |  216 KB  |  ttf  |  aa3b0ef53db12e3d
+theforceengine/Fonts/OpenSans-SemiboldItalic.ttf  |  208 KB  |  ttf  |  30536248e5927454
+theforceengine/Mods/TFE/AdjustableHud/HudStatusLeftAddon.bm  |  512 bytes  |  bm  |  c6bfa8d639d04bbe
+theforceengine/Mods/TFE/AdjustableHud/HudStatusLeftAddon.png  |  702 bytes  |  png  |  450d39f550564f3b
+theforceengine/Mods/TFE/AdjustableHud/HudStatusRightAddon.bm  |  752 bytes  |  bm  |  96897c04ae0e77fa
+theforceengine/Mods/TFE/AdjustableHud/HudStatusRightAddon.png  |  966 bytes  |  png  |  99df6b6aebad4221
+theforceengine/Shaders/blit.frag  |  3 KB  |  frag  |  8a7368e47356d82d
+theforceengine/Shaders/bufferAccess.h  |  4 KB  |  h  |  808c8f3c058805ba
+theforceengine/Shaders/clipDistance.h  |  601 bytes  |  h  |  52c73334cd14395a
+theforceengine/Shaders/clipDistanceFrag.h  |  271 bytes  |  h  |  48d6ba09371018fd
+theforceengine/Shaders/curve.h  |  3 KB  |  h  |  c41813cc77f9a939
+theforceengine/Shaders/filter.h  |  2 KB  |  h  |  480f3f19cbb8e32b
+theforceengine/Shaders/grid.h  |  3 KB  |  h  |  2968c9a2a28f2593
+theforceengine/Shaders/lighting.h  |  2 KB  |  h  |  98ce4a218a3b3be8
+theforceengine/Shaders/textureSampleFunc.h  |  13 KB  |  h  |  9f2ce187a979cc96
+theforceengine/SoundFonts/AWE64.sf2  |  1.0 MB  |  sf2  |  718b658cfdb778be
+theforceengine/SoundFonts/Roland SC-55.sf2  |  3.1 MB  |  sf2  |  fca3e514b635a217
+theforceengine/UI_Images/Gradient.png  |  15 KB  |  png  |  3ff34889587ecfac
+theforceengine/UI_Images/ReticleAtlas.png  |  5 KB  |  png  |  52f96f50408be28e
+theforceengine/UI_Images/TFE_CreditsNormal.png  |  4 KB  |  png  |  c80b14bbcd6581b1
+theforceengine/UI_Images/TFE_CreditsSelected.png  |  4 KB  |  png  |  a36d77982df6846f
+theforceengine/UI_Images/TFE_ExitNormal.png  |  2 KB  |  png  |  880a834669cccba8
+theforceengine/UI_Images/TFE_ExitSelected.png  |  2 KB  |  png  |  6527fb14529ec993
+theforceengine/UI_Images/TFE_LoadNormal.png  |  3 KB  |  png  |  85f1755fdb2b1614
+theforceengine/UI_Images/TFE_LoadSelected.png  |  6 KB  |  png  |  c3212ff75eadfe4b
+theforceengine/UI_Images/TFE_ManualNormal.png  |  4 KB  |  png  |  c61775827a8ed90a
+theforceengine/UI_Images/TFE_ManualSelected.png  |  4 KB  |  png  |  71275b1334cbdb12
+theforceengine/UI_Images/TFE_ModsNormal.png  |  4 KB  |  png  |  61a78b88b35dd78d
+theforceengine/UI_Images/TFE_ModsSelected.png  |  4 KB  |  png  |  6ee759f3231683eb
+theforceengine/UI_Images/TFE_SettingsNormal.png  |  9 KB  |  png  |  10bea205bd1bc8a9
+theforceengine/UI_Images/TFE_SettingsSelected.png  |  10 KB  |  png  |  49781c073fe8e7db
+theforceengine/UI_Images/TFE_StartNormal.png  |  4 KB  |  png  |  2e438171c29ada05
+theforceengine/UI_Images/TFE_StartSelected.png  |  4 KB  |  png  |  3cad8d7448e1efdf
+theforceengine/UI_Images/TFE_TitleLogo.png  |  25 KB  |  png  |  d0b728bc5bb245a6
+theforceengine/UI_Images/TFE_TitleText.png  |  20 KB  |  png  |  fb558e0e858db013
+theforceengine/helpers/gamepad.inc  |  5 KB  |  inc  |  83a9c15c5f34c482
+theforceengine/logo.png  |  21 KB  |  png  |  48e377fcd51fdf54
+theforceengine/settings.ini.example  |  61 bytes  |  example  |  1848e2cd7420dfa5
+theforceengine/theforceengine.aarch64  |  6.6 MB  |  program, aarch64  |  727ac011ff3265a7
+theforceengine/theforceengine.x86_64  |  5.8 MB  |  program, x86_64  |  fd324ee5053ed368

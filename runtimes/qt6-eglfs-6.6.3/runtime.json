@@ -1,0 +1,7 @@
+{
+  "name": "Qt6/EGLFS 6.6.3",
+  "default": "aarch64",
+  "arch": [
+    "aarch64"
+  ]
+}

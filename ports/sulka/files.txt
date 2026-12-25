@@ -1,0 +1,17 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+sulka/gamedata/game.droid  |  2.7 MB  |  droid  |  70d402e4be37a52e
+sulka/gamedata/splash.png  |  9 KB  |  png  |  c03481a544b17b29
+sulka/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+sulka/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+sulka/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+sulka/sulka.apk  |  9.9 MB  |  archive of 521 files  |  480c2a666e22f30f
+sulka/sulka.apk > lib/arm64-v8a/libc++_shared.so  |  969 KB  |  program, aarch64  |  01011d4bc0de289a
+sulka/sulka.apk > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  ed4b8c8f8e07a9e8
+sulka/sulka.apk > lib/arm64-v8a/libyoyo.so  |  6.4 MB  |  program, aarch64  |  d82b3307f7597af4
+sulka/sulka.apk > lib/armeabi-v7a/libc++_shared.so  |  587 KB  |  program, armhf  |  7fd089d33cb1ec18
+sulka/sulka.apk > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  7afb01694250e59a
+sulka/sulka.apk > lib/armeabi-v7a/libyoyo.so  |  5.6 MB  |  program, armhf  |  255c6fa4cfb01b1a
+sulka/sulka.apk > lib/x86_64/libc++_shared.so  |  1015 KB  |  program, x86_64  |  4061e37d076ca6b6
+sulka/sulka.apk > lib/x86_64/liboboe.so  |  258 KB  |  program, x86_64  |  05d1eccc9f03ab1f
+sulka/sulka.apk > lib/x86_64/libyoyo.so  |  6.8 MB  |  program, x86_64  |  7b2da864a457ee33
+sulka/sulka.screenshot.png  |  5 KB  |  png  |  c14496a6dd9bb5f0

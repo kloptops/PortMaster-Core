@@ -1,0 +1,65 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+bloonstdx/bloonstdx.port  |  67.6 MB  |  archive of 29 files  |  69accf6a15379698
+bloonstdx/bloonstdx.port > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  1d3551513b78695a
+bloonstdx/bloonstdx.port > lib/arm64-v8a/libyoyo.so  |  5.9 MB  |  program, aarch64  |  8aa7a48cf3e2ac2a
+bloonstdx/bloonstdx.port > assets/Birthday_Theme.ogg  |  1.9 MB  |  ogg  |  3781b571286916b6
+bloonstdx/bloonstdx.port > assets/Boss_Music.ogg  |  1.8 MB  |  ogg  |  6f790ff5e4faed92
+bloonstdx/bloonstdx.port > assets/Crimson_Music.ogg  |  2.0 MB  |  ogg  |  e98185ad7df9a4df
+bloonstdx/bloonstdx.port > assets/Dark_Tim.ogg  |  1.3 MB  |  ogg  |  80e3fa5578856faa
+bloonstdx/bloonstdx.port > assets/Depths_Music.ogg  |  1.3 MB  |  ogg  |  adcef3a32733c17b
+bloonstdx/bloonstdx.port > assets/Desert_Music.ogg  |  1.4 MB  |  ogg  |  cba6569724177fe2
+bloonstdx/bloonstdx.port > assets/Docks_Music.ogg  |  1.7 MB  |  ogg  |  5bf6d9299b8728e0
+bloonstdx/bloonstdx.port > assets/Factory_Music.ogg  |  2.0 MB  |  ogg  |  62e8c61a77de3d42
+bloonstdx/bloonstdx.port > assets/Fort_Music.ogg  |  1.5 MB  |  ogg  |  034ddabaca2a7caa
+bloonstdx/bloonstdx.port > assets/Lava_Theme.ogg  |  1.8 MB  |  ogg  |  58399b9916765b8e
+bloonstdx/bloonstdx.port > assets/Lawless_Music.ogg  |  1.6 MB  |  ogg  |  c48e1f0897cc4388
+bloonstdx/bloonstdx.port > assets/Main_Menu0.ogg  |  844 KB  |  ogg  |  22afeb530f02790c
+bloonstdx/bloonstdx.port > assets/Meadows_Music.ogg  |  981 KB  |  ogg  |  748bd94bfa9e89ae
+bloonstdx/bloonstdx.port > assets/Minecarts_Music.ogg  |  1.1 MB  |  ogg  |  0e5ba4ffc93b9db3
+bloonstdx/bloonstdx.port > assets/Moon_Father_Theme.ogg  |  1.8 MB  |  ogg  |  04a4bb2cc72dcf96
+bloonstdx/bloonstdx.port > assets/options.ini  |  26 bytes  |  ini  |  b9e628bfc0d68859
+bloonstdx/bloonstdx.port > assets/River_Music.ogg  |  1.8 MB  |  ogg  |  4e9299593c325573
+bloonstdx/bloonstdx.port > assets/Sky_Theme.ogg  |  830 KB  |  ogg  |  269f31982ca6337f
+bloonstdx/bloonstdx.port > assets/Space_Music.ogg  |  1.1 MB  |  ogg  |  c088a13141d24076
+bloonstdx/bloonstdx.port > assets/splash.png  |  6 KB  |  png  |  ced7f7ac9d37fc24
+bloonstdx/bloonstdx.port > assets/Sun_Music.ogg  |  2.5 MB  |  ogg  |  d340e7a7a0d063ca
+bloonstdx/bloonstdx.port > assets/Swamp_Music.ogg  |  996 KB  |  ogg  |  d7a305686c5ba247
+bloonstdx/bloonstdx.port > assets/Tim_Theme.ogg  |  1.4 MB  |  ogg  |  105743d3a76b0811
+bloonstdx/bloonstdx.port > assets/Woods_Music.ogg  |  1.4 MB  |  ogg  |  9656d3d60c893028
+bloonstdx/bloonstdx.port > assets/Xtreme_Music.ogg  |  1.6 MB  |  ogg  |  20bd839db25603b4
+bloonstdx/bloonstdx.port > assets/NotoSans_ExtraCondensed-Black.ttf  |  613 KB  |  ttf  |  6ed599e6203bfcc2
+bloonstdx/bloonstdx.port > assets/game.droid  |  30.0 MB  |  droid  |  f7306d40053224e1
+bloonstdx/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+bloonstdx/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+bloonstdx/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+bloonstdx/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+bloonstdx/libs/findlib  |  13 KB  |  program, aarch64  |  4021f5209d44efac
+bloonstdx/libs/libX11.so.6  |  1.2 MB  |  program, aarch64  |  53e9b754d4c053f8
+bloonstdx/libs/libXau.so.6  |  14 KB  |  program, aarch64  |  eda1406d1eff7c70
+bloonstdx/libs/libXdmcp.so.6  |  22 KB  |  program, aarch64  |  0f32b817e0bcecd7
+bloonstdx/libs/libbsd.so.0  |  86 KB  |  program, aarch64  |  db1a155fe53084c1
+bloonstdx/libs/libxcb.so.1  |  150 KB  |  program, aarch64  |  aa47e6d5cf39fac5
+bloonstdx/libs/sdl_cursor.so  |  30 KB  |  program, aarch64  |  685cfbb5ae6e7e67
+bloonstdx/licences/LICENSE.BLOONSTDX.png  |  14 KB  |  png  |  13b67fd98d038186
+bloonstdx/saves/textures/0.pvr  |  4.0 MB  |  pvr  |  6e8c80e8b1c56c22
+bloonstdx/saves/textures/1.pvr  |  4.0 MB  |  pvr  |  5a295633b5c9937f
+bloonstdx/saves/textures/10.pvr  |  4.0 MB  |  pvr  |  e1178aeaf6e8ab41
+bloonstdx/saves/textures/11.pvr  |  4.0 MB  |  pvr  |  90cc67cd26e29434
+bloonstdx/saves/textures/12.pvr  |  4.0 MB  |  pvr  |  3ae5be4f10b22fff
+bloonstdx/saves/textures/13.pvr  |  4.0 MB  |  pvr  |  5d5cba0475c738c8
+bloonstdx/saves/textures/14.pvr  |  4.0 MB  |  pvr  |  66070fb76b863852
+bloonstdx/saves/textures/15.pvr  |  4.0 MB  |  pvr  |  20e2d60d7968f355
+bloonstdx/saves/textures/16.pvr  |  4.0 MB  |  pvr  |  8aed07a34d9f4325
+bloonstdx/saves/textures/17.pvr  |  4.0 MB  |  pvr  |  02bfad896a111895
+bloonstdx/saves/textures/18.pvr  |  4.0 MB  |  pvr  |  aa167863fcd7463c
+bloonstdx/saves/textures/19.pvr  |  4.0 MB  |  pvr  |  46c545524ce3b2af
+bloonstdx/saves/textures/2.pvr  |  4.0 MB  |  pvr  |  f9d43670d22a0141
+bloonstdx/saves/textures/20.pvr  |  4.0 MB  |  pvr  |  97c6712c8cc4a47b
+bloonstdx/saves/textures/21.pvr  |  1.0 MB  |  pvr  |  f6339030312127f8
+bloonstdx/saves/textures/3.pvr  |  4.0 MB  |  pvr  |  595318942987ff0b
+bloonstdx/saves/textures/4.pvr  |  4.0 MB  |  pvr  |  3f0a97726347144b
+bloonstdx/saves/textures/5.pvr  |  4.0 MB  |  pvr  |  53f3d91c094d78bc
+bloonstdx/saves/textures/6.pvr  |  4.0 MB  |  pvr  |  719748ffa4344717
+bloonstdx/saves/textures/7.pvr  |  4.0 MB  |  pvr  |  e1ebc1b4c1e273b5
+bloonstdx/saves/textures/8.pvr  |  4.0 MB  |  pvr  |  ccb4eae21340f0b4
+bloonstdx/saves/textures/9.pvr  |  4.0 MB  |  pvr  |  26a1a1bf4c0c3291

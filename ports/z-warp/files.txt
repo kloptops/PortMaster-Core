@@ -1,0 +1,12 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+z-warp/gamedata/splash.png  |  871 KB  |  png  |  3b9da341bb433074
+z-warp/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+z-warp/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+z-warp/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+z-warp/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+z-warp/screenshot.png  |  327 KB  |  png  |  7ae370d25ed3b20e
+z-warp/zwarp.apk  |  3.3 MB  |  archive of 4 files  |  05d7d1951e7cef23
+z-warp/zwarp.apk > assets/splash.png  |  1 KB  |  png  |  2d634c1e9503e61a
+z-warp/zwarp.apk > lib/armeabi-v7a/libc++_shared.so  |  587 KB  |  program, armhf  |  7fd089d33cb1ec18
+z-warp/zwarp.apk > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  7afb01694250e59a
+z-warp/zwarp.apk > lib/armeabi-v7a/libyoyo.so  |  7.1 MB  |  program, armhf  |  4fa948f2804af1ca

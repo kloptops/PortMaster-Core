@@ -1,0 +1,16 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+tomomi/assets/SairaCondensed-SemiBold.ttf  |  86 KB  |  ttf  |  5ff1f7697e8b0ec1
+tomomi/gmlnext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+tomomi/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+tomomi/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+tomomi/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+tomomi/lib/arm64-v8a/libstdc++.so  |  5 KB  |  Android program, aarch64  |  b734556400c11b18
+tomomi/license/bionic.LICENSE  |  11 KB  |  license  |  51c76f796b6f621d
+tomomi/license/gmloader-next.LICENSE  |  17 KB  |  license  |  5d05a329bdd65bc1
+tomomi/tomomi.port  |  6.7 MB  |  archive of 4 files  |  79bec480b9c0067e
+tomomi/tomomi.port > lib/arm64-v8a/libc++_shared.so  |  1003 KB  |  program, aarch64  |  dfdbbc6d633d7d77
+tomomi/tomomi.port > lib/arm64-v8a/libyoyo.so  |  8.7 MB  |  program, aarch64  |  637273a79d9b50b0
+tomomi/tomomi.port > lib/armeabi-v7a/libc++_shared.so  |  596 KB  |  program, armhf  |  4d48066957347b44
+tomomi/tomomi.port > lib/armeabi-v7a/libyoyo.so  |  7.5 MB  |  program, armhf  |  4060407466f6d73b
+tomomi/tools/gmtoolkit.aarch64  |  3.1 MB  |  program, aarch64  |  132538c512ba977d
+tomomi/tools/patch.xdelta  |  13.3 MB  |  xdelta  |  85060ff6ded369f6

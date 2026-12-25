@@ -1,0 +1,4 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+cropandclaw2/cnc.common.pck  |  46.8 MB  |  pck  |  854d062ee1ffc15c
+cropandclaw2/cnc2.shareware.pck  |  6.2 MB  |  pck  |  1eb06a4025e3e82d
+cropandclaw2/gorbash.pck  |  10.1 MB  |  pck  |  8c0a20340f1579ab

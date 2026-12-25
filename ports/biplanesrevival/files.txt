@@ -1,0 +1,39 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+biplanesrevival/BiplanesRevival  |  1019 KB  |  program, aarch64  |  5c7657cb955cff09
+biplanesrevival/BiplanesRevival.stats  |  213 bytes  |  stats  |  d9a31f62280c3dd7
+biplanesrevival/assets/game_icon.ico  |  7 KB  |  ico  |  00d80583cc78ba42
+biplanesrevival/assets/ingame/background.png  |  3 KB  |  png  |  872bb59022eb9a3c
+biplanesrevival/assets/ingame/barn.png  |  561 bytes  |  png  |  73e64b13126cca61
+biplanesrevival/assets/ingame/bullet.png  |  153 bytes  |  png  |  9551cd4bcdf4b068
+biplanesrevival/assets/ingame/bullet_hit.png  |  280 bytes  |  png  |  8832a4100b447e53
+biplanesrevival/assets/ingame/chute.png  |  616 bytes  |  png  |  494dbcbe318dd747
+biplanesrevival/assets/ingame/cloud.png  |  287 bytes  |  png  |  1e62cbd1b7c35450
+biplanesrevival/assets/ingame/cloud_opaque.png  |  472 bytes  |  png  |  34e2296e59181a6a
+biplanesrevival/assets/ingame/explosion.png  |  4 KB  |  png  |  12ac7e7350d91928
+biplanesrevival/assets/ingame/fire.png  |  423 bytes  |  png  |  e7626420650d844a
+biplanesrevival/assets/ingame/font_zeppelin_score.png  |  443 bytes  |  png  |  e2f1cd923c286e9f
+biplanesrevival/assets/ingame/pilot_angel.png  |  341 bytes  |  png  |  73ac563a51d08415
+biplanesrevival/assets/ingame/pilot_fall_blue.png  |  288 bytes  |  png  |  bfa6728fefcd5eb8
+biplanesrevival/assets/ingame/pilot_fall_red.png  |  269 bytes  |  png  |  d76fa53fa6473774
+biplanesrevival/assets/ingame/pilot_run_blue.png  |  315 bytes  |  png  |  67d42ed993e1a0f5
+biplanesrevival/assets/ingame/pilot_run_red.png  |  274 bytes  |  png  |  fd87f43c7e6e151b
+biplanesrevival/assets/ingame/plane_blue.png  |  464 bytes  |  png  |  c4e3260a23c8dc08
+biplanesrevival/assets/ingame/plane_red.png  |  449 bytes  |  png  |  12a1b9029d33ce51
+biplanesrevival/assets/ingame/smoke.png  |  540 bytes  |  png  |  46f8c7ba6e64638a
+biplanesrevival/assets/ingame/zeppelin.png  |  1 KB  |  png  |  f073c7131f40e9fa
+biplanesrevival/assets/menu/button.png  |  785 bytes  |  png  |  8c4d382dc31ef064
+biplanesrevival/assets/menu/font.png  |  2 KB  |  png  |  18c13c688ca5f5a7
+biplanesrevival/assets/menu/screen_help.png  |  3 KB  |  png  |  c16e181ed22ff832
+biplanesrevival/assets/menu/screen_logo.png  |  25 KB  |  png  |  c3a819dd8d864586
+biplanesrevival/assets/sounds/chute_loop.ogg  |  11 KB  |  ogg  |  13da264e26d6efec
+biplanesrevival/assets/sounds/defeat.ogg  |  36 KB  |  ogg  |  83474d40ca2d84bc
+biplanesrevival/assets/sounds/explosion.ogg  |  14 KB  |  ogg  |  0462523ee9108dd0
+biplanesrevival/assets/sounds/fall_loop.ogg  |  4 KB  |  ogg  |  2e7ddc47eac40849
+biplanesrevival/assets/sounds/hit_chute.ogg  |  9 KB  |  ogg  |  7362f3cdf4eb5af5
+biplanesrevival/assets/sounds/hit_ground.ogg  |  6 KB  |  ogg  |  5eba8f80fa3dd8a0
+biplanesrevival/assets/sounds/hit_plane.ogg  |  9 KB  |  ogg  |  401abd28bf5a1b18
+biplanesrevival/assets/sounds/pilot_death.ogg  |  37 KB  |  ogg  |  f3d459a0dd05eff3
+biplanesrevival/assets/sounds/pilot_rescue.ogg  |  11 KB  |  ogg  |  96c926b9c67ceb1d
+biplanesrevival/assets/sounds/shoot.ogg  |  15 KB  |  ogg  |  fedceaf8eadb5a13
+biplanesrevival/assets/sounds/victory.ogg  |  27 KB  |  ogg  |  cffff4490188c8ba
+biplanesrevival/libs.aarch64/libTimeUtils.so  |  19 KB  |  program, aarch64  |  eef400ae50f16861

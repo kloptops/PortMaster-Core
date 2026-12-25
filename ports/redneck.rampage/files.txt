@@ -1,0 +1,9 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+rednukem-redneck1/conf/rednukem/rednukem.cfg.480  |  2 KB  |  480  |  18bd5dd4f3692e5f
+rednukem-redneck1/conf/rednukem/rednukem.cfg.480.2analogs  |  2 KB  |  2analogs  |  766fbc52c47e54e8
+rednukem-redneck1/conf/rednukem/rednukem.cfg.640  |  2 KB  |  640  |  8c407fe5f90ec16d
+rednukem-redneck1/conf/rednukem/rednukem.cfg.640.2analogs  |  2 KB  |  2analogs  |  455b3b7463b2ae06
+rednukem-redneck1/lib/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+rednukem-redneck1/lib/libatomic.so.1  |  30 KB  |  program, aarch64  |  c20e32ba1b22f3ed
+rednukem-redneck1/lib/libogg.so.0  |  30 KB  |  program, aarch64  |  44490dd63c36d867
+rednukem-redneck1/rednukem  |  2.2 MB  |  program, aarch64  |  18ae565cf6e4a8cd

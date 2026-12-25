@@ -1,0 +1,17 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+necrodancer/bin/machismo  |  340 KB  |  program, aarch64  |  4abd5afcd2cf643a
+necrodancer/libs/libbgfx-shared.so  |  6.1 MB  |  program, aarch64  |  d7c2f36ee0e62392
+necrodancer/libs/libc++.so.1  |  1.4 MB  |  program, aarch64  |  3b6d0ce49f7a8e00
+necrodancer/libs/libc++abi.so.1  |  357 KB  |  program, aarch64  |  4ff6b9899fb4147f
+necrodancer/libs/libgalaxy_shim.so  |  77 KB  |  program, aarch64  |  af59cfb43d9b5f42
+necrodancer/libs/libluajit-5.1.so.2  |  3.0 MB  |  program, aarch64  |  84d17c704e42482d
+necrodancer/libs/libsfml-graphics.so.2.5  |  438 KB  |  program, aarch64  |  a9a02e79761d3205
+necrodancer/libs/libsfml-network.so.2.5  |  156 KB  |  program, aarch64  |  73879e453fec2e5e
+necrodancer/libs/libsfml-system.so.2.5  |  70 KB  |  program, aarch64  |  b98ca814e53b0853
+necrodancer/libs/libsfml-window.so.2.5  |  196 KB  |  program, aarch64  |  13cc68adc0413c61
+necrodancer/libs/libsystem_shim.so  |  79 KB  |  program, aarch64  |  5d0da8969f4a11af
+necrodancer/libs/machismo  |  336 KB  |  program, aarch64  |  a35639a361a94ee4
+necrodancer/patch/patch.bash  |  11 KB  |  script  |  dbc7c6838fe28dd3
+necrodancer/splash.png  |  20 KB  |  png  |  93ac229531c631fc
+necrodancer/tools/cpio  |  158 KB  |  program, aarch64  |  06f0006a390ec6d7
+necrodancer/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

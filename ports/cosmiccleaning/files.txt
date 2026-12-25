@@ -1,0 +1,2 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+cosmiccleaning/gamedata/Cosmic Cleaning Crew Windows 64 Bit.pck  |  2.2 MB  |  pck  |  a3a025ff557ea5c3

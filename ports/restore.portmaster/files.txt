@@ -1,0 +1,2 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+restore.portmaster/Install.PortMaster.txt  |  11.2 MB  |  script  |  7b1a12cafbf9d2ae

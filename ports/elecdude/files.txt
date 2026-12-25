@@ -1,0 +1,12 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+elecdude/elecdude.apk  |  3.7 MB  |  archive of 482 files  |  8794428c3c8bd7e9
+elecdude/elecdude.apk > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  27e29db36ef5010c
+elecdude/elecdude.apk > lib/armeabi-v7a/libyoyo.so  |  5.3 MB  |  program, armhf  |  36d62a0e8e09029a
+elecdude/gamedata/splash.png  |  390 KB  |  png  |  270de07ad041aeb1
+elecdude/gmloader  |  294 KB  |  program, armhf  |  044edf0c881e3132
+elecdude/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+elecdude/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+elecdude/libs/libssl.so.1.1  |  336 KB  |  program, armhf  |  5bea7a23c514704d
+elecdude/libs/libzip.so.4  |  62 KB  |  program, armhf  |  a4a8e57589e9dcab
+elecdude/patch/itch.xdelta  |  140 KB  |  xdelta  |  5607a20be1d1eb81
+elecdude/patch/steam.xdelta  |  32 KB  |  xdelta  |  f510e8d179ac046a

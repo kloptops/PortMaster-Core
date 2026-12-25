@@ -1,0 +1,20 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+nicechess/art/blacksquares.png  |  581 KB  |  png  |  c6e35100b0d822bf
+nicechess/art/cursor.png  |  1 KB  |  png  |  9ec0093703d2d835
+nicechess/art/whitesquares.png  |  550 KB  |  png  |  ae1bbc0add90b423
+nicechess/fonts/LiberationSans-Bold.ttf  |  348 KB  |  ttf  |  64457c91dfdb161d
+nicechess/fonts/LiberationSans-Regular.ttf  |  344 KB  |  ttf  |  23c2331d7c80761e
+nicechess/gl4es.aarch64/libEGL.so.1  |  26 KB  |  program, aarch64  |  b260588d8a4f67f7
+nicechess/gl4es.aarch64/libGL.so.1  |  1.4 MB  |  program, aarch64  |  a63efb11497978e3
+nicechess/icon.png  |  574 bytes  |  png  |  4a4fecdea03405d6
+nicechess/models/Makefile.am  |  152 bytes  |  am  |  147db08b389115cb
+nicechess/models/bishop.obj  |  123 KB  |  obj  |  374d2a24af0aa7b0
+nicechess/models/bishop0.obj  |  243 KB  |  obj  |  4f081f473987597a
+nicechess/models/debug.obj  |  2 KB  |  obj  |  0a5fb8be40a505c7
+nicechess/models/king.obj  |  684 KB  |  obj  |  9318f88ee2b6681e
+nicechess/models/knight.obj  |  494 KB  |  obj  |  effb707c607ef65c
+nicechess/models/pawn.obj  |  186 KB  |  obj  |  98c39dec19899954
+nicechess/models/queen.obj  |  658 KB  |  obj  |  db6b2400610e131f
+nicechess/models/rook.obj  |  191 KB  |  obj  |  013bac665645fdfe
+nicechess/nicechess.aarch64  |  285 KB  |  program, aarch64  |  b2042ce6d6f95a8f
+nicechess/nicechess.x86_64  |  321 KB  |  program, x86_64  |  5608cad3fb26b771

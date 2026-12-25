@@ -1,0 +1,47 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+daserbe/Content/intro.ogg  |  10.7 MB  |  ogg  |  c8b3a2c3884d4421
+daserbe/Content/intro.xnb  |  123 bytes  |  xnb  |  d9816725ce5ffb26
+daserbe/Game.Desktop.aarch64  |  7.3 MB  |  program, aarch64  |  f6d32ae51826c2b4
+daserbe/Game/ERBE.DAT  |  6 KB  |  dat  |  e3fb295fcbf25a8e
+daserbe/Game/ERBE.EXE  |  49 KB  |  Windows program  |  eb404f15f54f3fbe
+daserbe/Game/ERBE.GAM  |  6 KB  |  gam  |  75c5b32ea9656120
+daserbe/Game/GRAFIK/ANWALT.LBM  |  33 KB  |  lbm  |  7c07ff0e9e11dfbc
+daserbe/Game/GRAFIK/ANWALT_A.LBM  |  23 KB  |  lbm  |  cc99d554c756177a
+daserbe/Game/GRAFIK/AUTO.LBM  |  17 KB  |  lbm  |  d4ec6d951a3699ad
+daserbe/Game/GRAFIK/BUS.LBM  |  11 KB  |  lbm  |  268e45b1e5ec0a55
+daserbe/Game/GRAFIK/COMPUTER.LBM  |  34 KB  |  lbm  |  1c0e0bed403a3b68
+daserbe/Game/GRAFIK/COMPUT_O.LBM  |  36 KB  |  lbm  |  d7407da1a674d627
+daserbe/Game/GRAFIK/DISPLAY.LBM  |  18 KB  |  lbm  |  c807fa258bb60a89
+daserbe/Game/GRAFIK/EINK1_O.LBM  |  8 KB  |  lbm  |  c374e80f9bfd0e43
+daserbe/Game/GRAFIK/EINK2_O.LBM  |  6 KB  |  lbm  |  41d033dd74cc3cdb
+daserbe/Game/GRAFIK/EINKAUF1.LBM  |  32 KB  |  lbm  |  bb920c0f83fd24ff
+daserbe/Game/GRAFIK/EINKAUF2.LBM  |  28 KB  |  lbm  |  0f7fe6f7660d315a
+daserbe/Game/GRAFIK/FAHRRADA.LBM  |  20 KB  |  lbm  |  b1721f76146ceaad
+daserbe/Game/GRAFIK/FONT_VGA.LBM  |  16 KB  |  lbm  |  ba3c0d73891edcac
+daserbe/Game/GRAFIK/GARTEN.LBM  |  33 KB  |  lbm  |  cf2c762be4a20811
+daserbe/Game/GRAFIK/GARTEN_O.LBM  |  44 KB  |  lbm  |  8a7cf6dbd8b49721
+daserbe/Game/GRAFIK/GOEBEL.LBM  |  30 KB  |  lbm  |  7483e109fa297380
+daserbe/Game/GRAFIK/GOEBEL_O.LBM  |  7 KB  |  lbm  |  42514cd3480bb9c1
+daserbe/Game/GRAFIK/HAUS.LBM  |  27 KB  |  lbm  |  4966bcdb0d619c64
+daserbe/Game/GRAFIK/HAUS_O.LBM  |  15 KB  |  lbm  |  abf63e1ae4ec3b2d
+daserbe/Game/GRAFIK/HELD.LBM  |  26 KB  |  lbm  |  09e0b5327886f8c9
+daserbe/Game/GRAFIK/HELD_S.LBM  |  27 KB  |  lbm  |  8428bba131f0598b
+daserbe/Game/GRAFIK/IMBISS.LBM  |  30 KB  |  lbm  |  718607114b78e12e
+daserbe/Game/GRAFIK/IMBISS_O.LBM  |  7 KB  |  lbm  |  fc5cf0576083c074
+daserbe/Game/GRAFIK/INGE.LBM  |  24 KB  |  lbm  |  85592f7601feaf80
+daserbe/Game/GRAFIK/INGE_O.LBM  |  10 KB  |  lbm  |  62c8717284dd9cae
+daserbe/Game/GRAFIK/KELLER.LBM  |  28 KB  |  lbm  |  377b79b0e16e4546
+daserbe/Game/GRAFIK/KELLER_O.LBM  |  13 KB  |  lbm  |  efcd9d01824f630f
+daserbe/Game/GRAFIK/KUECHE.LBM  |  27 KB  |  lbm  |  0fec0dba52abd3de
+daserbe/Game/GRAFIK/KUECHE_O.LBM  |  22 KB  |  lbm  |  e6abc226c3037686
+daserbe/Game/GRAFIK/OZON.LBM  |  13 KB  |  lbm  |  418974cca0fa8d2a
+daserbe/Game/GRAFIK/OZON_A1.LBM  |  26 KB  |  lbm  |  c7f2a4f4bcc6a9d3
+daserbe/Game/GRAFIK/OZON_A2.LBM  |  23 KB  |  lbm  |  6b48c767429bd9b9
+daserbe/Game/GRAFIK/TELEBUCH.LBM  |  5 KB  |  lbm  |  37696ea114e3f70a
+daserbe/Game/GRAFIK/TITEL.LBM  |  25 KB  |  lbm  |  7ab02539a5f1ff94
+daserbe/Game/GRAFIK/WOHNZIMM.LBM  |  31 KB  |  lbm  |  9da3041b38d13a26
+daserbe/Game/GRAFIK/WOHNZI_O.LBM  |  24 KB  |  lbm  |  1941d37fc3116345
+daserbe/gamepad-picker.aarch64  |  19 KB  |  program, aarch64  |  79b03c1658d7b592
+daserbe/gl4es.aarch64/libEGL.so.1  |  41 KB  |  program, aarch64  |  ed4a1e05a0717a37
+daserbe/gl4es.aarch64/libGL.so.1  |  2.2 MB  |  program, aarch64  |  6b0b6a8c7d7c2af9
+daserbe/libs.aarch64/libopenal.so  |  1.5 MB  |  program, aarch64  |  64955ee1987c5113

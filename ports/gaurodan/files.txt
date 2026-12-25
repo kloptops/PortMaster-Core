@@ -1,0 +1,17 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+gaurodan/gamedata/data.win  |  32.1 MB  |  win  |  549ca5acf9443e69
+gaurodan/gamedata/splash.png  |  848 KB  |  png  |  2d64a9a626a2dbde
+gaurodan/gaurodan.apk  |  9.8 MB  |  archive of 238 files  |  ece86251a52ad72c
+gaurodan/gaurodan.apk > lib/armeabi/libopenal.so  |  306 KB  |  program, armhf  |  65c4c4a14b567793
+gaurodan/gaurodan.apk > lib/armeabi/libyoyo.so  |  4.0 MB  |  program, armhf  |  a89175cddaee4b77
+gaurodan/gaurodan.apk > lib/armeabi-v7a/libopenal.so  |  282 KB  |  program, armhf  |  1be397415ad16652
+gaurodan/gaurodan.apk > lib/armeabi-v7a/libyoyo.so  |  3.8 MB  |  program, armhf  |  bd5e83e6f002e4dd
+gaurodan/gaurodan.apk > lib/mips/libopenal.so  |  405 KB  |  program, mips  |  5a534ddb6c87bf9d
+gaurodan/gaurodan.apk > lib/mips/libyoyo.so  |  6.0 MB  |  program, mips  |  76cfb3ba99e4170f
+gaurodan/gaurodan.apk > lib/x86/libopenal.so  |  310 KB  |  program, x86  |  13d4439cbd77fc44
+gaurodan/gaurodan.apk > lib/x86/libyoyo.so  |  5.2 MB  |  program, x86  |  eb2a29ad335f6864
+gaurodan/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+gaurodan/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+gaurodan/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+gaurodan/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+gaurodan/readme.txt  |  967 bytes  |  txt  |  31508075451017cb

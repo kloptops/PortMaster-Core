@@ -1,0 +1,12 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+pixeldescent/gmloadernext.aarch64  |  914 KB  |  program, aarch64  |  67aca16eb0c30d58
+pixeldescent/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+pixeldescent/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+pixeldescent/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+pixeldescent/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+pixeldescent/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+pixeldescent/lib/libzip.so.4  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+pixeldescent/pixeldescent.port  |  13.6 MB  |  archive of 1 file  |  fe23da8ea69ea578
+pixeldescent/pixeldescent.port > lib/arm64-v8a/libyoyo.so  |  13.6 MB  |  program, aarch64  |  d1ff73752aa82cbf
+pixeldescent/splash.png  |  99 KB  |  png  |  00282e45a0419c2e
+pixeldescent/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

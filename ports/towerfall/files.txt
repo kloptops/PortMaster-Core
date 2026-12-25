@@ -1,0 +1,22 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+towerfall/dlls/0Harmony.dll  |  886 KB  |  Windows program  |  fd5f3e54c0b49acf
+towerfall/dlls/DotNetZip.dll  |  461 KB  |  Windows program  |  8e9c0362e9bfb3c4
+towerfall/dlls/FNA.dll  |  814 KB  |  Windows program  |  1360b1c4c74277ba
+towerfall/dlls/FNA.dll.config  |  637 bytes  |  config  |  f9c22a8fa140d5ea
+towerfall/dlls/FNA.dll.so  |  2.0 MB  |  program, aarch64  |  a2af5ecfd64b980e
+towerfall/dlls/OpenAL-CS.dll  |  19 KB  |  Windows program  |  e40a040556a01982
+towerfall/dlls/OpenAL-CS.dll.config  |  268 bytes  |  config  |  3ecbe28b6f770ff8
+towerfall/dlls/SDL2-CS.dll  |  142 KB  |  Windows program  |  b4dbe403f811462d
+towerfall/dlls/SDL2-CS.dll.config  |  1 KB  |  config  |  bf214a501150b341
+towerfall/dlls/SDL2-CS.dll.so  |  155 KB  |  program, aarch64  |  91de43a17878e1c6
+towerfall/libs/libFAudio.so.0  |  276 KB  |  program, aarch64  |  70cd8a690f99201e
+towerfall/libs/libFNA3D.so.0  |  637 KB  |  program, aarch64  |  691880fa59ace2f2
+towerfall/libs/libtheorafile.so  |  328 KB  |  program, aarch64  |  6ec294240a10d3aa
+towerfall/licenses/fna.LICENSE  |  3 KB  |  license  |  956883a4e1fb2402
+towerfall/licenses/libogg.LICENSE  |  1 KB  |  license  |  89ce280bcfcec3f2
+towerfall/licenses/libtheora.LICENSE  |  1 KB  |  license  |  dd80d2d8e7a8dc71
+towerfall/licenses/libvorbis.LICENSE  |  1 KB  |  license  |  6011a60d81d2c185
+towerfall/licenses/lzxdecoder.LICENSE  |  1 KB  |  license  |  7a53e82fccc27ee1
+towerfall/licenses/mono.LICENSE  |  72 KB  |  license  |  844242559dbdb96c
+towerfall/licenses/monoxna.LICENSE  |  1 KB  |  license  |  96fd21a0b6a9c3cd
+towerfall/licenses/theorafile.LICENSE  |  1 KB  |  license  |  93ff5e4252976322

@@ -1,0 +1,9 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+redo/gamedata/splash.png  |  209 KB  |  png  |  e34e4d1316c19aaf
+redo/gmloader  |  294 KB  |  program, armhf  |  044edf0c881e3132
+redo/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+redo/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+redo/libs/libssl.so.1.1  |  336 KB  |  program, armhf  |  5bea7a23c514704d
+redo/libs/libzip.so.4  |  62 KB  |  program, armhf  |  a4a8e57589e9dcab
+redo/redo.apk  |  1.8 MB  |  archive of 1 file  |  37110195c8865a59
+redo/redo.apk > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  ad2c9de9def225d6

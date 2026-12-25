@@ -1,0 +1,101 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+tenjutsu48h/client.hl  |  6.0 MB  |  hl  |  f87ddce9d424cdeb
+tenjutsu48h/hashlink/fmt.hdll  |  139 KB  |  program, aarch64  |  2a91cc476db14000
+tenjutsu48h/hashlink/heaps.hdll  |  1.8 MB  |  program, aarch64  |  a4160122b2266a08
+tenjutsu48h/hashlink/hl  |  206 KB  |  program, aarch64  |  76d065d2863b243e
+tenjutsu48h/hashlink/libhl.so.1  |  844 KB  |  program, aarch64  |  d4b62629e311a97a
+tenjutsu48h/hashlink/libmbedcrypto.so.3  |  391 KB  |  program, aarch64  |  6d5d53da2a94fc1d
+tenjutsu48h/hashlink/libmbedtls.so.12  |  178 KB  |  program, aarch64  |  38640962a2974e54
+tenjutsu48h/hashlink/libmbedx509.so.0  |  122 KB  |  program, aarch64  |  b2d76cd64fe0caa1
+tenjutsu48h/hashlink/libturbojpeg.so.0  |  322 KB  |  program, aarch64  |  28ed315f7fe9988a
+tenjutsu48h/hashlink/libuv.so.1  |  178 KB  |  program, aarch64  |  690178ba303912fe
+tenjutsu48h/hashlink/openal.hdll  |  94 KB  |  program, aarch64  |  d5f2a72db9799f40
+tenjutsu48h/hashlink/sdl.hdll  |  113 KB  |  program, aarch64  |  d7cd4421ea7cb6b9
+tenjutsu48h/hashlink/ssl.hdll  |  65 KB  |  program, aarch64  |  2c9d5e1dbfac0835
+tenjutsu48h/hashlink/ui.hdll  |  13 KB  |  program, aarch64  |  32f4594ac8eeba87
+tenjutsu48h/hashlink/uv.hdll  |  24 KB  |  program, aarch64  |  42ded28d64fb19f3
+tenjutsu48h/license/box64.LICENSE  |  1 KB  |  license  |  b162255017ea805a
+tenjutsu48h/license/hashlink.LICENSE  |  1 KB  |  license  |  d6c145d434eeb444
+tenjutsu48h/license/tenjutsu-mit-rtr.png  |  40 KB  |  png  |  2cb1278c1c41f2af
+tenjutsu48h/res/atlas/entities.aseprite  |  21 KB  |  aseprite  |  75cbd452b8a1c5d2
+tenjutsu48h/res/atlas/sweetie-16-1x.png  |  146 bytes  |  png  |  5f20b712e4997bd6
+tenjutsu48h/res/atlas/tiles.aseprite  |  10 KB  |  aseprite  |  712072db9fa23a7a
+tenjutsu48h/res/atlas/title/bg.png  |  4 KB  |  png  |  375f3db3772f0550
+tenjutsu48h/res/atlas/title/box.png  |  3 KB  |  png  |  254a7a253ca7ef85
+tenjutsu48h/res/atlas/title/logo.png  |  3 KB  |  png  |  3d6cc06e2fccbd25
+tenjutsu48h/res/atlas/title/titleScreen.aseprite  |  17 KB  |  aseprite  |  d9da66006a80d9e0
+tenjutsu48h/res/atlas/world.aseprite  |  3 KB  |  aseprite  |  f9150c1efc8906b9
+tenjutsu48h/res/data.cdb  |  2 KB  |  cdb  |  e9c699f0d622b451
+tenjutsu48h/res/fonts/pixel_unicode_regular_12.png  |  3 KB  |  png  |  4e2cbfa0b5800699
+tenjutsu48h/res/fonts/pixica_mono_regular_16.png  |  4 KB  |  png  |  5245a5749ab56993
+tenjutsu48h/res/lang/en.po  |  445 bytes  |  po  |  1073a34c9618a850
+tenjutsu48h/res/lang/sourceTexts.pot  |  191 bytes  |  pot  |  0ee2bf4bb8bc8dec
+tenjutsu48h/res/levels/ld51-tenjutsu-48h.ldtk  |  731 KB  |  ldtk  |  797585d05ab19d02
+tenjutsu48h/res/sfx/581594__samsterbirdies__sword-draw-unsheathe.wav  |  478 KB  |  wav  |  148c3c7b978a67ad
+tenjutsu48h/res/sfx/atk01.lch  |  882 bytes  |  lch  |  0f4cce7c59b68c12
+tenjutsu48h/res/sfx/atk01.wav  |  18 KB  |  wav  |  b12e4da742df00d1
+tenjutsu48h/res/sfx/atk02.lch  |  873 bytes  |  lch  |  25fa11ede3a98d6e
+tenjutsu48h/res/sfx/atk02.wav  |  16 KB  |  wav  |  6cdee1225f4060c9
+tenjutsu48h/res/sfx/atk03.lch  |  885 bytes  |  lch  |  bc006b7f9800d357
+tenjutsu48h/res/sfx/atk03.wav  |  7 KB  |  wav  |  1cef3af5c907bf65
+tenjutsu48h/res/sfx/atk04.lch  |  900 bytes  |  lch  |  084acffbff0a8f12
+tenjutsu48h/res/sfx/atk04.wav  |  16 KB  |  wav  |  1207f00cbb7fc5e4
+tenjutsu48h/res/sfx/atk05.lch  |  849 bytes  |  lch  |  bbd681f021384f4a
+tenjutsu48h/res/sfx/atk05.wav  |  18 KB  |  wav  |  a2acf24c0e365883
+tenjutsu48h/res/sfx/break01.lch  |  981 bytes  |  lch  |  cb1b5e3ff1be0520
+tenjutsu48h/res/sfx/break01.wav  |  43 KB  |  wav  |  d743e95ca21fb3b4
+tenjutsu48h/res/sfx/break02.lch  |  1 KB  |  lch  |  0ae23faff97efad5
+tenjutsu48h/res/sfx/break02.wav  |  69 KB  |  wav  |  9c845f40af66ed6e
+tenjutsu48h/res/sfx/charge01.lch  |  834 bytes  |  lch  |  2c4611a89a2449e4
+tenjutsu48h/res/sfx/charge01.wav  |  105 KB  |  wav  |  3e1947871f2b7b0b
+tenjutsu48h/res/sfx/die01.lch  |  927 bytes  |  lch  |  9317b64655ab57ff
+tenjutsu48h/res/sfx/die01.wav  |  88 KB  |  wav  |  4430b2d55438c9ea
+tenjutsu48h/res/sfx/die02.lch  |  927 bytes  |  lch  |  48c8bc09b12ca7f3
+tenjutsu48h/res/sfx/die02.wav  |  84 KB  |  wav  |  bd9191dab0be9e28
+tenjutsu48h/res/sfx/exp01.lch  |  894 bytes  |  lch  |  180c90d1d9b051f2
+tenjutsu48h/res/sfx/exp01.wav  |  86 KB  |  wav  |  e15d0f692fa448ec
+tenjutsu48h/res/sfx/exp02.lch  |  876 bytes  |  lch  |  c7496f16efe0c019
+tenjutsu48h/res/sfx/exp02.wav  |  78 KB  |  wav  |  1f3dd1b4e53f30b9
+tenjutsu48h/res/sfx/hit01.lch  |  957 bytes  |  lch  |  24ed69b8d14ab309
+tenjutsu48h/res/sfx/hit01.wav  |  27 KB  |  wav  |  df500eb6481a1b43
+tenjutsu48h/res/sfx/hit02.lch  |  936 bytes  |  lch  |  e21b790f2f31935f
+tenjutsu48h/res/sfx/hit02.wav  |  25 KB  |  wav  |  23373fdbb9a95c6e
+tenjutsu48h/res/sfx/hit03.lch  |  831 bytes  |  lch  |  ebe22d06661cff51
+tenjutsu48h/res/sfx/hit03.wav  |  16 KB  |  wav  |  e3338624bf4fa50e
+tenjutsu48h/res/sfx/hit04.lch  |  903 bytes  |  lch  |  bf7f44f5d7d983cf
+tenjutsu48h/res/sfx/hit04.wav  |  22 KB  |  wav  |  31ef415e10f35cd0
+tenjutsu48h/res/sfx/land01.lch  |  885 bytes  |  lch  |  91854136426a8ab6
+tenjutsu48h/res/sfx/land01.wav  |  16 KB  |  wav  |  c09ed591dbc5ee8d
+tenjutsu48h/res/sfx/mark01.lch  |  903 bytes  |  lch  |  a66a32ccd077220d
+tenjutsu48h/res/sfx/mark01.wav  |  40 KB  |  wav  |  32f4a1ab62354d32
+tenjutsu48h/res/sfx/ouch01.lch  |  906 bytes  |  lch  |  3f5d0a9073ec9883
+tenjutsu48h/res/sfx/ouch01.wav  |  35 KB  |  wav  |  c4683fd2b4ccce98
+tenjutsu48h/res/sfx/ouch02.lch  |  897 bytes  |  lch  |  b0f8836b70465a7f
+tenjutsu48h/res/sfx/ouch02.wav  |  30 KB  |  wav  |  422df02814d6b579
+tenjutsu48h/res/sfx/ouch03.lch  |  927 bytes  |  lch  |  da3230090f5f9354
+tenjutsu48h/res/sfx/ouch03.wav  |  64 KB  |  wav  |  f9d78f085a1a7ccd
+tenjutsu48h/res/sfx/ouch04.lch  |  933 bytes  |  lch  |  3911a3df46795baa
+tenjutsu48h/res/sfx/ouch04.wav  |  13 KB  |  wav  |  fe9293423335922a
+tenjutsu48h/res/sfx/pick01.lch  |  936 bytes  |  lch  |  9fb426e1c86ac67f
+tenjutsu48h/res/sfx/pick01.wav  |  13 KB  |  wav  |  76071874a9adc61b
+tenjutsu48h/res/sfx/pick02.lch  |  921 bytes  |  lch  |  663824561cb75cc6
+tenjutsu48h/res/sfx/pick02.wav  |  40 KB  |  wav  |  65675b63a7e60eff
+tenjutsu48h/res/sfx/pick03.lch  |  924 bytes  |  lch  |  30f76ad2f41a57f6
+tenjutsu48h/res/sfx/pick03.wav  |  27 KB  |  wav  |  a520aff64d5b6dc2
+tenjutsu48h/res/sfx/rollLand.wav  |  7 KB  |  wav  |  ab28a2c2457127a2
+tenjutsu48h/res/sfx/rollStart.lch  |  882 bytes  |  lch  |  7b965616fdb8bf24
+tenjutsu48h/res/sfx/rollStart.wav  |  9 KB  |  wav  |  3c5362408d26c29d
+tenjutsu48h/res/sfx/rollStart02.lch  |  936 bytes  |  lch  |  b10c3be7b4c989fa
+tenjutsu48h/res/sfx/rollStart02.wav  |  11 KB  |  wav  |  858140921bf65384
+tenjutsu48h/res/sfx/rollland.lch  |  840 bytes  |  lch  |  03699ca2213d621c
+tenjutsu48h/res/sfx/shoot01.lch  |  831 bytes  |  lch  |  8609fa07b6319d0c
+tenjutsu48h/res/sfx/shoot01.wav  |  8 KB  |  wav  |  54cef937f28d1bd0
+tenjutsu48h/res/sfx/shoot02.lch  |  864 bytes  |  lch  |  925ec095df78c77a
+tenjutsu48h/res/sfx/shoot02.wav  |  9 KB  |  wav  |  b95a3d9e80a73b39
+tenjutsu48h/res/sfx/startGame.lch  |  957 bytes  |  lch  |  5be92973e7722ea0
+tenjutsu48h/res/sfx/startGame.wav  |  52 KB  |  wav  |  f9ed0d68423ee480
+tenjutsu48h/res/sfx/win01.lch  |  936 bytes  |  lch  |  841cf284b0d3528f
+tenjutsu48h/res/sfx/win01.wav  |  80 KB  |  wav  |  1260a8a938add81a
+tenjutsu48h/res/sfx/win02.lch  |  897 bytes  |  lch  |  2ae3b51da8a4b8dc
+tenjutsu48h/res/sfx/win02.wav  |  137 KB  |  wav  |  32686d1e222ffa5e
+tenjutsu48h/tenjutsu  |  16.9 MB  |  program, aarch64  |  7997315107ee376a

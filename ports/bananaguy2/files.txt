@@ -1,0 +1,2 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+bananaguy2/gamedata/bananaguy2.pck  |  318.9 MB  |  pck  |  b53834891ad141b4

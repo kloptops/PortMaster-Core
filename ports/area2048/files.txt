@@ -1,0 +1,42 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+area2048/AREA2048  |  1.3 MB  |  program, aarch64  |  0b5631c19244e19e
+area2048/boss01.ogg  |  748 KB  |  ogg  |  71d9e899b864e287
+area2048/boss02.ogg  |  717 KB  |  ogg  |  4be0cf7bf97b1a1d
+area2048/config.dat  |  12 bytes  |  dat  |  a07c8d814496e5b4
+area2048/gl4es.aarch64/libEGL.so.1  |  37 KB  |  program, aarch64  |  73cefe4d472c3aea
+area2048/gl4es.aarch64/libGL.so.1  |  2.2 MB  |  program, aarch64  |  b2b24ebe56b894e4
+area2048/libs.aarch64/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+area2048/libs.aarch64/libSDL2_mixer-2.0.so.0  |  960 KB  |  program, aarch64  |  af05f842d1c33dad
+area2048/libs.aarch64/libbulletml.so.0d2  |  171 KB  |  program, aarch64  |  a725b6b6006f7054
+area2048/libs.aarch64/libfluidsynth.so.2  |  446 KB  |  program, aarch64  |  b73e010fecf9076b
+area2048/libs.aarch64/libinstpatch-1.0.so.2  |  755 KB  |  program, aarch64  |  4f9732032cf53c1a
+area2048/libs.aarch64/libjack.so.0  |  292 KB  |  program, aarch64  |  d3d680f11545428b
+area2048/libs.aarch64/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+area2048/libs.aarch64/libreadline.so.8  |  312 KB  |  program, aarch64  |  170e852880b40c44
+area2048/libs.aarch64/libtinfo.so.6  |  183 KB  |  program, aarch64  |  253a7d8dc1892920
+area2048/score.dat  |  12 bytes  |  dat  |  15ec7bf0b50732b4
+area2048/se_cancel.wav  |  17 KB  |  wav  |  7200128608526fb8
+area2048/se_correct.wav  |  22 KB  |  wav  |  77e1570926d57117
+area2048/se_cursole.wav  |  8 KB  |  wav  |  4c695ea64083fee9
+area2048/se_dmg01.wav  |  4 KB  |  wav  |  3e55d01bfeff23a6
+area2048/se_edest.wav  |  6 KB  |  wav  |  01664de9fcbf586b
+area2048/se_explode01.wav  |  8 KB  |  wav  |  5c3347f0b9bde230
+area2048/se_explode02.wav  |  16 KB  |  wav  |  65fb63e055b3ccf2
+area2048/se_explode03.wav  |  22 KB  |  wav  |  51907324b9b75b31
+area2048/se_lock_off.wav  |  11 KB  |  wav  |  bebfd14c953494ac
+area2048/se_lock_on.wav  |  11 KB  |  wav  |  3c9fa57149107b64
+area2048/se_sdest.wav  |  9 KB  |  wav  |  11d999811df03366
+area2048/se_sshot.wav  |  3 KB  |  wav  |  2630cd1bc2c3e230
+area2048/stg01.ogg  |  589 KB  |  ogg  |  0e008ef8b2ac99de
+area2048/stg02.ogg  |  661 KB  |  ogg  |  0c597cc6833dc7ca
+area2048/stg03.ogg  |  601 KB  |  ogg  |  8a023049a2a2d3bf
+area2048/stg04.ogg  |  670 KB  |  ogg  |  8a168d38b8455b71
+area2048/stg05.ogg  |  731 KB  |  ogg  |  591ff50ead5ade38
+area2048/title.bmp  |  192 KB  |  bmp  |  ddb6cca2b278d1d4
+area2048/voice04.wav  |  41 KB  |  wav  |  2881ccd83bfd1f35
+area2048/voice06.wav  |  54 KB  |  wav  |  3372608cf8ef275c
+area2048/voice07.wav  |  63 KB  |  wav  |  2e1d7c75c93cdc00
+area2048/voice08.wav  |  140 KB  |  wav  |  17f91e8c7ae620a4
+area2048/voice09.wav  |  146 KB  |  wav  |  6f1f222d66352440
+area2048/voice10.wav  |  209 KB  |  wav  |  8c47caaeb6ea1435
+area2048/voice11.wav  |  84 KB  |  wav  |  215d5498c32308d4

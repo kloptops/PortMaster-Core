@@ -1,0 +1,4 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+sundog/patches/stx2st.c  |  4 KB  |  c  |  408769b6da89ce0b
+sundog/stx2st.aarch64  |  10 KB  |  program, aarch64  |  7be7c03596a5ee36
+sundog/sundog.aarch64  |  481 KB  |  program, aarch64  |  0d7f8afa5260f058

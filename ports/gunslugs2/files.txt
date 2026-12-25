@@ -1,0 +1,7 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+gunslugs2/display.inc  |  2 KB  |  script  |  1a96ae16c3185d24
+gunslugs2/libs.aarch64/libjpeg.so.8  |  295 KB  |  program, aarch64  |  bd56375d246a0e3b
+gunslugs2/runtime/gunslugs2-host.jar  |  8 KB  |  archive of 3 files  |  a604ff026856cc67
+gunslugs2/runtime/gunslugs2-host.jar > org/portmaster/gunslugs2/DisplayLayout.class  |  1 KB  |  class  |  2e711dc7a3b5b81d
+gunslugs2/runtime/gunslugs2-host.jar > org/portmaster/gunslugs2/Main.class  |  11 KB  |  class  |  16ebc5fe0f20152d
+gunslugs2/runtime/gunslugs2-host.jar > org/portmaster/gunslugs2/VerifyGame.class  |  3 KB  |  class  |  ab4c2dd1a2326c0f

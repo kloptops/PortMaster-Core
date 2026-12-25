@@ -1,0 +1,27 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+librespot/librespot  |  13.3 MB  |  program, aarch64  |  aa657db5f40ea126
+librespot/librespotui/assets/fonts/Peaberry-Base.otf  |  85 KB  |  otf  |  936e3f01f5cd94c9
+librespot/librespotui/assets/sounds/JDSherbert - Pixel UI SFX Pack - Cursor 2 (Square).ogg  |  5 KB  |  ogg  |  09a1a45b6376e2ab
+librespot/librespotui/assets/sounds/JDSherbert - Pixel UI SFX Pack - Cursor 3 (Square).ogg  |  7 KB  |  ogg  |  827439167586424d
+librespot/librespotui/assets/sounds/JDSherbert - Pixel UI SFX Pack - Select 2 (Square).ogg  |  7 KB  |  ogg  |  a4ce6176568fa4d8
+librespot/librespotui/assets/sounds/LICENSE.pdf  |  145 KB  |  pdf  |  7862c99b299f1163
+librespot/librespotui/assets/sounds/optionSelect.ogg  |  4 KB  |  ogg  |  93cef166ff9d194a
+librespot/librespotui/assets/sounds/optionSwitch.ogg  |  4 KB  |  ogg  |  a01a8e5641b35b5e
+librespot/librespotui/assets/sounds/typeSound.ogg  |  6 KB  |  ogg  |  b326421196ffa88a
+librespot/librespotui/assets/sprites/background.ase  |  4 KB  |  ase  |  815b61df4c30c19f
+librespot/librespotui/assets/sprites/background.png  |  3 KB  |  png  |  91904f4579139750
+librespot/librespotui/assets/sprites/dpad-lr.png  |  158 bytes  |  png  |  9100750ed7147efe
+librespot/librespotui/assets/sprites/facebutton-a.png  |  173 bytes  |  png  |  2781377162777052
+librespot/librespotui/assets/sprites/jantrueno.jpg  |  11 KB  |  jpg  |  cb024748bf2b906d
+librespot/librespotui/assets/sprites/portmaster.png  |  43 KB  |  png  |  7ebbee474cc38690
+librespot/librespotui/assets/sprites/selector-border.png  |  183 bytes  |  png  |  6645933f2eff8742
+librespot/librespotui/assets/sprites/selector-off.png  |  194 bytes  |  png  |  b60e93b831535369
+librespot/librespotui/assets/sprites/selector-on.png  |  200 bytes  |  png  |  7a42debaa748b3d8
+librespot/librespotui/assets/sprites/selector.png  |  142 bytes  |  png  |  377caf6da53269a1
+librespot/librespotui/assets/sprites/statusbar.png  |  186 bytes  |  png  |  e0347c0d78b702ff
+librespot/librespotui/assets/sprites/toggle-border.png  |  190 bytes  |  png  |  a82b32a688b379a6
+librespot/libs/liblove-11.5.so  |  4.0 MB  |  program, aarch64  |  a50c83729cb0e1c4
+librespot/libs/libluajit-5.1.so.2  |  419 KB  |  program, aarch64  |  b4b29431056a11fb
+librespot/libs/libmodplug.so.1  |  250 KB  |  program, aarch64  |  026b2287c9d68f92
+librespot/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+librespot/love  |  10 KB  |  program, aarch64  |  c6c64453ed6163c8

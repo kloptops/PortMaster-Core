@@ -1,0 +1,4 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+insaniquarium/Insaniquarium  |  13.4 MB  |  program, aarch64  |  3f12018a7e131ad6
+insaniquarium/libs.aarch64/libSDL3.so.0  |  4.9 MB  |  program, aarch64  |  f39ef0812ea33f02
+insaniquarium/licenses/LICENSE.popcap-framework.txt  |  2 KB  |  txt  |  f5ce5040996ef302

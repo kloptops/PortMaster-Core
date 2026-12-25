@@ -1,0 +1,48 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+moonlightnew/conf/pulse/cookie  |  256 bytes  |  data  |  1d0c7bd4fb9b038a
+moonlightnew/gui/assets/audio/fx/back.ogg  |  23 KB  |  ogg  |  31526560f870ffc6
+moonlightnew/gui/assets/audio/fx/down.ogg  |  8 KB  |  ogg  |  d862ad5013a192d8
+moonlightnew/gui/assets/audio/fx/enter.ogg  |  23 KB  |  ogg  |  38a2d7f95a20ef2c
+moonlightnew/gui/assets/audio/fx/numpad.ogg  |  24 KB  |  ogg  |  e3fb3d2230a74ea7
+moonlightnew/gui/assets/audio/fx/side.ogg  |  12 KB  |  ogg  |  b7415fdbddc49978
+moonlightnew/gui/assets/audio/fx/up.ogg  |  8 KB  |  ogg  |  fa8569019021ee43
+moonlightnew/gui/assets/audio/music/cottages.ogg  |  799 KB  |  ogg  |  5e142df9dc1af224
+moonlightnew/gui/assets/audio/music/lobbytime.ogg  |  1.3 MB  |  ogg  |  05ebe68a07bc8b8e
+moonlightnew/gui/assets/audio/music/portmaster.ogg  |  678 KB  |  ogg  |  71169c677b13c195
+moonlightnew/gui/assets/audio/music/spacejazz.ogg  |  999 KB  |  ogg  |  629b11ec8624835e
+moonlightnew/gui/assets/audio/music/svanefossen.ogg  |  1.6 MB  |  ogg  |  4348328a3967e742
+moonlightnew/gui/assets/font/handy-andy.otf  |  26 KB  |  otf  |  1eb45880f719846d
+moonlightnew/gui/assets/video/kepler_sky.png  |  3 KB  |  png  |  2689cb1b17c4333e
+moonlightnew/gui/assets/video/kepler_tiles.png  |  360 KB  |  png  |  9eec5e419d9cf194
+moonlightnew/gui/assets/video/moonlight_background.png  |  7 KB  |  png  |  1748e855224c867d
+moonlightnew/gui/assets/video/moonlight_sky.png  |  6 KB  |  png  |  322d7c78f32a12b5
+moonlightnew/gui/assets/video/moonlight_tiles.png  |  137 KB  |  png  |  ac9e9b09513785e2
+moonlightnew/gui/assets/video/star_tiles.png  |  2 KB  |  png  |  5f94429b01bf877b
+moonlightnew/gui/assets/video/sunshine_background.png  |  7 KB  |  png  |  1ddf033f224e0afd
+moonlightnew/gui/assets/video/sunshine_sky.png  |  161 bytes  |  png  |  754ecaaf21d97717
+moonlightnew/gui/assets/video/sunshine_tiles.png  |  138 KB  |  png  |  bc859e26af98eeb1
+moonlightnew/gui/assets/video/unknown_sky.png  |  6 KB  |  png  |  bf5aae327cca9df6
+moonlightnew/gui/assets/video/unknown_tiles.png  |  49 KB  |  png  |  35cc94c6550facfb
+moonlightnew/gui/splash/boat.png  |  19 KB  |  png  |  51f41b783c74ab9a
+moonlightnew/gui/splash/handy-andy.otf  |  26 KB  |  otf  |  1eb45880f719846d
+moonlightnew/gui/splash/heart.png  |  4 KB  |  png  |  f5b862276b6cb823
+moonlightnew/gui/splash/logo-mask.png  |  21 KB  |  png  |  e35033ae8c685f8a
+moonlightnew/gui/splash/logo.png  |  7 KB  |  png  |  636313ce104f8de6
+moonlightnew/libs/liblove-11.5.so  |  4.0 MB  |  program, aarch64  |  a50c83729cb0e1c4
+moonlightnew/libs/libluajit-5.1.so.2  |  419 KB  |  program, aarch64  |  b4b29431056a11fb
+moonlightnew/libs/libmodplug.so.1  |  250 KB  |  program, aarch64  |  026b2287c9d68f92
+moonlightnew/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+moonlightnew/libs/libtheoradec.so.1  |  98 KB  |  program, aarch64  |  c8f699cf8c0a5175
+moonlightnew/love  |  48 KB  |  program, aarch64  |  9971158e40a1d60e
+moonlightnew/moonlight/libs/libX11.so.6  |  1.2 MB  |  program, aarch64  |  f02a890a182c979e
+moonlightnew/moonlight/libs/libXau.so.6  |  14 KB  |  program, aarch64  |  eda1406d1eff7c70
+moonlightnew/moonlight/libs/libXdmcp.so.6  |  22 KB  |  program, aarch64  |  0f32b817e0bcecd7
+moonlightnew/moonlight/libs/libbsd.so.0  |  86 KB  |  program, aarch64  |  db1a155fe53084c1
+moonlightnew/moonlight/libs/libcrypto.so.3  |  5.7 MB  |  program, aarch64  |  f9c2fd2c14eb092f
+moonlightnew/moonlight/libs/libcurl.so.4  |  792 KB  |  program, aarch64  |  60badd3c0ff72310
+moonlightnew/moonlight/libs/libgamestream.so.4  |  152 KB  |  program, aarch64  |  276ebe7f52eefd83
+moonlightnew/moonlight/libs/libmoonlight-common.so.4  |  224 KB  |  program, aarch64  |  f1e6910ece493993
+moonlightnew/moonlight/libs/libopus.so.0  |  322 KB  |  program, aarch64  |  29b7d02c15b66536
+moonlightnew/moonlight/libs/libssl.so.3  |  1.2 MB  |  program, aarch64  |  1f5eb0d63ac7c49c
+moonlightnew/moonlight/libs/libxcb.so.1  |  154 KB  |  program, aarch64  |  0be8eae2a25b4c6c
+moonlightnew/moonlight/moonlight  |  145 KB  |  program, aarch64  |  99d330603498d3dc

@@ -1,0 +1,13 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+spacegladiators/gamedata/splash.png  |  59 KB  |  png  |  4ac63669ec9d7069
+spacegladiators/gmloader  |  294 KB  |  program, armhf  |  044edf0c881e3132
+spacegladiators/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+spacegladiators/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+spacegladiators/libs/libssl.so.1.1  |  336 KB  |  program, armhf  |  5bea7a23c514704d
+spacegladiators/libs/libzip.so.4  |  62 KB  |  program, armhf  |  a4a8e57589e9dcab
+spacegladiators/patch/data.zip  |  99.5 MB  |  archive of 1 file  |  25861dd7a6b6e572
+spacegladiators/patch/data.zip > data.xdelta  |  99.6 MB  |  xdelta  |  e91ddb51952946b6
+spacegladiators/spacegladiators.apk  |  8.6 MB  |  archive of 574 files  |  6e212a55352ce455
+spacegladiators/spacegladiators.apk > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  2e83be42eda730ec
+spacegladiators/spacegladiators.apk > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  dba37eaed921f95f
+spacegladiators/spacegladiators.apk > lib/armeabi-v7a/libyoyo.so  |  5.7 MB  |  program, armhf  |  1ac19979fa72beed

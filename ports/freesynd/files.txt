@@ -1,0 +1,29 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+freesynd/data/cursors/cursors.png  |  1 KB  |  png  |  ebff60fc26f9becd
+freesynd/data/lang/english.lng  |  8 KB  |  lng  |  8af3c64e7e1fa02e
+freesynd/data/lang/french.lng  |  8 KB  |  lng  |  333842b1f547cba7
+freesynd/data/lang/german.lng  |  9 KB  |  lng  |  5c68e3acd2f2ff1f
+freesynd/data/lang/italian.lng  |  9 KB  |  lng  |  895380bbd73305ca
+freesynd/data/music/assassinate.ogg  |  1003 KB  |  ogg  |  d4fd550752e13504
+freesynd/data/music/intro.ogg  |  1.2 MB  |  ogg  |  3e773e4bc8f1f22d
+freesynd/data/ref/original_data.crc  |  8 KB  |  crc  |  0b991ab6d4e5550f
+freesynd/data/ref/research.dat  |  1 KB  |  dat  |  ad9bc69cef0da2be
+freesynd/data/ref/weapons.dat  |  5 KB  |  dat  |  68e0838c1de9eb4a
+freesynd/freesynd  |  852 KB  |  program, aarch64  |  2ec6d2b29e3cd99e
+freesynd/libs/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+freesynd/libs/libSDL-1.2.so.0  |  214 KB  |  program, aarch64  |  30c7029072cfbb3b
+freesynd/libs/libSDL_image-1.2.so.0  |  58 KB  |  program, aarch64  |  6544d8dec161308a
+freesynd/libs/libSDL_mixer-1.2.so.0  |  186 KB  |  program, aarch64  |  c303132c30d36582
+freesynd/libs/libfluidsynth.so.2  |  446 KB  |  program, aarch64  |  b73e010fecf9076b
+freesynd/libs/libinstpatch-1.0.so.2  |  755 KB  |  program, aarch64  |  4f9732032cf53c1a
+freesynd/libs/libjack.so.0  |  292 KB  |  program, aarch64  |  d3d680f11545428b
+freesynd/libs/libjbig.so.0  |  53 KB  |  program, aarch64  |  9afaf6ad0b46a0b5
+freesynd/libs/liblzma.so.5  |  142 KB  |  program, aarch64  |  39295b2a71893ae0
+freesynd/libs/libmad.so.0  |  122 KB  |  program, aarch64  |  bebe6276f539c0c0
+freesynd/libs/libmikmod.so.3  |  243 KB  |  program, aarch64  |  f6d652f2e4bd8907
+freesynd/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+freesynd/libs/libreadline.so.8  |  312 KB  |  program, aarch64  |  170e852880b40c44
+freesynd/libs/libtiff.so.5  |  486 KB  |  program, aarch64  |  c89665680537ebfe
+freesynd/libs/libtinfo.so.6  |  183 KB  |  program, aarch64  |  0f7959c5e83412fd
+freesynd/libs/libwebp.so.6  |  314 KB  |  program, aarch64  |  d215bc3d2d6450f0
+freesynd/libs/libzstd.so.1  |  578 KB  |  program, aarch64  |  2b6c1b1fedc02c64

@@ -1,0 +1,16 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+ohmygodlookatthisknight/game.apk  |  8.8 MB  |  archive of 8 files  |  06c8e24b90b83e37
+ohmygodlookatthisknight/game.apk > lib/armeabi/libopenal.so  |  306 KB  |  program, armhf  |  65c4c4a14b567793
+ohmygodlookatthisknight/game.apk > lib/armeabi/libyoyo.so  |  4.7 MB  |  program, armhf  |  9100d734d2b7757d
+ohmygodlookatthisknight/game.apk > lib/armeabi-v7a/libopenal.so  |  282 KB  |  program, armhf  |  1be397415ad16652
+ohmygodlookatthisknight/game.apk > lib/armeabi-v7a/libyoyo.so  |  4.5 MB  |  program, armhf  |  3bbedd09ad0cc60f
+ohmygodlookatthisknight/game.apk > lib/mips/libopenal.so  |  405 KB  |  program, mips  |  5a534ddb6c87bf9d
+ohmygodlookatthisknight/game.apk > lib/mips/libyoyo.so  |  6.4 MB  |  program, mips  |  9a698cc78aa680e1
+ohmygodlookatthisknight/game.apk > lib/x86/libopenal.so  |  310 KB  |  program, x86  |  13d4439cbd77fc44
+ohmygodlookatthisknight/game.apk > lib/x86/libyoyo.so  |  5.7 MB  |  program, x86  |  b6eda9c2fc450fb5
+ohmygodlookatthisknight/gamedata/patch.xdelta3  |  37 KB  |  xdelta3  |  2ae114d2cb9d2ddc
+ohmygodlookatthisknight/gamedata/splash.png  |  3 KB  |  png  |  5c8780ab954ff96c
+ohmygodlookatthisknight/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+ohmygodlookatthisknight/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+ohmygodlookatthisknight/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+ohmygodlookatthisknight/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f

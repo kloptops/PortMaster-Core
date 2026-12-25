@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+cosmo-engine/cosmo2.png  |  20 KB  |  png  |  9e04f800d1f21707
+cosmo-engine/cosmo3.png  |  13 KB  |  png  |  06404bdf12e2a758
+cosmo-engine/cosmo_engine  |  315 KB  |  program, aarch64  |  900ae9b74c97ab22
+cosmo-engine/cosmo_engine.aarch64  |  315 KB  |  program, aarch64  |  900ae9b74c97ab22
+cosmo-engine/cosmo_engine.x86_64  |  263 KB  |  program, x86_64  |  0cb491f6801a2f2c
+cosmo-engine/data/COSMO1.STN  |  593 KB  |  stn  |  55963b5331a7159f
+cosmo-engine/data/COSMO1.VOL  |  1.3 MB  |  vol  |  f578a1b72423e83b
+cosmo-engine/text_viewer.aarch64  |  759 KB  |  program, aarch64  |  43c3fa91d54441be
+cosmo-engine/text_viewer.x86_64  |  819 KB  |  program, x86_64  |  8ebc262b22c6ae13

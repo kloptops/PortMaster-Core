@@ -1,0 +1,29 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+superhaxagon/SuperHaxagon  |  260 KB  |  program, aarch64  |  7d119a6e58a74d2b
+superhaxagon/romfs/bgm/bleepingDemo.ogg  |  3.6 MB  |  ogg  |  e4af981446a6fbeb
+superhaxagon/romfs/bgm/callMeKatla.ogg  |  2.1 MB  |  ogg  |  021535cd86a39d1e
+superhaxagon/romfs/bgm/captainCool.ogg  |  1.7 MB  |  ogg  |  454e75f48dbd3ae0
+superhaxagon/romfs/bgm/commandoSteve.ogg  |  1.7 MB  |  ogg  |  b582eaa8cc489cb8
+superhaxagon/romfs/bgm/drFinkelfracken.ogg  |  979 KB  |  ogg  |  acaf0b5ca37a3626
+superhaxagon/romfs/bgm/esiannoyamFoEzam.ogg  |  2.7 MB  |  ogg  |  77f70fcffbecbb6e
+superhaxagon/romfs/bgm/jackRussel.ogg  |  1.5 MB  |  ogg  |  3434b4e4235d7bc8
+superhaxagon/romfs/bgm/mazeOfMayonnaise.ogg  |  1.4 MB  |  ogg  |  b33c4dd759495814
+superhaxagon/romfs/bgm/screenSaver.ogg  |  2.4 MB  |  ogg  |  c1871004d179eb6b
+superhaxagon/romfs/bump-it-up.ttf  |  12 KB  |  ttf  |  913f4c147a128cc9
+superhaxagon/romfs/levels.haxagon  |  8 KB  |  haxagon  |  5d448b30c70ece74
+superhaxagon/romfs/sound/awesome.wav  |  91 KB  |  wav  |  b98ff5ae1d620aa5
+superhaxagon/romfs/sound/begin.wav  |  83 KB  |  wav  |  4597b27cdd57e2da
+superhaxagon/romfs/sound/excellent.wav  |  127 KB  |  wav  |  b0c867b143c7677f
+superhaxagon/romfs/sound/go.wav  |  63 KB  |  wav  |  cb92ad704b36efaf
+superhaxagon/romfs/sound/haxagon.wav  |  249 KB  |  wav  |  99b8720741641371
+superhaxagon/romfs/sound/level.wav  |  109 KB  |  wav  |  d0506a866a01cbd2
+superhaxagon/romfs/sound/over.wav  |  366 KB  |  wav  |  cd8f55c43685ef72
+superhaxagon/romfs/sound/select.wav  |  33 KB  |  wav  |  e21d0ac6cc5b2ad2
+superhaxagon/romfs/sound/shapes/heptagon.wav  |  137 KB  |  wav  |  c79e60197d7f6377
+superhaxagon/romfs/sound/shapes/hexagon.wav  |  151 KB  |  wav  |  c22b3f5c97c30349
+superhaxagon/romfs/sound/shapes/line.wav  |  102 KB  |  wav  |  60b67701a835b499
+superhaxagon/romfs/sound/shapes/octagon.wav  |  131 KB  |  wav  |  22ee2ac6113f5e93
+superhaxagon/romfs/sound/shapes/pentagon.wav  |  142 KB  |  wav  |  4d56a23c6268a758
+superhaxagon/romfs/sound/shapes/square.wav  |  110 KB  |  wav  |  4685966e135ac454
+superhaxagon/romfs/sound/shapes/triangle.wav  |  141 KB  |  wav  |  e6c04c434e778787
+superhaxagon/romfs/sound/wonderful.wav  |  133 KB  |  wav  |  5601c179744aba37

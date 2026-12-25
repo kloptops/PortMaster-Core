@@ -1,0 +1,18 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+steelassault/dlls/FNA.dll  |  800 KB  |  Windows program  |  6131b1d665f49c2b
+steelassault/dlls/FNA.dll.config  |  637 bytes  |  config  |  f9c22a8fa140d5ea
+steelassault/dlls/FNA.dll.so  |  1.9 MB  |  program, aarch64  |  703ab818ae8554d6
+steelassault/dlls/SDL2-CS.dll  |  138 KB  |  Windows program  |  9f331921d3768501
+steelassault/dlls/SDL2-CS.dll.config  |  1 KB  |  config  |  bf214a501150b341
+steelassault/dlls/SDL2-CS.dll.so  |  148 KB  |  program, aarch64  |  a143e4177fb02382
+steelassault/libs/libFAudio.so.0  |  1.1 MB  |  program, aarch64  |  f0757c7cf1fc6504
+steelassault/libs/libFNA3D.so.0  |  2.8 MB  |  program, aarch64  |  0ac1a09236712941
+steelassault/libs/libtheorafile.so  |  323 KB  |  program, aarch64  |  093693eab066172e
+steelassault/licenses/fna.LICENSE  |  3 KB  |  license  |  956883a4e1fb2402
+steelassault/licenses/libogg.LICENSE  |  1 KB  |  license  |  89ce280bcfcec3f2
+steelassault/licenses/libtheora.LICENSE  |  1 KB  |  license  |  dd80d2d8e7a8dc71
+steelassault/licenses/libvorbis.LICENSE  |  1 KB  |  license  |  6011a60d81d2c185
+steelassault/licenses/lzxdecoder.LICENSE  |  1 KB  |  license  |  7a53e82fccc27ee1
+steelassault/licenses/mono.LICENSE  |  72 KB  |  license  |  844242559dbdb96c
+steelassault/licenses/monoxna.LICENSE  |  1 KB  |  license  |  96fd21a0b6a9c3cd
+steelassault/licenses/theorafile.LICENSE  |  1 KB  |  license  |  93ff5e4252976322

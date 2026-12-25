@@ -1,0 +1,94 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+abombniball/.xvpics/1left.png  |  641 bytes  |  png  |  d168fe155c0e1726
+abombniball/.xvpics/2left.png  |  641 bytes  |  png  |  415ca6d53d255347
+abombniball/.xvpics/abomb.png  |  5 KB  |  png  |  f335f12a9ea4fcd1
+abombniball/.xvpics/abomb_title.png  |  5 KB  |  png  |  98489baa56966e8d
+abombniball/.xvpics/ball-1.png  |  642 bytes  |  png  |  c84164a29b74e958
+abombniball/.xvpics/ball-2.png  |  641 bytes  |  png  |  76a09ec6d816253a
+abombniball/.xvpics/ball-3.png  |  641 bytes  |  png  |  f63174981f28d1fb
+abombniball/.xvpics/ball-4.png  |  641 bytes  |  png  |  c5769697b24c1264
+abombniball/.xvpics/ball-5.png  |  641 bytes  |  png  |  6a03317d94032c29
+abombniball/.xvpics/ball-6.png  |  641 bytes  |  png  |  979425ddf094a32c
+abombniball/.xvpics/ball-7.png  |  641 bytes  |  png  |  a82b3f10230a513a
+abombniball/.xvpics/ball-8.png  |  641 bytes  |  png  |  016f303cc50453c2
+abombniball/.xvpics/ball.png  |  641 bytes  |  png  |  6fc231cfe6483b06
+abombniball/.xvpics/bluetile.png  |  641 bytes  |  png  |  85d905e682b492cb
+abombniball/.xvpics/bomb-1.png  |  641 bytes  |  png  |  1a990c014fc07ed4
+abombniball/.xvpics/bomb-2.png  |  641 bytes  |  png  |  a419f0cb439fb8dc
+abombniball/.xvpics/bomb-3.png  |  641 bytes  |  png  |  2cbf92b298b08759
+abombniball/.xvpics/bomb-4.png  |  641 bytes  |  png  |  5df4a9f48fc2c340
+abombniball/.xvpics/bomb-5.png  |  641 bytes  |  png  |  0aff4e37836e7b82
+abombniball/.xvpics/bomb-6.png  |  641 bytes  |  png  |  656a11ebaeff04d8
+abombniball/.xvpics/bomb-7.png  |  641 bytes  |  png  |  eb8708335ffcce22
+abombniball/.xvpics/bomb-8.png  |  641 bytes  |  png  |  de6b8ce697a5ea38
+abombniball/.xvpics/bomb-9.png  |  641 bytes  |  png  |  d26ee0b6e98eddac
+abombniball/.xvpics/bomb.png  |  641 bytes  |  png  |  311e94bfb499a5d2
+abombniball/.xvpics/font.png  |  228 bytes  |  png  |  140c5d08da040762
+abombniball/.xvpics/greentile.png  |  641 bytes  |  png  |  baf92a184ef65ffc
+abombniball/.xvpics/jumpdown.png  |  641 bytes  |  png  |  0967d5e3ddb6d7e7
+abombniball/.xvpics/jumpleft.png  |  641 bytes  |  png  |  8843d6ff5f12a95c
+abombniball/.xvpics/jumpright.png  |  641 bytes  |  png  |  32de810a1382af6f
+abombniball/.xvpics/jumpup.png  |  641 bytes  |  png  |  63fc72a54b565da8
+abombniball/.xvpics/pushdown.png  |  641 bytes  |  png  |  6bc286c254a04b4a
+abombniball/.xvpics/pushleft.png  |  641 bytes  |  png  |  14afb13532229340
+abombniball/.xvpics/pushright.png  |  641 bytes  |  png  |  b2c21147a6b9d3b1
+abombniball/.xvpics/pushup.png  |  641 bytes  |  png  |  390124ed2021fa54
+abombniball/.xvpics/redtile.png  |  641 bytes  |  png  |  a35c2a958588be13
+abombniball/.xvpics/solid.png  |  641 bytes  |  png  |  0a2f79e4a1142afe
+abombniball/.xvpics/title.png  |  5 KB  |  png  |  67d4fe504bc062d4
+abombniball/abombniball.aarch64  |  76 KB  |  program, aarch64  |  da2e1e2b36b24488
+abombniball/abombniball.armhf  |  64 KB  |  program, armhf  |  6c5e458a20e1cc7e
+abombniball/audio/4mat-twinbee.xm  |  6 KB  |  xm  |  a2bab9f32b1ebd6b
+abombniball/audio/auricom-vm_i_v_ffel_tning.xm  |  44 KB  |  xm  |  d9d83a1f1c6df75f
+abombniball/audio/boo-crack2000.xm  |  49 KB  |  xm  |  06fdbe62b9bd9f32
+abombniball/audio/title.xm  |  36 KB  |  xm  |  f5922f13d4e00e01
+abombniball/gfx/1left.png  |  230 bytes  |  png  |  711749f81f43a640
+abombniball/gfx/2left.png  |  259 bytes  |  png  |  3aaa33b342522e3a
+abombniball/gfx/ball-1.png  |  1 KB  |  png  |  00d674687ff6c764
+abombniball/gfx/ball-2.png  |  995 bytes  |  png  |  d1bf0c9ec62e9bc7
+abombniball/gfx/ball-3.png  |  952 bytes  |  png  |  236c842fe9c67529
+abombniball/gfx/ball-4.png  |  879 bytes  |  png  |  47ba57a111cd669f
+abombniball/gfx/ball-5.png  |  806 bytes  |  png  |  138687fd7636e06d
+abombniball/gfx/ball-6.png  |  781 bytes  |  png  |  531b018baee0116f
+abombniball/gfx/ball-7.png  |  764 bytes  |  png  |  0d4987bf42cf3e50
+abombniball/gfx/ball-8.png  |  671 bytes  |  png  |  7d06745f517b0d41
+abombniball/gfx/blue.png  |  244 bytes  |  png  |  6069b8fa9ebab99c
+abombniball/gfx/bomb-1.png  |  423 bytes  |  png  |  d9bf38507d8773b8
+abombniball/gfx/bomb-2.png  |  435 bytes  |  png  |  f5fc446bcdb04adb
+abombniball/gfx/bomb-3.png  |  435 bytes  |  png  |  10c36e32bcf87ea8
+abombniball/gfx/bomb-4.png  |  438 bytes  |  png  |  8f1f4b12c0c127e1
+abombniball/gfx/bomb-5.png  |  435 bytes  |  png  |  49a6254012b8d449
+abombniball/gfx/bomb-6.png  |  434 bytes  |  png  |  9464bec59a72e4c4
+abombniball/gfx/bomb-7.png  |  431 bytes  |  png  |  f394e5bf9e0cdc7e
+abombniball/gfx/bomb-8.png  |  432 bytes  |  png  |  4db5e2fca618ec2e
+abombniball/gfx/bomb-9.png  |  436 bytes  |  png  |  7c789adb1a7fb2b9
+abombniball/gfx/bomb.png  |  415 bytes  |  png  |  4d8fad352a9b09eb
+abombniball/gfx/font.png  |  32 KB  |  png  |  73e5a711dd723010
+abombniball/gfx/green.png  |  248 bytes  |  png  |  088983f0e94859ff
+abombniball/gfx/jumpdown.png  |  290 bytes  |  png  |  2287b6de45829227
+abombniball/gfx/jumpleft.png  |  288 bytes  |  png  |  d369fcd75a65cc35
+abombniball/gfx/jumpright.png  |  291 bytes  |  png  |  4b2cb162fb187a37
+abombniball/gfx/jumpup.png  |  283 bytes  |  png  |  9e904709c684cee8
+abombniball/gfx/pushdown.png  |  296 bytes  |  png  |  f63908389e22e319
+abombniball/gfx/pushleft.png  |  292 bytes  |  png  |  0a4a96d00ec3c62b
+abombniball/gfx/pushright.png  |  297 bytes  |  png  |  21da18a10a8a7552
+abombniball/gfx/pushup.png  |  285 bytes  |  png  |  df1d77c76910740b
+abombniball/gfx/red.png  |  241 bytes  |  png  |  ed0c860354da5151
+abombniball/gfx/solid.png  |  245 bytes  |  png  |  fe18de4a69986659
+abombniball/gfx/title.png  |  165 KB  |  png  |  b32220d295698264
+abombniball/libs.aarch64/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+abombniball/libs.aarch64/libSDL-1.2.so.0  |  214 KB  |  program, aarch64  |  30c7029072cfbb3b
+abombniball/libs.aarch64/libSDL_image-1.2.so.0  |  58 KB  |  program, aarch64  |  6544d8dec161308a
+abombniball/libs.aarch64/libSDL_mixer-1.2.so.0  |  186 KB  |  program, aarch64  |  c303132c30d36582
+abombniball/libs.aarch64/libfluidsynth.so.2  |  446 KB  |  program, aarch64  |  b73e010fecf9076b
+abombniball/libs.aarch64/libinstpatch-1.0.so.2  |  755 KB  |  program, aarch64  |  4f9732032cf53c1a
+abombniball/libs.aarch64/libjack.so.0  |  292 KB  |  program, aarch64  |  d3d680f11545428b
+abombniball/libs.aarch64/libjbig.so.0  |  53 KB  |  program, aarch64  |  9afaf6ad0b46a0b5
+abombniball/libs.aarch64/liblzma.so.5  |  142 KB  |  program, aarch64  |  39295b2a71893ae0
+abombniball/libs.aarch64/libmad.so.0  |  122 KB  |  program, aarch64  |  bebe6276f539c0c0
+abombniball/libs.aarch64/libmikmod.so.3  |  243 KB  |  program, aarch64  |  f6d652f2e4bd8907
+abombniball/libs.aarch64/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+abombniball/libs.aarch64/libreadline.so.8  |  312 KB  |  program, aarch64  |  170e852880b40c44
+abombniball/libs.aarch64/libtiff.so.5  |  486 KB  |  program, aarch64  |  c89665680537ebfe
+abombniball/libs.aarch64/libtinfo.so.6  |  183 KB  |  program, aarch64  |  0f7959c5e83412fd
+abombniball/libs.aarch64/libwebp.so.6  |  314 KB  |  program, aarch64  |  d215bc3d2d6450f0

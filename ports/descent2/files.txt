@@ -1,0 +1,13 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+descent2/config/player.plr  |  739 bytes  |  plr  |  b30b76b9af966512
+descent2/config/player.plx  |  1 KB  |  plx  |  f7dde061b021680d
+descent2/d2x-rebirth.aarch64  |  1.4 MB  |  program, aarch64  |  dab6e83b7c8be685
+descent2/d2x-rebirth.compat  |  1.4 MB  |  program, aarch64  |  bf1d4826101bf3ec
+descent2/data/D2DEMO.HAM  |  1.9 MB  |  ham  |  747ccf2494916892
+descent2/data/D2DEMO.HOG  |  2.2 MB  |  hog  |  b6bf5514b7f2c25f
+descent2/data/D2DEMO.PIG  |  2.7 MB  |  pig  |  368f9ea56fe8eb8b
+descent2/libs/libX11.so.6  |  70 KB  |  program, aarch64  |  336de5d565d71ff3
+descent2/libs/libfluidsynth.a  |  454 KB  |  program, aarch64  |  bc16cf02ee2a7a1c
+descent2/libs/libmodplug.so.1.0.0  |  573 KB  |  program, aarch64  |  ba5df84e1694d57f
+descent2/libs/libphysfs.so.1  |  154 KB  |  program, aarch64  |  0435494a1742a293
+descent2/soundfont.sf2  |  9.9 MB  |  sf2  |  36ef83bf87a1e3ce

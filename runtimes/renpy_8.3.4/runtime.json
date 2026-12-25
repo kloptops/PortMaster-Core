@@ -1,0 +1,7 @@
+{
+  "name": "Ren'Py 8.3.4",
+  "default": "aarch64",
+  "arch": [
+    "aarch64"
+  ]
+}

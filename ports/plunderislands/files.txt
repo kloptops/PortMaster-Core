@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+plunderislands/gamedata/place the Plunder Islands.pck here  |  0 bytes  |  pck here  |  e3b0c44298fc1c14
+plunderislands/patch/plunderislandspatch.xdelta  |  1 KB  |  xdelta  |  ecfb2e285b4eecc3

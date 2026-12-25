@@ -1,0 +1,4 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+satryn/controller.reference.png  |  56 KB  |  png  |  9cee0f2257c222c4
+satryn/satryn.screenshot.png  |  96 KB  |  png  |  7475e9cefe256ecf
+satryn/satryn.x86_64  |  62.8 MB  |  program, x86_64  |  d8c285e9683bea63

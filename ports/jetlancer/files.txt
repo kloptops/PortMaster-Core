@@ -1,0 +1,14 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+jetlancer/game.port  |  4.6 MB  |  archive of 4 files  |  c8a193687742c0cd
+jetlancer/game.port > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  1d3551513b78695a
+jetlancer/game.port > lib/arm64-v8a/libyoyo.so  |  5.9 MB  |  program, aarch64  |  8aa7a48cf3e2ac2a
+jetlancer/game.port > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  27e29db36ef5010c
+jetlancer/game.port > lib/armeabi-v7a/libyoyo.so  |  5.3 MB  |  program, armhf  |  bfc1d8f11580e6ae
+jetlancer/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+jetlancer/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+jetlancer/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+jetlancer/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+jetlancer/splash.png  |  71 KB  |  png  |  77e20d7036162a9b
+jetlancer/tools/patch/steamaudiogroup1.xdelta  |  670 bytes  |  xdelta  |  7db6ee15c10f9d9f
+jetlancer/tools/patch/steamdata.xdelta  |  19.6 MB  |  xdelta  |  26f43ca7674416ce
+jetlancer/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

@@ -1,0 +1,13 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+crystalstoryawakening/game.port  |  2.3 MB  |  archive of 2 files  |  bbe48c4b9332003e
+crystalstoryawakening/game.port > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  1d3551513b78695a
+crystalstoryawakening/game.port > lib/arm64-v8a/libyoyo.so  |  5.9 MB  |  program, aarch64  |  8aa7a48cf3e2ac2a
+crystalstoryawakening/gmloadernext.aarch64  |  940 KB  |  program, aarch64  |  11d6ed6a951fe973
+crystalstoryawakening/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+crystalstoryawakening/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+crystalstoryawakening/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+crystalstoryawakening/license/bionic.LICENSE  |  11 KB  |  license  |  51c76f796b6f621d
+crystalstoryawakening/license/gmloader-next.LICENSE  |  17 KB  |  license  |  5d05a329bdd65bc1
+crystalstoryawakening/splash.png  |  1 KB  |  png  |  26c1b156d9dd50b1
+crystalstoryawakening/tools/patch.xdelta  |  98 KB  |  xdelta  |  6bbffc5b2b962e84
+crystalstoryawakening/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

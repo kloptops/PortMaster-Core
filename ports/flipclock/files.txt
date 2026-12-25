@@ -1,0 +1,8 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+flipclock/dists/flipclock.ttf  |  71 KB  |  ttf  |  3a3ef05a443c9d5a
+flipclock/dists/icons/128x128/one.alynx.FlipClock.png  |  2 KB  |  png  |  99c039f9eadb7807
+flipclock/dists/icons/64x64/one.alynx.FlipClock.png  |  1 KB  |  png  |  188f45351bb3a746
+flipclock/dists/icons/scalable/one.alynx.FlipClock.png  |  631 bytes  |  png  |  9ab68bcbf7478972
+flipclock/dists/icons/scalable/one.alynx.FlipClock.svg  |  5 KB  |  svg  |  4c0f81bd3196feb2
+flipclock/flipclock.aarch64  |  113 KB  |  program, aarch64  |  991b869e0975c5aa
+flipclock/flipclock.x86_64  |  117 KB  |  program, x86_64  |  f79d7567439844c7

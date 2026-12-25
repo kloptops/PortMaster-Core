@@ -1,0 +1,11 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+binkystrashservice/binkystrashservice.port  |  2.6 MB  |  archive of 2 files  |  27a53946b271eb42
+binkystrashservice/binkystrashservice.port > lib/arm64-v8a/libc++_shared.so  |  969 KB  |  program, aarch64  |  01011d4bc0de289a
+binkystrashservice/binkystrashservice.port > lib/arm64-v8a/libyoyo.so  |  6.4 MB  |  program, aarch64  |  d82b3307f7597af4
+binkystrashservice/gmloadernext.aarch64  |  940 KB  |  program, aarch64  |  9c770b04bcd4e53c
+binkystrashservice/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+binkystrashservice/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+binkystrashservice/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+binkystrashservice/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+binkystrashservice/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+binkystrashservice/lib/libzip.so.4  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51

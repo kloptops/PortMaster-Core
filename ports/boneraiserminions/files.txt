@@ -1,0 +1,16 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+boneraiserminions/game.port  |  13.6 MB  |  archive of 1 file  |  fe23da8ea69ea578
+boneraiserminions/game.port > lib/arm64-v8a/libyoyo.so  |  13.6 MB  |  program, aarch64  |  d1ff73752aa82cbf
+boneraiserminions/gmloadernext.aarch64  |  940 KB  |  program, aarch64  |  11d6ed6a951fe973
+boneraiserminions/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+boneraiserminions/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+boneraiserminions/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+boneraiserminions/splash.png  |  56 KB  |  png  |  b1fcb82789709901
+boneraiserminions/tools/bm.xdelta  |  6.3 MB  |  xdelta  |  a1623d8713851404
+boneraiserminions/tools/libs/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+boneraiserminions/tools/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+boneraiserminions/tools/libs/libvorbis.so.0  |  162 KB  |  program, aarch64  |  9fa2ef36b894c4fc
+boneraiserminions/tools/libs/libvorbisenc.so.2  |  638 KB  |  program, aarch64  |  d0584b63037a885a
+boneraiserminions/tools/oggdec  |  18 KB  |  program, aarch64  |  ede5c9be81eef6c6
+boneraiserminions/tools/oggenc  |  72 KB  |  program, aarch64  |  77451fde8dd8f7b3
+boneraiserminions/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

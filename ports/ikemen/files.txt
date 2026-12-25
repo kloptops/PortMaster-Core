@@ -1,0 +1,5 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+ikemen/ikemen_linux.aarch64  |  20.1 MB  |  program, aarch64  |  b482d5b6cdb36e5f
+ikemen/screenshot2.png  |  58 KB  |  png  |  1dda563c1dc6917d
+ikemen/screenshot3.png  |  10 KB  |  png  |  f5ba2aeb6a4c4151
+ikemen/sdlGamepadMapper  |  26 KB  |  program, aarch64  |  50a132f91826bd37

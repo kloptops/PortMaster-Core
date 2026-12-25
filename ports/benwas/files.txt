@@ -1,0 +1,24 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+benwas/benwas.port  |  13.3 MB  |  archive of 15 files  |  da927da7a4590322
+benwas/benwas.port > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  1d3551513b78695a
+benwas/benwas.port > lib/arm64-v8a/libyoyo.so  |  5.9 MB  |  program, aarch64  |  8aa7a48cf3e2ac2a
+benwas/benwas.port > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  27e29db36ef5010c
+benwas/benwas.port > lib/armeabi-v7a/libyoyo.so  |  5.3 MB  |  program, armhf  |  bfc1d8f11580e6ae
+benwas/benwas.port > lib/x86/libc++_shared.so  |  1.0 MB  |  program, x86  |  13a43027e170745b
+benwas/benwas.port > lib/x86/libyoyo.so  |  5.9 MB  |  program, x86  |  958ed2dd5d80b72d
+benwas/benwas.port > lib/x86_64/libc++_shared.so  |  1.1 MB  |  program, x86_64  |  b8623f3ca279671f
+benwas/benwas.port > lib/x86_64/libyoyo.so  |  6.1 MB  |  program, x86_64  |  588f26c995414974
+benwas/benwas.port > assets/game.droid  |  1.1 MB  |  droid  |  45d0077b17e1dcfe
+benwas/benwas.port > assets/mus_chiptune.ogg  |  651 KB  |  ogg  |  181ffc1c5d191525
+benwas/benwas.port > assets/mus_gameboy.ogg  |  531 KB  |  ogg  |  9d08a0befaf083c9
+benwas/benwas.port > assets/mus_menuMusic.ogg  |  679 KB  |  ogg  |  1fe5dbc3e18a8b8b
+benwas/benwas.port > assets/mus_music3.ogg  |  548 KB  |  ogg  |  0b3f8c2a74682d99
+benwas/benwas.port > assets/mus_music4.ogg  |  320 KB  |  ogg  |  2013c8e99a981aea
+benwas/benwas.port > assets/options.ini  |  27 bytes  |  ini  |  8a8a8276fdcc0145
+benwas/gmloadernext.aarch64  |  930 KB  |  program, aarch64  |  5ccdd662626f4fab
+benwas/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+benwas/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+benwas/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+benwas/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+benwas/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+benwas/lib/libzip.so.4  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51

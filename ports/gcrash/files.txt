@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+gcrash/gcrash.apk  |  2.0 MB  |  archive of 2 files  |  247e3911a51795e2
+gcrash/gcrash.apk > assets/splash.png  |  143 KB  |  png  |  615d918de3641dd8
+gcrash/gcrash.apk > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  ad2c9de9def225d6
+gcrash/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+gcrash/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+gcrash/libs/7zzs  |  1.9 MB  |  program, armhf  |  85a88142d3fc50c3
+gcrash/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+gcrash/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+gcrash/patch/patch.xdelta3  |  8.7 MB  |  xdelta3  |  f66d5f76ad1c1737

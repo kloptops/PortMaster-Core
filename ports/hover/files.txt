@@ -1,0 +1,9 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+hover/TimGM6mb.sf2  |  5.7 MB  |  sf2  |  c5378b62028c920c
+hover/hover.aarch64  |  10.6 MB  |  program, aarch64  |  20a2c67de3a30056
+hover/licenses/TimGM6mb.GPL-2  |  18 KB  |  gpl-2  |  8177f97513213526
+hover/licenses/TimGM6mb.copyright  |  2 KB  |  copyright  |  6ef01652619cf29b
+hover/licenses/TinySoundFont.LICENSE  |  1 KB  |  license  |  ef10cb839de73fb6
+hover/licenses/hover-recomp.LICENSE  |  1 KB  |  license  |  4f40648cc5362c72
+hover/licenses/hover-recomp.NOTICE  |  804 bytes  |  notice  |  c99aa892ec4d6184
+hover/licenses/pcrecomp.LICENSE  |  1 KB  |  license  |  de6601cea3a6bf2d

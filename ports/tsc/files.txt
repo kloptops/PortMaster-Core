@@ -1,0 +1,141 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+tsc/data-main.tar.gz  |  79.6 MB  |  archive of 2892 files  |  be938a9bdafb5d2a
+tsc/data-main.tar.gz > data/scripting/00_init.rb  |  430 bytes  |  script  |  54c8bc3e05c842bc
+tsc/data-main.tar.gz > data/scripting/01_enable.rb  |  1 KB  |  script  |  bcbd2ac3f74646c2
+tsc/data-main.tar.gz > data/scripting/03_exit_door.rb  |  752 bytes  |  script  |  c1d22e003e971262
+tsc/data-main.tar.gz > data/scripting/04_giant_jewel_box.rb  |  2 KB  |  script  |  e4285365dd032474
+tsc/data-main.tar.gz > data/scripting/07_switch.rb  |  5 KB  |  script  |  521bdc0566acec2d
+tsc/data-main.tar.gz > data/scripting/02_climbing_box.rb  |  4 KB  |  script  |  1cfc4c41e0569f77
+tsc/data-main.tar.gz > data/scripting/05_immediate_sprite.rb  |  2 KB  |  script  |  2fc199d0ca1e6f68
+tsc/data-main.tar.gz > data/scripting/06_message.rb  |  1 KB  |  script  |  313ee04f4fed458e
+tsc/data-music1.tar.gz  |  78.4 MB  |  archive of 48 files  |  bb066a6a4863b56e
+tsc/data-music1.tar.gz > data/music/land/blossem.ogg  |  7.6 MB  |  ogg  |  3ca78f06804c040a
+tsc/data-music1.tar.gz > data/music/land/blossem.txt  |  30 bytes  |  txt  |  6a43a6a5c6fd23bf
+tsc/data-music1.tar.gz > data/music/land/castle_1.ogg  |  3.2 MB  |  ogg  |  b8d7582b40f31e8a
+tsc/data-music1.tar.gz > data/music/land/castle_1.txt  |  10 bytes  |  txt  |  915467b9dde8f37f
+tsc/data-music1.tar.gz > data/music/land/castle_2.ogg  |  4.0 MB  |  ogg  |  ad3f5fee67073ca3
+tsc/data-music1.tar.gz > data/music/land/castle_2.txt  |  33 bytes  |  txt  |  66bc39783b4db1f6
+tsc/data-music1.tar.gz > data/music/land/cave_1.ogg  |  965 KB  |  ogg  |  f4822380a1bb0263
+tsc/data-music1.tar.gz > data/music/land/cave_1.txt  |  35 bytes  |  txt  |  a01f0d9baf9ca32e
+tsc/data-music1.tar.gz > data/music/land/cave_2.ogg  |  1.8 MB  |  ogg  |  139de2f69cf6a63c
+tsc/data-music1.tar.gz > data/music/land/cave_2.txt  |  82 bytes  |  txt  |  a965470182c207c4
+tsc/data-music1.tar.gz > data/music/land/cave_3.ogg  |  1.4 MB  |  ogg  |  f2dcefadc7fcca25
+tsc/data-music1.tar.gz > data/music/land/cave_3.txt  |  80 bytes  |  txt  |  bbc1e5d3870a1d3c
+tsc/data-music1.tar.gz > data/music/land/factory_1.ogg  |  2.3 MB  |  ogg  |  206900e3d68744a2
+tsc/data-music1.tar.gz > data/music/land/factory_1.txt  |  12 bytes  |  txt  |  abe538bb01026a81
+tsc/data-music1.tar.gz > data/music/land/factory_2.ogg  |  2.7 MB  |  ogg  |  0bea1215f99b9314
+tsc/data-music1.tar.gz > data/music/land/factory_2.txt  |  33 bytes  |  txt  |  8dca8189f4b1c2d4
+tsc/data-music1.tar.gz > data/music/land/ghost_1.ogg  |  4.7 MB  |  ogg  |  9698c59aebff2953
+tsc/data-music1.tar.gz > data/music/land/ghost_1.txt  |  28 bytes  |  txt  |  054e3dc4f4c6775f
+tsc/data-music1.tar.gz > data/music/land/ghost_2.ogg  |  820 KB  |  ogg  |  9ee17fbe5d2f1f4e
+tsc/data-music1.tar.gz > data/music/land/ghost_2.txt  |  33 bytes  |  txt  |  8dca8189f4b1c2d4
+tsc/data-music1.tar.gz > data/music/land/holdon_1.ogg  |  2.9 MB  |  ogg  |  07d93e65df319339
+tsc/data-music1.tar.gz > data/music/land/holdon_1.txt  |  33 bytes  |  txt  |  66bc39783b4db1f6
+tsc/data-music1.tar.gz > data/music/land/hyper_1.ogg  |  1.5 MB  |  ogg  |  9f87f7d2c8580151
+tsc/data-music1.tar.gz > data/music/land/hyper_1.txt  |  90 bytes  |  txt  |  91cdaf75753be452
+tsc/data-music1.tar.gz > data/music/land/hyper_2.ogg  |  1.3 MB  |  ogg  |  b141d9b5f468d0a7
+tsc/data-music1.tar.gz > data/music/land/hyper_2.txt  |  54 bytes  |  txt  |  19562c69ee1ba94d
+tsc/data-music1.tar.gz > data/music/land/jungle_1.ogg  |  7.8 MB  |  ogg  |  b9f6edfbd9c0a1ec
+tsc/data-music1.tar.gz > data/music/land/jungle_1.txt  |  15 bytes  |  txt  |  1d006ce52c847aac
+tsc/data-music1.tar.gz > data/music/land/land_1.ogg  |  1.0 MB  |  ogg  |  d438796ec0585e3c
+tsc/data-music1.tar.gz > data/music/land/land_1.txt  |  30 bytes  |  txt  |  1da305d1b5b4ec22
+tsc/data-music1.tar.gz > data/music/land/land_2.ogg  |  1.3 MB  |  ogg  |  bd2c1906b672a44f
+tsc/data-music1.tar.gz > data/music/land/land_2.txt  |  37 bytes  |  txt  |  5fe5a28f23101e60
+tsc/data-music1.tar.gz > data/music/land/land_3.ogg  |  1.1 MB  |  ogg  |  547df632de93207d
+tsc/data-music1.tar.gz > data/music/land/land_3.txt  |  83 bytes  |  txt  |  9e831e5c7b53c4b4
+tsc/data-music1.tar.gz > data/music/land/land_4.ogg  |  3.6 MB  |  ogg  |  846ce4b03df44281
+tsc/data-music1.tar.gz > data/music/land/land_4.txt  |  27 bytes  |  txt  |  4a0b7befe471dfff
+tsc/data-music1.tar.gz > data/music/land/land_5.ogg  |  2.2 MB  |  ogg  |  53b40e3bd4bbe8f0
+tsc/data-music1.tar.gz > data/music/land/land_5.txt  |  35 bytes  |  txt  |  638bb788f0bc17f6
+tsc/data-music1.tar.gz > data/music/land/lost.ogg  |  3.6 MB  |  ogg  |  685f5727eabb50d7
+tsc/data-music1.tar.gz > data/music/land/lost.txt  |  30 bytes  |  txt  |  6a43a6a5c6fd23bf
+tsc/data-music1.tar.gz > data/music/land/medieval_1.ogg  |  2.6 MB  |  ogg  |  68868cb6bc74f020
+tsc/data-music1.tar.gz > data/music/land/medieval_1.txt  |  10 bytes  |  txt  |  915467b9dde8f37f
+tsc/data-music1.tar.gz > data/music/land/plains_1.ogg  |  11.3 MB  |  ogg  |  64261bb360f03ece
+tsc/data-music1.tar.gz > data/music/land/plains_1.txt  |  14 bytes  |  txt  |  b5802d72f0462700
+tsc/data-music1.tar.gz > data/music/land/ragtime_1.ogg  |  5.0 MB  |  ogg  |  670e09ec1bf40443
+tsc/data-music1.tar.gz > data/music/land/ragtime_1.txt  |  23 bytes  |  txt  |  150a9ba9aa9c0b1c
+tsc/data-music1.tar.gz > data/music/land/ragtime_2.ogg  |  4.5 MB  |  ogg  |  6debcff0942066af
+tsc/data-music1.tar.gz > data/music/land/ragtime_2.txt  |  23 bytes  |  txt  |  150a9ba9aa9c0b1c
+tsc/data-music2.tar.gz  |  181.8 MB  |  archive of 62 files  |  65ba93120b488682
+tsc/data-music2.tar.gz > data/music/land/reunion_1.ogg  |  1.9 MB  |  ogg  |  fe82b32379de2d68
+tsc/data-music2.tar.gz > data/music/land/reunion_1.txt  |  2 KB  |  txt  |  4fd3e7c35d639d17
+tsc/data-music2.tar.gz > data/music/land/revenge.ogg  |  1.9 MB  |  ogg  |  98b7544452500e57
+tsc/data-music2.tar.gz > data/music/land/revenge.txt  |  10 bytes  |  txt  |  0cfad79741b21d6d
+tsc/data-music2.tar.gz > data/music/land/snow_1.ogg  |  2.7 MB  |  ogg  |  d9466030763a6961
+tsc/data-music2.tar.gz > data/music/land/snow_1.txt  |  13 bytes  |  txt  |  006bcd5152fd2605
+tsc/data-music2.tar.gz > data/music/land/snow_2.ogg  |  3.8 MB  |  ogg  |  5e8063de36118a0b
+tsc/data-music2.tar.gz > data/music/land/snow_2.txt  |  10 bytes  |  txt  |  915467b9dde8f37f
+tsc/data-music2.tar.gz > data/music/land/sprinting.ogg  |  2.8 MB  |  ogg  |  5fde1910ae6f1550
+tsc/data-music2.tar.gz > data/music/land/sprinting.txt  |  10 bytes  |  txt  |  915467b9dde8f37f
+tsc/data-music2.tar.gz > data/music/land/water_1.ogg  |  7.2 MB  |  ogg  |  20be486f25bd2788
+tsc/data-music2.tar.gz > data/music/land/water_1.txt  |  54 bytes  |  txt  |  83a9380627267922
+tsc/data-music2.tar.gz > data/music/land/waterway_1.ogg  |  2.3 MB  |  ogg  |  8ffa7629318951ac
+tsc/data-music2.tar.gz > data/music/land/waterway_1.txt  |  15 bytes  |  txt  |  f5fae4eff83877d9
+tsc/data-music2.tar.gz > data/music/game/bossbattle_2.ogg  |  3.4 MB  |  ogg  |  8821b85b7d01fea5
+tsc/data-music2.tar.gz > data/music/game/bossbattle_1.txt  |  33 bytes  |  txt  |  66bc39783b4db1f6
+tsc/data-music2.tar.gz > data/music/game/courseclear_A.txt  |  107 bytes  |  txt  |  c6646fd2f115803c
+tsc/data-music2.tar.gz > data/music/game/courseclear_C.txt  |  107 bytes  |  txt  |  c6646fd2f115803c
+tsc/data-music2.tar.gz > data/music/game/courseclear_AA.txt  |  107 bytes  |  txt  |  c6646fd2f115803c
+tsc/data-music2.tar.gz > data/music/game/courseclear_B.txt  |  107 bytes  |  txt  |  c6646fd2f115803c
+tsc/data-music2.tar.gz > data/music/game/bossbattle_1.ogg  |  4.6 MB  |  ogg  |  a313067df9368880
+tsc/data-music2.tar.gz > data/music/game/lost_1.ogg  |  516 KB  |  ogg  |  d45c9b6aef6d5562
+tsc/data-music2.tar.gz > data/music/game/courseclear_D.ogg  |  170 KB  |  ogg  |  fa0fd97d809b6e79
+tsc/data-music2.tar.gz > data/music/game/bossbattle_3.txt  |  89 bytes  |  txt  |  18a06d6f67168d5c
+tsc/data-music2.tar.gz > data/music/game/bossbattle_3.ogg  |  952 KB  |  ogg  |  23dcc39f2f76fbbd
+tsc/data-music2.tar.gz > data/music/game/lost_1.txt  |  79 bytes  |  txt  |  768f72161ae0a454
+tsc/data-music2.tar.gz > data/music/game/courseclear_A.ogg  |  136 KB  |  ogg  |  6617a3dcd369c188
+tsc/data-music2.tar.gz > data/music/game/star.ogg  |  1.7 MB  |  ogg  |  91fbb5ff4d0335e9
+tsc/data-music2.tar.gz > data/music/game/courseclear.ogg  |  123 KB  |  ogg  |  923d2ab7c98fc971
+tsc/data-music2.tar.gz > data/music/game/courseclear_E.ogg  |  156 KB  |  ogg  |  9f41f4309cd2d6f6
+tsc/data-music2.tar.gz > data/music/game/star.txt  |  15 bytes  |  txt  |  f5fae4eff83877d9
+tsc/data-music2.tar.gz > data/music/game/bossbattle_2.txt  |  33 bytes  |  txt  |  66bc39783b4db1f6
+tsc/data-music2.tar.gz > data/music/game/courseclear_AAA.ogg  |  1.0 MB  |  ogg  |  f46b4d8bc14564e5
+tsc/data-music2.tar.gz > data/music/game/courseclear_B.ogg  |  116 KB  |  ogg  |  f28ba05f3b0a94f2
+tsc/data-music2.tar.gz > data/music/game/courseclear_C.ogg  |  238 KB  |  ogg  |  e8453455c24c5779
+tsc/data-music2.tar.gz > data/music/game/menu.ogg  |  3.4 MB  |  ogg  |  d7f987a8c5f6ee90
+tsc/data-music2.tar.gz > data/music/game/courseclear_AA.ogg  |  188 KB  |  ogg  |  014afa81ebbdd6f3
+tsc/data-music2.tar.gz > data/music/game/courseclear.txt  |  116 bytes  |  txt  |  7d66dbc4e4e13369
+tsc/data-music2.tar.gz > data/music/game/courseclear_D.txt  |  107 bytes  |  txt  |  c6646fd2f115803c
+tsc/data-music2.tar.gz > data/music/game/courseclear_AAA.txt  |  107 bytes  |  txt  |  c6646fd2f115803c
+tsc/data-music2.tar.gz > data/music/game/menu.txt  |  14 bytes  |  txt  |  f73133382168471e
+tsc/data-music2.tar.gz > data/music/game/courseclear_E.txt  |  107 bytes  |  txt  |  c6646fd2f115803c
+tsc/data-music2.tar.gz > data/music/overworld/plain_1.ogg  |  15.4 MB  |  ogg  |  de0ad15416c54082
+tsc/data-music2.tar.gz > data/music/overworld/winter_1.ogg  |  4.4 MB  |  ogg  |  2fc86d5df042b688
+tsc/data-music2.tar.gz > data/music/overworld/land_1.txt  |  171 bytes  |  txt  |  2cf37433452c49a3
+tsc/data-music2.tar.gz > data/music/overworld/land_1.ogg  |  4.0 MB  |  ogg  |  d3cff4d090ac0476
+tsc/data-music2.tar.gz > data/music/overworld/bonus_1.txt  |  20 bytes  |  txt  |  83f2afb54b29d980
+tsc/data-music2.tar.gz > data/music/overworld/bonus_1.ogg  |  1.6 MB  |  ogg  |  7d754089efe14fdc
+tsc/data-music2.tar.gz > data/music/overworld/winter_1.txt  |  28 bytes  |  txt  |  054e3dc4f4c6775f
+tsc/data-music2.tar.gz > data/music/overworld/land_2.txt  |  35 bytes  |  txt  |  2e9c3b9c9872000f
+tsc/data-music2.tar.gz > data/music/overworld/plain_1.txt  |  28 bytes  |  txt  |  054e3dc4f4c6775f
+tsc/data-music2.tar.gz > data/music/overworld/desert_1.ogg  |  6.7 MB  |  ogg  |  1fa9a1105be02184
+tsc/data-music2.tar.gz > data/music/overworld/land_2.ogg  |  4.7 MB  |  ogg  |  ff32918cafe18fa5
+tsc/data-music2.tar.gz > data/music/overworld/desert_1.txt  |  28 bytes  |  txt  |  054e3dc4f4c6775f
+tsc/data-music2.tar.gz > data/music/story/theme_1.txt  |  54 bytes  |  txt  |  ecc0860a57a85bbf
+tsc/data-music2.tar.gz > data/music/story/theme_2.ogg  |  8.3 MB  |  ogg  |  eea66d22b7686e0a
+tsc/data-music2.tar.gz > data/music/story/default_story_1.txt  |  14 bytes  |  txt  |  f73133382168471e
+tsc/data-music2.tar.gz > data/music/story/tutorial.ogg  |  1.3 MB  |  ogg  |  3b8fa6ee313b2704
+tsc/data-music2.tar.gz > data/music/story/theme_2.txt  |  62 bytes  |  txt  |  53a61bb7a796329c
+tsc/data-music2.tar.gz > data/music/story/default_story_1.ogg  |  4.1 MB  |  ogg  |  fddad4d3b2912465
+tsc/data-music2.tar.gz > data/music/story/tutorial.txt  |  99 bytes  |  txt  |  21fc5fd3bea3b436
+tsc/data-music2.tar.gz > data/music/story/theme_1.ogg  |  1.7 MB  |  ogg  |  3253de89f4f52a87
+tsc/libs.aarch64/libFLAC.so.8  |  194 KB  |  program, aarch64  |  7e9743bd6a8dc90f
+tsc/libs.aarch64/libGLEW.so.2.2  |  766 KB  |  program, aarch64  |  5bec6e06e7ca867c
+tsc/libs.aarch64/libboost_chrono.so.1.74.0  |  34 KB  |  program, aarch64  |  3c804e33f7a3a567
+tsc/libs.aarch64/libboost_filesystem.so.1.74.0  |  110 KB  |  program, aarch64  |  063e51184e38623c
+tsc/libs.aarch64/libboost_thread.so.1.74.0  |  126 KB  |  program, aarch64  |  68a782826f528338
+tsc/libs.aarch64/libglibmm-2.4.so.1  |  530 KB  |  program, aarch64  |  388bd62d3669c232
+tsc/libs.aarch64/libogg.so.0  |  30 KB  |  program, aarch64  |  9fd67c9e20376f87
+tsc/libs.aarch64/libsfml-audio.so.3.0  |  697 KB  |  program, aarch64  |  1b6c34714e3f3846
+tsc/libs.aarch64/libsfml-graphics.so.3.0  |  481 KB  |  program, aarch64  |  1ca27d4b635be231
+tsc/libs.aarch64/libsfml-system.so.3.0  |  55 KB  |  program, aarch64  |  88a45b0f94ba25a1
+tsc/libs.aarch64/libsfml-window.so.3.0  |  276 KB  |  program, aarch64  |  87041b7c723fd1ec
+tsc/libs.aarch64/libsigc-2.0.so.0  |  26 KB  |  program, aarch64  |  c767c33d77cbf8a4
+tsc/libs.aarch64/libvorbis.so.0  |  162 KB  |  program, aarch64  |  30b2626064d1c8ad
+tsc/libs.aarch64/libvorbisenc.so.2  |  638 KB  |  program, aarch64  |  168c9ed94c1b52af
+tsc/libs.aarch64/libvorbisfile.so.3  |  34 KB  |  program, aarch64  |  308608cfc71dee5b
+tsc/libs.aarch64/libxml++-2.6.so.2  |  206 KB  |  program, aarch64  |  37634e8898a13cd7
+tsc/licenses/Boost.txt  |  2.0 MB  |  txt  |  17369eeac3938acb
+tsc/patches/hypot_compat.c  |  249 bytes  |  c  |  5589c73448af7f16
+tsc/tsc.aarch64  |  7.0 MB  |  program, aarch64  |  9e03928e2cc3a1c7

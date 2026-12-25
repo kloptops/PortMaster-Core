@@ -1,0 +1,13 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+boxspace/game.apk  |  2.7 MB  |  archive of 4 files  |  77bfffbd7da42fa2
+boxspace/game.apk > assets/splash.png  |  10 KB  |  png  |  64f609c4e7b987ed
+boxspace/game.apk > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  3508fdf5ee5a9b1e
+boxspace/game.apk > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  ed4b8c8f8e07a9e8
+boxspace/game.apk > lib/arm64-v8a/libyoyo.so  |  6.4 MB  |  program, aarch64  |  371d54e3965f9a50
+boxspace/gmloadernext  |  717 KB  |  program, aarch64  |  440b6f200e98fc75
+boxspace/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+boxspace/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+boxspace/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+boxspace/libs/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+boxspace/libs/libopenal.so.1  |  716 KB  |  program, aarch64  |  8f7842c6ca2316b1
+boxspace/libs/libzip.so.5  |  99 KB  |  program, aarch64  |  5f10f33e2bfb2e4c

@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+lba2/lba2cc.aarch64  |  1.1 MB  |  program, aarch64  |  4523346c7852ee25
+lba2/libs.aarch64/libSDL3.so.0  |  2.0 MB  |  program, aarch64  |  72a8acc62800e72c

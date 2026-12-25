@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+dijeweled/dijeweled.apk.part00  |  57.2 MB  |  archive, NOT LOOKED INTO: File is not a zip file  |  d2bce4f212573557
+dijeweled/dijeweled.apk.part01  |  57.2 MB  |  part01 with a zip in it  |  1546f4f77f54663a
+dijeweled/gmloadernext.aarch64  |  787 KB  |  program, aarch64  |  c5b9720b71b08f3f
+dijeweled/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+dijeweled/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+dijeweled/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+dijeweled/licenses/Dijeweled.LICENSE  |  34 KB  |  license  |  8486a10c4393cee1
+dijeweled/licenses/bionic.LICENSE  |  11 KB  |  license  |  51c76f796b6f621d
+dijeweled/licenses/gmloader-next.LICENSE  |  17 KB  |  license  |  5d05a329bdd65bc1

@@ -1,0 +1,22 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+bstone-ps/bstone.aarch64  |  2.4 MB  |  program, aarch64  |  d281171eae9c9536
+bstone-ps/bstone.armhf  |  1.8 MB  |  program, armhf  |  46dd2958efa90cbb
+bstone-ps/bstone.x86_64  |  2.6 MB  |  program, x86_64  |  98cc4a0acd5bcd66
+bstone-ps/conf/bibendovsky/bstone/bstone_ps_high_scores  |  684 bytes  |  data  |  2d90a8e88ba3bddb
+bstone-ps/libs.aarch64/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+bstone-ps/libs.armhf/libogg.so.0  |  65 KB  |  program, armhf  |  0c7953b97f93225f
+bstone-ps/libs.x86_64/libFLAC.so.8  |  474 KB  |  program, x86_64  |  91de7986c684a92f
+bstone-ps/libs.x86_64/libffi.so.6  |  30 KB  |  program, x86_64  |  5a675e4f4e40312e
+bstone-ps/libs.x86_64/libgdk-x11-2.0.so.0  |  723 KB  |  program, x86_64  |  b3d5b74fb1085d65
+bstone-ps/libs.x86_64/libgdk_pixbuf-2.0.so.0  |  143 KB  |  program, x86_64  |  77a46749aa78eaaa
+bstone-ps/libs.x86_64/libgobject-2.0.so.0  |  334 KB  |  program, x86_64  |  677342b9e18f64c6
+bstone-ps/libs.x86_64/libgtk-x11-2.0.so.0  |  4.2 MB  |  program, x86_64  |  0c25aafb5c182e7e
+bstone-ps/libs.x86_64/libjpeg.so.8  |  415 KB  |  program, x86_64  |  68f0f00f474d3a26
+bstone-ps/libs.x86_64/libncurses.so.5  |  138 KB  |  program, x86_64  |  33bf17e7a5cbe0ea
+bstone-ps/libs.x86_64/libncursesw.so.5  |  186 KB  |  program, x86_64  |  ecf2fcc08b502d35
+bstone-ps/libs.x86_64/libogg.so.0  |  34 KB  |  program, x86_64  |  cf609408d756a71d
+bstone-ps/libs.x86_64/libpng16.so.16  |  198 KB  |  program, x86_64  |  0353da90d7c36996
+bstone-ps/libs.x86_64/libsndfile.so.1  |  476 KB  |  program, x86_64  |  d3d89d3cc5fc5bb5
+bstone-ps/libs.x86_64/libvorbis.so.0  |  170 KB  |  program, x86_64  |  c6c9cb830039d519
+bstone-ps/libs.x86_64/libvorbisenc.so.2  |  674 KB  |  program, x86_64  |  446fc1183546f900
+bstone-ps/libs.x86_64/libvorbisfile.so.3  |  30 KB  |  program, x86_64  |  efd4ee8dd237b23c

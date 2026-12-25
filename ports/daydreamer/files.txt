@@ -1,0 +1,27 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+daydreamer/daydreamer.apk  |  4.6 MB  |  archive of 20 files  |  b34a48a19aaa7da0
+daydreamer/daydreamer.apk > AndroidManifest.xml  |  5 KB  |  xml  |  0a458605ff289c81
+daydreamer/daydreamer.apk > META-INF/CERT.RSA  |  1 KB  |  rsa  |  a5dc4eca4bee2470
+daydreamer/daydreamer.apk > META-INF/CERT.SF  |  2 KB  |  sf  |  f04a41941454f27b
+daydreamer/daydreamer.apk > META-INF/MANIFEST.MF  |  2 KB  |  mf  |  77026b3cf932cb1d
+daydreamer/daydreamer.apk > classes.dex  |  1.3 MB  |  dex  |  3299662d6b018a5a
+daydreamer/daydreamer.apk > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  ad2c9de9def225d6
+daydreamer/daydreamer.apk > lib/armeabi/libyoyo.so  |  4.7 MB  |  program, armhf  |  d4c6a34c5567b1fa
+daydreamer/daydreamer.apk > res/drawable-hdpi-v4/icon.png  |  244 bytes  |  png  |  bc0fbde25dd02b21
+daydreamer/daydreamer.apk > res/drawable-ldpi-v4/icon.png  |  217 bytes  |  png  |  fead5739ffdae850
+daydreamer/daydreamer.apk > res/drawable-mdpi-v4/icon.png  |  228 bytes  |  png  |  ad7c1a64de63d73f
+daydreamer/daydreamer.apk > res/drawable-xhdpi-v4/icon.png  |  270 bytes  |  png  |  a7a059c2dc588b91
+daydreamer/daydreamer.apk > res/drawable-xxhdpi-v4/icon.png  |  323 bytes  |  png  |  b1970229a9cd9483
+daydreamer/daydreamer.apk > res/drawable-xxxhdpi-v4/icon.png  |  392 bytes  |  png  |  f84356108894afaf
+daydreamer/daydreamer.apk > res/drawable/icon.png  |  270 bytes  |  png  |  a7a059c2dc588b91
+daydreamer/daydreamer.apk > res/layout/download.xml  |  5 KB  |  xml  |  701046ee5b0462b4
+daydreamer/daydreamer.apk > res/layout/main.xml  |  808 bytes  |  xml  |  60123ae9873e546a
+daydreamer/daydreamer.apk > res/layout/userpasslayout.xml  |  1 KB  |  xml  |  40cf5159d72ed981
+daydreamer/daydreamer.apk > res/xml/preferences.xml  |  1 KB  |  xml  |  a4848aed645554c3
+daydreamer/daydreamer.apk > resources.arsc  |  5 KB  |  arsc  |  aff1b9d6de11a86d
+daydreamer/daydreamer.apk > lib/armeabi-v7a/libc++_shared.so  |  653 KB  |  program, armhf  |  a356ab3e2fb482c0
+daydreamer/gamedata/splash.png  |  40 KB  |  png  |  93e1a9dac51c73d6
+daydreamer/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+daydreamer/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+daydreamer/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+daydreamer/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f

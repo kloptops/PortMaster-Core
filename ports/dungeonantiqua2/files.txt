@@ -1,0 +1,262 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+dungeonantiqua2/gamedata/__PUT_HERE_dungeon-antiqua2.pyxapp  |  0 bytes  |  pyxapp  |  e3b0c44298fc1c14
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libFLAC-e0dead98.so.8.3.0  |  461 KB  |  program, aarch64  |  334b40645d450c4e
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libSDL2-2-6e5c51a6.0.so.0.2800.4  |  1.9 MB  |  program, aarch64  |  406febc77dfcbe74
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libSDL2_image-2-019d6ba9.0.so.0.2.3  |  323 KB  |  program, aarch64  |  6b2fdd1ec63c75b2
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libSDL2_mixer-2-eeca50e4.0.so.0.600.3  |  389 KB  |  program, aarch64  |  fe857ef5bd039880
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libSDL2_ttf-2-e035a276.0.so.0.2000.1  |  259 KB  |  program, aarch64  |  20d4d82018cb652a
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libasound-d768e546.so.2.0.0  |  1.2 MB  |  program, aarch64  |  704ba4e4aeb0aba4
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libattr-aed5a3b1.so.1.1.0  |  129 KB  |  program, aarch64  |  459241152b1ee0c7
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libbrotlicommon-35cadf93.so.1.0.9  |  257 KB  |  program, aarch64  |  8f0d4eef84125a0d
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libbrotlidec-2fea3617.so.1.0.9  |  194 KB  |  program, aarch64  |  d9a59a04af5476be
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libbz2-738ca772.so.1.0.6  |  129 KB  |  program, aarch64  |  786eef59cb79fa51
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libcap-47c73bce.so.2.22  |  193 KB  |  program, aarch64  |  0c55f259a3d4e2b1
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libdbus-1-10926b95.so.3.14.14  |  463 KB  |  program, aarch64  |  f6db40a3f7d0337d
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libdw-0-46ed0dd9.176.so  |  518 KB  |  program, aarch64  |  f8587ea2954cb9f3
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libelf-0-ef69846b.176.so  |  195 KB  |  program, aarch64  |  9ba1686fb1bb3aed
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libfluidsynth-eebb33cc.so.3.1.1  |  655 KB  |  program, aarch64  |  8c3c9f6b75965e69
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libfreetype-8318b8e8.so.6.18.3  |  902 KB  |  program, aarch64  |  f2095570d8229df1
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libgcrypt-c7c7aa11.so.11.8.2  |  644 KB  |  program, aarch64  |  75b00e6913788bd5
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libgomp-d22c30c5.so.1.0.0  |  268 KB  |  program, aarch64  |  053187ea2b36543b
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libgpg-error-eab9a6d4.so.0.10.0  |  129 KB  |  program, aarch64  |  e2457603c0fdb418
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libharfbuzz-20dec8a1.so.0.50100.0  |  1.2 MB  |  program, aarch64  |  d2c2114aab940254
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libjpeg-c796fec0.so.62.3.0  |  515 KB  |  program, aarch64  |  6005a29b46345bfa
+dungeonantiqua2/gamedata/aarch64/pygame.libs/liblz4-a494a897.so.1.8.3  |  131 KB  |  program, aarch64  |  705b27a5062099f4
+dungeonantiqua2/gamedata/aarch64/pygame.libs/liblzma-6bd50f17.so.5.2.2  |  260 KB  |  program, aarch64  |  2729973f5ae48aa5
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libmpg123-9e0404c4.so.0.47.0  |  388 KB  |  program, aarch64  |  dafcadeb34797997
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libogg-90c23b5e.so.0.8.5  |  130 KB  |  program, aarch64  |  c0c8cf6ed59cb676
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libopus-0912cc24.so.0.8.0  |  387 KB  |  program, aarch64  |  73751efbb5513e93
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libopusfile-37249c0e.so.0.4.5  |  194 KB  |  program, aarch64  |  f0628d38426d61d6
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libpcre-6b975b27.so.1.2.0  |  321 KB  |  program, aarch64  |  913ca30114cf96c2
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libpng16-665e6f2f.so.16.37.0  |  327 KB  |  program, aarch64  |  04ce8e40c0de7b7b
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libportmidi-139bc8ed.so.2.0.3  |  195 KB  |  program, aarch64  |  5ba377e08153ae21
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libpulse-8b6bfbf4.so.0.23.0  |  526 KB  |  program, aarch64  |  4f024752b999a401
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libpulse-simple-d169ed05.so.0.1.1  |  257 KB  |  program, aarch64  |  98c2af3b870c0bc0
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libpulsecommon-14-04b39759.2.so  |  660 KB  |  program, aarch64  |  6a0341e902409350
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libselinux-ae24b712.so.1  |  326 KB  |  program, aarch64  |  d5e25a1a6df9b107
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libsharpyuv-74e38661.so.0.0.1  |  129 KB  |  program, aarch64  |  9f56a48ecf44bcbf
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libsndfile-85e7f7a3.so.1.0.34  |  644 KB  |  program, aarch64  |  5a1712e7b3777551
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libsystemd-fc6373a9.so.0.6.0  |  324 KB  |  program, aarch64  |  624520e45118b090
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libtiff-97c4006e.so.5.8.0  |  646 KB  |  program, aarch64  |  11e9fcbc4947a657
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libvorbis-1f90140f.so.0.4.9  |  387 KB  |  program, aarch64  |  30af9b252b18fba7
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libvorbisenc-b32dc26d.so.2.0.12  |  832 KB  |  program, aarch64  |  c81377dfac231980
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libvorbisfile-9d739a79.so.3.3.8  |  194 KB  |  program, aarch64  |  ccf1b4421e6eb4d6
+dungeonantiqua2/gamedata/aarch64/pygame.libs/libwebp-ad5adca6.so.7.1.8  |  450 KB  |  program, aarch64  |  bfc9ae01b3cbaecd
+dungeonantiqua2/gamedata/aarch64/pygame/__init__.pyi  |  20 KB  |  pyi  |  8dabe5c5857b8b4c
+dungeonantiqua2/gamedata/aarch64/pygame/_camera.cpython-311-aarch64-linux-gnu.so  |  258 KB  |  program, aarch64  |  850b8555b285b043
+dungeonantiqua2/gamedata/aarch64/pygame/_common.pyi  |  1 KB  |  pyi  |  60fb839502ed3fc2
+dungeonantiqua2/gamedata/aarch64/pygame/_freetype.cpython-311-aarch64-linux-gnu.so  |  260 KB  |  program, aarch64  |  0b5c3d5fa5236151
+dungeonantiqua2/gamedata/aarch64/pygame/_sdl2/__init__.pyi  |  98 bytes  |  pyi  |  7d64763fd7a97d8c
+dungeonantiqua2/gamedata/aarch64/pygame/_sdl2/audio.cpython-311-aarch64-linux-gnu.so  |  388 KB  |  program, aarch64  |  3e4be13a8a3fe1b1
+dungeonantiqua2/gamedata/aarch64/pygame/_sdl2/audio.pyi  |  1 KB  |  pyi  |  0d1462a4beebc921
+dungeonantiqua2/gamedata/aarch64/pygame/_sdl2/controller.cpython-311-aarch64-linux-gnu.so  |  260 KB  |  program, aarch64  |  b10241b1bb61e7db
+dungeonantiqua2/gamedata/aarch64/pygame/_sdl2/controller.pyi  |  1 KB  |  pyi  |  f1667441fe621c82
+dungeonantiqua2/gamedata/aarch64/pygame/_sdl2/mixer.cpython-311-aarch64-linux-gnu.so  |  324 KB  |  program, aarch64  |  00191e2f11273842
+dungeonantiqua2/gamedata/aarch64/pygame/_sdl2/sdl2.cpython-311-aarch64-linux-gnu.so  |  195 KB  |  program, aarch64  |  209f6aa23a0ef319
+dungeonantiqua2/gamedata/aarch64/pygame/_sdl2/sdl2.pyi  |  338 bytes  |  pyi  |  9f441ad38fa0dc57
+dungeonantiqua2/gamedata/aarch64/pygame/_sdl2/touch.cpython-311-aarch64-linux-gnu.so  |  194 KB  |  program, aarch64  |  66e8e86e3c444faa
+dungeonantiqua2/gamedata/aarch64/pygame/_sdl2/touch.pyi  |  231 bytes  |  pyi  |  faf60626c482d7c1
+dungeonantiqua2/gamedata/aarch64/pygame/_sdl2/video.cpython-311-aarch64-linux-gnu.so  |  518 KB  |  program, aarch64  |  197e6e9149f963e7
+dungeonantiqua2/gamedata/aarch64/pygame/_sdl2/video.pyi  |  5 KB  |  pyi  |  d738916705452e11
+dungeonantiqua2/gamedata/aarch64/pygame/_sprite.cpython-311-aarch64-linux-gnu.so  |  585 KB  |  program, aarch64  |  5e843319af804c80
+dungeonantiqua2/gamedata/aarch64/pygame/base.cpython-311-aarch64-linux-gnu.so  |  194 KB  |  program, aarch64  |  10c1257c168a6cc8
+dungeonantiqua2/gamedata/aarch64/pygame/base.pyi  |  586 bytes  |  pyi  |  30f46aabad6491f4
+dungeonantiqua2/gamedata/aarch64/pygame/bufferproxy.cpython-311-aarch64-linux-gnu.so  |  195 KB  |  program, aarch64  |  9d74c81390c910de
+dungeonantiqua2/gamedata/aarch64/pygame/bufferproxy.pyi  |  458 bytes  |  pyi  |  ce73d394c5946db2
+dungeonantiqua2/gamedata/aarch64/pygame/camera.pyi  |  2 KB  |  pyi  |  c9e14aca57411050
+dungeonantiqua2/gamedata/aarch64/pygame/color.cpython-311-aarch64-linux-gnu.so  |  196 KB  |  program, aarch64  |  be8e0698d2f03217
+dungeonantiqua2/gamedata/aarch64/pygame/color.pyi  |  2 KB  |  pyi  |  ac14af4655c01653
+dungeonantiqua2/gamedata/aarch64/pygame/constants.cpython-311-aarch64-linux-gnu.so  |  257 KB  |  program, aarch64  |  1e3817e4ad51f4b4
+dungeonantiqua2/gamedata/aarch64/pygame/constants.pyi  |  10 KB  |  pyi  |  3ea6c854455c544f
+dungeonantiqua2/gamedata/aarch64/pygame/cursors.pyi  |  2 KB  |  pyi  |  aefa5fdf90f420f6
+dungeonantiqua2/gamedata/aarch64/pygame/display.cpython-311-aarch64-linux-gnu.so  |  196 KB  |  program, aarch64  |  9638c3113b6921f5
+dungeonantiqua2/gamedata/aarch64/pygame/display.pyi  |  2 KB  |  pyi  |  e6b0bc2724ac253b
+dungeonantiqua2/gamedata/aarch64/pygame/draw.cpython-311-aarch64-linux-gnu.so  |  195 KB  |  program, aarch64  |  db582560c384ddd5
+dungeonantiqua2/gamedata/aarch64/pygame/draw.pyi  |  2 KB  |  pyi  |  56d7183f2b11eeb0
+dungeonantiqua2/gamedata/aarch64/pygame/event.cpython-311-aarch64-linux-gnu.so  |  194 KB  |  program, aarch64  |  40b08393f34675b0
+dungeonantiqua2/gamedata/aarch64/pygame/event.pyi  |  1 KB  |  pyi  |  e2fff4936a23d912
+dungeonantiqua2/gamedata/aarch64/pygame/fastevent.pyi  |  249 bytes  |  pyi  |  dc5996b2d0ec6914
+dungeonantiqua2/gamedata/aarch64/pygame/font.cpython-311-aarch64-linux-gnu.so  |  196 KB  |  program, aarch64  |  cd5fbc0c1f939439
+dungeonantiqua2/gamedata/aarch64/pygame/font.pyi  |  2 KB  |  pyi  |  6034e390bb49502f
+dungeonantiqua2/gamedata/aarch64/pygame/freesansbold.ttf  |  96 KB  |  ttf  |  bf9251269f11e4b3
+dungeonantiqua2/gamedata/aarch64/pygame/freetype.pyi  |  3 KB  |  pyi  |  b2382e254a2f42a4
+dungeonantiqua2/gamedata/aarch64/pygame/gfxdraw.cpython-311-aarch64-linux-gnu.so  |  194 KB  |  program, aarch64  |  71710cbe299e9119
+dungeonantiqua2/gamedata/aarch64/pygame/gfxdraw.pyi  |  2 KB  |  pyi  |  19b1d052ea8e7490
+dungeonantiqua2/gamedata/aarch64/pygame/image.cpython-311-aarch64-linux-gnu.so  |  194 KB  |  program, aarch64  |  f12b0ffe72e9531e
+dungeonantiqua2/gamedata/aarch64/pygame/image.pyi  |  2 KB  |  pyi  |  e5b09308e4c9e5ac
+dungeonantiqua2/gamedata/aarch64/pygame/imageext.cpython-311-aarch64-linux-gnu.so  |  195 KB  |  program, aarch64  |  2715f5ffa0f08105
+dungeonantiqua2/gamedata/aarch64/pygame/joystick.cpython-311-aarch64-linux-gnu.so  |  195 KB  |  program, aarch64  |  cebd0586217da8fd
+dungeonantiqua2/gamedata/aarch64/pygame/joystick.pyi  |  1 KB  |  pyi  |  2ebd03884b898dbb
+dungeonantiqua2/gamedata/aarch64/pygame/key.cpython-311-aarch64-linux-gnu.so  |  195 KB  |  program, aarch64  |  69bd53ed66d57e54
+dungeonantiqua2/gamedata/aarch64/pygame/key.pyi  |  562 bytes  |  pyi  |  ec48b8499dedb963
+dungeonantiqua2/gamedata/aarch64/pygame/locals.pyi  |  10 KB  |  pyi  |  7cb5954adadac932
+dungeonantiqua2/gamedata/aarch64/pygame/mask.cpython-311-aarch64-linux-gnu.so  |  194 KB  |  program, aarch64  |  c84bad0199106c36
+dungeonantiqua2/gamedata/aarch64/pygame/mask.pyi  |  2 KB  |  pyi  |  6c1c527af634b5e0
+dungeonantiqua2/gamedata/aarch64/pygame/math.cpython-311-aarch64-linux-gnu.so  |  258 KB  |  program, aarch64  |  133296b4889f36ba
+dungeonantiqua2/gamedata/aarch64/pygame/math.pyi  |  11 KB  |  pyi  |  72b5b9c1917530a9
+dungeonantiqua2/gamedata/aarch64/pygame/midi.pyi  |  2 KB  |  pyi  |  2e53cf9e75f21dd9
+dungeonantiqua2/gamedata/aarch64/pygame/mixer.cpython-311-aarch64-linux-gnu.so  |  195 KB  |  program, aarch64  |  c49991f6ce88383a
+dungeonantiqua2/gamedata/aarch64/pygame/mixer.pyi  |  3 KB  |  pyi  |  1ee3decac93babbf
+dungeonantiqua2/gamedata/aarch64/pygame/mixer_music.cpython-311-aarch64-linux-gnu.so  |  194 KB  |  program, aarch64  |  df2c5a48ed974a41
+dungeonantiqua2/gamedata/aarch64/pygame/mixer_music.pyi  |  691 bytes  |  pyi  |  80c925736de0f9b0
+dungeonantiqua2/gamedata/aarch64/pygame/mouse.cpython-311-aarch64-linux-gnu.so  |  195 KB  |  program, aarch64  |  93feff2585c8604c
+dungeonantiqua2/gamedata/aarch64/pygame/mouse.pyi  |  1 KB  |  pyi  |  6bd63f52da4784c5
+dungeonantiqua2/gamedata/aarch64/pygame/newbuffer.cpython-311-aarch64-linux-gnu.so  |  195 KB  |  program, aarch64  |  6a3d567456242e79
+dungeonantiqua2/gamedata/aarch64/pygame/pixelarray.cpython-311-aarch64-linux-gnu.so  |  196 KB  |  program, aarch64  |  3873cec11a2979d8
+dungeonantiqua2/gamedata/aarch64/pygame/pixelarray.pyi  |  1 KB  |  pyi  |  f1b0ef21da3d40f0
+dungeonantiqua2/gamedata/aarch64/pygame/pixelcopy.cpython-311-aarch64-linux-gnu.so  |  195 KB  |  program, aarch64  |  c8522c65c1890202
+dungeonantiqua2/gamedata/aarch64/pygame/pixelcopy.pyi  |  534 bytes  |  pyi  |  f4fe9ce25ff5eaa0
+dungeonantiqua2/gamedata/aarch64/pygame/py.typed  |  0 bytes  |  typed  |  e3b0c44298fc1c14
+dungeonantiqua2/gamedata/aarch64/pygame/pygame.ico  |  142 KB  |  ico  |  3c117d730d026bd4
+dungeonantiqua2/gamedata/aarch64/pygame/pygame_icon.bmp  |  630 bytes  |  bmp  |  4f09dbcbc9efe073
+dungeonantiqua2/gamedata/aarch64/pygame/pygame_icon.icns  |  258 KB  |  icns  |  e23c00a3d56d3214
+dungeonantiqua2/gamedata/aarch64/pygame/pygame_icon_mac.bmp  |  256 KB  |  bmp  |  42b02cde4105eafe
+dungeonantiqua2/gamedata/aarch64/pygame/pypm.cpython-311-aarch64-linux-gnu.so  |  259 KB  |  program, aarch64  |  ba89b4c88a0e3da9
+dungeonantiqua2/gamedata/aarch64/pygame/rect.cpython-311-aarch64-linux-gnu.so  |  196 KB  |  program, aarch64  |  986686a855d890ce
+dungeonantiqua2/gamedata/aarch64/pygame/rect.pyi  |  7 KB  |  pyi  |  80e2024461977338
+dungeonantiqua2/gamedata/aarch64/pygame/rwobject.cpython-311-aarch64-linux-gnu.so  |  194 KB  |  program, aarch64  |  f311b43d5b29e133
+dungeonantiqua2/gamedata/aarch64/pygame/rwobject.pyi  |  544 bytes  |  pyi  |  ee98cc71257c7628
+dungeonantiqua2/gamedata/aarch64/pygame/scrap.cpython-311-aarch64-linux-gnu.so  |  194 KB  |  program, aarch64  |  93c63c076d34adf2
+dungeonantiqua2/gamedata/aarch64/pygame/scrap.pyi  |  366 bytes  |  pyi  |  c446deecfd563529
+dungeonantiqua2/gamedata/aarch64/pygame/sndarray.pyi  |  337 bytes  |  pyi  |  fa45260928612926
+dungeonantiqua2/gamedata/aarch64/pygame/sprite.pyi  |  10 KB  |  pyi  |  33a57ae10b8775f2
+dungeonantiqua2/gamedata/aarch64/pygame/surface.cpython-311-aarch64-linux-gnu.so  |  387 KB  |  program, aarch64  |  318b8bb1e4e35edf
+dungeonantiqua2/gamedata/aarch64/pygame/surface.pyi  |  5 KB  |  pyi  |  98ac9db8e80e81e9
+dungeonantiqua2/gamedata/aarch64/pygame/surfarray.pyi  |  1 KB  |  pyi  |  838c3c91e3c61191
+dungeonantiqua2/gamedata/aarch64/pygame/surflock.cpython-311-aarch64-linux-gnu.so  |  194 KB  |  program, aarch64  |  badec00d6676ee74
+dungeonantiqua2/gamedata/aarch64/pygame/surflock.pyi  |  122 bytes  |  pyi  |  a7a1c57a34ef1f0d
+dungeonantiqua2/gamedata/aarch64/pygame/time.cpython-311-aarch64-linux-gnu.so  |  195 KB  |  program, aarch64  |  f993153264dcb974
+dungeonantiqua2/gamedata/aarch64/pygame/time.pyi  |  501 bytes  |  pyi  |  d1d5265508f1c328
+dungeonantiqua2/gamedata/aarch64/pygame/transform.cpython-311-aarch64-linux-gnu.so  |  194 KB  |  program, aarch64  |  e2a615e95d743afb
+dungeonantiqua2/gamedata/aarch64/pygame/transform.pyi  |  2 KB  |  pyi  |  12c8c804fef4ea1b
+dungeonantiqua2/gamedata/aarch64/pygame/version.pyi  |  600 bytes  |  pyi  |  36f994e3af785b04
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libFLAC-c5c6b3bc.so.8.3.0  |  427 KB  |  program, x86_64  |  4c359cdc77682ecf
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libSDL2-2-1667c208.0.so.0.2800.4  |  2.0 MB  |  program, x86_64  |  49925cf2efc6136a
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libSDL2_image-2-6bbdaa8d.0.so.0.2.3  |  151 KB  |  program, x86_64  |  70a41c9fb0864e76
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libSDL2_mixer-2-673d03d7.0.so.0.600.3  |  185 KB  |  program, x86_64  |  a19eefb994b61d01
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libSDL2_ttf-2-e6bdbc24.0.so.0.2000.1  |  83 KB  |  program, x86_64  |  c8cc283003bd5fd6
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libasound-d80805e8.so.2.0.0  |  1.1 MB  |  program, x86_64  |  8804c252623fcd35
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libattr-4f2a9577.so.1.1.0  |  21 KB  |  program, x86_64  |  52d91d8d84d8334f
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libbrotlicommon-f54d67a1.so.1.0.9  |  137 KB  |  program, x86_64  |  c3613fbf1f17c06b
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libbrotlidec-ffc423df.so.1.0.9  |  57 KB  |  program, x86_64  |  4ba03483cd7399af
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libbz2-a273e504.so.1.0.6  |  69 KB  |  program, x86_64  |  2acee2df9bb0831e
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libcap-79733b59.so.2.22  |  25 KB  |  program, x86_64  |  4901da1cef9a6e45
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libdbus-1-5d678da9.so.3.14.14  |  363 KB  |  program, x86_64  |  2702071cfa49a76b
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libdw-0-780627ce.176.so  |  358 KB  |  program, x86_64  |  2bd0f67477a89206
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libelf-0-3d9de92a.176.so  |  103 KB  |  program, x86_64  |  8e41c0bb47522bec
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libfluidsynth-3137fad6.so.3.1.1  |  515 KB  |  program, x86_64  |  601795c6525e54f7
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libfreetype-402bc0e3.so.6.18.3  |  758 KB  |  program, x86_64  |  b359ba12328950bd
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libgcrypt-18957bae.so.11.8.2  |  536 KB  |  program, x86_64  |  87661e20556fb1bd
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libgomp-a34b3233.so.1.0.0  |  164 KB  |  program, x86_64  |  3a7eaece7231911b
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libgpg-error-3f09c3c7.so.0.10.0  |  21 KB  |  program, x86_64  |  5a23e34fa98f2413
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libharfbuzz-f991c6ff.so.0.50100.0  |  1.1 MB  |  program, x86_64  |  7dad7e07f2ef3ee6
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libjpeg-4617cdcb.so.62.3.0  |  683 KB  |  program, x86_64  |  7fa1b5624d3ccfb9
+dungeonantiqua2/gamedata/x86_64/pygame.libs/liblz4-af1653fb.so.1.8.3  |  67 KB  |  program, x86_64  |  690a86d96100651e
+dungeonantiqua2/gamedata/x86_64/pygame.libs/liblzma-004595ca.so.5.2.2  |  160 KB  |  program, x86_64  |  f105629aa48d0362
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libmpg123-fad61782.so.0.47.0  |  372 KB  |  program, x86_64  |  283d66c558749013
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libogg-3f4a1572.so.0.8.5  |  42 KB  |  program, x86_64  |  14ab82677179d01a
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libopus-56ba99ed.so.0.8.0  |  363 KB  |  program, x86_64  |  a3d2ea3f95a028e8
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libopusfile-df4005ff.so.0.4.5  |  58 KB  |  program, x86_64  |  0f3048cbd2e2fa3b
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libpcre-9513aab5.so.1.2.0  |  397 KB  |  program, x86_64  |  02eda850e0493165
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libpng16-bb793e21.so.16.37.0  |  215 KB  |  program, x86_64  |  6eada2ab228080ff
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libportmidi-6df3607d.so.2.0.3  |  51 KB  |  program, x86_64  |  b54a294651440f98
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libpulse-5b5d1e90.so.0.23.0  |  382 KB  |  program, x86_64  |  e7ebf9b21adc0cc7
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libpulse-simple-4ba3beb5.so.0.1.1  |  33 KB  |  program, x86_64  |  f2237c573ec96204
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libpulsecommon-14-80414fd3.2.so  |  556 KB  |  program, x86_64  |  8b20947b168afdfa
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libselinux-0922c95c.so.1  |  174 KB  |  program, x86_64  |  d4fa8e7fb3add960
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libsharpyuv-5ed6246f.so.0.0.1  |  25 KB  |  program, x86_64  |  4e134958ac5446a1
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libsndfile-2f719936.so.1.0.34  |  512 KB  |  program, x86_64  |  5debe74ef0ed9e9d
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libsystemd-7fd64813.so.0.6.0  |  213 KB  |  program, x86_64  |  576e8268bc00f047
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libtiff-23a934bd.so.5.8.0  |  530 KB  |  program, x86_64  |  c0180c715dd67b6c
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libvorbis-ac399090.so.0.4.9  |  235 KB  |  program, x86_64  |  907e4eb0a06a1284
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libvorbisenc-bb396c4a.so.2.0.12  |  692 KB  |  program, x86_64  |  401502f60c346b20
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libvorbisfile-8aced0b7.so.3.3.8  |  50 KB  |  program, x86_64  |  d2f44e7fb77975cc
+dungeonantiqua2/gamedata/x86_64/pygame.libs/libwebp-3bee5bfa.so.7.1.8  |  430 KB  |  program, x86_64  |  d4bf5a312b6cd6da
+dungeonantiqua2/gamedata/x86_64/pygame/__init__.pyi  |  20 KB  |  pyi  |  8dabe5c5857b8b4c
+dungeonantiqua2/gamedata/x86_64/pygame/_camera.cpython-311-x86_64-linux-gnu.so  |  134 KB  |  program, x86_64  |  ddf5fca492166105
+dungeonantiqua2/gamedata/x86_64/pygame/_common.pyi  |  1 KB  |  pyi  |  60fb839502ed3fc2
+dungeonantiqua2/gamedata/x86_64/pygame/_freetype.cpython-311-x86_64-linux-gnu.so  |  132 KB  |  program, x86_64  |  1533d20613471c6e
+dungeonantiqua2/gamedata/x86_64/pygame/_sdl2/__init__.pyi  |  98 bytes  |  pyi  |  7d64763fd7a97d8c
+dungeonantiqua2/gamedata/x86_64/pygame/_sdl2/audio.cpython-311-x86_64-linux-gnu.so  |  288 KB  |  program, x86_64  |  c9624e3d0a710683
+dungeonantiqua2/gamedata/x86_64/pygame/_sdl2/audio.pyi  |  1 KB  |  pyi  |  0d1462a4beebc921
+dungeonantiqua2/gamedata/x86_64/pygame/_sdl2/controller.cpython-311-x86_64-linux-gnu.so  |  176 KB  |  program, x86_64  |  8abe466a61400bcd
+dungeonantiqua2/gamedata/x86_64/pygame/_sdl2/controller.pyi  |  1 KB  |  pyi  |  f1667441fe621c82
+dungeonantiqua2/gamedata/x86_64/pygame/_sdl2/mixer.cpython-311-x86_64-linux-gnu.so  |  256 KB  |  program, x86_64  |  75bd23f32b9ad691
+dungeonantiqua2/gamedata/x86_64/pygame/_sdl2/sdl2.cpython-311-x86_64-linux-gnu.so  |  75 KB  |  program, x86_64  |  4d77232548e0f46c
+dungeonantiqua2/gamedata/x86_64/pygame/_sdl2/sdl2.pyi  |  338 bytes  |  pyi  |  9f441ad38fa0dc57
+dungeonantiqua2/gamedata/x86_64/pygame/_sdl2/touch.cpython-311-x86_64-linux-gnu.so  |  26 KB  |  program, x86_64  |  9e2ca2c28e9cd24e
+dungeonantiqua2/gamedata/x86_64/pygame/_sdl2/touch.pyi  |  231 bytes  |  pyi  |  faf60626c482d7c1
+dungeonantiqua2/gamedata/x86_64/pygame/_sdl2/video.cpython-311-x86_64-linux-gnu.so  |  378 KB  |  program, x86_64  |  0fa4624ef36f0781
+dungeonantiqua2/gamedata/x86_64/pygame/_sdl2/video.pyi  |  5 KB  |  pyi  |  d738916705452e11
+dungeonantiqua2/gamedata/x86_64/pygame/_sprite.cpython-311-x86_64-linux-gnu.so  |  513 KB  |  program, x86_64  |  ed6afa9f3c651ecd
+dungeonantiqua2/gamedata/x86_64/pygame/base.cpython-311-x86_64-linux-gnu.so  |  50 KB  |  program, x86_64  |  a5aecfc5f3d6aad6
+dungeonantiqua2/gamedata/x86_64/pygame/base.pyi  |  586 bytes  |  pyi  |  30f46aabad6491f4
+dungeonantiqua2/gamedata/x86_64/pygame/bufferproxy.cpython-311-x86_64-linux-gnu.so  |  35 KB  |  program, x86_64  |  d04f1ed2cce0aaf2
+dungeonantiqua2/gamedata/x86_64/pygame/bufferproxy.pyi  |  458 bytes  |  pyi  |  ce73d394c5946db2
+dungeonantiqua2/gamedata/x86_64/pygame/camera.pyi  |  2 KB  |  pyi  |  c9e14aca57411050
+dungeonantiqua2/gamedata/x86_64/pygame/color.cpython-311-x86_64-linux-gnu.so  |  56 KB  |  program, x86_64  |  e7b3faecbe76673c
+dungeonantiqua2/gamedata/x86_64/pygame/color.pyi  |  2 KB  |  pyi  |  ac14af4655c01653
+dungeonantiqua2/gamedata/x86_64/pygame/constants.cpython-311-x86_64-linux-gnu.so  |  69 KB  |  program, x86_64  |  de462e3a3713d8a7
+dungeonantiqua2/gamedata/x86_64/pygame/constants.pyi  |  10 KB  |  pyi  |  3ea6c854455c544f
+dungeonantiqua2/gamedata/x86_64/pygame/cursors.pyi  |  2 KB  |  pyi  |  aefa5fdf90f420f6
+dungeonantiqua2/gamedata/x86_64/pygame/display.cpython-311-x86_64-linux-gnu.so  |  76 KB  |  program, x86_64  |  35a1090a5e9002e7
+dungeonantiqua2/gamedata/x86_64/pygame/display.pyi  |  2 KB  |  pyi  |  e6b0bc2724ac253b
+dungeonantiqua2/gamedata/x86_64/pygame/draw.cpython-311-x86_64-linux-gnu.so  |  71 KB  |  program, x86_64  |  c532209472c3c5bc
+dungeonantiqua2/gamedata/x86_64/pygame/draw.pyi  |  2 KB  |  pyi  |  56d7183f2b11eeb0
+dungeonantiqua2/gamedata/x86_64/pygame/event.cpython-311-x86_64-linux-gnu.so  |  74 KB  |  program, x86_64  |  1ff584bfc164ffd8
+dungeonantiqua2/gamedata/x86_64/pygame/event.pyi  |  1 KB  |  pyi  |  e2fff4936a23d912
+dungeonantiqua2/gamedata/x86_64/pygame/fastevent.pyi  |  249 bytes  |  pyi  |  dc5996b2d0ec6914
+dungeonantiqua2/gamedata/x86_64/pygame/font.cpython-311-x86_64-linux-gnu.so  |  48 KB  |  program, x86_64  |  7afd6542a000c971
+dungeonantiqua2/gamedata/x86_64/pygame/font.pyi  |  2 KB  |  pyi  |  6034e390bb49502f
+dungeonantiqua2/gamedata/x86_64/pygame/freesansbold.ttf  |  96 KB  |  ttf  |  bf9251269f11e4b3
+dungeonantiqua2/gamedata/x86_64/pygame/freetype.pyi  |  3 KB  |  pyi  |  b2382e254a2f42a4
+dungeonantiqua2/gamedata/x86_64/pygame/gfxdraw.cpython-311-x86_64-linux-gnu.so  |  90 KB  |  program, x86_64  |  477e47ba60076adf
+dungeonantiqua2/gamedata/x86_64/pygame/gfxdraw.pyi  |  2 KB  |  pyi  |  19b1d052ea8e7490
+dungeonantiqua2/gamedata/x86_64/pygame/image.cpython-311-x86_64-linux-gnu.so  |  50 KB  |  program, x86_64  |  a7caad3ba093faed
+dungeonantiqua2/gamedata/x86_64/pygame/image.pyi  |  2 KB  |  pyi  |  e5b09308e4c9e5ac
+dungeonantiqua2/gamedata/x86_64/pygame/imageext.cpython-311-x86_64-linux-gnu.so  |  35 KB  |  program, x86_64  |  5d1d34efbef8d56b
+dungeonantiqua2/gamedata/x86_64/pygame/joystick.cpython-311-x86_64-linux-gnu.so  |  39 KB  |  program, x86_64  |  3041ece9cfd61f99
+dungeonantiqua2/gamedata/x86_64/pygame/joystick.pyi  |  1 KB  |  pyi  |  2ebd03884b898dbb
+dungeonantiqua2/gamedata/x86_64/pygame/key.cpython-311-x86_64-linux-gnu.so  |  39 KB  |  program, x86_64  |  ae76400c633cff68
+dungeonantiqua2/gamedata/x86_64/pygame/key.pyi  |  562 bytes  |  pyi  |  ec48b8499dedb963
+dungeonantiqua2/gamedata/x86_64/pygame/locals.pyi  |  10 KB  |  pyi  |  7cb5954adadac932
+dungeonantiqua2/gamedata/x86_64/pygame/mask.cpython-311-x86_64-linux-gnu.so  |  86 KB  |  program, x86_64  |  59bb9e101f418ffc
+dungeonantiqua2/gamedata/x86_64/pygame/mask.pyi  |  2 KB  |  pyi  |  6c1c527af634b5e0
+dungeonantiqua2/gamedata/x86_64/pygame/math.cpython-311-x86_64-linux-gnu.so  |  118 KB  |  program, x86_64  |  9e6d1e42fd9072f1
+dungeonantiqua2/gamedata/x86_64/pygame/math.pyi  |  11 KB  |  pyi  |  72b5b9c1917530a9
+dungeonantiqua2/gamedata/x86_64/pygame/midi.pyi  |  2 KB  |  pyi  |  2e53cf9e75f21dd9
+dungeonantiqua2/gamedata/x86_64/pygame/mixer.cpython-311-x86_64-linux-gnu.so  |  67 KB  |  program, x86_64  |  fbc16834ac01c109
+dungeonantiqua2/gamedata/x86_64/pygame/mixer.pyi  |  3 KB  |  pyi  |  1ee3decac93babbf
+dungeonantiqua2/gamedata/x86_64/pygame/mixer_music.cpython-311-x86_64-linux-gnu.so  |  38 KB  |  program, x86_64  |  c6c5070c0ac16e39
+dungeonantiqua2/gamedata/x86_64/pygame/mixer_music.pyi  |  691 bytes  |  pyi  |  80c925736de0f9b0
+dungeonantiqua2/gamedata/x86_64/pygame/mouse.cpython-311-x86_64-linux-gnu.so  |  35 KB  |  program, x86_64  |  94b266793221be57
+dungeonantiqua2/gamedata/x86_64/pygame/mouse.pyi  |  1 KB  |  pyi  |  6bd63f52da4784c5
+dungeonantiqua2/gamedata/x86_64/pygame/newbuffer.cpython-311-x86_64-linux-gnu.so  |  39 KB  |  program, x86_64  |  405e189287a17f01
+dungeonantiqua2/gamedata/x86_64/pygame/pixelarray.cpython-311-x86_64-linux-gnu.so  |  72 KB  |  program, x86_64  |  bbbadf3e8458fc9e
+dungeonantiqua2/gamedata/x86_64/pygame/pixelarray.pyi  |  1 KB  |  pyi  |  f1b0ef21da3d40f0
+dungeonantiqua2/gamedata/x86_64/pygame/pixelcopy.cpython-311-x86_64-linux-gnu.so  |  51 KB  |  program, x86_64  |  245c1886277a60cc
+dungeonantiqua2/gamedata/x86_64/pygame/pixelcopy.pyi  |  534 bytes  |  pyi  |  f4fe9ce25ff5eaa0
+dungeonantiqua2/gamedata/x86_64/pygame/py.typed  |  0 bytes  |  typed  |  e3b0c44298fc1c14
+dungeonantiqua2/gamedata/x86_64/pygame/pygame.ico  |  142 KB  |  ico  |  3c117d730d026bd4
+dungeonantiqua2/gamedata/x86_64/pygame/pygame_icon.bmp  |  630 bytes  |  bmp  |  4f09dbcbc9efe073
+dungeonantiqua2/gamedata/x86_64/pygame/pygame_icon.icns  |  258 KB  |  icns  |  e23c00a3d56d3214
+dungeonantiqua2/gamedata/x86_64/pygame/pygame_icon_mac.bmp  |  256 KB  |  bmp  |  42b02cde4105eafe
+dungeonantiqua2/gamedata/x86_64/pygame/pypm.cpython-311-x86_64-linux-gnu.so  |  171 KB  |  program, x86_64  |  0e8853f75894ed2a
+dungeonantiqua2/gamedata/x86_64/pygame/rect.cpython-311-x86_64-linux-gnu.so  |  72 KB  |  program, x86_64  |  75d6a2989e569d28
+dungeonantiqua2/gamedata/x86_64/pygame/rect.pyi  |  7 KB  |  pyi  |  80e2024461977338
+dungeonantiqua2/gamedata/x86_64/pygame/rwobject.cpython-311-x86_64-linux-gnu.so  |  34 KB  |  program, x86_64  |  094820b424a12345
+dungeonantiqua2/gamedata/x86_64/pygame/rwobject.pyi  |  544 bytes  |  pyi  |  ee98cc71257c7628
+dungeonantiqua2/gamedata/x86_64/pygame/scrap.cpython-311-x86_64-linux-gnu.so  |  30 KB  |  program, x86_64  |  de42b1cc5be1d8e5
+dungeonantiqua2/gamedata/x86_64/pygame/scrap.pyi  |  366 bytes  |  pyi  |  c446deecfd563529
+dungeonantiqua2/gamedata/x86_64/pygame/sndarray.pyi  |  337 bytes  |  pyi  |  fa45260928612926
+dungeonantiqua2/gamedata/x86_64/pygame/sprite.pyi  |  10 KB  |  pyi  |  33a57ae10b8775f2
+dungeonantiqua2/gamedata/x86_64/pygame/surface.cpython-311-x86_64-linux-gnu.so  |  287 KB  |  program, x86_64  |  1e8a01121e1c78e3
+dungeonantiqua2/gamedata/x86_64/pygame/surface.pyi  |  5 KB  |  pyi  |  98ac9db8e80e81e9
+dungeonantiqua2/gamedata/x86_64/pygame/surfarray.pyi  |  1 KB  |  pyi  |  838c3c91e3c61191
+dungeonantiqua2/gamedata/x86_64/pygame/surflock.cpython-311-x86_64-linux-gnu.so  |  26 KB  |  program, x86_64  |  d1bae5161145e210
+dungeonantiqua2/gamedata/x86_64/pygame/surflock.pyi  |  122 bytes  |  pyi  |  a7a1c57a34ef1f0d
+dungeonantiqua2/gamedata/x86_64/pygame/time.cpython-311-x86_64-linux-gnu.so  |  35 KB  |  program, x86_64  |  23f75fe2a1336304
+dungeonantiqua2/gamedata/x86_64/pygame/time.pyi  |  501 bytes  |  pyi  |  d1d5265508f1c328
+dungeonantiqua2/gamedata/x86_64/pygame/transform.cpython-311-x86_64-linux-gnu.so  |  94 KB  |  program, x86_64  |  c2e09c06b525eddd
+dungeonantiqua2/gamedata/x86_64/pygame/transform.pyi  |  2 KB  |  pyi  |  12c8c804fef4ea1b
+dungeonantiqua2/gamedata/x86_64/pygame/version.pyi  |  600 bytes  |  pyi  |  36f994e3af785b04

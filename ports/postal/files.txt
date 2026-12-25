@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+postal/licenses/GPL-2.0  |  18 KB  |  0  |  db296f2f7f35bca3
+postal/postal1.aarch64  |  1.9 MB  |  program, aarch64  |  f49bb00854fde3fd

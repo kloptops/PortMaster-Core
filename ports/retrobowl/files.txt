@@ -1,0 +1,12 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+retrobowl/gamecontrollerdb_swapped.txt  |  567 KB  |  txt  |  2d18fc9ed3b11742
+retrobowl/gmloadernext.aarch64  |  1.1 MB  |  program, aarch64  |  224c6e2da0924406
+retrobowl/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+retrobowl/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+retrobowl/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+retrobowl/license/Retro-Bowl.LISCENSE  |  300 bytes  |  liscense  |  a250b8c61fce22ed
+retrobowl/license/bionic.LICENSE  |  11 KB  |  license  |  51c76f796b6f621d
+retrobowl/license/gmloader-next-fork.LICENSE  |  17 KB  |  license  |  5d05a329bdd65bc1
+retrobowl/license/gmloader-next.LICENSE  |  17 KB  |  license  |  5d05a329bdd65bc1
+retrobowl/splash.png  |  2 KB  |  png  |  294a34f2a8950c82
+retrobowl/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

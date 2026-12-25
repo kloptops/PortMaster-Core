@@ -1,0 +1,16 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+pingo/gamedata/default/Pingo.sav  |  2 KB  |  sav  |  b3b9849946f87b74
+pingo/gamedata/splash.png  |  44 KB  |  png  |  8f28261c4993c172
+pingo/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+pingo/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+pingo/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+pingo/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+pingo/pingo.apk  |  40.3 MB  |  archive of 552 files  |  920ce64296ee8091
+pingo/pingo.apk > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  1d3551513b78695a
+pingo/pingo.apk > lib/arm64-v8a/libyoyo.so  |  5.9 MB  |  program, aarch64  |  8aa7a48cf3e2ac2a
+pingo/pingo.apk > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  27e29db36ef5010c
+pingo/pingo.apk > lib/armeabi-v7a/libyoyo.so  |  5.3 MB  |  program, armhf  |  bfc1d8f11580e6ae
+pingo/pingo.apk > lib/x86/libc++_shared.so  |  1.0 MB  |  program, x86  |  13a43027e170745b
+pingo/pingo.apk > lib/x86/libyoyo.so  |  5.9 MB  |  program, x86  |  958ed2dd5d80b72d
+pingo/pingo.apk > lib/x86_64/libc++_shared.so  |  1.1 MB  |  program, x86_64  |  b8623f3ca279671f
+pingo/pingo.apk > lib/x86_64/libyoyo.so  |  6.1 MB  |  program, x86_64  |  588f26c995414974

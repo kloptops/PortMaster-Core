@@ -1,0 +1,7 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+evilegg/tools/lib/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+evilegg/tools/oggdec  |  18 KB  |  program, aarch64  |  ede5c9be81eef6c6
+evilegg/tools/oggenc  |  72 KB  |  program, aarch64  |  77451fde8dd8f7b3
+evilegg/tools/patch/evilegg.patch  |  128 KB  |  patch  |  19ac71e7fddf451b
+evilegg/tools/patch/online.patch  |  129 KB  |  patch  |  8bd07176a6e19690
+evilegg/tools/patch/patch  |  182 KB  |  program, aarch64  |  6cd2bb8a5ea2c6ab

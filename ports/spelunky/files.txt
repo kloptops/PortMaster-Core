@@ -1,0 +1,94 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+spelunky/gmloadernext.aarch64  |  879 KB  |  program, aarch64  |  697bb574e605cdf6
+spelunky/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+spelunky/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+spelunky/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+spelunky/lib/armeabi-v7a/libc++_shared.so  |  4.4 MB  |  Android program, armhf  |  fddd7e9c8363b412
+spelunky/lib/armeabi-v7a/libcompiler_rt.so  |  44 KB  |  Android program, armhf  |  314b10937bcc5fca
+spelunky/lib/armeabi-v7a/libm.so  |  134 KB  |  Android program, armhf  |  b3dd7ee7173e3bf7
+spelunky/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+spelunky/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+spelunky/lib/libzip.so.5  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+spelunky/spelunky.port  |  22.1 MB  |  archive of 81 files  |  ec32a3d801e4fab7
+spelunky/spelunky.port > assets/game.droid  |  9.3 MB  |  droid  |  a8a6126fb6d94d04
+spelunky/spelunky.port > assets/locale/fonts/7-12-serif/font/7-12-serif.ttf  |  1.4 MB  |  ttf  |  23ca8d72426f5032
+spelunky/spelunky.port > assets/locale/fonts/7-12-serif/font/license.txt  |  225 bytes  |  txt  |  a8ad4846492cab3a
+spelunky/spelunky.port > assets/locale/fonts/7-12-serif/font/readme.txt  |  671 bytes  |  txt  |  039c9622ab515594
+spelunky/spelunky.port > assets/locale/fonts/7-12-serif/font.json  |  99 bytes  |  json  |  7167f8d9299f0ce8
+spelunky/spelunky.port > assets/locale/fonts/7x7-monopixel/font/7x7-monopixel.ttf  |  803 KB  |  ttf  |  a9362d375ea01b92
+spelunky/spelunky.port > assets/locale/fonts/7x7-monopixel/font/license.txt  |  227 bytes  |  txt  |  966077c6321d01cf
+spelunky/spelunky.port > assets/locale/fonts/7x7-monopixel/font/readme.txt  |  667 bytes  |  txt  |  e10f30ddcd68eb24
+spelunky/spelunky.port > assets/locale/fonts/7x7-monopixel/font.json  |  97 bytes  |  json  |  37cafae4a7e679cc
+spelunky/spelunky.port > assets/locale/fonts/fs-monopixel-regular/font/fs-monopixel-regular.ttf  |  701 KB  |  ttf  |  8b253ab22acbb472
+spelunky/spelunky.port > assets/locale/fonts/fs-monopixel-regular/font/license.txt  |  8 KB  |  txt  |  272df398ebafc592
+spelunky/spelunky.port > assets/locale/fonts/fs-monopixel-regular/font/readme.txt  |  680 bytes  |  txt  |  76fbfa0c3d30819a
+spelunky/spelunky.port > assets/locale/fonts/fs-monopixel-regular/font.json  |  99 bytes  |  json  |  ff2ff1042c193225
+spelunky/spelunky.port > assets/locale/fonts.json  |  33 bytes  |  json  |  d3a726b663936e05
+spelunky/spelunky.port > assets/locale/locales/en/charset/charset  |  60 bytes  |  data  |  974099f288b2af01
+spelunky/spelunky.port > assets/locale/locales/en/charset/charset.png  |  1 KB  |  png  |  ac3b3d0f07ed9080
+spelunky/spelunky.port > assets/locale/locales/en/charset/charset_small.png  |  1 KB  |  png  |  8b3a4f5622e16d57
+spelunky/spelunky.port > assets/locale/locales/en/font.json  |  129 bytes  |  json  |  cc9732b6253a4b7f
+spelunky/spelunky.port > assets/locale/locales/en/images/level13_sign.png  |  418 bytes  |  png  |  6de06ef9dfa86ede
+spelunky/spelunky.port > assets/locale/locales/en/images/level5_sign.png  |  418 bytes  |  png  |  45ae3797aba86d11
+spelunky/spelunky.port > assets/locale/locales/en/images/level9_sign.png  |  414 bytes  |  png  |  bc9f9847c37cd8bf
+spelunky/spelunky.port > assets/locale/locales/en/images/quit_sign.png  |  305 bytes  |  png  |  01f1210e2b669aca
+spelunky/spelunky.port > assets/locale/locales/en/images/reset_sign.png  |  368 bytes  |  png  |  49f5b1d39f501f01
+spelunky/spelunky.port > assets/locale/locales/en/images/scores_sign.png  |  451 bytes  |  png  |  ed2671780d450757
+spelunky/spelunky.port > assets/locale/locales/en/images/start_sign.png  |  416 bytes  |  png  |  9d9b27cd9d7c9764
+spelunky/spelunky.port > assets/locale/locales/en/images/tutorial_sign.png  |  251 bytes  |  png  |  f4fbdb56c75f6aba
+spelunky/spelunky.port > assets/locale/locales/en/text.json  |  17 KB  |  json  |  9c827667133c75fb
+spelunky/spelunky.port > assets/locale/locales/eo/charset/charset  |  72 bytes  |  data  |  c14edf67db7167ca
+spelunky/spelunky.port > assets/locale/locales/eo/charset/charset.png  |  3 KB  |  png  |  755f270658d1db10
+spelunky/spelunky.port > assets/locale/locales/eo/charset/charset_small.png  |  2 KB  |  png  |  6816f62755c1e125
+spelunky/spelunky.port > assets/locale/locales/eo/images/level13_sign.png  |  1 KB  |  png  |  f78e692f05fd9e6c
+spelunky/spelunky.port > assets/locale/locales/eo/images/level5_sign.png  |  1 KB  |  png  |  4e4968387256589b
+spelunky/spelunky.port > assets/locale/locales/eo/images/level9_sign.png  |  1 KB  |  png  |  8b2a0a8b018f1754
+spelunky/spelunky.port > assets/locale/locales/eo/images/quit_sign.png  |  967 bytes  |  png  |  0c37c6848b327768
+spelunky/spelunky.port > assets/locale/locales/eo/images/reset_sign.png  |  954 bytes  |  png  |  b952e63996528d52
+spelunky/spelunky.port > assets/locale/locales/eo/images/scores_sign.png  |  1 KB  |  png  |  6304e05b07f5beeb
+spelunky/spelunky.port > assets/locale/locales/eo/images/start_sign.png  |  1 KB  |  png  |  19cd6f69dc52e58f
+spelunky/spelunky.port > assets/locale/locales/eo/images/tutorial_sign.png  |  827 bytes  |  png  |  6676ad8c4afdb488
+spelunky/spelunky.port > assets/locale/locales/eo/text.json  |  18 KB  |  json  |  94ec54989e3ea457
+spelunky/spelunky.port > assets/locale/locales/es/charset/charset  |  79 bytes  |  data  |  6c531d5228cd06a5
+spelunky/spelunky.port > assets/locale/locales/es/charset/charset.png  |  5 KB  |  png  |  24a68154ab2b76d9
+spelunky/spelunky.port > assets/locale/locales/es/charset/charset_small.png  |  2 KB  |  png  |  47a71f6ede0e417d
+spelunky/spelunky.port > assets/locale/locales/es/images/level13_sign.png  |  622 bytes  |  png  |  e4d54ac0e29f4f9b
+spelunky/spelunky.port > assets/locale/locales/es/images/level5_sign.png  |  602 bytes  |  png  |  b5c8ff32a8a093ef
+spelunky/spelunky.port > assets/locale/locales/es/images/level9_sign.png  |  600 bytes  |  png  |  8552383658ec44e8
+spelunky/spelunky.port > assets/locale/locales/es/images/quit_sign.png  |  438 bytes  |  png  |  e9bb266ce3833da1
+spelunky/spelunky.port > assets/locale/locales/es/images/reset_sign.png  |  368 bytes  |  png  |  49f5b1d39f501f01
+spelunky/spelunky.port > assets/locale/locales/es/images/scores_sign.png  |  615 bytes  |  png  |  0fca9360be48ce16
+spelunky/spelunky.port > assets/locale/locales/es/images/start_sign.png  |  593 bytes  |  png  |  778bfa580916c03d
+spelunky/spelunky.port > assets/locale/locales/es/images/tutorial_sign.png  |  251 bytes  |  png  |  f4fbdb56c75f6aba
+spelunky/spelunky.port > assets/locale/locales/es/text.json  |  18 KB  |  json  |  b3c3a24120a136bb
+spelunky/spelunky.port > assets/locale/locales/pt_br/charset/charset  |  84 bytes  |  data  |  10c7094976eceda0
+spelunky/spelunky.port > assets/locale/locales/pt_br/charset/charset.png  |  7 KB  |  png  |  adca634113d9c5c8
+spelunky/spelunky.port > assets/locale/locales/pt_br/charset/charset_small.png  |  7 KB  |  png  |  5013cbb148a2c81e
+spelunky/spelunky.port > assets/locale/locales/pt_br/charset/font.json  |  145 bytes  |  json  |  6f4759021c7a54b4
+spelunky/spelunky.port > assets/locale/locales/pt_br/images/level13_sign.png  |  656 bytes  |  png  |  38a9e7a7fc60e498
+spelunky/spelunky.port > assets/locale/locales/pt_br/images/level5_sign.png  |  641 bytes  |  png  |  28d41785f3f7c309
+spelunky/spelunky.port > assets/locale/locales/pt_br/images/level9_sign.png  |  621 bytes  |  png  |  e2c6f9ff4e695d00
+spelunky/spelunky.port > assets/locale/locales/pt_br/images/quit_sign.png  |  454 bytes  |  png  |  d5e44b6ad2bf3ecf
+spelunky/spelunky.port > assets/locale/locales/pt_br/images/reset_sign.png  |  501 bytes  |  png  |  33cfff316b5f23f4
+spelunky/spelunky.port > assets/locale/locales/pt_br/images/scores_sign.png  |  706 bytes  |  png  |  d6e46ad99b92f69d
+spelunky/spelunky.port > assets/locale/locales/pt_br/images/start_sign.png  |  663 bytes  |  png  |  de9b0f216fce85df
+spelunky/spelunky.port > assets/locale/locales/pt_br/images/tutorial_sign.png  |  251 bytes  |  png  |  f4fbdb56c75f6aba
+spelunky/spelunky.port > assets/locale/locales/pt_br/text.json  |  19 KB  |  json  |  67b7dd8fa514759b
+spelunky/spelunky.port > assets/locale/locales/ru/charset/charset  |  126 bytes  |  data  |  fb34de3a2248ed7f
+spelunky/spelunky.port > assets/locale/locales/ru/charset/charset.png  |  2 KB  |  png  |  419eaf8736bbd788
+spelunky/spelunky.port > assets/locale/locales/ru/charset/charset_small.png  |  1 KB  |  png  |  7ff2286418bcafac
+spelunky/spelunky.port > assets/locale/locales/ru/images/level13_sign.png  |  8 KB  |  png  |  3235ffb306f9fa82
+spelunky/spelunky.port > assets/locale/locales/ru/images/level5_sign.png  |  8 KB  |  png  |  f1c321f7bc776c49
+spelunky/spelunky.port > assets/locale/locales/ru/images/level9_sign.png  |  8 KB  |  png  |  0bd6cc8d5591131a
+spelunky/spelunky.port > assets/locale/locales/ru/images/quit_sign.png  |  4 KB  |  png  |  5124a99bf7f1de8c
+spelunky/spelunky.port > assets/locale/locales/ru/images/reset_sign.png  |  544 bytes  |  png  |  4557b9ac79cb8810
+spelunky/spelunky.port > assets/locale/locales/ru/images/scores_sign.png  |  7 KB  |  png  |  aa780165b386b4f2
+spelunky/spelunky.port > assets/locale/locales/ru/images/start_sign.png  |  8 KB  |  png  |  35aa9919a865290f
+spelunky/spelunky.port > assets/locale/locales/ru/images/tutorial_sign.png  |  449 bytes  |  png  |  4609f344ecfb7b2b
+spelunky/spelunky.port > assets/locale/locales/ru/text.json  |  23 KB  |  json  |  9eb26be3abadd575
+spelunky/spelunky.port > assets/locale/locales.json  |  227 bytes  |  json  |  e4369298fb82726c
+spelunky/spelunky.port > assets/options.ini  |  40 bytes  |  ini  |  d2b6d2ed327bcec3
+spelunky/spelunky.port > assets/spelunky.ini  |  214 bytes  |  ini  |  a68e7816c398e57a
+spelunky/spelunky.port > lib/arm64-v8a/libc++_shared.so  |  1003 KB  |  program, aarch64  |  dfdbbc6d633d7d77
+spelunky/spelunky.port > lib/arm64-v8a/libyoyo.so  |  8.7 MB  |  program, aarch64  |  46c42206c42fe490
+spelunky/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

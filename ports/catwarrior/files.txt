@@ -1,0 +1,23 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+catwarrior/dlls/FNA.dll  |  801 KB  |  Windows program  |  2ee3874661798f4c
+catwarrior/dlls/FNA.dll.config  |  637 bytes  |  config  |  f9c22a8fa140d5ea
+catwarrior/dlls/FNA.dll.so  |  2.0 MB  |  program, aarch64  |  b2a565737babef9c
+catwarrior/dlls/SDL2-CS.dll  |  138 KB  |  Windows program  |  9f331921d3768501
+catwarrior/dlls/SDL2-CS.dll.config  |  1 KB  |  config  |  bf214a501150b341
+catwarrior/dlls/SDL2-CS.dll.so  |  148 KB  |  program, aarch64  |  4195a0cc56aab13d
+catwarrior/libs/libFAudio.so  |  1.1 MB  |  program, aarch64  |  4631c144eae7303a
+catwarrior/libs/libFAudio.so.0  |  1.1 MB  |  program, aarch64  |  4631c144eae7303a
+catwarrior/libs/libFAudio.so.0.22.03  |  1.1 MB  |  program, aarch64  |  4631c144eae7303a
+catwarrior/libs/libFNA3D.so  |  2.8 MB  |  program, aarch64  |  1b5dbeaca0d02549
+catwarrior/libs/libFNA3D.so.0  |  2.8 MB  |  program, aarch64  |  1b5dbeaca0d02549
+catwarrior/libs/libFNA3D.so.0.22.03  |  2.8 MB  |  program, aarch64  |  1b5dbeaca0d02549
+catwarrior/libs/libsteam_api.so  |  19 KB  |  program, aarch64  |  004cbeefbde7a213
+catwarrior/libs/libtheorafile.so  |  323 KB  |  program, aarch64  |  7d1b66b0bad39f75
+catwarrior/licenses/fna.LICENSE  |  3 KB  |  license  |  956883a4e1fb2402
+catwarrior/licenses/libogg.LICENSE  |  1 KB  |  license  |  4556caac1f48b1de
+catwarrior/licenses/libtheora.LICENSE  |  1 KB  |  license  |  93cc9628ee8d9d99
+catwarrior/licenses/libvorbis.LICENSE  |  1 KB  |  license  |  45a08be0c9721d6f
+catwarrior/licenses/lzxdecoder.LICENSE  |  1 KB  |  license  |  7a53e82fccc27ee1
+catwarrior/licenses/mono.LICENSE  |  72 KB  |  license  |  844242559dbdb96c
+catwarrior/licenses/monoxna.LICENSE  |  1 KB  |  license  |  96fd21a0b6a9c3cd
+catwarrior/licenses/theorafile.LICENSE  |  1 KB  |  license  |  93ff5e4252976322

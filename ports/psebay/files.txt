@@ -1,0 +1,9 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+psebay/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+psebay/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+psebay/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+psebay/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+psebay/psebay.port  |  13.4 MB  |  archive of 1 file  |  04cb14d7afe80fd0
+psebay/psebay.port > lib/arm64-v8a/libyoyo.so  |  13.4 MB  |  program, aarch64  |  02259ba3574564d9
+psebay/tools/psebay.xdelta  |  6.8 MB  |  xdelta  |  ff892aabe8b9f6b0
+psebay/tools/psebaydemo.xdelta  |  6.8 MB  |  xdelta  |  e4d36c16f2eab5fb

@@ -1,0 +1,495 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+openrct2/engine.zip  |  53.9 MB  |  archive of 2305 files  |  fdaa2faa5f74e529
+openrct2/engine.zip > engine/bin/openrct2  |  10.9 MB  |  program, aarch64  |  52c7c26737301baf
+openrct2/engine.zip > engine/share/openrct2/object/official/footpath_item/rct2dlc.footpath_item.litterpa.parkobj  |  2 KB  |  archive of 2 files  |  38ee99936e3491b4
+openrct2/engine.zip > engine/share/openrct2/object/official/footpath_item/rct2dlc.footpath_item.litterpa.parkobj > images.dat  |  2 KB  |  dat  |  845ff4f65e6acd70
+openrct2/engine.zip > engine/share/openrct2/object/official/footpath_item/rct2dlc.footpath_item.litterpa.parkobj > object.json  |  1 KB  |  json  |  c70200cb83b481f2
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_group/rct2dlc.scenery_group.scgpanda.parkobj  |  2 KB  |  archive of 2 files  |  3ac1448ff238853e
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_group/rct2dlc.scenery_group.scgpanda.parkobj > images.dat  |  2 KB  |  dat  |  d6baa01d48c3a465
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_group/rct2dlc.scenery_group.scgpanda.parkobj > object.json  |  1 KB  |  json  |  708730aac4a32e3a
+openrct2/engine.zip > engine/share/openrct2/object/official/terrain_surface/openrct2.terrain_surface.void.parkobj  |  8 KB  |  archive of 2 files  |  1df3863f57936fb7
+openrct2/engine.zip > engine/share/openrct2/object/official/terrain_surface/openrct2.terrain_surface.void.parkobj > images.dat  |  67 KB  |  dat  |  663d00109e6c2369
+openrct2/engine.zip > engine/share/openrct2/object/official/terrain_surface/openrct2.terrain_surface.void.parkobj > object.json  |  852 bytes  |  json  |  1ba788ccaa8b3c1b
+openrct2/engine.zip > engine/share/openrct2/object/official/audio/openrct2.audio.additional.parkobj  |  182 KB  |  archive of 3 files  |  9004a21de5a0c8e9
+openrct2/engine.zip > engine/share/openrct2/object/official/audio/openrct2.audio.additional.parkobj > object.json  |  412 bytes  |  json  |  b467df9daa53924a
+openrct2/engine.zip > engine/share/openrct2/object/official/audio/openrct2.audio.additional.parkobj > samples/hybrid_rc_lift_wh_untamed.wav  |  145 KB  |  wav  |  07daf5d43df7e2f9
+openrct2/engine.zip > engine/share/openrct2/object/official/audio/openrct2.audio.additional.parkobj > samples/hybrid_rc_roar_wh_untamed.wav  |  51 KB  |  wav  |  b7a9b164fd259f46
+openrct2/engine.zip > engine/share/openrct2/object/official/ride/rct2dlc.ride.zpanda.parkobj  |  138 KB  |  archive of 2 files  |  fc206c9e8637727a
+openrct2/engine.zip > engine/share/openrct2/object/official/ride/rct2dlc.ride.zpanda.parkobj > images.dat  |  256 KB  |  dat  |  1c82bdfeab5a608a
+openrct2/engine.zip > engine/share/openrct2/object/official/ride/rct2dlc.ride.zpanda.parkobj > object.json  |  5 KB  |  json  |  168fffd9bf2cc7a1
+openrct2/engine.zip > engine/share/openrct2/object/official/ride/openrct2.ride.alpine_coaster.parkobj  |  92 KB  |  archive of 2 files  |  d41969b2994ace7d
+openrct2/engine.zip > engine/share/openrct2/object/official/ride/openrct2.ride.alpine_coaster.parkobj > images.dat  |  198 KB  |  dat  |  c2255281fba72f49
+openrct2/engine.zip > engine/share/openrct2/object/official/ride/openrct2.ride.alpine_coaster.parkobj > object.json  |  2 KB  |  json  |  95d8686fa8f2f44b
+openrct2/engine.zip > engine/share/openrct2/object/official/ride/openrct2.ride.single_rail_coaster.parkobj  |  459 KB  |  archive of 2 files  |  939426540317cf57
+openrct2/engine.zip > engine/share/openrct2/object/official/ride/openrct2.ride.single_rail_coaster.parkobj > images.dat  |  896 KB  |  dat  |  6690dc2571c43b1e
+openrct2/engine.zip > engine/share/openrct2/object/official/ride/openrct2.ride.single_rail_coaster.parkobj > object.json  |  6 KB  |  json  |  394a9ddbdefdcc72
+openrct2/engine.zip > engine/share/openrct2/object/official/ride/openrct2.ride.hybrid_coaster.parkobj  |  1.1 MB  |  archive of 2 files  |  758f8040b11ead37
+openrct2/engine.zip > engine/share/openrct2/object/official/ride/openrct2.ride.hybrid_coaster.parkobj > images.dat  |  2.0 MB  |  dat  |  1c4958c2c8280330
+openrct2/engine.zip > engine/share/openrct2/object/official/ride/openrct2.ride.hybrid_coaster.parkobj > object.json  |  6 KB  |  json  |  8ba768b7e5b36f85
+openrct2/engine.zip > engine/share/openrct2/object/official/terrain_edge/official.terrain_edge.void.parkobj  |  10 KB  |  archive of 2 files  |  410ba34ddd27e659
+openrct2/engine.zip > engine/share/openrct2/object/official/terrain_edge/official.terrain_edge.void.parkobj > images.dat  |  61 KB  |  dat  |  24d047d4ca4c59e8
+openrct2/engine.zip > engine/share/openrct2/object/official/terrain_edge/official.terrain_edge.void.parkobj > object.json  |  634 bytes  |  json  |  f5e2f9529064cd86
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.fairground2.parkobj  |  18.7 MB  |  archive of 19 files  |  5985dc4df79972cb
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.fairground2.parkobj > music/1.ogg  |  778 KB  |  ogg  |  e8fd68d7f60a57b8
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.fairground2.parkobj > music/8.ogg  |  2.1 MB  |  ogg  |  31ae90c81afae170
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.fairground2.parkobj > music/6.ogg  |  1.4 MB  |  ogg  |  faff1c6938989038
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.fairground2.parkobj > music/14.ogg  |  961 KB  |  ogg  |  2faa744a95acbc99
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.fairground2.parkobj > music/2.ogg  |  868 KB  |  ogg  |  a76d0a929ba70f44
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.fairground2.parkobj > music/15.ogg  |  985 KB  |  ogg  |  e8b7eeea58297dca
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.fairground2.parkobj > music/4.ogg  |  686 KB  |  ogg  |  01fbca42283b18cc
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.fairground2.parkobj > music/16.ogg  |  1.1 MB  |  ogg  |  7f86a1bf506f8a6f
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.fairground2.parkobj > music/12.ogg  |  904 KB  |  ogg  |  40410cd302a13a69
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.fairground2.parkobj > music/7.ogg  |  919 KB  |  ogg  |  b3541d2ffc6b4f66
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.fairground2.parkobj > music/10.ogg  |  1.0 MB  |  ogg  |  fb178dde4cc4d0df
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.fairground2.parkobj > music/0.ogg  |  1.6 MB  |  ogg  |  438ec824acaee77d
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.fairground2.parkobj > music/11.ogg  |  724 KB  |  ogg  |  12b1f16ffe1dc043
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.fairground2.parkobj > music/13.ogg  |  1.5 MB  |  ogg  |  e271d60a803841e3
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.fairground2.parkobj > music/9.ogg  |  828 KB  |  ogg  |  31b7951b59467775
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.fairground2.parkobj > music/17.ogg  |  863 KB  |  ogg  |  93b3f8a6dd702866
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.fairground2.parkobj > music/3.ogg  |  994 KB  |  ogg  |  141cf5b74b96f8d2
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.fairground2.parkobj > music/5.ogg  |  799 KB  |  ogg  |  a79186874e71bb76
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.fairground2.parkobj > object.json  |  4 KB  |  json  |  8cc5110af638c970
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.extraterrestrial.parkobj  |  895 KB  |  archive of 2 files  |  2fea0b197bad11ea
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.extraterrestrial.parkobj > music/0.ogg  |  901 KB  |  ogg  |  bfc7bd259251441f
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.extraterrestrial.parkobj > object.json  |  902 bytes  |  json  |  ba9ccaf21e2a5235
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.blizzard.parkobj  |  1.3 MB  |  archive of 2 files  |  781dcfcde55d7a09
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.blizzard.parkobj > music/0.ogg  |  1.3 MB  |  ogg  |  71b872d0267a6eae
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.blizzard.parkobj > object.json  |  889 bytes  |  json  |  41b5dec642b22219
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.audio.title.parkobj  |  891 KB  |  archive of 2 files  |  133a82f3f15526e0
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.audio.title.parkobj > object.json  |  489 bytes  |  json  |  291c162b39ab5253
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.audio.title.parkobj > title.ogg  |  899 KB  |  ogg  |  35198ad594807529
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.acid.parkobj  |  617 KB  |  archive of 2 files  |  00ce4e9064c4aec6
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.acid.parkobj > music/0.ogg  |  619 KB  |  ogg  |  a8d8a7803946b381
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.acid.parkobj > object.json  |  796 bytes  |  json  |  41c502d97bb31c91
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.galaxy.parkobj  |  1.4 MB  |  archive of 2 files  |  25f877ed332e8d94
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.galaxy.parkobj > music/0.ogg  |  1.4 MB  |  ogg  |  dbe703c1b557aa69
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.galaxy.parkobj > object.json  |  831 bytes  |  json  |  c508f187dfcfb54b
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.prehistoric.parkobj  |  816 KB  |  archive of 2 files  |  9d25b4b97881599d
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.prehistoric.parkobj > music/0.ogg  |  822 KB  |  ogg  |  35c62975ffb1b18e
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.prehistoric.parkobj > object.json  |  863 bytes  |  json  |  3c30ec4f2f65d91a
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.dodgems.parkobj  |  160 KB  |  archive of 2 files  |  b8532ae23db3a4cb
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.dodgems.parkobj > music/0.ogg  |  161 KB  |  ogg  |  4f867569427e5986
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.dodgems.parkobj > object.json  |  917 bytes  |  json  |  e68bd9fce73130ab
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.mystic.parkobj  |  689 KB  |  archive of 2 files  |  4a6e470a25679799
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.mystic.parkobj > music/0.ogg  |  698 KB  |  ogg  |  0a367b5fc51ca9d2
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.mystic.parkobj > object.json  |  572 bytes  |  json  |  d2c02b627e55d798
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.ragtime2.parkobj  |  3.4 MB  |  archive of 5 files  |  473679edf052c89c
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.ragtime2.parkobj > music/1.ogg  |  1021 KB  |  ogg  |  7acac16ee705dac2
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.ragtime2.parkobj > music/2.ogg  |  831 KB  |  ogg  |  07fd1353f904c887
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.ragtime2.parkobj > music/0.ogg  |  694 KB  |  ogg  |  e2648b3dbcc5c9b4
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.ragtime2.parkobj > music/3.ogg  |  981 KB  |  ogg  |  da459ab103421786
+openrct2/engine.zip > engine/share/openrct2/object/official/music/openrct2.music.ragtime2.parkobj > object.json  |  2 KB  |  json  |  6c3918dc9e53bb0f
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrftl07.parkobj  |  3 KB  |  archive of 2 files  |  a3ff752a3c980487
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrftl07.parkobj > images.dat  |  5 KB  |  dat  |  51a9f5ea647d31a0
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrftl07.parkobj > object.json  |  1 KB  |  json  |  14037ae198441c2c
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrfgl03.parkobj  |  2 KB  |  archive of 2 files  |  4bf7cf391a94a9bd
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrfgl03.parkobj > images.dat  |  7 KB  |  dat  |  c6048572953a9f3f
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrfgl03.parkobj > object.json  |  2 KB  |  json  |  bb8343899873a469
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttpirf02.parkobj  |  5 KB  |  archive of 2 files  |  fb3de4f174cfc87c
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttpirf02.parkobj > images.dat  |  8 KB  |  dat  |  1efd4cf2f8d4f4e5
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttpirf02.parkobj > object.json  |  1 KB  |  json  |  218e1b99d6676e5b
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrftl03.parkobj  |  4 KB  |  archive of 2 files  |  a215cb87f2b533e6
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrftl03.parkobj > images.dat  |  8 KB  |  dat  |  fae79555e664c2c4
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrftl03.parkobj > object.json  |  1 KB  |  json  |  e8cd27533b6c60b2
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttpirf03.parkobj  |  6 KB  |  archive of 2 files  |  f472c08470990e9c
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttpirf03.parkobj > images.dat  |  11 KB  |  dat  |  66ab8a4367feec30
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttpirf03.parkobj > object.json  |  1 KB  |  json  |  881149190a9a894a
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttpirf08.parkobj  |  2 KB  |  archive of 2 files  |  e3932c18378ac813
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttpirf08.parkobj > images.dat  |  6 KB  |  dat  |  3960f2b8c946d94d
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttpirf08.parkobj > object.json  |  1 KB  |  json  |  465eabdd896d745b
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrfwd07.parkobj  |  4 KB  |  archive of 2 files  |  077e8dc8e6d73fd1
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrfwd07.parkobj > images.dat  |  6 KB  |  dat  |  ae0a21bfa9934bf2
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrfwd07.parkobj > object.json  |  1 KB  |  json  |  5fc3b489645f1602
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrfgl01.parkobj  |  4 KB  |  archive of 2 files  |  63ba8e21494b0891
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrfgl01.parkobj > images.dat  |  7 KB  |  dat  |  bb60f2f7b1979a0e
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrfgl01.parkobj > object.json  |  2 KB  |  json  |  a0c88750b6e6642e
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrftl02.parkobj  |  3 KB  |  archive of 2 files  |  72f15f5ff6fa9e6a
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrftl02.parkobj > images.dat  |  6 KB  |  dat  |  c9aa2986446187b9
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrftl02.parkobj > object.json  |  1 KB  |  json  |  0f0a01015973cce1
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrftl08.parkobj  |  2 KB  |  archive of 2 files  |  49ff254f4c6880d3
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrftl08.parkobj > images.dat  |  5 KB  |  dat  |  4c57cfde2233d340
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrftl08.parkobj > object.json  |  1 KB  |  json  |  f96db1da9f00d1dc
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/rct2dlc.scenery_small.pandagr.parkobj  |  5 KB  |  archive of 2 files  |  b03df7f67530e124
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/rct2dlc.scenery_small.pandagr.parkobj > images.dat  |  5 KB  |  dat  |  68237be7d3210965
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/rct2dlc.scenery_small.pandagr.parkobj > object.json  |  1 KB  |  json  |  93646c86fa0add15
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrfwd03.parkobj  |  4 KB  |  archive of 2 files  |  bbf5e78c255a82e0
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrfwd03.parkobj > images.dat  |  8 KB  |  dat  |  e9be5597c9e97e40
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrfwd03.parkobj > object.json  |  1 KB  |  json  |  154e2f4dd764000b
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.xxbbbr01.parkobj  |  2 KB  |  archive of 2 files  |  a273adf4cbfd33eb
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.xxbbbr01.parkobj > images.dat  |  7 KB  |  dat  |  febbccfd91c50a7f
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.xxbbbr01.parkobj > object.json  |  1 KB  |  json  |  ab204a6f91101cdb
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrfwd01.parkobj  |  5 KB  |  archive of 2 files  |  3a09c28a53604eca
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrfwd01.parkobj > images.dat  |  7 KB  |  dat  |  89cd8a3e7a20e528
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrfwd01.parkobj > object.json  |  1 KB  |  json  |  11463f52979d73b5
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrfwd08.parkobj  |  2 KB  |  archive of 2 files  |  d94718049d4e5fc8
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrfwd08.parkobj > images.dat  |  5 KB  |  dat  |  e64c4992b6300a62
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrfwd08.parkobj > object.json  |  1 KB  |  json  |  a40ed5afc6aa1f3e
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/rct2dlc.scenery_small.bigpanda.parkobj  |  5 KB  |  archive of 2 files  |  e5abf3e540f06cb5
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/rct2dlc.scenery_small.bigpanda.parkobj > images.dat  |  8 KB  |  dat  |  386ba9598a3777e3
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/rct2dlc.scenery_small.bigpanda.parkobj > object.json  |  1 KB  |  json  |  0c18136ca9dc1408
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrfgl02.parkobj  |  4 KB  |  archive of 2 files  |  2063c29d22dd6a08
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrfgl02.parkobj > images.dat  |  7 KB  |  dat  |  81223963381deae5
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrfgl02.parkobj > object.json  |  2 KB  |  json  |  d142bbf9949d8f4b
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrfwd02.parkobj  |  4 KB  |  archive of 2 files  |  af15478282468cf6
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrfwd02.parkobj > images.dat  |  6 KB  |  dat  |  e24cc33ed710f514
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrfwd02.parkobj > object.json  |  1 KB  |  json  |  60c655540c6f1782
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrfwd04.parkobj  |  5 KB  |  archive of 2 files  |  48e2e53c5d9fb04e
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrfwd04.parkobj > images.dat  |  7 KB  |  dat  |  a303c56f2f832381
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrfwd04.parkobj > object.json  |  1 KB  |  json  |  56c72f4cb00d3ef7
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttpirf07.parkobj  |  5 KB  |  archive of 2 files  |  d2ad627c500d301a
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttpirf07.parkobj > images.dat  |  7 KB  |  dat  |  7fd4461fe2d0f3bd
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttpirf07.parkobj > object.json  |  1 KB  |  json  |  69148b518d3ae662
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrftl04.parkobj  |  3 KB  |  archive of 2 files  |  5609095ae5f1ca64
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrftl04.parkobj > images.dat  |  7 KB  |  dat  |  f630c592f4f64511
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrftl04.parkobj > object.json  |  1 KB  |  json  |  b206c13c9fc19de2
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttpirf04.parkobj  |  7 KB  |  archive of 2 files  |  6f4c4d6729afa737
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttpirf04.parkobj > images.dat  |  10 KB  |  dat  |  d37178a03557cc31
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttpirf04.parkobj > object.json  |  1 KB  |  json  |  4985a1de88c4f821
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrfwd06.parkobj  |  3 KB  |  archive of 2 files  |  49f4e97738993449
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrfwd06.parkobj > images.dat  |  6 KB  |  dat  |  c060c44f0eda147d
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_small/toontowner.scenery_small.ttrfwd06.parkobj > object.json  |  1 KB  |  json  |  b3e8e27f77ac02ca
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_wall/couger.scenery_wall.acwwf32.parkobj  |  5 KB  |  archive of 2 files  |  e9ea1655986eb100
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_wall/couger.scenery_wall.acwwf32.parkobj > images.dat  |  8 KB  |  dat  |  95797cfd377b986f
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_wall/couger.scenery_wall.acwwf32.parkobj > object.json  |  1 KB  |  json  |  077c51c2ff939673
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_wall/mamabear.scenery_wall.mg-prar.parkobj  |  3 KB  |  archive of 2 files  |  e538ec80b2fa37a0
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_wall/mamabear.scenery_wall.mg-prar.parkobj > images.dat  |  21 KB  |  dat  |  819577ee85a309bb
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_wall/mamabear.scenery_wall.mg-prar.parkobj > object.json  |  1 KB  |  json  |  d195bfc44160f7ce
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_wall/couger.scenery_wall.acww33.parkobj  |  4 KB  |  archive of 2 files  |  e7539055dccf0dad
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_wall/couger.scenery_wall.acww33.parkobj > images.dat  |  5 KB  |  dat  |  cf0f01c4e51b2944
+openrct2/engine.zip > engine/share/openrct2/object/official/scenery_wall/couger.scenery_wall.acww33.parkobj > object.json  |  1 KB  |  json  |  ab154adc379b252e
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_railings/rct2.footpath_railings.concrete_green.parkobj  |  1 KB  |  archive of 2 files  |  b1d15ef4e2e62d7c
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_railings/rct2.footpath_railings.concrete_green.parkobj > images.dat  |  1 KB  |  dat  |  955d6395a6e8bb57
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_railings/rct2.footpath_railings.concrete_green.parkobj > object.json  |  817 bytes  |  json  |  5ef3ae829c3b0716
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_railings/rct2.footpath_railings.concrete.parkobj  |  1 KB  |  archive of 2 files  |  bdafb7fbc4b268c7
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_railings/rct2.footpath_railings.concrete.parkobj > images.dat  |  1 KB  |  dat  |  6d6b505fbb47a01a
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_railings/rct2.footpath_railings.concrete.parkobj > object.json  |  879 bytes  |  json  |  dc5fa3f0290d54d0
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_railings/rct2.footpath_railings.bamboo_brown.parkobj  |  1 KB  |  archive of 2 files  |  377bb3db093d1db5
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_railings/rct2.footpath_railings.bamboo_brown.parkobj > images.dat  |  1 KB  |  dat  |  77fb23d352201388
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_railings/rct2.footpath_railings.bamboo_brown.parkobj > object.json  |  707 bytes  |  json  |  b84d8f2c97e08e5b
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_railings/rct2.footpath_railings.bamboo_black.parkobj  |  1 KB  |  archive of 2 files  |  60bc8f407a9b8953
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_railings/rct2.footpath_railings.bamboo_black.parkobj > images.dat  |  1 KB  |  dat  |  ede7cf0505bb7c6d
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_railings/rct2.footpath_railings.bamboo_black.parkobj > object.json  |  707 bytes  |  json  |  088f69fbe1a40be6
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_railings/rct2.footpath_railings.space.parkobj  |  1 KB  |  archive of 2 files  |  f1a7d1b6809c9925
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_railings/rct2.footpath_railings.space.parkobj > images.dat  |  1 KB  |  dat  |  36367743bead62e1
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_railings/rct2.footpath_railings.space.parkobj > object.json  |  718 bytes  |  json  |  c2c38c4ee609c8a2
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_railings/rct2.footpath_railings.wood.parkobj  |  1 KB  |  archive of 2 files  |  9cdcb1d8b5638e24
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_railings/rct2.footpath_railings.wood.parkobj > images.dat  |  1 KB  |  dat  |  14f9eb10d22fb0a6
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_railings/rct2.footpath_railings.wood.parkobj > object.json  |  717 bytes  |  json  |  fc6b990597e168ec
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.queue_yellow.parkobj  |  1 KB  |  archive of 2 files  |  0f9e8b006346b18e
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.queue_yellow.parkobj > images.dat  |  1 KB  |  dat  |  883e9bca9f2df324
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.queue_yellow.parkobj > object.json  |  694 bytes  |  json  |  4f88ca174e08e24e
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.queue_red.parkobj  |  1 KB  |  archive of 2 files  |  134cbf40a1a7a0c6
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.queue_red.parkobj > images.dat  |  1 KB  |  dat  |  ec8c09da5848f483
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.queue_red.parkobj > object.json  |  691 bytes  |  json  |  bec5ea12eb917fe4
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.queue_green.parkobj  |  1 KB  |  archive of 2 files  |  a1081e3faea15efd
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.queue_green.parkobj > images.dat  |  1 KB  |  dat  |  90f6cf91e11b9b74
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.queue_green.parkobj > object.json  |  667 bytes  |  json  |  ab169f9f8a7e561e
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.tarmac_green.parkobj  |  1 KB  |  archive of 2 files  |  ea9049c4de5bbbf6
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.tarmac_green.parkobj > images.dat  |  1 KB  |  dat  |  de03d2d042c78550
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.tarmac_green.parkobj > object.json  |  1 KB  |  json  |  c38d93d7248f83f7
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.tarmac.parkobj  |  1 KB  |  archive of 2 files  |  a5b361f90c746e6b
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.tarmac.parkobj > images.dat  |  1 KB  |  dat  |  42c20a74e798f0da
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.tarmac.parkobj > object.json  |  1 KB  |  json  |  b49f0d4069d08d1d
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.tarmac_brown.parkobj  |  1 KB  |  archive of 2 files  |  97ff2018966f1012
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.tarmac_brown.parkobj > images.dat  |  1 KB  |  dat  |  ec8a4d43eb032d39
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.tarmac_brown.parkobj > object.json  |  1 KB  |  json  |  df5970b8e51f7a62
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.dirt.parkobj  |  1 KB  |  archive of 2 files  |  9dc6e88a23359b71
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.dirt.parkobj > images.dat  |  1 KB  |  dat  |  aaaafafc1c0ac669
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.dirt.parkobj > object.json  |  1 KB  |  json  |  6d1eb62bcd550b55
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.queue_blue.parkobj  |  522 bytes  |  archive of 1 file  |  1e37a20f5a3a85d5
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.queue_blue.parkobj > object.json  |  664 bytes  |  json  |  bfd97fcfdaef220e
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.tarmac_red.parkobj  |  1 KB  |  archive of 2 files  |  563edd4e3293a80f
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.tarmac_red.parkobj > images.dat  |  1 KB  |  dat  |  cfc54b0c1ad4b719
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.tarmac_red.parkobj > object.json  |  693 bytes  |  json  |  b07b0772fb75acaf
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.road.parkobj  |  631 bytes  |  archive of 1 file  |  fb4597eefdb5bb81
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.road.parkobj > object.json  |  1007 bytes  |  json  |  11d6c521c08793b3
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.ash.parkobj  |  1 KB  |  archive of 2 files  |  7e4cf54ebf472219
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.ash.parkobj > images.dat  |  1 KB  |  dat  |  de0919c53ee03184
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.ash.parkobj > object.json  |  1 KB  |  json  |  b2f303d9929ec110
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.crazy_paving.parkobj  |  2 KB  |  archive of 2 files  |  7a60bd9245f83a91
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.crazy_paving.parkobj > images.dat  |  1 KB  |  dat  |  0dd5531f67b3d8cc
+openrct2/engine.zip > engine/share/openrct2/object/rct2/footpath_surface/rct2.footpath_surface.crazy_paving.parkobj > object.json  |  1 KB  |  json  |  828b986312ed6ee1
+openrct2/engine.zip > engine/share/openrct2/object/rct2/ride/rct2.ride.icecr1.parkobj  |  9 KB  |  archive of 2 files  |  ddde6da91b21a427
+openrct2/engine.zip > engine/share/openrct2/object/rct2/ride/rct2.ride.icecr1.parkobj > images.dat  |  11 KB  |  dat  |  b701aa355707def2
+openrct2/engine.zip > engine/share/openrct2/object/rct2/ride/rct2.ride.icecr1.parkobj > object.json  |  3 KB  |  json  |  f1150fcc96328a53
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_railings/rct1ll.footpath_railings.space.parkobj  |  2 KB  |  archive of 2 files  |  ac960dcf78eb3f1b
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_railings/rct1ll.footpath_railings.space.parkobj > images.dat  |  1 KB  |  dat  |  2528d4d7ea8f69fd
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_railings/rct1ll.footpath_railings.space.parkobj > object.json  |  893 bytes  |  json  |  24a71e82b216dc6d
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_railings/rct1ll.footpath_railings.bamboo.parkobj  |  3 KB  |  archive of 3 files  |  3e433382632091e7
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_railings/rct1ll.footpath_railings.bamboo.parkobj > images.dat  |  1 KB  |  dat  |  fcd985432075b9fb
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_railings/rct1ll.footpath_railings.bamboo.parkobj > images2.dat  |  1 KB  |  dat  |  fcd985432075b9fb
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_railings/rct1ll.footpath_railings.bamboo.parkobj > object.json  |  1 KB  |  json  |  e2b8356dce952d8c
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_surface/rct1ll.terrain_surface.wood.parkobj  |  2 KB  |  archive of 3 files  |  cb610f98ac872a9a
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_surface/rct1ll.terrain_surface.wood.parkobj > images.dat  |  1 KB  |  dat  |  bef0ed2cc1bc9dbc
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_surface/rct1ll.terrain_surface.wood.parkobj > images2.dat  |  1 KB  |  dat  |  bef0ed2cc1bc9dbc
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_surface/rct1ll.terrain_surface.wood.parkobj > object.json  |  2 KB  |  json  |  d48f83b64d3ff528
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_surface/rct1ll.terrain_surface.rust.parkobj  |  2 KB  |  archive of 3 files  |  0dc709a1aa1257d1
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_surface/rct1ll.terrain_surface.rust.parkobj > images.dat  |  1 KB  |  dat  |  b804fc0627fcb5d1
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_surface/rct1ll.terrain_surface.rust.parkobj > images2.dat  |  1 KB  |  dat  |  b804fc0627fcb5d1
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_surface/rct1ll.terrain_surface.rust.parkobj > object.json  |  2 KB  |  json  |  9f5471edb4743719
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_surface/rct1ll.terrain_surface.roof_grey.parkobj  |  2 KB  |  archive of 3 files  |  56eee57c916bf1de
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_surface/rct1ll.terrain_surface.roof_grey.parkobj > images.dat  |  1 KB  |  dat  |  a6b0e202a5df920d
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_surface/rct1ll.terrain_surface.roof_grey.parkobj > images2.dat  |  1 KB  |  dat  |  a6b0e202a5df920d
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_surface/rct1ll.terrain_surface.roof_grey.parkobj > object.json  |  1 KB  |  json  |  bb45246c0245106a
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_surface/rct1aa.terrain_surface.roof_red.parkobj  |  2 KB  |  archive of 3 files  |  730a379a55342bd7
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_surface/rct1aa.terrain_surface.roof_red.parkobj > images.dat  |  1 KB  |  dat  |  e157006964152d47
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_surface/rct1aa.terrain_surface.roof_red.parkobj > images2.dat  |  1 KB  |  dat  |  e157006964152d47
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_surface/rct1aa.terrain_surface.roof_red.parkobj > object.json  |  1 KB  |  json  |  a7a45414cdf38a1e
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1.footpath_surface.tarmac.parkobj  |  1 KB  |  archive of 2 files  |  29f94beb0efb62e2
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1.footpath_surface.tarmac.parkobj > images.dat  |  1 KB  |  dat  |  42c20a74e798f0da
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1.footpath_surface.tarmac.parkobj > object.json  |  1 KB  |  json  |  e636473462dea8e2
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1ll.footpath_surface.tiles_red.parkobj  |  2 KB  |  archive of 3 files  |  f4300b60c0ba5d32
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1ll.footpath_surface.tiles_red.parkobj > images.dat  |  1 KB  |  dat  |  683f3fafcac1dc94
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1ll.footpath_surface.tiles_red.parkobj > images2.dat  |  1 KB  |  dat  |  683f3fafcac1dc94
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1ll.footpath_surface.tiles_red.parkobj > object.json  |  1 KB  |  json  |  6022bf6e984b620d
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1aa.footpath_surface.tarmac_brown.parkobj  |  2 KB  |  archive of 3 files  |  4f121c9d34523d9f
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1aa.footpath_surface.tarmac_brown.parkobj > images.dat  |  1 KB  |  dat  |  ec8a4d43eb032d39
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1aa.footpath_surface.tarmac_brown.parkobj > images2.dat  |  1 KB  |  dat  |  ec8a4d43eb032d39
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1aa.footpath_surface.tarmac_brown.parkobj > object.json  |  1 KB  |  json  |  36c282437c5a0d05
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1.footpath_surface.queue_blue.parkobj  |  550 bytes  |  archive of 1 file  |  9bd92a21a05ecfdd
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1.footpath_surface.queue_blue.parkobj > object.json  |  762 bytes  |  json  |  db8f95dab3c9ef62
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1aa.footpath_surface.ash.parkobj  |  2 KB  |  archive of 3 files  |  e6ebe7bc45b2d016
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1aa.footpath_surface.ash.parkobj > images.dat  |  1 KB  |  dat  |  de0919c53ee03184
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1aa.footpath_surface.ash.parkobj > images2.dat  |  1 KB  |  dat  |  de0919c53ee03184
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1aa.footpath_surface.ash.parkobj > object.json  |  1 KB  |  json  |  3f70dfea3532decc
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1ll.footpath_surface.tiles_green.parkobj  |  2 KB  |  archive of 3 files  |  7c5ae11d0ab5bbab
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1ll.footpath_surface.tiles_green.parkobj > images.dat  |  1 KB  |  dat  |  11ab843795fcda8d
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1ll.footpath_surface.tiles_green.parkobj > images2.dat  |  1 KB  |  dat  |  11ab843795fcda8d
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1ll.footpath_surface.tiles_green.parkobj > object.json  |  1 KB  |  json  |  5e55b03916613b35
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1aa.footpath_surface.queue_green.parkobj  |  2 KB  |  archive of 3 files  |  bea14c83c011f59c
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1aa.footpath_surface.queue_green.parkobj > images.dat  |  1 KB  |  dat  |  9975a0a2f2d03331
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1aa.footpath_surface.queue_green.parkobj > images2.dat  |  1 KB  |  dat  |  9975a0a2f2d03331
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1aa.footpath_surface.queue_green.parkobj > object.json  |  757 bytes  |  json  |  942fec966bf105e6
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1aa.footpath_surface.tarmac_red.parkobj  |  2 KB  |  archive of 3 files  |  0ce8b75c89c8ed6b
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1aa.footpath_surface.tarmac_red.parkobj > images.dat  |  1 KB  |  dat  |  cfc54b0c1ad4b719
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1aa.footpath_surface.tarmac_red.parkobj > images2.dat  |  1 KB  |  dat  |  cfc54b0c1ad4b719
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1aa.footpath_surface.tarmac_red.parkobj > object.json  |  847 bytes  |  json  |  0b8264ae24715b0f
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1aa.footpath_surface.tarmac_green.parkobj  |  2 KB  |  archive of 3 files  |  bccb83afce32e4e0
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1aa.footpath_surface.tarmac_green.parkobj > images.dat  |  1 KB  |  dat  |  6de03ec8ade2d757
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1aa.footpath_surface.tarmac_green.parkobj > images2.dat  |  1 KB  |  dat  |  6de03ec8ade2d757
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1aa.footpath_surface.tarmac_green.parkobj > object.json  |  1 KB  |  json  |  0d24b7ee8e8a6611
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1aa.footpath_surface.tiles_grey.parkobj  |  2 KB  |  archive of 3 files  |  06e30e4efe81e2a0
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1aa.footpath_surface.tiles_grey.parkobj > images.dat  |  1 KB  |  dat  |  9fc57537497b8a40
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1aa.footpath_surface.tiles_grey.parkobj > images2.dat  |  1 KB  |  dat  |  9fc57537497b8a40
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1aa.footpath_surface.tiles_grey.parkobj > object.json  |  1 KB  |  json  |  e3d6e411829741e9
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1.footpath_surface.tiles_brown.parkobj  |  2 KB  |  archive of 3 files  |  d2362c8fc64389f4
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1.footpath_surface.tiles_brown.parkobj > images.dat  |  1 KB  |  dat  |  3b772abaacd95c6a
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1.footpath_surface.tiles_brown.parkobj > images2.dat  |  1 KB  |  dat  |  3b772abaacd95c6a
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1.footpath_surface.tiles_brown.parkobj > object.json  |  1 KB  |  json  |  55cfe4a55957cbaa
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1aa.footpath_surface.queue_red.parkobj  |  2 KB  |  archive of 3 files  |  22cb57a153c7fe81
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1aa.footpath_surface.queue_red.parkobj > images.dat  |  1 KB  |  dat  |  9ec72fd104150638
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1aa.footpath_surface.queue_red.parkobj > images2.dat  |  1 KB  |  dat  |  9ec72fd104150638
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1aa.footpath_surface.queue_red.parkobj > object.json  |  754 bytes  |  json  |  5acd3f0fb3726ce9
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1.footpath_surface.crazy_paving.parkobj  |  2 KB  |  archive of 3 files  |  415ebe0f330aa4b0
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1.footpath_surface.crazy_paving.parkobj > images.dat  |  1 KB  |  dat  |  0dd5531f67b3d8cc
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1.footpath_surface.crazy_paving.parkobj > images2.dat  |  1 KB  |  dat  |  0dd5531f67b3d8cc
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1.footpath_surface.crazy_paving.parkobj > object.json  |  1 KB  |  json  |  7478fe2ef14caab4
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1aa.footpath_surface.queue_yellow.parkobj  |  2 KB  |  archive of 3 files  |  da3b1a6ec38dd6d7
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1aa.footpath_surface.queue_yellow.parkobj > images.dat  |  1 KB  |  dat  |  edb302eb189741bd
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1aa.footpath_surface.queue_yellow.parkobj > images2.dat  |  1 KB  |  dat  |  edb302eb189741bd
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1aa.footpath_surface.queue_yellow.parkobj > object.json  |  829 bytes  |  json  |  ded2e42d378cc276
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1.footpath_surface.dirt.parkobj  |  2 KB  |  archive of 3 files  |  3ea1a0a307b6fc1d
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1.footpath_surface.dirt.parkobj > images.dat  |  1 KB  |  dat  |  aaaafafc1c0ac669
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1.footpath_surface.dirt.parkobj > images2.dat  |  1 KB  |  dat  |  aaaafafc1c0ac669
+openrct2/engine.zip > engine/share/openrct2/object/rct1/footpath_surface/rct1.footpath_surface.dirt.parkobj > object.json  |  1 KB  |  json  |  deb502ebcd0eaa7d
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.wooden_rc_trains_reversed.parkobj  |  16 KB  |  archive of 3 files  |  d38910d8e9c16779
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.wooden_rc_trains_reversed.parkobj > images.dat  |  12 KB  |  dat  |  03cb067fad82df85
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.wooden_rc_trains_reversed.parkobj > images2.dat  |  12 KB  |  dat  |  03cb067fad82df85
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.wooden_rc_trains_reversed.parkobj > object.json  |  43 KB  |  json  |  ac5e4c2aa58eabb5
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.log_trains.parkobj  |  16 KB  |  archive of 3 files  |  8a237601d464dcdf
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.log_trains.parkobj > images.dat  |  12 KB  |  dat  |  9916eee97c3a7f40
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.log_trains.parkobj > images2.dat  |  12 KB  |  dat  |  9916eee97c3a7f40
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.log_trains.parkobj > object.json  |  18 KB  |  json  |  df358ad346844216
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.steel_rc_trains_reversed.parkobj  |  24 KB  |  archive of 3 files  |  d05142c72731dd35
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.steel_rc_trains_reversed.parkobj > images.dat  |  12 KB  |  dat  |  f22b6ef00d01d77b
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.steel_rc_trains_reversed.parkobj > images2.dat  |  12 KB  |  dat  |  f22b6ef00d01d77b
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.steel_rc_trains_reversed.parkobj > object.json  |  91 KB  |  json  |  57e2989955e69541
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.inverted_trains.parkobj  |  28 KB  |  archive of 3 files  |  ee336e6e2dc98b36
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.inverted_trains.parkobj > images.dat  |  25 KB  |  dat  |  cd7006fdc9b5d348
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.inverted_trains.parkobj > images2.dat  |  25 KB  |  dat  |  cd7006fdc9b5d348
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.inverted_trains.parkobj > object.json  |  21 KB  |  json  |  512095572b3c6778
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.single_person_swinging_cars.parkobj  |  11 KB  |  archive of 3 files  |  56f6de2aca428ed6
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.single_person_swinging_cars.parkobj > images.dat  |  12 KB  |  dat  |  ac7e1af5a06091c4
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.single_person_swinging_cars.parkobj > images2.dat  |  12 KB  |  dat  |  ac7e1af5a06091c4
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.single_person_swinging_cars.parkobj > object.json  |  9 KB  |  json  |  77ddc1dba2ba353a
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.ladybird_trains.parkobj  |  15 KB  |  archive of 3 files  |  b79a381249ee37d5
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.ladybird_trains.parkobj > images.dat  |  12 KB  |  dat  |  b8004d36af3491e2
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.ladybird_trains.parkobj > images2.dat  |  12 KB  |  dat  |  b8004d36af3491e2
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.ladybird_trains.parkobj > object.json  |  18 KB  |  json  |  b849e1da13c2e65c
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.rocket_cars.parkobj  |  14 KB  |  archive of 3 files  |  815281dc4d195856
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.rocket_cars.parkobj > images.dat  |  12 KB  |  dat  |  9d22e7fca5769510
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.rocket_cars.parkobj > images2.dat  |  12 KB  |  dat  |  9d22e7fca5769510
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.rocket_cars.parkobj > object.json  |  17 KB  |  json  |  0cb2258082f539bf
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.go_karts.parkobj  |  12 KB  |  archive of 3 files  |  ebf997b371598f4d
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.go_karts.parkobj > images.dat  |  12 KB  |  dat  |  dbbabfeeb2b18d7f
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.go_karts.parkobj > images2.dat  |  12 KB  |  dat  |  dbbabfeeb2b18d7f
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.go_karts.parkobj > object.json  |  9 KB  |  json  |  323d5d185b1d49b7
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.steel_rc_trains.parkobj  |  21 KB  |  archive of 3 files  |  b7ba8981974acac9
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.steel_rc_trains.parkobj > images.dat  |  12 KB  |  dat  |  cf5be0a8209b8bf2
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.steel_rc_trains.parkobj > images2.dat  |  12 KB  |  dat  |  cf5be0a8209b8bf2
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.steel_rc_trains.parkobj > object.json  |  57 KB  |  json  |  700e257f7cc2b9e8
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.wooden_rc_trains.parkobj  |  16 KB  |  archive of 3 files  |  0fc5234c57b7d2cf
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.wooden_rc_trains.parkobj > images.dat  |  12 KB  |  dat  |  cda4cc3838ca7f17
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.wooden_rc_trains.parkobj > images2.dat  |  12 KB  |  dat  |  cda4cc3838ca7f17
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.wooden_rc_trains.parkobj > object.json  |  25 KB  |  json  |  dddb1a78d97a7910
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.toilets.parkobj  |  13 KB  |  archive of 2 files  |  2db6e3ff6570c53b
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.toilets.parkobj > images.dat  |  27 KB  |  dat  |  a6266838e2836ad2
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.toilets.parkobj > object.json  |  3 KB  |  json  |  cbeef1244b082651
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.corkscrew_trains.parkobj  |  18 KB  |  archive of 3 files  |  5fc0cf36ab24998a
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.corkscrew_trains.parkobj > images.dat  |  12 KB  |  dat  |  60ed69d88ae7801b
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.corkscrew_trains.parkobj > images2.dat  |  12 KB  |  dat  |  60ed69d88ae7801b
+openrct2/engine.zip > engine/share/openrct2/object/rct1/ride/rct1.ride.corkscrew_trains.parkobj > object.json  |  55 KB  |  json  |  8943cf24f178a8b2
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1ll.terrain_edge.stone_grey.parkobj  |  2 KB  |  archive of 3 files  |  3b22b5e36495014d
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1ll.terrain_edge.stone_grey.parkobj > images.dat  |  1 KB  |  dat  |  4f7ddb340c03bb08
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1ll.terrain_edge.stone_grey.parkobj > images2.dat  |  1 KB  |  dat  |  4f7ddb340c03bb08
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1ll.terrain_edge.stone_grey.parkobj > object.json  |  1 KB  |  json  |  765a28347701882e
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1aa.terrain_edge.yellow.parkobj  |  2 KB  |  archive of 3 files  |  038b0cebc5a16dd1
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1aa.terrain_edge.yellow.parkobj > images.dat  |  1 KB  |  dat  |  f6aa529bb13bf267
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1aa.terrain_edge.yellow.parkobj > images2.dat  |  1 KB  |  dat  |  f6aa529bb13bf267
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1aa.terrain_edge.yellow.parkobj > object.json  |  1 KB  |  json  |  dc0b43f614e2b189
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1ll.terrain_edge.purple.parkobj  |  2 KB  |  archive of 3 files  |  85af18bac2a967f0
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1ll.terrain_edge.purple.parkobj > images.dat  |  1 KB  |  dat  |  cf1edd6efc55915a
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1ll.terrain_edge.purple.parkobj > images2.dat  |  1 KB  |  dat  |  cf1edd6efc55915a
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1ll.terrain_edge.purple.parkobj > object.json  |  1 KB  |  json  |  57e75b8e9a9842bf
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1.terrain_edge.iron.parkobj  |  2 KB  |  archive of 3 files  |  7b6861539c8792bc
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1.terrain_edge.iron.parkobj > images.dat  |  1 KB  |  dat  |  2a98bd9c6e99f30e
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1.terrain_edge.iron.parkobj > images2.dat  |  1 KB  |  dat  |  2a98bd9c6e99f30e
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1.terrain_edge.iron.parkobj > object.json  |  911 bytes  |  json  |  7fca7d048cee3d5e
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1ll.terrain_edge.green.parkobj  |  2 KB  |  archive of 3 files  |  866d02d546792022
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1ll.terrain_edge.green.parkobj > images.dat  |  1 KB  |  dat  |  b2f361b2eca17bc3
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1ll.terrain_edge.green.parkobj > images2.dat  |  1 KB  |  dat  |  b2f361b2eca17bc3
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1ll.terrain_edge.green.parkobj > object.json  |  1 KB  |  json  |  46439143aadc1d52
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1aa.terrain_edge.grey.parkobj  |  2 KB  |  archive of 3 files  |  d405a20805864ed0
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1aa.terrain_edge.grey.parkobj > images.dat  |  1 KB  |  dat  |  c456b443d7302822
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1aa.terrain_edge.grey.parkobj > images2.dat  |  1 KB  |  dat  |  c456b443d7302822
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1aa.terrain_edge.grey.parkobj > object.json  |  1 KB  |  json  |  7112d9edb271c72a
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1ll.terrain_edge.skyscraper_a.parkobj  |  2 KB  |  archive of 3 files  |  32276046786b95f4
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1ll.terrain_edge.skyscraper_a.parkobj > images.dat  |  1 KB  |  dat  |  67f499c8fc938766
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1ll.terrain_edge.skyscraper_a.parkobj > images2.dat  |  1 KB  |  dat  |  67f499c8fc938766
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1ll.terrain_edge.skyscraper_a.parkobj > object.json  |  1 KB  |  json  |  3704500e5a7da66d
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1ll.terrain_edge.stone_brown.parkobj  |  2 KB  |  archive of 3 files  |  09cacd98b874385b
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1ll.terrain_edge.stone_brown.parkobj > images.dat  |  1 KB  |  dat  |  f2b334ed0a9e334a
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1ll.terrain_edge.stone_brown.parkobj > images2.dat  |  1 KB  |  dat  |  f2b334ed0a9e334a
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1ll.terrain_edge.stone_brown.parkobj > object.json  |  1 KB  |  json  |  843f2ef0d31c9134
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1ll.terrain_edge.skyscraper_b.parkobj  |  2 KB  |  archive of 3 files  |  8cfda3ef8b352122
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1ll.terrain_edge.skyscraper_b.parkobj > images.dat  |  1 KB  |  dat  |  f60c7ec761172e12
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1ll.terrain_edge.skyscraper_b.parkobj > images2.dat  |  1 KB  |  dat  |  f60c7ec761172e12
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1ll.terrain_edge.skyscraper_b.parkobj > object.json  |  1 KB  |  json  |  10235a23a5d52d36
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1aa.terrain_edge.red.parkobj  |  2 KB  |  archive of 3 files  |  1e9f2bc87b1908fa
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1aa.terrain_edge.red.parkobj > images.dat  |  1 KB  |  dat  |  aab8fc37cb8a0105
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1aa.terrain_edge.red.parkobj > images2.dat  |  1 KB  |  dat  |  aab8fc37cb8a0105
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1aa.terrain_edge.red.parkobj > object.json  |  1 KB  |  json  |  e384121c017e552e
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1.terrain_edge.brick.parkobj  |  2 KB  |  archive of 3 files  |  4b63c97457ba502d
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1.terrain_edge.brick.parkobj > images.dat  |  1 KB  |  dat  |  05776c5047b2b960
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1.terrain_edge.brick.parkobj > images2.dat  |  1 KB  |  dat  |  05776c5047b2b960
+openrct2/engine.zip > engine/share/openrct2/object/rct1/terrain_edge/rct1.terrain_edge.brick.parkobj > object.json  |  930 bytes  |  json  |  965b246c4d538b01
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_railings/rct2tt.footpath_railings.medieval.parkobj  |  1 KB  |  archive of 2 files  |  b6f9dd1515fac7e6
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_railings/rct2tt.footpath_railings.medieval.parkobj > images.dat  |  1 KB  |  dat  |  f767944da96cc211
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_railings/rct2tt.footpath_railings.medieval.parkobj > object.json  |  745 bytes  |  json  |  a731c24fcbb40d03
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_railings/rct2tt.footpath_railings.balustrade.parkobj  |  1 KB  |  archive of 2 files  |  a5939597e4037b10
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_railings/rct2tt.footpath_railings.balustrade.parkobj > images.dat  |  1 KB  |  dat  |  7580037fcbb11181
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_railings/rct2tt.footpath_railings.balustrade.parkobj > object.json  |  624 bytes  |  json  |  cb83c2bd42bd4b7c
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_railings/rct2tt.footpath_railings.pavement.parkobj  |  1 KB  |  archive of 2 files  |  789b03ad44c5bc71
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_railings/rct2tt.footpath_railings.pavement.parkobj > images.dat  |  1 KB  |  dat  |  524853545bc884ee
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_railings/rct2tt.footpath_railings.pavement.parkobj > object.json  |  725 bytes  |  json  |  f4dcd70109187291
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_railings/rct2tt.footpath_railings.rocky.parkobj  |  1 KB  |  archive of 2 files  |  79129558e0f98ea9
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_railings/rct2tt.footpath_railings.rocky.parkobj > images.dat  |  1 KB  |  dat  |  a5e43c4d29ddbe0a
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_railings/rct2tt.footpath_railings.rocky.parkobj > object.json  |  731 bytes  |  json  |  5c0fcf8f1b589a40
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_railings/rct2tt.footpath_railings.circuitboard_invisible.parkobj  |  1 KB  |  archive of 2 files  |  73368854af66cd43
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_railings/rct2tt.footpath_railings.circuitboard_invisible.parkobj > images.dat  |  1 KB  |  dat  |  aa3449a3d13d42f5
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_railings/rct2tt.footpath_railings.circuitboard_invisible.parkobj > object.json  |  765 bytes  |  json  |  4165fb8236ad84f7
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_railings/rct2tt.footpath_railings.rainbow.parkobj  |  1 KB  |  archive of 2 files  |  4971b44f8f3632bc
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_railings/rct2tt.footpath_railings.rainbow.parkobj > images.dat  |  1 KB  |  dat  |  75cab9b31c836c6b
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_railings/rct2tt.footpath_railings.rainbow.parkobj > object.json  |  748 bytes  |  json  |  57baad234a48f7d4
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_railings/rct2tt.footpath_railings.circuitboard.parkobj  |  1 KB  |  archive of 2 files  |  1884d68cc682bafc
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_railings/rct2tt.footpath_railings.circuitboard.parkobj > images.dat  |  1 KB  |  dat  |  3ff8213822f39e26
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_railings/rct2tt.footpath_railings.circuitboard.parkobj > object.json  |  776 bytes  |  json  |  52b9916b1a31bc09
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_surface/rct2tt.footpath_surface.rocky.parkobj  |  1 KB  |  archive of 2 files  |  fe693a4e1226b137
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_surface/rct2tt.footpath_surface.rocky.parkobj > images.dat  |  1 KB  |  dat  |  c32ff1188f35264e
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_surface/rct2tt.footpath_surface.rocky.parkobj > object.json  |  995 bytes  |  json  |  b763a92698b74256
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_surface/rct2tt.footpath_surface.queue_circuitboard.parkobj  |  522 bytes  |  archive of 1 file  |  4d0e1fc5fd36c822
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_surface/rct2tt.footpath_surface.queue_circuitboard.parkobj > object.json  |  664 bytes  |  json  |  1e1ab0cc76fc4210
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_surface/rct2tt.footpath_surface.queue_rainbow.parkobj  |  502 bytes  |  archive of 1 file  |  7046f822094c4053
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_surface/rct2tt.footpath_surface.queue_rainbow.parkobj > object.json  |  641 bytes  |  json  |  d17d8f45245caacb
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_surface/rct2tt.footpath_surface.queue_pavement.parkobj  |  514 bytes  |  archive of 1 file  |  dc6983c0f1155ce0
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_surface/rct2tt.footpath_surface.queue_pavement.parkobj > object.json  |  677 bytes  |  json  |  6121acf2199e7597
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_surface/rct2tt.footpath_surface.rainbow.parkobj  |  1 KB  |  archive of 2 files  |  e7b3a3d9fed1cbe3
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_surface/rct2tt.footpath_surface.rainbow.parkobj > images.dat  |  1 KB  |  dat  |  0243349a1ed8081b
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_surface/rct2tt.footpath_surface.rainbow.parkobj > object.json  |  1 KB  |  json  |  9ea72568ad0210fd
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_surface/rct2tt.footpath_surface.pavement.parkobj  |  1 KB  |  archive of 2 files  |  b754aef899fb1740
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_surface/rct2tt.footpath_surface.pavement.parkobj > images.dat  |  1 KB  |  dat  |  f184d610eb157502
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_surface/rct2tt.footpath_surface.pavement.parkobj > object.json  |  999 bytes  |  json  |  85780bfa2e7b5e8e
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_surface/rct2tt.footpath_surface.mosaic.parkobj  |  2 KB  |  archive of 2 files  |  d9324f36b873c629
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_surface/rct2tt.footpath_surface.mosaic.parkobj > images.dat  |  1 KB  |  dat  |  d793104857bd356f
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_surface/rct2tt.footpath_surface.mosaic.parkobj > object.json  |  1 KB  |  json  |  c533b05b6c7ec743
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_surface/rct2tt.footpath_surface.circuitboard.parkobj  |  1 KB  |  archive of 2 files  |  0ccac75b4171af12
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_surface/rct2tt.footpath_surface.circuitboard.parkobj > images.dat  |  1 KB  |  dat  |  7b0cd295257ae557
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_surface/rct2tt.footpath_surface.circuitboard.parkobj > object.json  |  1 KB  |  json  |  85ffdc0aa128744a
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_surface/rct2tt.footpath_surface.medieval.parkobj  |  1 KB  |  archive of 2 files  |  0d7a8adaa4cabfee
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_surface/rct2tt.footpath_surface.medieval.parkobj > images.dat  |  1 KB  |  dat  |  2c36fa6f1802260b
+openrct2/engine.zip > engine/share/openrct2/object/rct2tt/footpath_surface/rct2tt.footpath_surface.medieval.parkobj > object.json  |  1004 bytes  |  json  |  45f55ab7cf2b0fb3
+openrct2/engine.zip > engine/share/openrct2/object/rct2ww/ride/rct2ww.ride.tigrtwst.parkobj  |  3 KB  |  archive of 2 files  |  e6f9acf2a39a5425
+openrct2/engine.zip > engine/share/openrct2/object/rct2ww/ride/rct2ww.ride.tigrtwst.parkobj > images.dat  |  2 KB  |  dat  |  39568562f22ea1d3
+openrct2/engine.zip > engine/share/openrct2/object/rct2ww/ride/rct2ww.ride.tigrtwst.parkobj > object.json  |  6 KB  |  json  |  ddc93d7371b8e875
+openrct2/engine.zip > engine/share/openrct2/sequence/rct1aall.parkseq  |  957 bytes  |  archive of 1 file  |  c35f451522b6f52b
+openrct2/engine.zip > engine/share/openrct2/sequence/rct1aall.parkseq > script.txt  |  3 KB  |  txt  |  1177680485bf0f2e
+openrct2/engine.zip > engine/share/openrct2/sequence/rct2.parkseq  |  325 bytes  |  archive of 1 file  |  79d2786581c99d84
+openrct2/engine.zip > engine/share/openrct2/sequence/rct2.parkseq > script.txt  |  383 bytes  |  txt  |  4645e3879c6d1e87
+openrct2/engine.zip > engine/share/openrct2/sequence/rct1aa.parkseq  |  801 bytes  |  archive of 1 file  |  798a34aa9e482a0f
+openrct2/engine.zip > engine/share/openrct2/sequence/rct1aa.parkseq > script.txt  |  2 KB  |  txt  |  4c418169da4e6da5
+openrct2/engine.zip > engine/share/openrct2/sequence/rct1.parkseq  |  521 bytes  |  archive of 1 file  |  192115f46ff8d5d5
+openrct2/engine.zip > engine/share/openrct2/sequence/rct1.parkseq > script.txt  |  1 KB  |  txt  |  245a20a5f4d37df2
+openrct2/engine.zip > engine/share/openrct2/sequence/openrct2.parkseq  |  2.4 MB  |  archive of 7 files  |  1aa480c159ff2a23
+openrct2/engine.zip > engine/share/openrct2/sequence/openrct2.parkseq > 94SupremePosse__BallpitWarrior__Bluetiful_Monday__fidwell__Savvyadam__the_bru.park  |  885 KB  |  park  |  115c14a13850fb7b
+openrct2/engine.zip > engine/share/openrct2/sequence/openrct2.parkseq > Credits.txt  |  732 bytes  |  txt  |  36cbb4379edde4ac
+openrct2/engine.zip > engine/share/openrct2/sequence/openrct2.parkseq > D4rkRaid3r.park  |  631 KB  |  park  |  fa24523ce2695944
+openrct2/engine.zip > engine/share/openrct2/sequence/openrct2.parkseq > Enox _ Manticore_007.park  |  474 KB  |  park  |  f441a576ae8dcaf8
+openrct2/engine.zip > engine/share/openrct2/sequence/openrct2.parkseq > Immortal_Cactus.park  |  273 KB  |  park  |  efc0cf9f705918bb
+openrct2/engine.zip > engine/share/openrct2/sequence/openrct2.parkseq > Lurker.park  |  478 KB  |  park  |  55f953411be33e0e
+openrct2/engine.zip > engine/share/openrct2/sequence/openrct2.parkseq > script.txt  |  815 bytes  |  txt  |  3f2a11c72d2567a7
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.music.cover.parkap  |  2.5 MB  |  archive of 4 files  |  a0ed1043ed5c1283
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.music.cover.parkap > 0.ogg  |  922 KB  |  ogg  |  8ffb10c1fcf5abef
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.music.cover.parkap > 1.ogg  |  860 KB  |  ogg  |  b5b283e7358a6d6b
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.music.cover.parkap > 2.ogg  |  816 KB  |  ogg  |  9378cbad804a4d42
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.music.cover.parkap > manifest.json  |  941 bytes  |  json  |  6520268434073970
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.music.alternative.parkap  |  5.8 MB  |  archive of 8 files  |  b134d437291bea59
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.music.alternative.parkap > 0.ogg  |  161 KB  |  ogg  |  4c84cf25c14efb14
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.music.alternative.parkap > 1.ogg  |  901 KB  |  ogg  |  0c6afaa4fcfee1ec
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.music.alternative.parkap > 2.ogg  |  1.4 MB  |  ogg  |  3350fff8eb35028a
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.music.alternative.parkap > 3.ogg  |  698 KB  |  ogg  |  39623274d27b0dc8
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.music.alternative.parkap > 4.ogg  |  619 KB  |  ogg  |  245b5b4381317d7f
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.music.alternative.parkap > 5.ogg  |  1.3 MB  |  ogg  |  41b68f1ee9a49eb3
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.music.alternative.parkap > 6.ogg  |  822 KB  |  ogg  |  4d882fd6b1aefa05
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.music.alternative.parkap > manifest.json  |  2 KB  |  json  |  5ffdc640433ae7d5
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.sound.parkap  |  3.5 MB  |  archive of 23 files  |  469946516ec428db
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.sound.parkap > manifest.json  |  2 KB  |  json  |  80238da3c747f0df
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.sound.parkap > samples/train_whistle_1_cp_railroad.wav  |  121 KB  |  wav  |  f2debcf37eecd65c
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.sound.parkap > samples/bm_rc_roar_cp_rougarou.wav  |  24 KB  |  wav  |  9d6826ef15b3850e
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.sound.parkap > samples/crowd.wav  |  1.9 MB  |  wav  |  36625faa6e894266
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.sound.parkap > samples/thunder_4.wav  |  295 KB  |  wav  |  2a7accd319f78d94
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.sound.parkap > samples/thunder_3.wav  |  563 KB  |  wav  |  ebc942608b052b0c
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.sound.parkap > samples/train_whistle_depart_cp_railroad.wav  |  90 KB  |  wav  |  bc2e07aeacaae43a
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.sound.parkap > samples/bm_rc_lift_cp_rougarou.wav  |  82 KB  |  wav  |  31af85a5602a89e2
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.sound.parkap > samples/wood_rc_lift_cp_blue_streak.wav  |  134 KB  |  wav  |  ba286461804d9d6a
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.sound.parkap > samples/error.wav  |  4 KB  |  wav  |  c97c0ce3b992ac22
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.sound.parkap > samples/hydrolics_wh_space_shot.wav  |  194 KB  |  wav  |  2b9bae306e6d7bbb
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.sound.parkap > samples/hydrolics_mm_ninja.wav  |  23 KB  |  wav  |  be748ed340de61c7
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.sound.parkap > samples/news.wav  |  15 KB  |  wav  |  e54895f734cc3b71
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.sound.parkap > samples/pop.wav  |  19 KB  |  wav  |  07226ba8f10ccbfa
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.sound.parkap > samples/scream_el_zadra.wav  |  166 KB  |  wav  |  7c20de9bf0e03369
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.sound.parkap > samples/hyper_rc_lift_cp_magnum_xl_200.wav  |  148 KB  |  wav  |  2303bb03ed28159f
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.sound.parkap > samples/hydrolics_el_abyssus.wav  |  32 KB  |  wav  |  85160326c5ead910
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.sound.parkap > samples/click_out.wav  |  5 KB  |  wav  |  60c3a2b0ed902c79
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.sound.parkap > samples/hydrolics_wh_lost_gravity.wav  |  33 KB  |  wav  |  37013d6fa343c494
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.sound.parkap > samples/rain.wav  |  185 KB  |  wav  |  eef10c79fe9b102d
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.sound.parkap > samples/click_in.wav  |  9 KB  |  wav  |  fa8bc5d46abbdd9b
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.sound.parkap > samples/flush.wav  |  254 KB  |  wav  |  3953bf2735387085
+openrct2/engine.zip > engine/share/openrct2/assetpack/openrct2.sound.parkap > samples/hydrolics_tow_truck.wav  |  23 KB  |  wav  |  2e92af33622d61e9
+openrct2/libs/libFLAC.so.8  |  202 KB  |  program, aarch64  |  deeee45c3c58949a
+openrct2/libs/libcrypto.so.1.1  |  2.5 MB  |  program, aarch64  |  cbcb83f542aef10e
+openrct2/libs/libicudata.so.67  |  27.1 MB  |  program, aarch64  |  b03777a3f948c603
+openrct2/libs/libicuuc.so.67  |  1.9 MB  |  program, aarch64  |  46307ab80ca35e65
+openrct2/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+openrct2/libs/libssl.so.1.1  |  552 KB  |  program, aarch64  |  32756e7c409d0f8d
+openrct2/libs/libzip.so.4  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+openrct2/save/DejaVuSans.ttf  |  739 KB  |  ttf  |  7da195a74c55bef9

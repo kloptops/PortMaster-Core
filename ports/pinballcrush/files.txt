@@ -1,0 +1,5 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+pinballcrush/LICENSE.png  |  77 KB  |  png  |  db398439d8ab441f
+pinballcrush/assets/PinballCrushV2.apk  |  67.7 MB  |  archive of 1660 files  |  309a8965612d6626
+pinballcrush/assets/PinballCrushV2.apk > lib/arm64-v8a/libc++_shared.so  |  6.6 MB  |  program, aarch64  |  f8ccc2038a0774cd
+pinballcrush/assets/PinballCrushV2.apk > lib/arm64-v8a/libgodot_android.so  |  62.5 MB  |  program, aarch64  |  a426523b85ae0a8f

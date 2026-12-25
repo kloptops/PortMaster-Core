@@ -1,0 +1,20 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+smoothiegalaxy/LICENSE.pixelarchipel.png  |  175 KB  |  png  |  9a8b4b6a4b049990
+smoothiegalaxy/gamedata/game.droid  |  1.1 MB  |  droid  |  754ad588500d6fe1
+smoothiegalaxy/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+smoothiegalaxy/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+smoothiegalaxy/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+smoothiegalaxy/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+smoothiegalaxy/smoothiegalaxy.apk  |  5.1 MB  |  archive of 12 files  |  be3438e09fcd08bf
+smoothiegalaxy/smoothiegalaxy.apk > assets/logoStart.ogg  |  33 KB  |  ogg  |  077c09b74a88a723
+smoothiegalaxy/smoothiegalaxy.apk > assets/sndBossExplosion.ogg  |  27 KB  |  ogg  |  57119c2c08b244fc
+smoothiegalaxy/smoothiegalaxy.apk > assets/sndEnding.ogg  |  297 KB  |  ogg  |  96c44612309a28a6
+smoothiegalaxy/smoothiegalaxy.apk > assets/sndHeal2.ogg  |  11 KB  |  ogg  |  d3cd0f83939c9990
+smoothiegalaxy/smoothiegalaxy.apk > assets/sndSecret.ogg  |  25 KB  |  ogg  |  2e7fdda2b06325c0
+smoothiegalaxy/smoothiegalaxy.apk > assets/sndShipDestroyIntro.ogg  |  27 KB  |  ogg  |  e4264606640228cc
+smoothiegalaxy/smoothiegalaxy.apk > assets/sndTheme1.ogg  |  520 KB  |  ogg  |  5c921c269b2b296f
+smoothiegalaxy/smoothiegalaxy.apk > assets/sndTheme2.ogg  |  84 KB  |  ogg  |  e167ffc2e9dd4e87
+smoothiegalaxy/smoothiegalaxy.apk > assets/sndTheme3.ogg  |  134 KB  |  ogg  |  a75ace59fe61d12b
+smoothiegalaxy/smoothiegalaxy.apk > assets/sndTitleTheme.ogg  |  115 KB  |  ogg  |  0bfbf1841300382e
+smoothiegalaxy/smoothiegalaxy.apk > assets/splash.png  |  16 KB  |  png  |  b2072f26a9666cf4
+smoothiegalaxy/smoothiegalaxy.apk > lib/armeabi-v7a/libyoyo.so  |  3.8 MB  |  program, armhf  |  bd5e83e6f002e4dd

@@ -1,0 +1,14 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+gardenstory/gardenstory.port  |  4.1 MB  |  archive of 2 files  |  2871e2c51c88c5fb
+gardenstory/gardenstory.port > lib/arm64-v8a/libc++_shared.so  |  1003 KB  |  program, aarch64  |  28e7a3a306d7fc22
+gardenstory/gardenstory.port > lib/arm64-v8a/libyoyo.so  |  11.6 MB  |  program, aarch64  |  2d556eb6a8340cb2
+gardenstory/gmloadernext.aarch64  |  879 KB  |  program, aarch64  |  697bb574e605cdf6
+gardenstory/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+gardenstory/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+gardenstory/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+gardenstory/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+gardenstory/lib/libopenal.so.1  |  716 KB  |  program, aarch64  |  8f7842c6ca2316b1
+gardenstory/lib/libzip.so.5  |  99 KB  |  program, aarch64  |  5f10f33e2bfb2e4c
+gardenstory/patch/patch-epic.xdelta  |  8.5 MB  |  xdelta  |  55936c403e6e4e1e
+gardenstory/patch/patch-steam.xdelta  |  7.9 MB  |  xdelta  |  9641edf505e11aa5
+gardenstory/splash.png  |  321 KB  |  png  |  73ae432fe1d024bc

@@ -1,0 +1,277 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+defendguin/controls/controls.aarch64  |  19 KB  |  program, aarch64  |  3fdb072f94aaf33d
+defendguin/controls/controls.png  |  96 KB  |  png  |  ac712371d60fbda0
+defendguin/controls/controls.x86_64  |  17 KB  |  program, x86_64  |  6ac78870b07181d6
+defendguin/data/images/baiter/baiter0.bmp  |  1 KB  |  bmp  |  2eb4d3474f651ead
+defendguin/data/images/baiter/baiter1.bmp  |  610 bytes  |  bmp  |  a752d7bf6c0204d0
+defendguin/data/images/baiter/baiter2.bmp  |  610 bytes  |  bmp  |  7bff2248f0011b08
+defendguin/data/images/baiter/baiter3.bmp  |  602 bytes  |  bmp  |  e3dd697d6040df61
+defendguin/data/images/baiter/baiter4.bmp  |  602 bytes  |  bmp  |  ba658f7b216296bf
+defendguin/data/images/bomber/bomber-bulge0.bmp  |  2 KB  |  bmp  |  a27324ad0ba247b5
+defendguin/data/images/bomber/bomber-bulge1.bmp  |  2 KB  |  bmp  |  f24005ffcf956a58
+defendguin/data/images/bomber/bomber.bmp  |  2 KB  |  bmp  |  8c262ffe49fc8da0
+defendguin/data/images/bomber/mine-flash.bmp  |  1 KB  |  bmp  |  a56d42974b490057
+defendguin/data/images/bomber/mine-pop.bmp  |  1 KB  |  bmp  |  4bb142cd328de2b4
+defendguin/data/images/bomber/mine.bmp  |  2 KB  |  bmp  |  4408428e352713c9
+defendguin/data/images/boss/boss-hurt.bmp  |  48 KB  |  bmp  |  3bd40d707c0e7a8d
+defendguin/data/images/boss/boss00.bmp  |  48 KB  |  bmp  |  b00ad111e1231689
+defendguin/data/images/boss/boss01.bmp  |  48 KB  |  bmp  |  0ea22b77afee9fd1
+defendguin/data/images/boss/boss02.bmp  |  48 KB  |  bmp  |  a0d2b843b4fc667a
+defendguin/data/images/boss/boss03.bmp  |  48 KB  |  bmp  |  f0cc6f2e63a5a901
+defendguin/data/images/boss/boss04.bmp  |  48 KB  |  bmp  |  09b9dc21dfdc8851
+defendguin/data/images/boss/boss05.bmp  |  48 KB  |  bmp  |  048756f52a51f66a
+defendguin/data/images/boss/boss06.bmp  |  48 KB  |  bmp  |  6b150d9f089980de
+defendguin/data/images/boss/boss07.bmp  |  48 KB  |  bmp  |  a829089cc3963ab4
+defendguin/data/images/boss/boss08.bmp  |  48 KB  |  bmp  |  33ae3a803b3a1d5d
+defendguin/data/images/boss/boss09.bmp  |  48 KB  |  bmp  |  d76ea958b3c26b22
+defendguin/data/images/boss/boss10.bmp  |  48 KB  |  bmp  |  3fac880e5d7f065b
+defendguin/data/images/boss/boss11.bmp  |  48 KB  |  bmp  |  7931a9fa66715847
+defendguin/data/images/boss/flame1.bmp  |  598 bytes  |  bmp  |  635701ae72b6c079
+defendguin/data/images/boss/flame2.bmp  |  626 bytes  |  bmp  |  a32bea565b477293
+defendguin/data/images/boss/flame3.bmp  |  1 KB  |  bmp  |  8989e4cd456af536
+defendguin/data/images/bullet/bullet0.bmp  |  146 bytes  |  bmp  |  281fe6247d75395b
+defendguin/data/images/bullet/bullet1.bmp  |  138 bytes  |  bmp  |  bf7a0824be3da5bf
+defendguin/data/images/bullet/bullet2.bmp  |  122 bytes  |  bmp  |  a43c37271447de4d
+defendguin/data/images/bullet/bullet3.bmp  |  122 bytes  |  bmp  |  52f89a7d036c8d3e
+defendguin/data/images/bullet/bullet4.bmp  |  142 bytes  |  bmp  |  dee617909b8375a3
+defendguin/data/images/land/center.bmp  |  2 KB  |  bmp  |  9c2a3047b199c1ff
+defendguin/data/images/land/left.bmp  |  2 KB  |  bmp  |  c73f4c7848162bc9
+defendguin/data/images/land/right.bmp  |  2 KB  |  bmp  |  8ba0f9d8a4fa6d6f
+defendguin/data/images/loader/loading-orig.bmp.gz  |  473 KB  |  archive of 1 file  |  1a99b2aad4f02bcf
+defendguin/data/images/loader/loading-orig.bmp.gz > loading-orig.bmp  |  900 KB  |  bmp  |  bc5bb962fc3d1b2f
+defendguin/data/images/loader/loading-text.bmp  |  15 KB  |  bmp  |  3271946fa559f3d7
+defendguin/data/images/loader/loading.bmp  |  1.1 MB  |  bmp  |  5fa372ef2b5bbf7e
+defendguin/data/images/loader/press-a-key.bmp  |  15 KB  |  bmp  |  ad3cecf3328d7e09
+defendguin/data/images/mutant/mutant0.bmp  |  2 KB  |  bmp  |  33003396f8c4dad7
+defendguin/data/images/mutant/mutant1.bmp  |  2 KB  |  bmp  |  68fb605b45f20aee
+defendguin/data/images/pod/pod.bmp  |  514 bytes  |  bmp  |  db690db1fabe9d97
+defendguin/data/images/pod/pod0.bmp  |  1 KB  |  bmp  |  b0575e6609f0f51e
+defendguin/data/images/pod/pod1.bmp  |  1 KB  |  bmp  |  c7828fe11ca39757
+defendguin/data/images/pod/pod2.bmp  |  1 KB  |  bmp  |  32bbe08f31f11599
+defendguin/data/images/points/100.bmp  |  366 bytes  |  bmp  |  108bdc46f73a45bc
+defendguin/data/images/points/1000.bmp  |  366 bytes  |  bmp  |  857096ce76e2e6ff
+defendguin/data/images/points/150.bmp  |  366 bytes  |  bmp  |  7b003b77cf6f09ea
+defendguin/data/images/points/200.bmp  |  366 bytes  |  bmp  |  d54904b1aeb88b02
+defendguin/data/images/points/250.bmp  |  366 bytes  |  bmp  |  ed51f941b6751300
+defendguin/data/images/ship/disco-1.bmp  |  2 KB  |  bmp  |  312b70b8bf4dd865
+defendguin/data/images/ship/disco-2.bmp  |  2 KB  |  bmp  |  60923baa63a5aa6f
+defendguin/data/images/ship/flame-left-0.bmp  |  1 KB  |  bmp  |  29afe8860dde1a92
+defendguin/data/images/ship/flame-left-1.bmp  |  2 KB  |  bmp  |  7123db52141bd633
+defendguin/data/images/ship/flame-right-0.bmp  |  1 KB  |  bmp  |  cc5fd4e2871e51ec
+defendguin/data/images/ship/flame-right-1.bmp  |  2 KB  |  bmp  |  c54bff5b8dcbad1e
+defendguin/data/images/ship/lasers.bmp  |  598 bytes  |  bmp  |  84cb6dc24d2d7268
+defendguin/data/images/ship/ship-left-dying.bmp  |  318 bytes  |  bmp  |  7cace6778186d77b
+defendguin/data/images/ship/ship-left.bmp  |  3 KB  |  bmp  |  74e2d65062ac99c5
+defendguin/data/images/ship/ship-left2.bmp  |  3 KB  |  bmp  |  5845a424dc856175
+defendguin/data/images/ship/ship-right-dying.bmp  |  318 bytes  |  bmp  |  f6dafcfa82167a89
+defendguin/data/images/ship/ship-right.bmp  |  3 KB  |  bmp  |  884c8ab0d6dee2fd
+defendguin/data/images/ship/ship-right2.bmp  |  3 KB  |  bmp  |  ba57092210460bc4
+defendguin/data/images/ship/ship-win-0.bmp  |  5 KB  |  bmp  |  7b91582a40b17316
+defendguin/data/images/ship/ship-win-1.bmp  |  5 KB  |  bmp  |  16f7ee20814ea157
+defendguin/data/images/ship/ship-win-2.bmp  |  5 KB  |  bmp  |  0ecdce29d17842f2
+defendguin/data/images/status/catch-the-penguinoid.bmp  |  6 KB  |  bmp  |  ffb4f8ac8c977069
+defendguin/data/images/status/circle.bmp  |  2 KB  |  bmp  |  11e0d0581eb23fd5
+defendguin/data/images/status/game-over.bmp  |  57 KB  |  bmp  |  21e8522460f125c5
+defendguin/data/images/status/get-ready.bmp  |  5 KB  |  bmp  |  51b6bb84e8e556a5
+defendguin/data/images/status/level-bonus.bmp  |  57 KB  |  bmp  |  98f7c017f162fb37
+defendguin/data/images/status/map-alert.bmp  |  98 bytes  |  bmp  |  9530a43a30ab9060
+defendguin/data/images/status/map-baiter.bmp  |  82 bytes  |  bmp  |  e0b2c3162cfa3234
+defendguin/data/images/status/map-bomber.bmp  |  86 bytes  |  bmp  |  44000c0923897697
+defendguin/data/images/status/map-boss.bmp  |  82 bytes  |  bmp  |  78d7f5064b3f908c
+defendguin/data/images/status/map-land.bmp  |  78 bytes  |  bmp  |  16df54e0b7304e33
+defendguin/data/images/status/map-mine.bmp  |  78 bytes  |  bmp  |  013dff0d29070411
+defendguin/data/images/status/map-mutant.bmp  |  78 bytes  |  bmp  |  fc3199c4793a9444
+defendguin/data/images/status/map-peng.bmp  |  82 bytes  |  bmp  |  1817a4ecfa6c6f10
+defendguin/data/images/status/map-pod.bmp  |  86 bytes  |  bmp  |  de5e2bd4931e32e4
+defendguin/data/images/status/map-ship.bmp  |  82 bytes  |  bmp  |  b44c9354933bb0ed
+defendguin/data/images/status/map-swarmer.bmp  |  82 bytes  |  bmp  |  d989066373b4a3c2
+defendguin/data/images/status/map-ufo.bmp  |  82 bytes  |  bmp  |  ca6b47e92eda42e5
+defendguin/data/images/status/no-bonus.bmp  |  15 KB  |  bmp  |  05b5cfa9070920bb
+defendguin/data/images/status/numbers.bmp  |  4 KB  |  bmp  |  c758136040049430
+defendguin/data/images/status/option-text.bmp  |  574 bytes  |  bmp  |  6fd9eca3ab8a66a2
+defendguin/data/images/status/penguinoid-dropped.bmp  |  6 KB  |  bmp  |  1ccfaa1c52c7c6e3
+defendguin/data/images/status/penguinoid-in-trouble.bmp  |  6 KB  |  bmp  |  4c1d89ad8a0c3dae
+defendguin/data/images/status/penguinoid-mutated.bmp  |  6 KB  |  bmp  |  0f1e1f084f70014a
+defendguin/data/images/status/penguinoid-saved.bmp  |  5 KB  |  bmp  |  36d65cbedaecdad8
+defendguin/data/images/status/penguinoid-shot.bmp  |  5 KB  |  bmp  |  3f99e10d1a70d9af
+defendguin/data/images/status/planet-destroyed.bmp  |  5 KB  |  bmp  |  b38c43c6de2066b4
+defendguin/data/images/status/ships.bmp  |  1 KB  |  bmp  |  416b0368d996d956
+defendguin/data/images/status/ships2.bmp  |  1 KB  |  bmp  |  df3ba07df865d14d
+defendguin/data/images/status/smart-bomb.bmp  |  730 bytes  |  bmp  |  ef1624869811882b
+defendguin/data/images/status/status-area-800.bmp  |  31 KB  |  bmp  |  7113668ef7e25a31
+defendguin/data/images/status/status-area.bmp  |  25 KB  |  bmp  |  7550b2e6b7b14a76
+defendguin/data/images/swarmer/swarmer.bmp  |  1 KB  |  bmp  |  e8c3191d916a67dd
+defendguin/data/images/title/arrow0.bmp  |  2 KB  |  bmp  |  0f761bd19fe4d271
+defendguin/data/images/title/arrow1.bmp  |  2 KB  |  bmp  |  5ac001344b468fde
+defendguin/data/images/title/arrow2.bmp  |  2 KB  |  bmp  |  4f8f710886a2ff73
+defendguin/data/images/title/one-player.bmp  |  6 KB  |  bmp  |  dbd445766d6538fb
+defendguin/data/images/title/options.bmp  |  4 KB  |  bmp  |  2ee44cbfa2936938
+defendguin/data/images/title/quit.bmp  |  3 KB  |  bmp  |  1cae0f1d1f4a44ff
+defendguin/data/images/title/starfield.bmp  |  310 bytes  |  bmp  |  1c24f33eb2d86e4e
+defendguin/data/images/title/title.bmp  |  77 KB  |  bmp  |  de00f230446a0c7e
+defendguin/data/images/title/two-players.bmp  |  7 KB  |  bmp  |  25415cd1d4f6baf3
+defendguin/data/images/tux/fall0.bmp  |  1 KB  |  bmp  |  f4c13e0309e78593
+defendguin/data/images/tux/fall1.bmp  |  1 KB  |  bmp  |  33a8e1e690ec0b17
+defendguin/data/images/tux/l0.bmp  |  1 KB  |  bmp  |  4d8b5a3c79c6ab34
+defendguin/data/images/tux/l1.bmp  |  1 KB  |  bmp  |  3cd565af61dde190
+defendguin/data/images/tux/l2.bmp  |  1 KB  |  bmp  |  18dc9efb3792f846
+defendguin/data/images/tux/l3.bmp  |  1 KB  |  bmp  |  12e105199fefdcd9
+defendguin/data/images/tux/l4.bmp  |  1 KB  |  bmp  |  49422e9fc42ef8a5
+defendguin/data/images/tux/l5.bmp  |  1 KB  |  bmp  |  0bbbeddcc07a8363
+defendguin/data/images/tux/l6.bmp  |  1 KB  |  bmp  |  ab1fef83632469de
+defendguin/data/images/tux/l7.bmp  |  1 KB  |  bmp  |  254226a3a38dd1dc
+defendguin/data/images/tux/lflag.bmp  |  1 KB  |  bmp  |  29abe6dd778cf909
+defendguin/data/images/tux/r0.bmp  |  1 KB  |  bmp  |  e820ee84ffb920a2
+defendguin/data/images/tux/r1.bmp  |  1 KB  |  bmp  |  5bd9ab53502febfe
+defendguin/data/images/tux/r2.bmp  |  2 KB  |  bmp  |  371f577746dd90f1
+defendguin/data/images/tux/r3.bmp  |  1 KB  |  bmp  |  0f0a455f9880da2b
+defendguin/data/images/tux/r4.bmp  |  1 KB  |  bmp  |  c98922cb44c305c8
+defendguin/data/images/tux/r5.bmp  |  1 KB  |  bmp  |  43498123cf3eea5e
+defendguin/data/images/tux/r6.bmp  |  1 KB  |  bmp  |  2e9f142ec3c805df
+defendguin/data/images/tux/r7.bmp  |  1 KB  |  bmp  |  131fab50d0e696a5
+defendguin/data/images/tux/rflag.bmp  |  1 KB  |  bmp  |  553197eac639f7c6
+defendguin/data/images/ufo/beam0.bmp  |  2 KB  |  bmp  |  52eca225dc2ee3d7
+defendguin/data/images/ufo/beam1.bmp  |  2 KB  |  bmp  |  23c90d54ee5a097f
+defendguin/data/images/ufo/beam2.bmp  |  2 KB  |  bmp  |  5e2b87607ce1c6f6
+defendguin/data/images/ufo/beam3.bmp  |  2 KB  |  bmp  |  503128b6036989e7
+defendguin/data/images/ufo/ufo0.bmp  |  2 KB  |  bmp  |  c74e3bd66b4e9a71
+defendguin/data/images/ufo/ufo1.bmp  |  2 KB  |  bmp  |  1609b0f0e3bdb24f
+defendguin/data/images/ufo/ufo_ctr00.bmp  |  2 KB  |  bmp  |  f2123853c8e07af2
+defendguin/data/images/ufo/ufo_ctr00.ppm  |  3 KB  |  ppm  |  fc48238d864b9c17
+defendguin/data/images/ufo/ufo_ctr01.bmp  |  2 KB  |  bmp  |  9e4f0e746ed77f98
+defendguin/data/images/ufo/ufo_ctr01.ppm  |  3 KB  |  ppm  |  775088c3c173f290
+defendguin/data/images/ufo/ufo_ctr02.bmp  |  2 KB  |  bmp  |  0d7fe03a85d23017
+defendguin/data/images/ufo/ufo_ctr02.ppm  |  3 KB  |  ppm  |  4638a17b7430f06f
+defendguin/data/images/ufo/ufo_ctr03.bmp  |  2 KB  |  bmp  |  b103dac1fe633036
+defendguin/data/images/ufo/ufo_ctr03.ppm  |  3 KB  |  ppm  |  024af1a88dd3c5f7
+defendguin/data/images/ufo/ufo_ctr04.bmp  |  2 KB  |  bmp  |  daa40cf072e160bd
+defendguin/data/images/ufo/ufo_ctr04.ppm  |  3 KB  |  ppm  |  5d8fec002c7ca863
+defendguin/data/images/ufo/ufo_ctr05.bmp  |  2 KB  |  bmp  |  48eabc7a2d3fadbc
+defendguin/data/images/ufo/ufo_ctr05.ppm  |  3 KB  |  ppm  |  c0cb74088736717d
+defendguin/data/images/ufo/ufo_ctr06.bmp  |  2 KB  |  bmp  |  ab3ba4263cda4a4c
+defendguin/data/images/ufo/ufo_ctr06.ppm  |  3 KB  |  ppm  |  af2626399eac5f92
+defendguin/data/images/ufo/ufo_ctr07.bmp  |  2 KB  |  bmp  |  2cf43ad9830e95d6
+defendguin/data/images/ufo/ufo_ctr07.ppm  |  3 KB  |  ppm  |  19b2ec357a268bc5
+defendguin/data/images/ufo/ufo_ctr08.bmp  |  2 KB  |  bmp  |  f6f077b7e631e035
+defendguin/data/images/ufo/ufo_ctr08.ppm  |  3 KB  |  ppm  |  e00628756bb01259
+defendguin/data/images/ufo/ufo_ctr09.bmp  |  2 KB  |  bmp  |  58c8e7b7a992e124
+defendguin/data/images/ufo/ufo_ctr09.ppm  |  3 KB  |  ppm  |  422c081e2d766c63
+defendguin/data/images/ufo/ufo_ctr10.bmp  |  2 KB  |  bmp  |  7e68c26c54c9dfad
+defendguin/data/images/ufo/ufo_ctr10.ppm  |  3 KB  |  ppm  |  bdf3f0f00adf4466
+defendguin/data/images/ufo/ufo_ctr11.bmp  |  2 KB  |  bmp  |  3465244355def3f7
+defendguin/data/images/ufo/ufo_ctr11.ppm  |  3 KB  |  ppm  |  b9ff34155d0381d4
+defendguin/data/images/ufo/ufo_lft00.bmp  |  2 KB  |  bmp  |  276da2cee06addfc
+defendguin/data/images/ufo/ufo_lft00.ppm  |  3 KB  |  ppm  |  4c247827d7f53967
+defendguin/data/images/ufo/ufo_lft01.bmp  |  2 KB  |  bmp  |  47e6b4dfd8e6cb6c
+defendguin/data/images/ufo/ufo_lft01.ppm  |  3 KB  |  ppm  |  535fa75c8bde00da
+defendguin/data/images/ufo/ufo_lft02.bmp  |  2 KB  |  bmp  |  b1dd7edbdcc2a57c
+defendguin/data/images/ufo/ufo_lft02.ppm  |  3 KB  |  ppm  |  11689951e2ade6d0
+defendguin/data/images/ufo/ufo_lft03.bmp  |  2 KB  |  bmp  |  4d0e6779b9fa874f
+defendguin/data/images/ufo/ufo_lft03.ppm  |  3 KB  |  ppm  |  d99a372fa2fe234c
+defendguin/data/images/ufo/ufo_lft04.bmp  |  2 KB  |  bmp  |  4f2eea39048afaeb
+defendguin/data/images/ufo/ufo_lft04.ppm  |  3 KB  |  ppm  |  407c64d78845fffd
+defendguin/data/images/ufo/ufo_lft05.bmp  |  2 KB  |  bmp  |  a61f46209fcfd1f7
+defendguin/data/images/ufo/ufo_lft05.ppm  |  3 KB  |  ppm  |  0244b989e0ac5c22
+defendguin/data/images/ufo/ufo_lft06.bmp  |  2 KB  |  bmp  |  6db516d69c572342
+defendguin/data/images/ufo/ufo_lft06.ppm  |  3 KB  |  ppm  |  e31865bd52324470
+defendguin/data/images/ufo/ufo_lft07.bmp  |  2 KB  |  bmp  |  b11e208a90abd94e
+defendguin/data/images/ufo/ufo_lft07.ppm  |  3 KB  |  ppm  |  eda9f7d9855e684f
+defendguin/data/images/ufo/ufo_lft08.bmp  |  2 KB  |  bmp  |  8f9e1d882ef1c37c
+defendguin/data/images/ufo/ufo_lft08.ppm  |  3 KB  |  ppm  |  02921d54ba5b63f2
+defendguin/data/images/ufo/ufo_lft09.bmp  |  2 KB  |  bmp  |  582d04084df89b5d
+defendguin/data/images/ufo/ufo_lft09.ppm  |  3 KB  |  ppm  |  7d57082a3bfe1e09
+defendguin/data/images/ufo/ufo_lft10.bmp  |  2 KB  |  bmp  |  51a715c64666040c
+defendguin/data/images/ufo/ufo_lft10.ppm  |  3 KB  |  ppm  |  cfb1b9e5278206ae
+defendguin/data/images/ufo/ufo_lft11.bmp  |  2 KB  |  bmp  |  28725be61c6b4456
+defendguin/data/images/ufo/ufo_lft11.ppm  |  3 KB  |  ppm  |  32a5362cb7d1127f
+defendguin/data/images/ufo/ufo_rgt00.bmp  |  2 KB  |  bmp  |  7b9c57c2b1e15486
+defendguin/data/images/ufo/ufo_rgt00.ppm  |  3 KB  |  ppm  |  0e7d68f7ca0ee659
+defendguin/data/images/ufo/ufo_rgt01.bmp  |  2 KB  |  bmp  |  a7aac3065bc6b2fe
+defendguin/data/images/ufo/ufo_rgt01.ppm  |  3 KB  |  ppm  |  4ae19bce5365a16a
+defendguin/data/images/ufo/ufo_rgt02.bmp  |  2 KB  |  bmp  |  cdd200d2604709cb
+defendguin/data/images/ufo/ufo_rgt02.ppm  |  3 KB  |  ppm  |  fff09350526c5f6a
+defendguin/data/images/ufo/ufo_rgt03.bmp  |  2 KB  |  bmp  |  d5c8b9d0fe31b8b9
+defendguin/data/images/ufo/ufo_rgt03.ppm  |  3 KB  |  ppm  |  bd8f85ec0b8c7716
+defendguin/data/images/ufo/ufo_rgt04.bmp  |  2 KB  |  bmp  |  683497d57d1cccf9
+defendguin/data/images/ufo/ufo_rgt04.ppm  |  3 KB  |  ppm  |  738ae1d2612ce106
+defendguin/data/images/ufo/ufo_rgt05.bmp  |  2 KB  |  bmp  |  94e0b1ae5e35d12e
+defendguin/data/images/ufo/ufo_rgt05.ppm  |  3 KB  |  ppm  |  205f6ce20974d204
+defendguin/data/images/ufo/ufo_rgt06.bmp  |  2 KB  |  bmp  |  426b7efec1bcb868
+defendguin/data/images/ufo/ufo_rgt06.ppm  |  3 KB  |  ppm  |  70302a282ab5f3b9
+defendguin/data/images/ufo/ufo_rgt07.bmp  |  2 KB  |  bmp  |  c4db3bf541babd59
+defendguin/data/images/ufo/ufo_rgt07.ppm  |  3 KB  |  ppm  |  c6fcf943a7779a87
+defendguin/data/images/ufo/ufo_rgt08.bmp  |  2 KB  |  bmp  |  e8787ebf4ea8f981
+defendguin/data/images/ufo/ufo_rgt08.ppm  |  3 KB  |  ppm  |  8953891f3c44e300
+defendguin/data/images/ufo/ufo_rgt09.bmp  |  2 KB  |  bmp  |  91a92e01884fec0b
+defendguin/data/images/ufo/ufo_rgt09.ppm  |  3 KB  |  ppm  |  772271d142f8d337
+defendguin/data/images/ufo/ufo_rgt10.bmp  |  2 KB  |  bmp  |  1719bf08c0062ef1
+defendguin/data/images/ufo/ufo_rgt10.ppm  |  3 KB  |  ppm  |  0390b17596817af5
+defendguin/data/images/ufo/ufo_rgt11.bmp  |  2 KB  |  bmp  |  5285fdf4a324d43a
+defendguin/data/images/ufo/ufo_rgt11.ppm  |  3 KB  |  ppm  |  94330605c70cd829
+defendguin/data/music/320089_1738784-lq.ogg  |  728 KB  |  ogg  |  9f3f77dd03c76e43
+defendguin/data/music/460432_6300624-lq.ogg  |  283 KB  |  ogg  |  2585c59df823c28a
+defendguin/data/music/572378_1015240-lq.ogg  |  1.2 MB  |  ogg  |  4b049ec953462eea
+defendguin/data/music/ants.mod  |  57 KB  |  mod  |  d37b67f334fde74d
+defendguin/data/music/confusio.mod  |  134 KB  |  mod  |  0e2a5ac0a9ef9945
+defendguin/data/music/easytrip.mod  |  252 KB  |  mod  |  f40fe85a0a6217a3
+defendguin/data/music/no!inhi1.mod  |  26 KB  |  mod  |  2b4621f1c34c8e41
+defendguin/data/music/summerpa.mod  |  15 KB  |  mod  |  4c5213f628c49012
+defendguin/data/music/wormhole.mod  |  28 KB  |  mod  |  78cf4ae0af06c494
+defendguin/data/sounds/baiter.wav  |  171 KB  |  wav  |  40f93f31125e5807
+defendguin/data/sounds/boss/die.wav  |  721 KB  |  wav  |  b90f02488b9ca134
+defendguin/data/sounds/boss/hurt.wav  |  109 KB  |  wav  |  2ade54916f5a00e6
+defendguin/data/sounds/boss/intro.wav  |  491 KB  |  wav  |  54994fc4df048f02
+defendguin/data/sounds/boss/low.wav  |  175 KB  |  wav  |  eda9872ce1c85a95
+defendguin/data/sounds/boss/mine.wav  |  78 KB  |  wav  |  6f2feaf0f087070d
+defendguin/data/sounds/boss/shoot.wav  |  184 KB  |  wav  |  4618f9143d2257bd
+defendguin/data/sounds/boss/success1.wav  |  344 KB  |  wav  |  c0a327ffe0572746
+defendguin/data/sounds/boss/success2.wav  |  380 KB  |  wav  |  5ab5bb6c28ac74aa
+defendguin/data/sounds/boss/success3.wav  |  387 KB  |  wav  |  ccfef15b6d791ec4
+defendguin/data/sounds/bullet.wav  |  131 KB  |  wav  |  05955a9a9245da0d
+defendguin/data/sounds/explode.wav  |  118 KB  |  wav  |  f6ed116824334919
+defendguin/data/sounds/gameover/darn.wav  |  118 KB  |  wav  |  1ded67f554e2fef1
+defendguin/data/sounds/gameover/finish.wav  |  106 KB  |  wav  |  097e47074921df9f
+defendguin/data/sounds/gameover/lose.wav  |  84 KB  |  wav  |  9141042585065651
+defendguin/data/sounds/keyclick.ogg  |  7 KB  |  ogg  |  ad6d7df0ffdd346e
+defendguin/data/sounds/materialize.wav  |  109 KB  |  wav  |  17d663af98476e93
+defendguin/data/sounds/pause.wav  |  837 KB  |  wav  |  a24f5a5636873850
+defendguin/data/sounds/peng/capture.wav  |  99 KB  |  wav  |  a55aa946bc56a5f7
+defendguin/data/sounds/peng/drop0.wav  |  80 KB  |  wav  |  ad070be85df31b36
+defendguin/data/sounds/peng/drop1.wav  |  39 KB  |  wav  |  91ebd51e0e187eb8
+defendguin/data/sounds/peng/drop2.wav  |  68 KB  |  wav  |  abed888a1c90e184
+defendguin/data/sounds/peng/kill.wav  |  167 KB  |  wav  |  a6af75cd3908c6b8
+defendguin/data/sounds/peng/mutate.wav  |  68 KB  |  wav  |  6ec0cfeac69d0385
+defendguin/data/sounds/peng/save.wav  |  328 KB  |  wav  |  6989c537e866248c
+defendguin/data/sounds/peng/splat.wav  |  46 KB  |  wav  |  a034138709b88d23
+defendguin/data/sounds/planet_death.wav  |  373 KB  |  wav  |  8d84bd31db4923c1
+defendguin/data/sounds/ship/die1.wav  |  30 KB  |  wav  |  a751e603ee5741c6
+defendguin/data/sounds/ship/die2.wav  |  55 KB  |  wav  |  96f62b43a8b0c524
+defendguin/data/sounds/ship/laser.wav  |  35 KB  |  wav  |  a8d979d31f98833b
+defendguin/data/sounds/ship/oneup.wav  |  142 KB  |  wav  |  98feff4afbe47a5f
+defendguin/data/sounds/ship/smartbomb.wav  |  443 KB  |  wav  |  cab1c91835af06c2
+defendguin/data/sounds/ship/thrust.wav  |  44 KB  |  wav  |  23469c663f1f0209
+defendguin/data/sounds/swarmers.wav  |  267 KB  |  wav  |  5d27527bcaee87e0
+defendguin/data/sounds/title/confirm.wav  |  128 KB  |  wav  |  6e7924476603908f
+defendguin/data/sounds/title/impatience.wav  |  43 KB  |  wav  |  ea2ff0299a38ca5e
+defendguin/data/sounds/title/select.wav  |  35 KB  |  wav  |  6612170c8b256631
+defendguin/defendguin.aarch64  |  160 KB  |  program, aarch64  |  8122cf235487627a
+defendguin/defendguin.x86_64  |  140 KB  |  program, x86_64  |  37587d734205ae30
+defendguin/libs.aarch64/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+defendguin/libs.aarch64/libSDL-1.2.so.0  |  306 KB  |  program, aarch64  |  6bba1275610fd6c3
+defendguin/libs.aarch64/libSDL_mixer-1.2.so.0  |  186 KB  |  program, aarch64  |  c303132c30d36582
+defendguin/libs.aarch64/libfluidsynth.so.2  |  446 KB  |  program, aarch64  |  b73e010fecf9076b
+defendguin/libs.aarch64/libinstpatch-1.0.so.2  |  755 KB  |  program, aarch64  |  4f9732032cf53c1a
+defendguin/libs.aarch64/libjack.so.0  |  292 KB  |  program, aarch64  |  d3d680f11545428b
+defendguin/libs.aarch64/libmad.so.0  |  122 KB  |  program, aarch64  |  bebe6276f539c0c0
+defendguin/libs.aarch64/libmikmod.so.3  |  243 KB  |  program, aarch64  |  f6d652f2e4bd8907
+defendguin/libs.aarch64/libreadline.so.8  |  312 KB  |  program, aarch64  |  170e852880b40c44
+defendguin/libs.aarch64/libtinfo.so.6  |  183 KB  |  program, aarch64  |  253a7d8dc1892920
+defendguin/libs.x86_64/libFLAC.so.12  |  398 KB  |  program, x86_64  |  03f99851a828586d
+defendguin/libs.x86_64/libSDL-1.2.so.0  |  282 KB  |  program, x86_64  |  c406865dda084963
+defendguin/libs.x86_64/libSDL_mixer-1.2.so.0  |  190 KB  |  program, x86_64  |  08061821f5cb69b3
+defendguin/libs.x86_64/libinstpatch-1.0.so.2  |  719 KB  |  program, x86_64  |  2ae5446e8422beaa
+defendguin/libs.x86_64/libjack.so.0  |  95 KB  |  program, x86_64  |  8264e3a324e34a0a
+defendguin/libs.x86_64/libmad.so.0  |  134 KB  |  program, x86_64  |  40d8f818c44c6706
+defendguin/libs.x86_64/libmikmod.so.3  |  287 KB  |  program, x86_64  |  a9939aec007f4266
+defendguin/libs.x86_64/libreadline.so.8  |  336 KB  |  program, x86_64  |  0a079f958147699f
+defendguin/libs.x86_64/libtinfo.so.6  |  203 KB  |  program, x86_64  |  61f693cd7f8e55ad

@@ -1,0 +1,13 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+nebulus/libs/libSDL-1.2.so.0  |  210 KB  |  program, aarch64  |  189b30cfbb9d33b8
+nebulus/libs/libSDL_mixer-1.2.so.0  |  190 KB  |  program, aarch64  |  2a1108dd714c7ca0
+nebulus/libs/libfluidsynth.so.1  |  378 KB  |  program, aarch64  |  3c9ce0a3a8a740ca
+nebulus/libs/libjack.so.0  |  292 KB  |  program, aarch64  |  66bd63a54c1c07e4
+nebulus/libs/libmad.so.0  |  122 KB  |  program, aarch64  |  49b3eaa47de1c555
+nebulus/libs/libmikmod.so.3  |  239 KB  |  program, aarch64  |  e896df38571bbd16
+nebulus/libs/libopus.so.0  |  310 KB  |  program, aarch64  |  4c4e877b2b39f975
+nebulus/libs/libreadline.so.7  |  290 KB  |  program, aarch64  |  13b39df52c87fb9e
+nebulus/libs/libtinfo.so.6  |  183 KB  |  program, aarch64  |  b509b40b7de377c9
+nebulus/toppler  |  4.8 MB  |  program, aarch64  |  7bb858626cb05c5a
+nebulus/toppler.dat  |  1.0 MB  |  dat  |  8f33f2233e56e292
+nebulus/toppler.ogg  |  585 KB  |  ogg  |  1554da635bce903d

@@ -1,0 +1,20 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+prehistorik2/gamedata/ALLFONTS.SQZ  |  4 KB  |  sqz  |  e7d005422176d96a
+prehistorik2/gamedata/BACK0.SQZ  |  6 KB  |  sqz  |  82f182c1c310a252
+prehistorik2/gamedata/BACK1.SQZ  |  16 KB  |  sqz  |  9bc41189d6f67abf
+prehistorik2/gamedata/FRONT.SQZ  |  8 KB  |  sqz  |  44f05448f8254bf1
+prehistorik2/gamedata/JOYSTICK.SQZ  |  12 KB  |  sqz  |  064bde779473418c
+prehistorik2/gamedata/KEYB.SQZ  |  748 bytes  |  sqz  |  4bfe71a86e83fed7
+prehistorik2/gamedata/LEEME.DOC  |  983 bytes  |  doc  |  d893d83a79a9c279
+prehistorik2/gamedata/LEVEL1.SQZ  |  25 KB  |  sqz  |  c507e324e1a5a849
+prehistorik2/gamedata/MAP.SQZ  |  10 KB  |  sqz  |  737b4ec5aa35e4a6
+prehistorik2/gamedata/MENU.SQZ  |  7 KB  |  sqz  |  a00563480fd1b712
+prehistorik2/gamedata/MOTIF.SQZ  |  9 KB  |  sqz  |  fa3a9785e9fa1288
+prehistorik2/gamedata/PRE.COM  |  38 KB  |  com  |  6339204c9f8305e1
+prehistorik2/gamedata/PRESENT.SQZ  |  20 KB  |  sqz  |  a042e75085864a7a
+prehistorik2/gamedata/SPRITES.SQZ  |  88 KB  |  sqz  |  c2d672a25d198ac0
+prehistorik2/gamedata/TITUS.SQZ  |  6 KB  |  sqz  |  80213e0f9fcc613b
+prehistorik2/gamedata/UNION.SQZ  |  258 bytes  |  sqz  |  39ca39ef83b08bb1
+prehistorik2/libs/libmodplug.so.1  |  250 KB  |  program, aarch64  |  026b2287c9d68f92
+prehistorik2/oga_controls  |  46 KB  |  program, aarch64  |  06da5859c77be098
+prehistorik2/pre2  |  401 KB  |  program, aarch64  |  b8f9e2be555f9448

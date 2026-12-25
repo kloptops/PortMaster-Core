@@ -1,0 +1,41 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+abes_adventure/abe.aarch64  |  108 KB  |  program, aarch64  |  09690052a7657be5
+abes_adventure/abe.armhf  |  80 KB  |  program, armhf  |  82a287e3e97f8fca
+abes_adventure/abe.x86_64  |  86 KB  |  program, x86_64  |  d9f1b625f0a867b7
+abes_adventure/images/images.tar  |  1.3 MB  |  archive of 106 files  |  81e9b798c460c78d
+abes_adventure/libs.aarch64/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+abes_adventure/libs.aarch64/libSDL-1.2.so  |  278 KB  |  program, aarch64  |  a12a090f2219a9e2
+abes_adventure/libs.aarch64/libSDL-1.2.so.0  |  278 KB  |  program, aarch64  |  a12a090f2219a9e2
+abes_adventure/libs.aarch64/libSDL-1.2.so.1.2.59  |  278 KB  |  program, aarch64  |  a12a090f2219a9e2
+abes_adventure/libs.aarch64/libSDL_image-1.2.so.0  |  58 KB  |  program, aarch64  |  6544d8dec161308a
+abes_adventure/libs.aarch64/libSDL_mixer-1.2.so.0  |  186 KB  |  program, aarch64  |  c303132c30d36582
+abes_adventure/libs.aarch64/libfluidsynth.so.2  |  446 KB  |  program, aarch64  |  b73e010fecf9076b
+abes_adventure/libs.aarch64/libinstpatch-1.0.so.2  |  755 KB  |  program, aarch64  |  4f9732032cf53c1a
+abes_adventure/libs.aarch64/libjack.so.0  |  292 KB  |  program, aarch64  |  d3d680f11545428b
+abes_adventure/libs.aarch64/libjbig.so.0  |  53 KB  |  program, aarch64  |  1ac901d3a8dc3d15
+abes_adventure/libs.aarch64/liblzma.so.5  |  142 KB  |  program, aarch64  |  f7cb072a4ae93a60
+abes_adventure/libs.aarch64/libmad.so.0  |  122 KB  |  program, aarch64  |  bebe6276f539c0c0
+abes_adventure/libs.aarch64/libmikmod.so.3  |  243 KB  |  program, aarch64  |  f6d652f2e4bd8907
+abes_adventure/libs.aarch64/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+abes_adventure/libs.aarch64/libreadline.so.8  |  312 KB  |  program, aarch64  |  170e852880b40c44
+abes_adventure/libs.aarch64/libtiff.so.5  |  482 KB  |  program, aarch64  |  f377321629192ad0
+abes_adventure/libs.aarch64/libtinfo.so.6  |  183 KB  |  program, aarch64  |  0f7959c5e83412fd
+abes_adventure/libs.aarch64/libwebp.so.6  |  314 KB  |  program, aarch64  |  d215bc3d2d6450f0
+abes_adventure/libs.aarch64/libzstd.so.1  |  578 KB  |  program, aarch64  |  2b6c1b1fedc02c64
+abes_adventure/libs.x86_64/libSDL-1.2.so.0  |  233 KB  |  program, x86_64  |  12369b64e7acfdc8
+abes_adventure/libs.x86_64/libSDL_mixer-1.2.so.0  |  592 KB  |  program, x86_64  |  7cd38310c394c440
+abes_adventure/maps/default.dat  |  69 KB  |  dat  |  1fa09b6d78bd5e9e
+abes_adventure/maps/intro.dat  |  428 bytes  |  dat  |  baabc489e1c2f341
+abes_adventure/sounds/bubble.wav  |  25 KB  |  wav  |  a48a5308a076aec8
+abes_adventure/sounds/closed.wav  |  8 KB  |  wav  |  ba19ddffe68fc45e
+abes_adventure/sounds/death.wav  |  244 KB  |  wav  |  9e8b2ebf8ea3cf59
+abes_adventure/sounds/door.wav  |  8 KB  |  wav  |  0667db649f9731f0
+abes_adventure/sounds/game.ogg  |  955 KB  |  ogg  |  2c556e8a072d8386
+abes_adventure/sounds/gem.wav  |  2 KB  |  wav  |  f18bd35c2dbba3a2
+abes_adventure/sounds/intro.ogg  |  1.3 MB  |  ogg  |  c1c8be2fb56d001b
+abes_adventure/sounds/jump.wav  |  3 KB  |  wav  |  6785561d18828b8e
+abes_adventure/sounds/menu.wav  |  2 KB  |  wav  |  bd7a485fdc56aaa8
+abes_adventure/sounds/object.wav  |  2 KB  |  wav  |  45f21305594d1510
+abes_adventure/sounds/platform.wav  |  31 KB  |  wav  |  34b604005acd32ac
+abes_adventure/sounds/pop.wav  |  512 bytes  |  wav  |  7f1128ab4654ebd5
+abes_adventure/sounds/spring.wav  |  10 KB  |  wav  |  1cbcc70698d1de77

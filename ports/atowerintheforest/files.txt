@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+atowerintheforest/LICENSE/LICENSE.RTR.png  |  38 KB  |  png  |  1b5f7582e6c6f696
+atowerintheforest/a-tower-in-the-forest.pck  |  225.3 MB  |  pck  |  d29f6d3123e82fc9

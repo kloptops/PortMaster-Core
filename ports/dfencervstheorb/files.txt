@@ -1,0 +1,7 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+dfencervstheorb/bin/7za  |  1.3 MB  |  program, aarch64  |  157248681a238b9d
+dfencervstheorb/bin/love  |  10 KB  |  program, aarch64  |  c6c64453ed6163c8
+dfencervstheorb/libs/liblove-11.5.so  |  4.0 MB  |  program, aarch64  |  a50c83729cb0e1c4
+dfencervstheorb/libs/libluajit-5.1.so.2  |  419 KB  |  program, aarch64  |  b4b29431056a11fb
+dfencervstheorb/libs/libmodplug.so.1  |  250 KB  |  program, aarch64  |  026b2287c9d68f92
+dfencervstheorb/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a

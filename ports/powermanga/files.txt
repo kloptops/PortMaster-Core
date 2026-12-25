@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+powermanga/gamedata.tar.gz  |  6.2 MB  |  archive of 391 files  |  9505deff096f196d
+powermanga/powermanga.aarch64  |  373 KB  |  program, aarch64  |  1cc1cf0d77b0ec8d

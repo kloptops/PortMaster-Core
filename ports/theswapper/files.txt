@@ -1,0 +1,21 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+theswapper/config/TheSwapper.exe.config  |  1 KB  |  config  |  1e7af75419fbc8e3
+theswapper/gl4es.aarch64/libEGL.so.1  |  26 KB  |  program, aarch64  |  287d8fd88704c242
+theswapper/gl4es.aarch64/libGL.so.1  |  1.2 MB  |  program, aarch64  |  2d4dd48c8255c6fa
+theswapper/libs.aarch64/libFLAC.so.8  |  202 KB  |  program, aarch64  |  fb84a504580e16a6
+theswapper/libs.aarch64/libSDL2_image-2.0.so.0  |  123 KB  |  program, aarch64  |  85d1a6d47f6dfd12
+theswapper/libs.aarch64/libSDL2_mixer-2.0.so.0  |  136 KB  |  program, aarch64  |  a7eec63ef344cb3f
+theswapper/libs.aarch64/libSDL2_ttf-2.0.so.0  |  30 KB  |  program, aarch64  |  c83b538d4e0ea2e2
+theswapper/libs.aarch64/libfluidsynth.so.1  |  354 KB  |  program, aarch64  |  6c7859578b1638a2
+theswapper/libs.aarch64/libfmodex.so  |  70 KB  |  program, aarch64  |  fdf3879b1ea2bd00
+theswapper/libs.aarch64/libjack.so.0  |  292 KB  |  program, aarch64  |  0aeaa48901523687
+theswapper/libs.aarch64/libjbig.so.0  |  53 KB  |  program, aarch64  |  1ac901d3a8dc3d15
+theswapper/libs.aarch64/libsdkencryptedappticket.so  |  10 KB  |  program, aarch64  |  68cb76485bf2b26d
+theswapper/libs.aarch64/libsteam_api.so  |  10 KB  |  program, aarch64  |  68cb76485bf2b26d
+theswapper/libs.aarch64/libtexture_astc.so  |  22 KB  |  program, aarch64  |  3a9c3cccbce8ad02
+theswapper/libs.aarch64/libtiff.so.5  |  482 KB  |  program, aarch64  |  841b43db56fe76af
+theswapper/libs.aarch64/libwebp.so.6  |  282 KB  |  program, aarch64  |  982a296f5f7a4557
+theswapper/libs.aarch64/libwindows_stub.so  |  6 KB  |  program, aarch64  |  bfc6c278591d6891
+theswapper/savedata-seed/CommonSettings.pro  |  2 KB  |  pro  |  c40ed0cf3bbbd703
+theswapper/savedata-seed/PortMaster.pro  |  2 KB  |  pro  |  cae39d042880d93b
+theswapper/tools/texture-astc-manifest  |  18 KB  |  program, aarch64  |  2d7edda888b16e12

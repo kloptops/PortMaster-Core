@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+DomeRomantik/domeromantik-linux.zip  |  66.5 MB  |  program, x86_64  |  f17df0fc0cdba05b
+DomeRomantik/domeromantik-linuxRG552.zip  |  65.0 MB  |  program, x86_64  |  47f41b17967caff1

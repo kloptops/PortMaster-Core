@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+heirloom/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+heirloom/heirloom.port  |  12.6 MB  |  archive of 1 file  |  6186bc6d2c637c32
+heirloom/heirloom.port > lib/arm64-v8a/libyoyo.so  |  12.6 MB  |  program, aarch64  |  e425da168eb40cfb
+heirloom/heirloomdemo.port  |  3.5 MB  |  archive of 2 files  |  fe9e831c9b7ea661
+heirloom/heirloomdemo.port > lib/arm64-v8a/libc++_shared.so  |  1003 KB  |  program, aarch64  |  28e7a3a306d7fc22
+heirloom/heirloomdemo.port > lib/arm64-v8a/libyoyo.so  |  9.0 MB  |  program, aarch64  |  5b24a1cadf75df19
+heirloom/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+heirloom/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+heirloom/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de

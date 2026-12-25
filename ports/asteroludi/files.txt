@@ -1,0 +1,21 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+asteroludi/arcajs.aarch64  |  963 KB  |  program, aarch64  |  8ab2f3d4232a08f1
+asteroludi/arcajs.x86_64  |  1.1 MB  |  program, x86_64  |  c849c2e331fb8555
+asteroludi/asteroludi.ajs  |  643 KB  |  archive of 17 files  |  e52a391238ba2941
+asteroludi/asteroludi.ajs > LICENSE.md  |  4 KB  |  md  |  7794bba1b6bf1963
+asteroludi/asteroludi.ajs > asteroludi.js  |  37 KB  |  js  |  dd130160fd3e21e5
+asteroludi/asteroludi.ajs > asteroludi_bg1280x960.png  |  566 KB  |  png  |  ad8de6b719e18a91
+asteroludi/asteroludi.ajs > asteroludi_icon.512.png  |  27 KB  |  png  |  e0f6e11caa7b1260
+asteroludi/asteroludi.ajs > asteroludi_icon.svg  |  16 KB  |  svg  |  ce530c9d9331bf5f
+asteroludi/asteroludi.ajs > bots.js  |  14 KB  |  js  |  691bc844c18343de
+asteroludi/asteroludi.ajs > bots.svg  |  5 KB  |  svg  |  ee95f8f990eaaa28
+asteroludi/asteroludi.ajs > graphics.svg  |  34 KB  |  svg  |  03fd492a2b1b79c4
+asteroludi/asteroludi.ajs > highscores.js  |  6 KB  |  js  |  efd96117599a0913
+asteroludi/asteroludi.ajs > input_modes.svg  |  85 KB  |  svg  |  8296d4e05e9c1c7a
+asteroludi/asteroludi.ajs > manifest.json  |  618 bytes  |  json  |  f1553b00e21e69ad
+asteroludi/asteroludi.ajs > menu.js  |  25 KB  |  js  |  10c8de62c87073ab
+asteroludi/asteroludi.ajs > onscreen_controls.svg  |  7 KB  |  svg  |  043ea883a19dc5b3
+asteroludi/asteroludi.ajs > overlayGamepad.js  |  4 KB  |  js  |  19e27c3b592779ed
+asteroludi/asteroludi.ajs > sound.js  |  6 KB  |  js  |  0771db761a782c1a
+asteroludi/asteroludi.ajs > ui.js  |  37 KB  |  js  |  f0759f94604903c6
+asteroludi/asteroludi.ajs > utils.js  |  2 KB  |  js  |  95996231b57a0b79

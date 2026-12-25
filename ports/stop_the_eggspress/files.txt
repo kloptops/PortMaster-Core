@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+stop_the_eggspress/stop_the_eggspress.pck  |  7.4 MB  |  pck  |  8771e4ecd4d35e0e
+stop_the_eggspress/text_viewer  |  759 KB  |  program, aarch64  |  43c3fa91d54441be

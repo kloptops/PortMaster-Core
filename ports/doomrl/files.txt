@@ -1,0 +1,104 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+doomrl/core.wad  |  42 KB  |  wad  |  7d5054924d60b516
+doomrl/drl  |  11.6 MB  |  program, aarch64  |  bc7caf73033b4f4b
+doomrl/drl.wad  |  2.4 MB  |  wad  |  d252b636bba938d1
+doomrl/libs/libSDL2_mixer-2.0.so.0  |  1.9 MB  |  program, aarch64  |  ee9034fbc97b1a99
+doomrl/libs/libX11.so.6  |  1.2 MB  |  program, aarch64  |  53e9b754d4c053f8
+doomrl/libs/libXau.so.6  |  14 KB  |  program, aarch64  |  eda1406d1eff7c70
+doomrl/libs/libXdmcp.so.6  |  22 KB  |  program, aarch64  |  0f32b817e0bcecd7
+doomrl/libs/libbsd.so.0  |  86 KB  |  program, aarch64  |  db1a155fe53084c1
+doomrl/libs/liblua5.1.so.0  |  188 KB  |  program, aarch64  |  c494da88404fbd18
+doomrl/libs/libncursesw.so.6  |  226 KB  |  program, aarch64  |  3018f8ef33eb260e
+doomrl/libs/libtinfo.so.6  |  183 KB  |  program, aarch64  |  9fe3a787a1cba140
+doomrl/libs/libxcb.so.1  |  150 KB  |  program, aarch64  |  aa47e6d5cf39fac5
+doomrl/wavhq/dsbarexp.wav  |  73 KB  |  wav  |  59fe206e748fed3e
+doomrl/wavhq/dsbdcls.wav  |  16 KB  |  wav  |  6de7ea68e9feef76
+doomrl/wavhq/dsbdopn.wav  |  17 KB  |  wav  |  166724c6989f9081
+doomrl/wavhq/dsbfg.wav  |  81 KB  |  wav  |  8b8928638f887a93
+doomrl/wavhq/dsbgact.wav  |  47 KB  |  wav  |  7a6135cad3111ced
+doomrl/wavhq/dsbgdth1.wav  |  29 KB  |  wav  |  5534df0c895ce7f8
+doomrl/wavhq/dsbgdth2.wav  |  45 KB  |  wav  |  cf1f095e8aedab99
+doomrl/wavhq/dsbgsit1.wav  |  57 KB  |  wav  |  e7ebb157b3d550c2
+doomrl/wavhq/dsbgsit2.wav  |  71 KB  |  wav  |  6279c022c91008a5
+doomrl/wavhq/dsbrsdth.wav  |  43 KB  |  wav  |  aa740ba075e12bcf
+doomrl/wavhq/dsbrssit.wav  |  54 KB  |  wav  |  7f57def0d2e572c9
+doomrl/wavhq/dsbspact.wav  |  52 KB  |  wav  |  725bb0150a05ab92
+doomrl/wavhq/dsbspdth.wav  |  71 KB  |  wav  |  9ec24ee45e544f06
+doomrl/wavhq/dsbspwlk.wav  |  21 KB  |  wav  |  99bae454e678d2d3
+doomrl/wavhq/dscacdth.wav  |  40 KB  |  wav  |  10277f5dc79f3435
+doomrl/wavhq/dscacsit.wav  |  67 KB  |  wav  |  d62319c280227ed8
+doomrl/wavhq/dsclaw.wav  |  27 KB  |  wav  |  9c6b6148b71db88b
+doomrl/wavhq/dscybdth.wav  |  102 KB  |  wav  |  18ffa5a911d18713
+doomrl/wavhq/dscybsit.wav  |  56 KB  |  wav  |  ea043e7e7c06cd62
+doomrl/wavhq/dsdmact.wav  |  46 KB  |  wav  |  bbacd04c1bc3dee8
+doomrl/wavhq/dsdmpain.wav  |  41 KB  |  wav  |  8607d5e90def83f6
+doomrl/wavhq/dsdorcls.wav  |  55 KB  |  wav  |  63487c6a6fba2e5b
+doomrl/wavhq/dsdoropn.wav  |  60 KB  |  wav  |  72531244ecfcd501
+doomrl/wavhq/dsdshtgn.wav  |  36 KB  |  wav  |  2a8a3d93460c0ca6
+doomrl/wavhq/dsfirsht.wav  |  63 KB  |  wav  |  67e2ee7ab31b03dd
+doomrl/wavhq/dsfirxpl.wav  |  46 KB  |  wav  |  49912c0d44da0f92
+doomrl/wavhq/dsgetpow.wav  |  34 KB  |  wav  |  27b9a78dc7fd6147
+doomrl/wavhq/dshoof.wav  |  22 KB  |  wav  |  681f12b301fbef21
+doomrl/wavhq/dsitemup.wav  |  9 KB  |  wav  |  f20dcbfc8e4b097c
+doomrl/wavhq/dsitmbk.wav  |  22 KB  |  wav  |  d84ccd4d1227417f
+doomrl/wavhq/dskntdth.wav  |  30 KB  |  wav  |  823cefb27e1c45fb
+doomrl/wavhq/dskntsit.wav  |  53 KB  |  wav  |  b3ade471fe254082
+doomrl/wavhq/dsmanatk.wav  |  49 KB  |  wav  |  484267834f9cc9a3
+doomrl/wavhq/dsmandth.wav  |  84 KB  |  wav  |  d39036e0c2eeb48c
+doomrl/wavhq/dsmansit.wav  |  51 KB  |  wav  |  4b2a536fcf44f446
+doomrl/wavhq/dsmetal.wav  |  32 KB  |  wav  |  d899085547849cc6
+doomrl/wavhq/dsmnpain.wav  |  44 KB  |  wav  |  2f4f51e11428b4cd
+doomrl/wavhq/dsnoway.wav  |  16 KB  |  wav  |  ff3144e5ffcf146e
+doomrl/wavhq/dsoof.wav  |  16 KB  |  wav  |  c538feab53a0f878
+doomrl/wavhq/dspdiehi.wav  |  46 KB  |  wav  |  ff2bda5993606f11
+doomrl/wavhq/dspedth.wav  |  77 KB  |  wav  |  7a4a056bcc30c6b9
+doomrl/wavhq/dspepain.wav  |  31 KB  |  wav  |  36fdfe0a4acc157c
+doomrl/wavhq/dspesit.wav  |  56 KB  |  wav  |  796713249b8a118a
+doomrl/wavhq/dspistol.wav  |  25 KB  |  wav  |  8907c10f30a449d5
+doomrl/wavhq/dsplasma.wav  |  22 KB  |  wav  |  9f20a0d02b26c368
+doomrl/wavhq/dspldeth.wav  |  48 KB  |  wav  |  3b25d0ef36a4b948
+doomrl/wavhq/dsplpain.wav  |  60 KB  |  wav  |  9020cda176149513
+doomrl/wavhq/dspodth1.wav  |  51 KB  |  wav  |  8efa35c1e38d845c
+doomrl/wavhq/dspodth2.wav  |  37 KB  |  wav  |  ea86321578f750fe
+doomrl/wavhq/dspodth3.wav  |  54 KB  |  wav  |  50da83459b8cadf5
+doomrl/wavhq/dspopain.wav  |  35 KB  |  wav  |  37a98f7147f30f33
+doomrl/wavhq/dsposact.wav  |  50 KB  |  wav  |  9f59fb4a57be546b
+doomrl/wavhq/dsposit1.wav  |  25 KB  |  wav  |  bf691d4c4c201b94
+doomrl/wavhq/dsposit2.wav  |  58 KB  |  wav  |  d0e5577bd7b12a32
+doomrl/wavhq/dsposit3.wav  |  51 KB  |  wav  |  870225666e6bbd40
+doomrl/wavhq/dspstart.wav  |  77 KB  |  wav  |  8de636bf5e15f1af
+doomrl/wavhq/dspstop.wav  |  28 KB  |  wav  |  e5e8f96b398f40ac
+doomrl/wavhq/dspunch.wav  |  11 KB  |  wav  |  e5ce052b4f5796e7
+doomrl/wavhq/dsrlaunc.wav  |  65 KB  |  wav  |  7e5e91747daee33f
+doomrl/wavhq/dsrxplod.wav  |  94 KB  |  wav  |  c86f734b942567c1
+doomrl/wavhq/dssawful.wav  |  71 KB  |  wav  |  04950773aba94871
+doomrl/wavhq/dssawhit.wav  |  32 KB  |  wav  |  ba15bb0b1021d896
+doomrl/wavhq/dssawidl.wav  |  29 KB  |  wav  |  18a03329f643d46a
+doomrl/wavhq/dssawup.wav  |  61 KB  |  wav  |  4e55948edc9eae2d
+doomrl/wavhq/dssgcock.wav  |  25 KB  |  wav  |  15e5ec284fa50885
+doomrl/wavhq/dssgtatk.wav  |  37 KB  |  wav  |  1d7fefea0857c1dd
+doomrl/wavhq/dssgtdth.wav  |  51 KB  |  wav  |  45255f8c1b63119f
+doomrl/wavhq/dssgtsit.wav  |  51 KB  |  wav  |  c3cf8a3df8b8ed06
+doomrl/wavhq/dsshotgn.wav  |  39 KB  |  wav  |  09fdbb85280469d4
+doomrl/wavhq/dsskeact.wav  |  41 KB  |  wav  |  1924f10dc96b0ef2
+doomrl/wavhq/dsskeatk.wav  |  61 KB  |  wav  |  cf45f11b1c581c87
+doomrl/wavhq/dsskedth.wav  |  57 KB  |  wav  |  6a871659af40b159
+doomrl/wavhq/dsskepch.wav  |  13 KB  |  wav  |  11c2305462a50ba9
+doomrl/wavhq/dsskesit.wav  |  46 KB  |  wav  |  df40159fed8da57b
+doomrl/wavhq/dssklatk.wav  |  41 KB  |  wav  |  0334280e1812265e
+doomrl/wavhq/dsskldth.wav  |  15 KB  |  wav  |  cb385688d1b72e24
+doomrl/wavhq/dsslop.wav  |  43 KB  |  wav  |  8a0de3a63e85b5ee
+doomrl/wavhq/dsspidth.wav  |  132 KB  |  wav  |  1336c119fd5c7f77
+doomrl/wavhq/dsspisit.wav  |  55 KB  |  wav  |  eb5979a35ebb7fa8
+doomrl/wavhq/dsstnmov.wav  |  12 KB  |  wav  |  0d62d929a83a364e
+doomrl/wavhq/dsswtchn.wav  |  33 KB  |  wav  |  4419e7303d30b20f
+doomrl/wavhq/dsswtchx.wav  |  21 KB  |  wav  |  039436733c02b8e9
+doomrl/wavhq/dstelept.wav  |  66 KB  |  wav  |  afebe8dd4551bfc2
+doomrl/wavhq/dstink.wav  |  832 bytes  |  wav  |  440587633c4042fe
+doomrl/wavhq/dsvilact.wav  |  52 KB  |  wav  |  f8fd22c79a33cec0
+doomrl/wavhq/dsvilatk.wav  |  85 KB  |  wav  |  1eff7eb179838421
+doomrl/wavhq/dsvildth.wav  |  49 KB  |  wav  |  1e6f01293f4d194c
+doomrl/wavhq/dsvilsit.wav  |  70 KB  |  wav  |  49fb5124c877c0f7
+doomrl/wavhq/dsvipain.wav  |  41 KB  |  wav  |  5ef86914efd3a394
+doomrl/wavhq/dswpnup.wav  |  25 KB  |  wav  |  44daa6c6e8e64912
+doomrl/wavhq/dxbarexp.wav  |  147 KB  |  wav  |  4daac888cbf67727

@@ -1,0 +1,7 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+magerecall/LICENSE/LICENSE.libcrusty  |  1 KB  |  libcrusty  |  ac6bd47aa73b9bd6
+magerecall/LICENSE/R2RPERMISSONS.jpg  |  453 KB  |  jpg  |  6f802fddc23c66ba
+magerecall/gamedata/MageRecall.7z.001  |  20.0 MB  |  archive of 1 file  |  7301402432e7ebe3
+magerecall/gamedata/MageRecall.7z.001 > MageRecall.pck  |  48.3 MB  |  pck  |  ef6cc08e86cab65e
+magerecall/gamedata/MageRecall.7z.002  |  18.3 MB  |  002  |  37c35671a36493e9
+magerecall/libcrusty.so  |  19 KB  |  program, aarch64  |  747eb8eb0bd8b9c4

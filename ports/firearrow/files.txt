@@ -1,0 +1,41 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+firearrow/firearrow.run  |  2 KB  |  script  |  686dc20525f8dfac
+firearrow/firearrow/firearrow.port  |  4.0 MB  |  archive of 7 files  |  bc41dbd8ca9841f5
+firearrow/firearrow/firearrow.port > lib/armeabi/libopenal.so  |  298 KB  |  program, armhf  |  65fff7d7df06b8de
+firearrow/firearrow/firearrow.port > lib/armeabi/libyoyo.so  |  4.0 MB  |  program, armhf  |  84f2a19be1e640d4
+firearrow/firearrow/firearrow.port > lib/armeabi-v7a/libopenal.so  |  274 KB  |  program, armhf  |  cf46ea7ac4f79371
+firearrow/firearrow/firearrow.port > lib/armeabi-v7a/libyoyo.so  |  3.8 MB  |  program, armhf  |  3f7979df2ff74806
+firearrow/firearrow/firearrow.port > lib/armeabi/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+firearrow/firearrow/firearrow.port > lib/armeabi-v7a/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+firearrow/firearrow/firearrow.port > assets/splash.png  |  255 KB  |  png  |  dcab3d2205aef73e
+firearrow/firearrow/gmloader  |  294 KB  |  program, armhf  |  044edf0c881e3132
+firearrow/firearrow/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+firearrow/firearrow/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+firearrow/firearrow/libs/libssl.so.1.1  |  336 KB  |  program, armhf  |  5bea7a23c514704d
+firearrow/firearrow/libs/libzip.so.4  |  62 KB  |  program, armhf  |  a4a8e57589e9dcab
+firearrow/firearrow/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+firearrow/firearrow/update_assets.bak  |  700 bytes  |  script  |  47d52206a811aa13
+firearrow/firearrowx.run  |  2 KB  |  script  |  c1ac512f9946cce1
+firearrow/firearrowx/cover.jpg  |  88 KB  |  jpg  |  124bab90862facbd
+firearrow/firearrowx/firearrowx.port  |  4.0 MB  |  archive of 5 files  |  511f38df166e4e63
+firearrow/firearrowx/firearrowx.port > lib/armeabi/libopenal.so  |  298 KB  |  program, armhf  |  65fff7d7df06b8de
+firearrow/firearrowx/firearrowx.port > lib/armeabi/libyoyo.so  |  4.0 MB  |  program, armhf  |  84f2a19be1e640d4
+firearrow/firearrowx/firearrowx.port > lib/armeabi-v7a/libopenal.so  |  274 KB  |  program, armhf  |  cf46ea7ac4f79371
+firearrow/firearrowx/firearrowx.port > lib/armeabi-v7a/libyoyo.so  |  3.8 MB  |  program, armhf  |  3f7979df2ff74806
+firearrow/firearrowx/firearrowx.port > assets/splash.png  |  598 KB  |  png  |  846cd7beefc4647f
+firearrow/firearrowx/gmloader  |  294 KB  |  program, armhf  |  044edf0c881e3132
+firearrow/firearrowx/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+firearrow/firearrowx/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+firearrow/firearrowx/libs/libssl.so.1.1  |  336 KB  |  program, armhf  |  5bea7a23c514704d
+firearrow/firearrowx/libs/libzip.so.4  |  62 KB  |  program, armhf  |  a4a8e57589e9dcab
+firearrow/firearrowx/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+firearrow/firearrowx/screenshot.jpg  |  67 KB  |  jpg  |  149ae24a2f5f2667
+firearrow/gameselector.armhf  |  63 KB  |  program, armhf  |  5ef0fb2ceac8136f
+firearrow/gsimages/firearrow.png  |  161 KB  |  png  |  7cf253bbcf807742
+firearrow/gsimages/firearrowx.png  |  161 KB  |  png  |  3da6c71c8188a268
+firearrow/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+firearrow/libs/liblove-11.5.so  |  4.0 MB  |  program, aarch64  |  a50c83729cb0e1c4
+firearrow/libs/libluajit-5.1.so.2  |  419 KB  |  program, aarch64  |  b4b29431056a11fb
+firearrow/libs/libssl.so.1.1  |  336 KB  |  program, armhf  |  5bea7a23c514704d
+firearrow/libs/libzip.so.4  |  62 KB  |  program, armhf  |  a4a8e57589e9dcab
+firearrow/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f

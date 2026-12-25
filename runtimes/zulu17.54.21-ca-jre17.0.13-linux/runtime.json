@@ -1,0 +1,8 @@
+{
+  "name": "Java jre17.0.13",
+  "default": "aarch64",
+  "arch": [
+    "aarch64",
+    "x86_64"
+  ]
+}

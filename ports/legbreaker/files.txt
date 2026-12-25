@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+legbreaker/gamedata/Legbreaker.pck GOES HERE  |  0 bytes  |  pck goes here  |  e3b0c44298fc1c14
+legbreaker/gamedata/Legbreaker_patch.xdelta  |  6 KB  |  xdelta  |  48a4d772d6f7e51b

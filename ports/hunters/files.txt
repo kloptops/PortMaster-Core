@@ -1,0 +1,11 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+hunters/gamedata/game.droid  |  3.2 MB  |  droid  |  833987e74e409f2a
+hunters/gamedata/splash.png  |  117 KB  |  png  |  5d1f6cc26ba77d6e
+hunters/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+hunters/hunters.apk  |  7.1 MB  |  archive of 338 files  |  7b4467acaac7a506
+hunters/hunters.apk > lib/armeabi-v7a/libc++_shared.so  |  596 KB  |  program, armhf  |  4d48066957347b44
+hunters/hunters.apk > lib/armeabi-v7a/libyoyo.so  |  7.6 MB  |  program, armhf  |  ec08a533a3ba13cc
+hunters/hunters.screenshot.png  |  10 KB  |  png  |  350d18cbce4b6a04
+hunters/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+hunters/libs/libcrypto.so.1.1  |  1.7 MB  |  program, armhf  |  beb539437ad90e6c
+hunters/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f

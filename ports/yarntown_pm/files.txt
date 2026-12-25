@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+yarntown_pm/libs.aarch64/libmodplug.so.1  |  387 KB  |  program, aarch64  |  1d65cdc64a6b4a34
+yarntown_pm/libs.aarch64/libphysfs.so.1  |  154 KB  |  program, aarch64  |  0435494a1742a293

@@ -1,0 +1,9 @@
+{
+  "name": "Godot/FRT 3.3.4",
+  "default": "aarch64",
+  "arch": [
+    "aarch64",
+    "armhf",
+    "x86_64"
+  ]
+}

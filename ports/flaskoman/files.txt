@@ -1,0 +1,13 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+flaskoman/game.apk  |  7.1 MB  |  archive of 518 files  |  5740fe7d7fc65b82
+flaskoman/game.apk > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  27e29db36ef5010c
+flaskoman/game.apk > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  8d744035e6f8ca7e
+flaskoman/game.apk > lib/armeabi-v7a/libyoyo.so  |  5.7 MB  |  program, armhf  |  3f004618ed22a234
+flaskoman/game.apk > lib/x86/libc++_shared.so  |  1.0 MB  |  program, x86  |  13a43027e170745b
+flaskoman/game.apk > lib/x86/liboboe.so  |  234 KB  |  program, x86  |  550501a5869f231e
+flaskoman/game.apk > lib/x86/libyoyo.so  |  6.4 MB  |  program, x86  |  2a411914e0c0ddc3
+flaskoman/gamedata/splash.png  |  28 KB  |  png  |  60f32da92a38d4cf
+flaskoman/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+flaskoman/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+flaskoman/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+flaskoman/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f

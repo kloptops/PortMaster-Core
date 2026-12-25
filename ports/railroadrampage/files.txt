@@ -1,0 +1,22 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+railroadrampage/Music/TACOGUN.ogg  |  2.1 MB  |  ogg  |  c9151e3866fbcc90
+railroadrampage/RailroadRampage.dcb  |  277 KB  |  dcb  |  4e4978ba3ed7b4d1
+railroadrampage/Sound/beam.wav  |  21 KB  |  wav  |  dc3d2f7dc1e89da5
+railroadrampage/Sound/bip.wav  |  3 KB  |  wav  |  46224cd9603a4d62
+railroadrampage/Sound/boing.wav  |  30 KB  |  wav  |  299b5cf93e3e1519
+railroadrampage/Sound/bounce.wav  |  5 KB  |  wav  |  b5655f42608be827
+railroadrampage/Sound/explode1.wav  |  8 KB  |  wav  |  5c7000e97e4abe69
+railroadrampage/Sound/explode2.wav  |  49 KB  |  wav  |  e5a30905865a87c7
+railroadrampage/Sound/firework1.wav  |  69 KB  |  wav  |  f616680e5ff76723
+railroadrampage/Sound/firework2.wav  |  11 KB  |  wav  |  d59a3d0bebf635fb
+railroadrampage/Sound/poff.wav  |  4 KB  |  wav  |  7861f93fc8f00a1c
+railroadrampage/Sound/pop.wav  |  2 KB  |  wav  |  3b72c5c9aa696b4f
+railroadrampage/Sound/rocket.wav  |  12 KB  |  wav  |  36a6d21c92a96b85
+railroadrampage/Sound/stretch.wav  |  29 KB  |  wav  |  7e469e0a1aa86d23
+railroadrampage/Sound/train.wav  |  19 KB  |  wav  |  d4bc9d0f2892fe69
+railroadrampage/Sound/turn.wav  |  8 KB  |  wav  |  92486e5b33967699
+railroadrampage/bgdi  |  754 KB  |  program, aarch64  |  bdce2f81a60d7d31
+railroadrampage/libs.aarch64/libSDL3.so.0  |  4.4 MB  |  program, aarch64  |  c8addd452b08309b
+railroadrampage/libs.aarch64/libSDL3_mixer.so.0  |  159 KB  |  program, aarch64  |  146a0b1c0d696bf1
+railroadrampage/score.dat  |  0 bytes  |  dat  |  e3b0c44298fc1c14
+railroadrampage/traintd.fpg  |  2.8 MB  |  fpg  |  c13b8e2790c93ff7

@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+cortexcommand/CortexCommand  |  11.1 MB  |  program, aarch64  |  ba3ea76b0e462855
+cortexcommand/data-part1.tar.gz  |  54.9 MB  |  archive of 4381 files  |  50980e774b4ec0e2
+cortexcommand/data-part2.tar.gz  |  56.6 MB  |  archive of 4115 files  |  061917b16082b389
+cortexcommand/libs.aarch64/libSDL3.so.0  |  4.4 MB  |  program, aarch64  |  c8addd452b08309b
+cortexcommand/libs.aarch64/libfmod.so.13  |  1.2 MB  |  program, aarch64  |  416b844fd3dad979
+cortexcommand/libs.aarch64/libminizip.so.1  |  38 KB  |  program, aarch64  |  f27e8edfd42c8735
+cortexcommand/libs.aarch64/libtbb.so.12  |  146 KB  |  program, aarch64  |  50f1af61998d6297
+cortexcommand/licenses/FMOD-LICENSE.txt  |  4 KB  |  txt  |  60076a54c55c9cd7
+cortexcommand/patches/glibc-compat.h  |  434 bytes  |  h  |  a580cd22d592eecc

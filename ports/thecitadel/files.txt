@@ -1,0 +1,6 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+thecitadel/cytadela.aarch64  |  700 KB  |  program, aarch64  |  ebb937d2280bf423
+thecitadel/gamedata.tar.gz  |  35.6 MB  |  archive of 136 files  |  da9cba1ddac44d88
+thecitadel/gl4es.aarch64/libEGL.so.1  |  26 KB  |  program, aarch64  |  b260588d8a4f67f7
+thecitadel/gl4es.aarch64/libGL.so.1  |  1.4 MB  |  program, aarch64  |  a63efb11497978e3
+thecitadel/gl4es.aarch64/libGLU.so.1  |  395 KB  |  program, aarch64  |  08ec0e1f44cfa092

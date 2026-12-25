@@ -1,0 +1,16 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+dodgindiamonds2d/dd2  |  188 KB  |  program, aarch64  |  4c5bef860550ef2e
+dodgindiamonds2d/libs.aarch64/libSDL-1.2.so.0  |  191 KB  |  program, aarch64  |  988845fe3aae88aa
+dodgindiamonds2d/libs.aarch64/libSDL_mixer-1.2.so.0  |  327 KB  |  program, aarch64  |  233883bb46576f03
+dodgindiamonds2d/share/dd2/bgm1.xm  |  123 KB  |  xm  |  3184f70e104de2cf
+dodgindiamonds2d/share/dd2/bgm2.xm  |  117 KB  |  xm  |  73c574004aa71372
+dodgindiamonds2d/share/dd2/efx1.wav  |  5 KB  |  wav  |  074d041f2e5648c1
+dodgindiamonds2d/share/dd2/efx2.wav  |  7 KB  |  wav  |  49b8f483925bdfb4
+dodgindiamonds2d/share/dd2/efx3.wav  |  3 KB  |  wav  |  1f4dddabff1b8a69
+dodgindiamonds2d/share/dd2/efx4.wav  |  22 KB  |  wav  |  87221cad28c28df0
+dodgindiamonds2d/share/dd2/efx5.wav  |  32 KB  |  wav  |  cf3d72079056fe65
+dodgindiamonds2d/share/dd2/efx6.wav  |  3 KB  |  wav  |  c21ea862fd649096
+dodgindiamonds2d/share/dd2/efx7.wav  |  32 KB  |  wav  |  aca6b0a029d9ffe2
+dodgindiamonds2d/share/dd2/efx8.wav  |  55 KB  |  wav  |  0f369bf702dcb543
+dodgindiamonds2d/share/dd2/game.act  |  5 KB  |  act  |  53328e208a50fb48
+dodgindiamonds2d/share/dd2/gfx.bmp  |  469 KB  |  bmp  |  107e01178c09575f

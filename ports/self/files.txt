@@ -1,0 +1,18 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+self/assets/game.droid  |  12.1 MB  |  droid  |  50a2a9716f455bc1
+self/assets/patch.xdelta3(pre-audio-compress)  |  26 KB  |  xdelta3(pre-audio-compress)  |  55c36307d1d13551
+self/gmloadernext.aarch64  |  823 KB  |  program, aarch64  |  436e242761117651
+self/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+self/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+self/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+self/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+self/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+self/lib/libzip.so.4  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+self/licences/LICENSE.self.png  |  144 KB  |  png  |  3843b17e5a5199e1
+self/self.port  |  5.0 MB  |  archive of 6 files  |  03fc31b25b32cd3d
+self/self.port > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  d0248aaa1770b02b
+self/self.port > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  2d1624d1e9f363ba
+self/self.port > lib/arm64-v8a/libyoyo.so  |  6.3 MB  |  program, aarch64  |  665890812a4963e7
+self/self.port > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  42f25893644c27da
+self/self.port > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  a601533605075c6e
+self/self.port > lib/armeabi-v7a/libyoyo.so  |  5.6 MB  |  program, armhf  |  906ce452e577bde9

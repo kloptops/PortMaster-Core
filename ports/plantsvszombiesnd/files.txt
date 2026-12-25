@@ -1,0 +1,19 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+plantsvszombiesnd/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+plantsvszombiesnd/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+plantsvszombiesnd/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+plantsvszombiesnd/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+plantsvszombiesnd/licenses/permission.png  |  95 KB  |  png  |  da9edf5b53c74e93
+plantsvszombiesnd/plantsvszombiesnd.port  |  38.8 MB  |  archive of 11 files  |  807214ca814232ad
+plantsvszombiesnd/plantsvszombiesnd.port > lib/arm64-v8a/libc++_shared.so  |  1003 KB  |  program, aarch64  |  28e7a3a306d7fc22
+plantsvszombiesnd/plantsvszombiesnd.port > lib/arm64-v8a/libyoyo.so  |  5.8 MB  |  program, aarch64  |  a9e86e97f8f3723c
+plantsvszombiesnd/plantsvszombiesnd.port > assets/achievements.csv  |  3 KB  |  csv  |  c6040933d716523c
+plantsvszombiesnd/plantsvszombiesnd.port > assets/almanac.csv  |  134 KB  |  csv  |  9761b3c0725c3e64
+plantsvszombiesnd/plantsvszombiesnd.port > assets/game.droid  |  6.5 MB  |  droid  |  2b64cae2b403f279
+plantsvszombiesnd/plantsvszombiesnd.port > assets/audiogroup1.dat  |  2.8 MB  |  dat  |  b335f90f04e4efb7
+plantsvszombiesnd/plantsvszombiesnd.port > assets/audiogroup2.dat  |  22.6 MB  |  dat  |  13eb49e2d59ce2b8
+plantsvszombiesnd/plantsvszombiesnd.port > assets/dialog.csv  |  12 KB  |  csv  |  5f9c0032c845e8e0
+plantsvszombiesnd/plantsvszombiesnd.port > assets/nada_snd.ogg  |  3 KB  |  ogg  |  fd4e000aca6f502b
+plantsvszombiesnd/plantsvszombiesnd.port > assets/options.ini  |  97 bytes  |  ini  |  30576746fa8328d6
+plantsvszombiesnd/plantsvszombiesnd.port > assets/place all game files here  |  0 bytes  |  data  |  e3b0c44298fc1c14
+plantsvszombiesnd/saves/textures/textures.zip  |  21.5 MB  |  archive of 337 files  |  40caad7b8844237a

@@ -1,0 +1,61 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+xrick/data.zip  |  1.4 MB  |  archive of 29 files  |  2a86458696e83eb9
+xrick/data.zip > sounds/bombshht.wav  |  478 bytes  |  wav  |  2d1682017d82988b
+xrick/data.zip > sounds/bonus.wav  |  18 KB  |  wav  |  cad732d76e441203
+xrick/data.zip > sounds/box.wav  |  12 KB  |  wav  |  2b860e00433dae36
+xrick/data.zip > sounds/bullet.wav  |  34 KB  |  wav  |  1141c8255ec4c083
+xrick/data.zip > sounds/crawl.wav  |  3 KB  |  wav  |  cf7890a48a4b8e14
+xrick/data.zip > sounds/die.wav  |  23 KB  |  wav  |  f1dc1c0315b11b1e
+xrick/data.zip > sounds/ent0.wav  |  7 KB  |  wav  |  9eba3aac6d53171c
+xrick/data.zip > sounds/ent1.wav  |  36 KB  |  wav  |  3261018b3bd76590
+xrick/data.zip > sounds/ent2.wav  |  35 KB  |  wav  |  5cf01bfc27b91b91
+xrick/data.zip > sounds/ent3.wav  |  34 KB  |  wav  |  13db4da5bed640e9
+xrick/data.zip > sounds/ent4.wav  |  32 KB  |  wav  |  eafc4b28211357d0
+xrick/data.zip > sounds/ent5.wav  |  82 KB  |  wav  |  b52978faa329b941
+xrick/data.zip > sounds/ent6.wav  |  5 KB  |  wav  |  62bff5f40442a4d9
+xrick/data.zip > sounds/ent7.wav  |  118 KB  |  wav  |  7488185659c20a0f
+xrick/data.zip > sounds/ent8.wav  |  4 KB  |  wav  |  746ceeec48f9f37b
+xrick/data.zip > sounds/explode.wav  |  20 KB  |  wav  |  5e7d0b0ae2b80aab
+xrick/data.zip > sounds/gameover.wav  |  94 KB  |  wav  |  e4819281f5c1be07
+xrick/data.zip > sounds/jump.wav  |  5 KB  |  wav  |  27edaef678371e7b
+xrick/data.zip > sounds/pad.wav  |  12 KB  |  wav  |  3171e604a949cd96
+xrick/data.zip > sounds/sbonus1.wav  |  18 KB  |  wav  |  c9866793de7949c6
+xrick/data.zip > sounds/sbonus2.wav  |  27 KB  |  wav  |  29a80a7f33b4ee1f
+xrick/data.zip > sounds/stick.wav  |  4 KB  |  wav  |  61fed01596a4084a
+xrick/data.zip > sounds/tune0.wav  |  296 KB  |  wav  |  e5228c0c28859ece
+xrick/data.zip > sounds/tune1.wav  |  423 KB  |  wav  |  cc572de8655316ab
+xrick/data.zip > sounds/tune2.wav  |  214 KB  |  wav  |  757b66ec8691830f
+xrick/data.zip > sounds/tune3.wav  |  444 KB  |  wav  |  055da7fa87f70d8d
+xrick/data.zip > sounds/tune4.wav  |  273 KB  |  wav  |  8b2df94e9e5923ff
+xrick/data.zip > sounds/tune5.wav  |  1.0 MB  |  wav  |  78558dc51619ba85
+xrick/data.zip > sounds/walk.wav  |  1 KB  |  wav  |  51f80d0fa5d1f86b
+xrick/sounds/bombshht.wav  |  478 bytes  |  wav  |  2d1682017d82988b
+xrick/sounds/bonus.wav  |  18 KB  |  wav  |  cad732d76e441203
+xrick/sounds/box.wav  |  12 KB  |  wav  |  2b860e00433dae36
+xrick/sounds/bullet.wav  |  34 KB  |  wav  |  1141c8255ec4c083
+xrick/sounds/crawl.wav  |  3 KB  |  wav  |  cf7890a48a4b8e14
+xrick/sounds/die.wav  |  23 KB  |  wav  |  f1dc1c0315b11b1e
+xrick/sounds/ent0.wav  |  7 KB  |  wav  |  9eba3aac6d53171c
+xrick/sounds/ent1.wav  |  36 KB  |  wav  |  3261018b3bd76590
+xrick/sounds/ent2.wav  |  35 KB  |  wav  |  5cf01bfc27b91b91
+xrick/sounds/ent3.wav  |  34 KB  |  wav  |  13db4da5bed640e9
+xrick/sounds/ent4.wav  |  32 KB  |  wav  |  eafc4b28211357d0
+xrick/sounds/ent5.wav  |  82 KB  |  wav  |  b52978faa329b941
+xrick/sounds/ent6.wav  |  5 KB  |  wav  |  62bff5f40442a4d9
+xrick/sounds/ent7.wav  |  118 KB  |  wav  |  7488185659c20a0f
+xrick/sounds/ent8.wav  |  4 KB  |  wav  |  746ceeec48f9f37b
+xrick/sounds/explode.wav  |  20 KB  |  wav  |  5e7d0b0ae2b80aab
+xrick/sounds/gameover.wav  |  94 KB  |  wav  |  e4819281f5c1be07
+xrick/sounds/jump.wav  |  5 KB  |  wav  |  27edaef678371e7b
+xrick/sounds/pad.wav  |  12 KB  |  wav  |  3171e604a949cd96
+xrick/sounds/sbonus1.wav  |  18 KB  |  wav  |  c9866793de7949c6
+xrick/sounds/sbonus2.wav  |  27 KB  |  wav  |  29a80a7f33b4ee1f
+xrick/sounds/stick.wav  |  4 KB  |  wav  |  61fed01596a4084a
+xrick/sounds/tune0.wav  |  296 KB  |  wav  |  e5228c0c28859ece
+xrick/sounds/tune1.wav  |  423 KB  |  wav  |  cc572de8655316ab
+xrick/sounds/tune2.wav  |  214 KB  |  wav  |  757b66ec8691830f
+xrick/sounds/tune3.wav  |  444 KB  |  wav  |  055da7fa87f70d8d
+xrick/sounds/tune4.wav  |  273 KB  |  wav  |  8b2df94e9e5923ff
+xrick/sounds/tune5.wav  |  1.0 MB  |  wav  |  78558dc51619ba85
+xrick/sounds/walk.wav  |  1 KB  |  wav  |  51f80d0fa5d1f86b
+xrick/xrick_libretro.so  |  345 KB  |  program, aarch64  |  3718d3a8a22c12ef

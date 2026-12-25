@@ -1,0 +1,100 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+dreamchess/data/DreamChess.icns  |  628 KB  |  icns  |  eca9ead552e9ef5e
+dreamchess/data/boards/classic/board.dcm  |  931 bytes  |  dcm  |  2a1c5b081cc6b517
+dreamchess/data/boards/classic/board.png  |  1.2 MB  |  png  |  2a12c332014c3503
+dreamchess/data/boards/classic/coords.png  |  39 KB  |  png  |  b31b5b2fc1b8b960
+dreamchess/data/boards/elements/board.dcm  |  931 bytes  |  dcm  |  2a1c5b081cc6b517
+dreamchess/data/boards/elements/board.png  |  247 KB  |  png  |  f6b487828b2021d9
+dreamchess/data/boards/elements/coords.png  |  14 KB  |  png  |  c855f649e40c2893
+dreamchess/data/boards/flat/board.dcm  |  931 bytes  |  dcm  |  2a1c5b081cc6b517
+dreamchess/data/boards/flat/board.png  |  6 KB  |  png  |  51454b183c6873e2
+dreamchess/data/boards/flat/coords.png  |  30 KB  |  png  |  5b891461645bea47
+dreamchess/data/boards/sketch/board.dcm  |  931 bytes  |  dcm  |  2a1c5b081cc6b517
+dreamchess/data/boards/sketch/board.png  |  448 KB  |  png  |  33c546069779526c
+dreamchess/data/boards/sketch/coords.png  |  44 KB  |  png  |  dd5d196e439ca4ff
+dreamchess/data/fonts/NotoSans-Regular.ttf  |  543 KB  |  ttf  |  4c8d67001d3c2977
+dreamchess/data/fonts/NotoSansSC-Regular.otf  |  8.1 MB  |  otf  |  a2b93e6c2db05d6b
+dreamchess/data/fonts/NotoSansSymbols2-Regular.ttf  |  1.2 MB  |  ttf  |  eef366001e4ac2bb
+dreamchess/data/menu_title.png  |  1.8 MB  |  png  |  f09e99fb675b76fc
+dreamchess/data/pieces/classic/bishop.dcm  |  71 KB  |  dcm  |  18ba55d04fb0d8df
+dreamchess/data/pieces/classic/black.png  |  93 KB  |  png  |  55971b41674c461a
+dreamchess/data/pieces/classic/king.dcm  |  77 KB  |  dcm  |  14caa3e15f7698ed
+dreamchess/data/pieces/classic/knight.dcm  |  76 KB  |  dcm  |  a2947658f5434511
+dreamchess/data/pieces/classic/pawn.dcm  |  36 KB  |  dcm  |  983ef9b7caa4dbb9
+dreamchess/data/pieces/classic/queen.dcm  |  92 KB  |  dcm  |  0f466c38038fb19e
+dreamchess/data/pieces/classic/rook.dcm  |  63 KB  |  dcm  |  8b8b92f4fac1a40f
+dreamchess/data/pieces/classic/selector.png  |  3 KB  |  png  |  05b6dcee10821151
+dreamchess/data/pieces/classic/white.png  |  94 KB  |  png  |  9551c278fc926b6e
+dreamchess/data/pieces/elements/bishop.dcm  |  72 KB  |  dcm  |  e81821f8b64928a1
+dreamchess/data/pieces/elements/black.png  |  10 KB  |  png  |  ec4b9b61fdc97362
+dreamchess/data/pieces/elements/king.dcm  |  77 KB  |  dcm  |  983cdba464d8f97f
+dreamchess/data/pieces/elements/knight.dcm  |  76 KB  |  dcm  |  2b34766bfdf4366f
+dreamchess/data/pieces/elements/pawn.dcm  |  36 KB  |  dcm  |  03e475a28d58320a
+dreamchess/data/pieces/elements/queen.dcm  |  92 KB  |  dcm  |  87f36bb99d1098e9
+dreamchess/data/pieces/elements/rook.dcm  |  63 KB  |  dcm  |  01701853c5b94dae
+dreamchess/data/pieces/elements/selector.png  |  3 KB  |  png  |  98333e69d74063ee
+dreamchess/data/pieces/elements/white.png  |  3 KB  |  png  |  c444b4e19c5aff95
+dreamchess/data/pieces/figurine/bishop_b.png  |  6 KB  |  png  |  3cee512cc4dcbba9
+dreamchess/data/pieces/figurine/bishop_w.png  |  10 KB  |  png  |  7b37d20c2d9da85a
+dreamchess/data/pieces/figurine/flat.dcm  |  127 bytes  |  dcm  |  602f477f9dcdf66d
+dreamchess/data/pieces/figurine/king_b.png  |  12 KB  |  png  |  81af395425655a24
+dreamchess/data/pieces/figurine/king_w.png  |  11 KB  |  png  |  892584a1109dc009
+dreamchess/data/pieces/figurine/knight_b.png  |  8 KB  |  png  |  20301961e8fa19af
+dreamchess/data/pieces/figurine/knight_w.png  |  11 KB  |  png  |  4d836f5817451251
+dreamchess/data/pieces/figurine/pawn_b.png  |  3 KB  |  png  |  8dfcf24713c9b852
+dreamchess/data/pieces/figurine/pawn_w.png  |  7 KB  |  png  |  d9c7469356bb2c1d
+dreamchess/data/pieces/figurine/queen_b.png  |  9 KB  |  png  |  7ba0916af18eabb2
+dreamchess/data/pieces/figurine/queen_w.png  |  16 KB  |  png  |  6b6ce1d9f6daa5ca
+dreamchess/data/pieces/figurine/rook_b.png  |  2 KB  |  png  |  346f341ebd189321
+dreamchess/data/pieces/figurine/rook_w.png  |  2 KB  |  png  |  3affd7d86da87952
+dreamchess/data/pieces/figurine/selector.png  |  409 bytes  |  png  |  103f4b699500352f
+dreamchess/data/pieces/sketch/bishop_b.png  |  41 KB  |  png  |  f335dd871e9cc34b
+dreamchess/data/pieces/sketch/bishop_w.png  |  23 KB  |  png  |  fa52ff3dc22e532a
+dreamchess/data/pieces/sketch/flat.dcm  |  127 bytes  |  dcm  |  602f477f9dcdf66d
+dreamchess/data/pieces/sketch/king_b.png  |  33 KB  |  png  |  a2bc290216c302a5
+dreamchess/data/pieces/sketch/king_w.png  |  21 KB  |  png  |  4deaf5efe067ab84
+dreamchess/data/pieces/sketch/knight_b.png  |  62 KB  |  png  |  e15611f0bace0fa0
+dreamchess/data/pieces/sketch/knight_w.png  |  41 KB  |  png  |  8966f28ee2574bea
+dreamchess/data/pieces/sketch/pawn_b.png  |  23 KB  |  png  |  b638ff66bac31965
+dreamchess/data/pieces/sketch/pawn_w.png  |  14 KB  |  png  |  ed39f9cc45d1e958
+dreamchess/data/pieces/sketch/queen_b.png  |  31 KB  |  png  |  d8dd333bd6ed7402
+dreamchess/data/pieces/sketch/queen_w.png  |  20 KB  |  png  |  f0f77c3a8024e6d5
+dreamchess/data/pieces/sketch/rook_b.png  |  32 KB  |  png  |  0419a3e37a877d81
+dreamchess/data/pieces/sketch/rook_w.png  |  22 KB  |  png  |  d7448e2d41b8ffb5
+dreamchess/data/pieces/sketch/selector.png  |  410 bytes  |  png  |  059665da05bae272
+dreamchess/data/sounds/move1.wav  |  296 KB  |  wav  |  26340657734ffbbb
+dreamchess/data/styles/default/backdrop.png  |  884 KB  |  png  |  6668ca62368a8ebc
+dreamchess/data/styles/default/border.png  |  352 bytes  |  png  |  2f5fcedbda6c26d8
+dreamchess/data/styles/default/mouse_cursor.png  |  495 bytes  |  png  |  595f3bb6a05ba3af
+dreamchess/data/styles/default/pieces.png  |  183 KB  |  png  |  02371f2ca59d744d
+dreamchess/data/styles/elements/backdrop.png  |  231 KB  |  png  |  65ce1c74ae3d0774
+dreamchess/data/styles/elements/border.png  |  8 KB  |  png  |  4aeeecb145eec65d
+dreamchess/data/styles/elements/mouse_cursor.png  |  319 bytes  |  png  |  aacbc693c73c7358
+dreamchess/data/styles/elements/pieces.png  |  194 KB  |  png  |  e42fbd457169a394
+dreamchess/data/styles/flat/backdrop.png  |  884 KB  |  png  |  6668ca62368a8ebc
+dreamchess/data/styles/flat/border.png  |  352 bytes  |  png  |  2f5fcedbda6c26d8
+dreamchess/data/styles/flat/mouse_cursor.png  |  495 bytes  |  png  |  595f3bb6a05ba3af
+dreamchess/data/styles/flat/pieces.png  |  183 KB  |  png  |  02371f2ca59d744d
+dreamchess/data/styles/sketch/backdrop.png  |  206 KB  |  png  |  0c465b780e7e4e4a
+dreamchess/data/styles/sketch/border.png  |  985 bytes  |  png  |  1be6626d71a611da
+dreamchess/data/styles/sketch/mouse_cursor.png  |  2 KB  |  png  |  be38dda1f7877b19
+dreamchess/data/styles/sketch/pieces.png  |  207 KB  |  png  |  ea0eb6bd9f87d611
+dreamchess/dreamchess.aarch64  |  273 KB  |  program, aarch64  |  d5ced30e9a057556
+dreamchess/dreamer  |  74 KB  |  program, aarch64  |  6060238c5f0fb834
+dreamchess/gl4es.aarch64/libEGL.so.1  |  41 KB  |  program, aarch64  |  ed4a1e05a0717a37
+dreamchess/gl4es.aarch64/libGL.so.1  |  2.0 MB  |  program, aarch64  |  5c44d5f5a8047c0f
+dreamchess/music.tar.gz  |  70.8 MB  |  archive of 14 files  |  caacc7486248cf1a
+dreamchess/music.tar.gz > data/music/matt_smith/Matt_Smith_-_Iniquitous.ogg  |  4.9 MB  |  ogg  |  45b7fa631b83d415
+dreamchess/music.tar.gz > data/music/matt_smith/Matt_Smith_and_Eric_Lee_-_Transcendence.ogg  |  3.9 MB  |  ogg  |  1545671d7184027d
+dreamchess/music.tar.gz > data/music/matt_smith/Matt_Smith_-_Solitude.ogg  |  5.6 MB  |  ogg  |  b69581ce8c372649
+dreamchess/music.tar.gz > data/music/matt_smith/Matt_Smith_-_Calm_And_Glistening.ogg  |  4.7 MB  |  ogg  |  4d3b489311ab6038
+dreamchess/music.tar.gz > data/music/matt_smith/Matt_Smith_-_Radiance.ogg  |  4.3 MB  |  ogg  |  e6e8bd0a634ca73f
+dreamchess/music.tar.gz > data/music/matt_smith/Matt_Smith_-_Ascension_(Remix).ogg  |  5.8 MB  |  ogg  |  ceef050ea7227341
+dreamchess/music.tar.gz > data/music/matt_smith/Matt_Smith_-_Red_Light_District.ogg  |  6.5 MB  |  ogg  |  9563963db3659d28
+dreamchess/music.tar.gz > data/music/matt_smith/Matt_Smith_-_Algorythm_Vision.ogg  |  6.3 MB  |  ogg  |  e726ef35b51676c5
+dreamchess/music.tar.gz > data/music/matt_smith/Matt_Smith_-_Call_Of_Nocturnal_Goat_Sucker.ogg  |  6.4 MB  |  ogg  |  96faf986f6012a29
+dreamchess/music.tar.gz > data/music/matt_smith/Matt_Smith_-_Nuclear_Winter.ogg  |  5.6 MB  |  ogg  |  3af04bac4d7ecb4f
+dreamchess/music.tar.gz > data/music/matt_smith/Matt_Smith_-_Confused.ogg  |  6.0 MB  |  ogg  |  ae87640ede5d4c39
+dreamchess/music.tar.gz > data/music/matt_smith/Matt_Smith_-_Liquefaction.ogg  |  5.8 MB  |  ogg  |  cdeeb6e7417c8cd8
+dreamchess/music.tar.gz > data/music/matt_smith/tracks.xml  |  3 KB  |  xml  |  51f465ea25562174
+dreamchess/music.tar.gz > data/music/matt_smith/Matt_Smith_-_House_Flies_In_Disguise.ogg  |  5.5 MB  |  ogg  |  83cf360d4fc945e9

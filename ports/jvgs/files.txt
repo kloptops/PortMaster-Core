@@ -1,0 +1,88 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+jvgs/bin/jvgs  |  2.2 MB  |  program, aarch64  |  19f75dd44435fda2
+jvgs/gl4es.aarch64/libGL.so.1  |  2.2 MB  |  program, aarch64  |  b2b24ebe56b894e4
+jvgs/libs.aarch64/libSDL-1.2.so.0  |  191 KB  |  program, aarch64  |  988845fe3aae88aa
+jvgs/libs.aarch64/libSDL_image-1.2.so.0  |  270 KB  |  program, aarch64  |  8399de48b24b1d19
+jvgs/libs.aarch64/libSDL_mixer-1.2.so.0  |  327 KB  |  program, aarch64  |  233883bb46576f03
+jvgs/libs.aarch64/libfreetype.so.6  |  698 KB  |  program, aarch64  |  87a8a74922c37135
+jvgs/libs.aarch64/liblua5.1.so.0  |  188 KB  |  program, aarch64  |  c494da88404fbd18
+jvgs/libs.aarch64/libpng16.so.16  |  206 KB  |  program, aarch64  |  14ba485f3a55c368
+jvgs/libs.aarch64/libz.so.1  |  102 KB  |  program, aarch64  |  f7421fde80363917
+jvgs/resources/clock/clock.svg  |  3 KB  |  svg  |  d3393a0ff302e3f6
+jvgs/resources/drawing.svg  |  2 KB  |  svg  |  18372137a2c183b7
+jvgs/resources/effects/moon.svg  |  849 bytes  |  svg  |  239d6fd0ea7754b9
+jvgs/resources/effects/skull.svg  |  3 KB  |  svg  |  d42dfc60c4c0bb57
+jvgs/resources/effects/spiral.svg  |  1 KB  |  svg  |  b174a52402c459b1
+jvgs/resources/effects/star.svg  |  784 bytes  |  svg  |  75f8ac136d25fcff
+jvgs/resources/font.ttf  |  607 KB  |  ttf  |  5d3d2c5b8ab93066
+jvgs/resources/grenade/explosion.ogg  |  69 KB  |  ogg  |  8e96cd49434e37af
+jvgs/resources/grenade/grenade.svg  |  1 KB  |  svg  |  4449d8e95fe420f6
+jvgs/resources/hat/obtain-hat.svg  |  859 bytes  |  svg  |  69f4e42c2ff5fc3c
+jvgs/resources/hedgehog/hedgehog.ogg  |  11 KB  |  ogg  |  c001bc216a1b378f
+jvgs/resources/hedgehog/walking-01.svg  |  6 KB  |  svg  |  b88fc745df796fee
+jvgs/resources/hedgehog/walking-02.svg  |  5 KB  |  svg  |  f68f8634c4c621b9
+jvgs/resources/helidude/helidude.ogg  |  32 KB  |  ogg  |  9a9475845c4f3d90
+jvgs/resources/helidude/walking-01.svg  |  3 KB  |  svg  |  5aaee5de8d59ba80
+jvgs/resources/helidude/walking-02.svg  |  3 KB  |  svg  |  522cc972ce9b0eda
+jvgs/resources/knife/knife-01.svg  |  806 bytes  |  svg  |  1ffaaef7792b4368
+jvgs/resources/knife/knife-02.svg  |  2 KB  |  svg  |  939cc2bd9ba9b2c9
+jvgs/resources/knife/knife-03.svg  |  2 KB  |  svg  |  241222ee8815aafe
+jvgs/resources/knife/knife-04.svg  |  2 KB  |  svg  |  ea9ac874171da2b8
+jvgs/resources/knife/throw.ogg  |  13 KB  |  ogg  |  52a3c2ce687d358f
+jvgs/resources/level-city/world.svg  |  191 KB  |  svg  |  cda2c4b28d5e9f1b
+jvgs/resources/level-contact/world.svg  |  341 KB  |  svg  |  9eb2215971ab152d
+jvgs/resources/level-credits/world.svg  |  62 KB  |  svg  |  545afb62474c1a12
+jvgs/resources/level-end/girl.svg  |  2 KB  |  svg  |  674b3793c3b40f0f
+jvgs/resources/level-end/world.svg  |  328 KB  |  svg  |  8bc2e84faa135dfa
+jvgs/resources/level-four/crown.svg  |  1 KB  |  svg  |  14834c80d06b84fd
+jvgs/resources/level-four/world.svg  |  434 KB  |  svg  |  a722c821fe6be917
+jvgs/resources/level-intro/world.svg  |  39 KB  |  svg  |  4b7eb70b5c4ce3e7
+jvgs/resources/level-knife/world.svg  |  169 KB  |  svg  |  1a56bb2fcc7ae716
+jvgs/resources/level-main-menu/main-menu.svg  |  24 KB  |  svg  |  0a6dc3bc1dcb17f0
+jvgs/resources/level-nostalgia/world.svg  |  338 KB  |  svg  |  5c5f992d4bfd9fdd
+jvgs/resources/level-planet/world.svg  |  47 KB  |  svg  |  ff41512b5976e393
+jvgs/resources/level-run/world.svg  |  101 KB  |  svg  |  834dd6e965e46e34
+jvgs/resources/level-sea/world.svg  |  346 KB  |  svg  |  c32fb061b6363b62
+jvgs/resources/mouse/mouse.ogg  |  13 KB  |  ogg  |  32176c56b79fb7b0
+jvgs/resources/mouse/walking-01.svg  |  2 KB  |  svg  |  8d6621002e75f67b
+jvgs/resources/mouse/walking-02.svg  |  3 KB  |  svg  |  f3d9bb809269895d
+jvgs/resources/music/city.ogg  |  1.6 MB  |  ogg  |  4fe146064b81183c
+jvgs/resources/music/contact.ogg  |  3.3 MB  |  ogg  |  58ae56f5a8bce344
+jvgs/resources/music/end.ogg  |  1.6 MB  |  ogg  |  f3049a57814c5910
+jvgs/resources/music/four.ogg  |  4.1 MB  |  ogg  |  5aaa2036a0d0ca4c
+jvgs/resources/music/intro.ogg  |  1.9 MB  |  ogg  |  b664aa2be309fc84
+jvgs/resources/music/knife.ogg  |  2.2 MB  |  ogg  |  51a404d55c4c9e39
+jvgs/resources/music/nostalgia.ogg  |  1.9 MB  |  ogg  |  049aec7862b2462c
+jvgs/resources/music/planet.ogg  |  2.1 MB  |  ogg  |  1525515f87aad7da
+jvgs/resources/music/run.ogg  |  2.2 MB  |  ogg  |  4eccc2313e846d39
+jvgs/resources/music/sea.ogg  |  1.5 MB  |  ogg  |  41ca4b4bd7827acf
+jvgs/resources/pacman/pacman.ogg  |  10 KB  |  ogg  |  8db17ec5778aa50a
+jvgs/resources/pacman/walking-01.svg  |  5 KB  |  svg  |  d97090517b23f38c
+jvgs/resources/pacman/walking-02.svg  |  2 KB  |  svg  |  b92e09fb62114d3a
+jvgs/resources/plant/walking-01.svg  |  7 KB  |  svg  |  b78c4384a95c2ded
+jvgs/resources/plant/walking-02.svg  |  5 KB  |  svg  |  c42a0e667884ce8a
+jvgs/resources/player/die.ogg  |  12 KB  |  ogg  |  ff2256682c7c8fd6
+jvgs/resources/player/falling-01.svg  |  3 KB  |  svg  |  7b3eee108926aa06
+jvgs/resources/player/falling-clock-01.svg  |  2 KB  |  svg  |  766c3bb3df292f94
+jvgs/resources/player/falling-grenade-01.svg  |  3 KB  |  svg  |  5ee537e930b8f3a4
+jvgs/resources/player/falling-hat-01.svg  |  2 KB  |  svg  |  81f3793c0bb5d92b
+jvgs/resources/player/falling-knife-01.svg  |  3 KB  |  svg  |  d0dbb53b455d79a5
+jvgs/resources/player/walking-01.svg  |  3 KB  |  svg  |  353d3c99c621cd21
+jvgs/resources/player/walking-02.svg  |  3 KB  |  svg  |  2bd082e6ba2bd0ed
+jvgs/resources/player/walking-clock-01.svg  |  2 KB  |  svg  |  8f19a04ccb7897b1
+jvgs/resources/player/walking-clock-02.svg  |  2 KB  |  svg  |  31f5214015f38cb8
+jvgs/resources/player/walking-grenade-01.svg  |  3 KB  |  svg  |  93f36b47f86e6d9e
+jvgs/resources/player/walking-grenade-02.svg  |  3 KB  |  svg  |  b6563c7270ee0d47
+jvgs/resources/player/walking-hat-01.svg  |  2 KB  |  svg  |  729a4db061249871
+jvgs/resources/player/walking-hat-02.svg  |  2 KB  |  svg  |  3264bd0d708ae39d
+jvgs/resources/player/walking-knife-01.svg  |  3 KB  |  svg  |  3260f6a978f8cb1c
+jvgs/resources/player/walking-knife-02.svg  |  3 KB  |  svg  |  cb9cf0410214f056
+jvgs/resources/spider/spider.ogg  |  9 KB  |  ogg  |  86c23e0b58b13048
+jvgs/resources/spider/walking-01.svg  |  2 KB  |  svg  |  436c05cdf5975d90
+jvgs/resources/spider/walking-02.svg  |  2 KB  |  svg  |  eda71267c216d650
+jvgs/resources/spikey-ball/ball.svg  |  1 KB  |  svg  |  e9e3a0f178015476
+jvgs/resources/spikey-ball/cable.svg  |  5 KB  |  svg  |  528bd5766dd715ee
+jvgs/resources/velociraptor/velociraptor.ogg  |  9 KB  |  ogg  |  4ae525df870804fe
+jvgs/resources/velociraptor/walking-01.svg  |  4 KB  |  svg  |  2d594175bb0674d8
+jvgs/resources/velociraptor/walking-02.svg  |  4 KB  |  svg  |  027b377e7bf1c588
+jvgs/src/.gitignore  |  33 bytes  |  data  |  ef1c10b4cbd8d141

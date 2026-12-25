@@ -1,0 +1,49 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+superoffroad/libs.aarch64/libSDL3.so.0  |  2.7 MB  |  program, aarch64  |  f0ae9d2e78c5f244
+superoffroad/sorp-source.zip  |  533 KB  |  archive of 45 files  |  3e3201214d8d451f
+superoffroad/sorp-source.zip > LICENSE  |  34 KB  |  data  |  3972dc9744f6499f
+superoffroad/sorp-source.zip > CMakeLists.txt  |  4 KB  |  txt  |  4dffa46d302d7dab
+superoffroad/sorp-source.zip > Makefile  |  2 KB  |  data  |  02e8abe33f921af7
+superoffroad/sorp-source.zip > .vscode/tasks.json  |  5 KB  |  json  |  c3f8157af1817256
+superoffroad/sorp-source.zip > build.cmd  |  3 KB  |  script  |  2c9a57222926f907
+superoffroad/sorp-source.zip > src/offroad_gfx.c  |  18 KB  |  c  |  b76855b4f0e8f520
+superoffroad/sorp-source.zip > src/tp_rom.c  |  25 KB  |  c  |  74a3785247e86959
+superoffroad/sorp-source.zip > src/offroad_gfx.h  |  13 KB  |  h  |  4ff34a86e4077fb6
+superoffroad/sorp-source.zip > src/opl3.c  |  41 KB  |  c  |  59eb873fdb6d52bc
+superoffroad/sorp-source.zip > src/sorp.c  |  594 KB  |  c  |  0e7e650d1b0a0ed3
+superoffroad/sorp-source.zip > src/og_opl2.c  |  13 KB  |  c  |  5a821ec1be92c9a2
+superoffroad/sorp-source.zip > src/og_sound.h  |  27 KB  |  h  |  8ca6363c9f23715e
+superoffroad/sorp-source.zip > src/og_palette.c  |  8 KB  |  c  |  91ea025e889b1317
+superoffroad/sorp-source.zip > src/og_opl2.h  |  4 KB  |  h  |  6e2fd17c1c7aaceb
+superoffroad/sorp-source.zip > src/tp_data.c  |  55 KB  |  c  |  90932c52f4945655
+superoffroad/sorp-source.zip > src/og_sound.c  |  54 KB  |  c  |  55846119d8f6a69e
+superoffroad/sorp-source.zip > src/og_data.h  |  112 KB  |  h  |  213267ad42dc4a7c
+superoffroad/sorp-source.zip > src/tp_sound.h  |  3 KB  |  h  |  2425042a809853ad
+superoffroad/sorp-source.zip > src/og_palette.h  |  3 KB  |  h  |  cf191554131329c1
+superoffroad/sorp-source.zip > src/truck_icon.ico  |  85 KB  |  ico  |  42aba1392ad34731
+superoffroad/sorp-source.zip > src/GAME_EXE_EGA_EXE.md  |  81 KB  |  md  |  7aece87653e09379
+superoffroad/sorp-source.zip > src/tp_sound.c  |  71 KB  |  c  |  00d948975b423729
+superoffroad/sorp-source.zip > src/og_course.c  |  16 KB  |  c  |  053fff8d771a0f74
+superoffroad/sorp-source.zip > src/og_data.c  |  111 KB  |  c  |  6eac2a67c9cb3e8c
+superoffroad/sorp-source.zip > src/tp.h  |  13 KB  |  h  |  50d2e2a7f804c6b1
+superoffroad/sorp-source.zip > src/og_course.h  |  4 KB  |  h  |  ed52660cfee6ec46
+superoffroad/sorp-source.zip > src/opl3.h  |  4 KB  |  h  |  a84266b8d71a4929
+superoffroad/sorp-source.zip > src/truck_icon_png.h  |  153 KB  |  h  |  ebc90681eaa87c30
+superoffroad/sorp-source.zip > src/sorp.rc  |  285 bytes  |  rc  |  c79c4e4a9314eb8d
+superoffroad/sorp-source.zip > packaging/Dockerfile.x86_64  |  2 KB  |  x86_64  |  9c54dc09e64d0317
+superoffroad/sorp-source.zip > packaging/Dockerfile.aarch64  |  2 KB  |  aarch64  |  c4ea749866582481
+superoffroad/sorp-source.zip > packaging/README-linux.txt  |  2 KB  |  txt  |  7c38784e4b94a81b
+superoffroad/sorp-source.zip > packaging/build.sh  |  6 KB  |  script  |  69fff68630df1731
+superoffroad/sorp-source.zip > packaging/README-windows.txt  |  2 KB  |  txt  |  6d7c7be3c8b48efa
+superoffroad/sorp-source.zip > packaging/portmaster/source/superoffroad/testing_thread.txt  |  3 KB  |  txt  |  f225ef7422563617
+superoffroad/sorp-source.zip > packaging/portmaster/source/superoffroad/gameinfo.xml  |  809 bytes  |  xml  |  d6362290df7a1fcc
+superoffroad/sorp-source.zip > packaging/portmaster/source/superoffroad/README.md  |  3 KB  |  md  |  dadad1e6cc94d3f4
+superoffroad/sorp-source.zip > packaging/portmaster/source/superoffroad/Super Off Road.sh  |  1 KB  |  script  |  6a2349b3cf1a1bf8
+superoffroad/sorp-source.zip > packaging/portmaster/source/superoffroad/port.json  |  1017 bytes  |  json  |  d546f178e1f73bfc
+superoffroad/sorp-source.zip > packaging/portmaster/source/superoffroad/superoffroad/licenses/LICENSE-MAME.txt  |  2 KB  |  txt  |  45234b9e6e645fdb
+superoffroad/sorp-source.zip > packaging/portmaster/source/superoffroad/superoffroad/licenses/LICENSE-NukedOPL3.txt  |  26 KB  |  txt  |  8a8b17aaa707ba4a
+superoffroad/sorp-source.zip > packaging/portmaster/source/superoffroad/superoffroad/licenses/LICENSE-MMPX.txt  |  1 KB  |  txt  |  d102365e23ad636b
+superoffroad/sorp-source.zip > packaging/portmaster/source/superoffroad/superoffroad/gamedata/README.txt  |  117 bytes  |  txt  |  88a64b72e14d4374
+superoffroad/sorp-source.zip > packaging/portmaster/source/superoffroad/superoffroad/gamedata/trackpak/README.txt  |  2 KB  |  txt  |  5b0c2ed6dc8ffb6a
+superoffroad/sorp-source.zip > packaging/portmaster/source/superoffroad/superoffroad/padmap.py  |  8 KB  |  script  |  9f74d5a5174f1a11
+superoffroad/sorp.aarch64  |  338 KB  |  program, aarch64  |  c91d393b63e83af2

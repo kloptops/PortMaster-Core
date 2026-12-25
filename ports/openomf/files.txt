@@ -1,0 +1,68 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+openomf/gamedata/ALTPALS.DAT  |  8 KB  |  dat  |  f7ddcc02f8f7d2bd
+openomf/gamedata/ARENA0.BK  |  94 KB  |  bk  |  3381277111a581b0
+openomf/gamedata/ARENA0.PSM  |  97 KB  |  psm  |  c80374c00d8a20b8
+openomf/gamedata/ARENA1.BK  |  114 KB  |  bk  |  cec4800201365f09
+openomf/gamedata/ARENA1.PSM  |  100 KB  |  psm  |  37d236af1c95bcbd
+openomf/gamedata/ARENA2.BK  |  135 KB  |  bk  |  ef0c28262a3a5683
+openomf/gamedata/ARENA2.PSM  |  75 KB  |  psm  |  6623c6977fa1a465
+openomf/gamedata/ARENA3.BK  |  156 KB  |  bk  |  4d7f9a540257a50a
+openomf/gamedata/ARENA3.PSM  |  81 KB  |  psm  |  755e62ae906f45e9
+openomf/gamedata/ARENA4.BK  |  211 KB  |  bk  |  e190c3fc3ec27d9a
+openomf/gamedata/ARENA4.PSM  |  101 KB  |  psm  |  feec63e1302531bd
+openomf/gamedata/CHARSMAL.DAT  |  1 KB  |  dat  |  9e844deac6f578a5
+openomf/gamedata/CREDITS.BK  |  109 KB  |  bk  |  b6ffc51562b3921a
+openomf/gamedata/END.BK  |  69 KB  |  bk  |  b94378438c41b531
+openomf/gamedata/END.PSM  |  130 KB  |  psm  |  c3c0d301a0a6df68
+openomf/gamedata/END1.BK  |  311 KB  |  bk  |  c3e3398158144c45
+openomf/gamedata/END2.BK  |  97 KB  |  bk  |  07486faa1e34d295
+openomf/gamedata/ENGLISH.DAT  |  91 KB  |  dat  |  42c5f40976c5abc1
+openomf/gamedata/FIGHTR0.AF  |  350 KB  |  af  |  cad64cfb3f6ef0fd
+openomf/gamedata/FIGHTR1.AF  |  499 KB  |  af  |  c7b0a285e4ca73bf
+openomf/gamedata/FIGHTR10.AF  |  724 KB  |  af  |  7c6b1794bd981f02
+openomf/gamedata/FIGHTR2.AF  |  482 KB  |  af  |  7705c8b5509952ee
+openomf/gamedata/FIGHTR3.AF  |  348 KB  |  af  |  8536580df8aa478c
+openomf/gamedata/FIGHTR4.AF  |  493 KB  |  af  |  a918b5d880ef1757
+openomf/gamedata/FIGHTR5.AF  |  498 KB  |  af  |  a357a7ee06c1d2b2
+openomf/gamedata/FIGHTR6.AF  |  430 KB  |  af  |  023589b28147f66b
+openomf/gamedata/FIGHTR7.AF  |  503 KB  |  af  |  de590dfc120b091a
+openomf/gamedata/FIGHTR8.AF  |  483 KB  |  af  |  9bc98f05f275eb0a
+openomf/gamedata/FIGHTR9.AF  |  347 KB  |  af  |  e5e78d7f6b8faab2
+openomf/gamedata/GERMAN.DAT  |  96 KB  |  dat  |  0eaa81932959ba4b
+openomf/gamedata/GRAPHCHR.DAT  |  2 KB  |  dat  |  5166a6aa78dd39d0
+openomf/gamedata/INTRO.BK  |  194 KB  |  bk  |  400822cad07a8a80
+openomf/gamedata/KATUSHAI.BK  |  969 KB  |  bk  |  432041dd54e9dbfd
+openomf/gamedata/KATUSHAI.PIC  |  43 KB  |  pic  |  f9d79fb474922373
+openomf/gamedata/KATUSHAI.TRN  |  27 KB  |  trn  |  49c4d96debf66ec7
+openomf/gamedata/LICENSE.DOC  |  8 KB  |  doc  |  a81955ec129cac3b
+openomf/gamedata/MAIN.BK  |  81 KB  |  bk  |  b527fad3b8418f1d
+openomf/gamedata/MANUAL.DOC  |  34 KB  |  doc  |  163495cef1021b02
+openomf/gamedata/MECHLAB.BK  |  883 KB  |  bk  |  720fa28fe6eed589
+openomf/gamedata/MELEE.BK  |  367 KB  |  bk  |  cd90cf73482e6a74
+openomf/gamedata/MENU.PSM  |  121 KB  |  psm  |  0fa9d275fe3b9c88
+openomf/gamedata/NEWSROOM.BK  |  89 KB  |  bk  |  e69b1cfeab15ec94
+openomf/gamedata/NORTH_AM.BK  |  310 KB  |  bk  |  2d3634a5b1234b38
+openomf/gamedata/NORTH_AM.PIC  |  108 KB  |  pic  |  f7034a6d792c1f8e
+openomf/gamedata/NORTH_AM.TRN  |  32 KB  |  trn  |  9125852d095ccbcf
+openomf/gamedata/OMF.ICO  |  766 bytes  |  ico  |  4515347de603fd51
+openomf/gamedata/PLAYERS.PIC  |  14 KB  |  pic  |  7d0b67a470fc1e08
+openomf/gamedata/RANDOM.DAT  |  256 bytes  |  dat  |  c59bbed755dc2218
+openomf/gamedata/SOUNDS.DAT  |  476 KB  |  dat  |  01b428659a0bf742
+openomf/gamedata/VS.BK  |  233 KB  |  bk  |  25ff0043bfcbe253
+openomf/gamedata/WAR.BK  |  782 KB  |  bk  |  7e36909f61135e37
+openomf/gamedata/WAR.PIC  |  44 KB  |  pic  |  06c4e7e2492d3cbd
+openomf/gamedata/WAR.TRN  |  34 KB  |  trn  |  a8481069ad0cbcdb
+openomf/gamedata/WORLD.BK  |  601 KB  |  bk  |  6d8c3d506c2627e6
+openomf/gamedata/WORLD.PIC  |  108 KB  |  pic  |  98052f7615ba7b16
+openomf/gamedata/WORLD.TRN  |  54 KB  |  trn  |  471956425f5a6d49
+openomf/gamedata/openomf.bk  |  68 KB  |  bk  |  0c7658ab48ee7687
+openomf/libs.aarch64/libargtable2.so.0  |  26 KB  |  program, aarch64  |  aeab9905e9b83a20
+openomf/libs.aarch64/libconfuse.so.2  |  55 KB  |  program, aarch64  |  aca35e530d6253fd
+openomf/libs.aarch64/libenet.so.7  |  38 KB  |  program, aarch64  |  6581775e8c54920c
+openomf/libs.aarch64/libxmp.so.4  |  423 KB  |  program, aarch64  |  db5700282284f70a
+openomf/libs.x86_64/libargtable2.so.0  |  26 KB  |  program, x86_64  |  0762e18b3c30d0cb
+openomf/libs.x86_64/libconfuse.so.2  |  50 KB  |  program, x86_64  |  d8a9a0b0b6d274ab
+openomf/libs.x86_64/libenet.so.7  |  42 KB  |  program, x86_64  |  8849d586b6c041af
+openomf/libs.x86_64/libxmp.so.4  |  594 KB  |  program, x86_64  |  42d35f732f3042ae
+openomf/openomf.aarch64  |  892 KB  |  program, aarch64  |  d2c8d7094cb6f089
+openomf/openomf.x86_64  |  404 KB  |  program, x86_64  |  12290a3af1d0a2be

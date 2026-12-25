@@ -1,0 +1,4 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+Invaders/bin/si78c  |  46 KB  |  program, aarch64  |  e48a9c5211d7337a
+Invaders/bin/si78c_hires  |  46 KB  |  program, aarch64  |  3289067af73e34e8
+Invaders/bin/si78c_lowres  |  46 KB  |  program, aarch64  |  5592d6269d7b18de

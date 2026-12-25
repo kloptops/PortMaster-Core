@@ -1,0 +1,11 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+bumpersbroadswords/bumpersbroadswords.apk  |  7.1 MB  |  archive of 338 files  |  7b4467acaac7a506
+bumpersbroadswords/bumpersbroadswords.apk > lib/armeabi-v7a/libc++_shared.so  |  596 KB  |  program, armhf  |  4d48066957347b44
+bumpersbroadswords/bumpersbroadswords.apk > lib/armeabi-v7a/libyoyo.so  |  7.6 MB  |  program, armhf  |  ec08a533a3ba13cc
+bumpersbroadswords/bumpersbroadswords.screenshot.png  |  10 KB  |  png  |  15215ac64d7501ad
+bumpersbroadswords/gamedata/game.droid  |  3.5 MB  |  droid  |  2937357a1f8e4119
+bumpersbroadswords/gamedata/splash.png  |  142 KB  |  png  |  9ed452c97d56bd60
+bumpersbroadswords/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+bumpersbroadswords/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+bumpersbroadswords/libs/libcrypto.so.1.1  |  1.7 MB  |  program, armhf  |  beb539437ad90e6c
+bumpersbroadswords/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f

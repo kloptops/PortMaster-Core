@@ -1,0 +1,4 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+augustus/assets.zip  |  10.3 MB  |  archive of 1343 files  |  9a4922c80a1e9d83
+augustus/augustus.aarch64  |  3.0 MB  |  program, aarch64  |  51fcac66f88d8770
+augustus/augustus.armhf  |  2.3 MB  |  program, armhf  |  4973185e69240f92

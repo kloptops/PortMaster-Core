@@ -1,0 +1,2 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+hebihebi/gamedata/hebi-hebi_win64.pck  |  21.1 MB  |  pck  |  e7dd3669db2e7a12

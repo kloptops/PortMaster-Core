@@ -1,0 +1,8 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+spectralslash/bin/love  |  10 KB  |  program, aarch64  |  c6c64453ed6163c8
+spectralslash/libs/libfontconfig.so.1  |  279 KB  |  program, aarch64  |  0925e5a4d2bcb6c8
+spectralslash/libs/liblove-11.5.so  |  4.0 MB  |  program, aarch64  |  a50c83729cb0e1c4
+spectralslash/libs/libluajit-5.1.so.2  |  419 KB  |  program, aarch64  |  b4b29431056a11fb
+spectralslash/libs/libmodplug.so.1  |  250 KB  |  program, aarch64  |  026b2287c9d68f92
+spectralslash/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+spectralslash/libs/libtheoradec.so.1  |  98 KB  |  program, aarch64  |  c7e5c5a7e406563c

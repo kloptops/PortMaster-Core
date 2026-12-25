@@ -1,0 +1,4 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+slashjump/SlashJump.pck  |  49.1 MB  |  pck  |  6c3bb5bd349c1666
+slashjump/patch.xdelta3  |  61 KB  |  xdelta3  |  b73bb9be87abc7f6
+slashjump/slashjump.LICENSE.png  |  38 KB  |  png  |  543cb42fa68364d5

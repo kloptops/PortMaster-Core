@@ -1,0 +1,9 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+audiofilus/audiofilus.aarch64  |  21.8 MB  |  program, aarch64  |  e4786a6d086da784
+audiofilus/audiofilus.x86_64  |  23.5 MB  |  program, x86_64  |  cdf27d3ce912a1ee
+audiofilus/libs.aarch64/libfdk-aac.so.2  |  1.3 MB  |  program, aarch64  |  7bd1966d3d822674
+audiofilus/libs.aarch64/libgme.so.0  |  577 KB  |  program, aarch64  |  67d87833b8954936
+audiofilus/libs.aarch64/libvgmshim.so  |  1.0 MB  |  program, aarch64  |  80f786c62b5e1b6a
+audiofilus/libs.x86_64/libfdk-aac.so.2  |  1.5 MB  |  program, x86_64  |  d27c03b55e695abb
+audiofilus/libs.x86_64/libgme.so.0  |  629 KB  |  program, x86_64  |  861a553e382d1643
+audiofilus/libs.x86_64/libvgmshim.so  |  1.1 MB  |  program, x86_64  |  4ca4fcbaf35adbf2

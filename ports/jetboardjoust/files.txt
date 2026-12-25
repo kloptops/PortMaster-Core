@@ -1,0 +1,18 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+jetboardjoust/gl4es/libEGL.so.1  |  26 KB  |  program, aarch64  |  287d8fd88704c242
+jetboardjoust/gl4es/libGL.so.1  |  1.2 MB  |  program, aarch64  |  2d4dd48c8255c6fa
+jetboardjoust/libs/libcrypto.so.1.1  |  2.5 MB  |  program, aarch64  |  58b32a5c60f0f1af
+jetboardjoust/libs/libssl.so.1.1  |  552 KB  |  program, aarch64  |  278540b39ba74524
+jetboardjoust/libs/libsteam_api.so  |  20 KB  |  program, aarch64  |  7e5e9c8cd2e01ea6
+jetboardjoust/licenses/libcrypto.LICENSE  |  18 KB  |  license  |  39db8f9acf036595
+jetboardjoust/licenses/libssl.LICENSE  |  6 KB  |  license  |  257fe1b542f84655
+jetboardjoust/licenses/mono.LICENSE  |  72 KB  |  license  |  844242559dbdb96c
+jetboardjoust/licenses/steamworks.net.LICENSE  |  1 KB  |  license  |  4f55f7c493fcba70
+jetboardjoust/patch/MonoGame.Framework.dll  |  1.8 MB  |  Windows program  |  337f608651a1ec44
+jetboardjoust/patch/Steamworks.NET.dll  |  326 KB  |  Windows program  |  680405e0632817e5
+jetboardjoust/patch/Steamworks.NET.dll.config  |  127 bytes  |  config  |  a2c6463f550a1133
+jetboardjoust/patch/gog/JetboardJoust.Cpda.dll  |  5.3 MB  |  Windows program  |  e4e7ac16151d89f7
+jetboardjoust/patch/gog/gog.xdelta  |  666 KB  |  xdelta  |  7765b4972523be61
+jetboardjoust/patch/patchscript.bash  |  4 KB  |  script  |  afdddeb2ff0dc084
+jetboardjoust/patch/steam/JetboardJoust.Cpda.Steam.dll  |  5.3 MB  |  Windows program  |  88d83fbb2e674017
+jetboardjoust/patch/steam/steam.xdelta  |  668 KB  |  xdelta  |  134117a4b4edde57

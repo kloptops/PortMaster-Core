@@ -1,0 +1,43 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+neogensokyo/assets/mus_alice.ogg  |  1.8 MB  |  ogg  |  c318e9016b1a532d
+neogensokyo/assets/mus_aliceConfront.ogg  |  1.1 MB  |  ogg  |  497d76e30d50b36c
+neogensokyo/assets/mus_level.ogg  |  3.0 MB  |  ogg  |  459c53a3714a2ede
+neogensokyo/assets/mus_title.ogg  |  3.0 MB  |  ogg  |  8b762d2c0ba07388
+neogensokyo/assets/mus_utsuho.ogg  |  2.0 MB  |  ogg  |  cb9bf826a247b179
+neogensokyo/assets/mus_utsuhoConfront.ogg  |  811 KB  |  ogg  |  80148d5e46baf28a
+neogensokyo/gamedata/audiogroup1.dat  |  553 KB  |  dat  |  331b45e32c9cd3c6
+neogensokyo/gamedata/game.droid  |  7.3 MB  |  droid  |  c743d91dcf8a5508
+neogensokyo/gamedata/splash.png  |  53 KB  |  png  |  7a58516fccf92c60
+neogensokyo/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+neogensokyo/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+neogensokyo/libs/libcrypto.so.1.1  |  1.7 MB  |  program, armhf  |  beb539437ad90e6c
+neogensokyo/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+neogensokyo/neogensokyo.apk  |  20.5 MB  |  archive of 27 files  |  445bb0caabc00e6d
+neogensokyo/neogensokyo.apk > AndroidManifest.xml  |  5 KB  |  xml  |  0a458605ff289c81
+neogensokyo/neogensokyo.apk > META-INF/CERT.RSA  |  1 KB  |  rsa  |  a5dc4eca4bee2470
+neogensokyo/neogensokyo.apk > META-INF/CERT.SF  |  2 KB  |  sf  |  f04a41941454f27b
+neogensokyo/neogensokyo.apk > META-INF/MANIFEST.MF  |  2 KB  |  mf  |  77026b3cf932cb1d
+neogensokyo/neogensokyo.apk > assets/mus_alice.ogg  |  1.8 MB  |  ogg  |  c318e9016b1a532d
+neogensokyo/neogensokyo.apk > assets/mus_aliceConfront.ogg  |  1.1 MB  |  ogg  |  497d76e30d50b36c
+neogensokyo/neogensokyo.apk > assets/mus_level.ogg  |  3.0 MB  |  ogg  |  459c53a3714a2ede
+neogensokyo/neogensokyo.apk > assets/mus_title.ogg  |  3.0 MB  |  ogg  |  8b762d2c0ba07388
+neogensokyo/neogensokyo.apk > assets/mus_utsuho.ogg  |  2.0 MB  |  ogg  |  cb9bf826a247b179
+neogensokyo/neogensokyo.apk > assets/mus_utsuhoConfront.ogg  |  811 KB  |  ogg  |  80148d5e46baf28a
+neogensokyo/neogensokyo.apk > classes.dex  |  1.3 MB  |  dex  |  3299662d6b018a5a
+neogensokyo/neogensokyo.apk > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  ad2c9de9def225d6
+neogensokyo/neogensokyo.apk > lib/armeabi/libyoyo.so  |  4.7 MB  |  program, armhf  |  d4c6a34c5567b1fa
+neogensokyo/neogensokyo.apk > lib/mips/libyoyo.so  |  6.5 MB  |  program, mips  |  35cde9c9a7e93cc6
+neogensokyo/neogensokyo.apk > lib/x86/libyoyo.so  |  5.8 MB  |  program, x86  |  7fadfdc4c3e21cf8
+neogensokyo/neogensokyo.apk > res/drawable-hdpi-v4/icon.png  |  244 bytes  |  png  |  bc0fbde25dd02b21
+neogensokyo/neogensokyo.apk > res/drawable-ldpi-v4/icon.png  |  217 bytes  |  png  |  fead5739ffdae850
+neogensokyo/neogensokyo.apk > res/drawable-mdpi-v4/icon.png  |  228 bytes  |  png  |  ad7c1a64de63d73f
+neogensokyo/neogensokyo.apk > res/drawable-xhdpi-v4/icon.png  |  270 bytes  |  png  |  a7a059c2dc588b91
+neogensokyo/neogensokyo.apk > res/drawable-xxhdpi-v4/icon.png  |  323 bytes  |  png  |  b1970229a9cd9483
+neogensokyo/neogensokyo.apk > res/drawable-xxxhdpi-v4/icon.png  |  392 bytes  |  png  |  f84356108894afaf
+neogensokyo/neogensokyo.apk > res/drawable/icon.png  |  270 bytes  |  png  |  a7a059c2dc588b91
+neogensokyo/neogensokyo.apk > res/layout/download.xml  |  5 KB  |  xml  |  701046ee5b0462b4
+neogensokyo/neogensokyo.apk > res/layout/main.xml  |  808 bytes  |  xml  |  60123ae9873e546a
+neogensokyo/neogensokyo.apk > res/layout/userpasslayout.xml  |  1 KB  |  xml  |  40cf5159d72ed981
+neogensokyo/neogensokyo.apk > res/xml/preferences.xml  |  1 KB  |  xml  |  a4848aed645554c3
+neogensokyo/neogensokyo.apk > resources.arsc  |  5 KB  |  arsc  |  aff1b9d6de11a86d
+neogensokyo/neogensokyo.screenshot.png  |  25 KB  |  png  |  3c2d562102028166

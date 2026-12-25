@@ -1,0 +1,5 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+brogue/bin/assets/icon.png  |  60 KB  |  png  |  7fc6fe691104982a
+brogue/bin/assets/tiles.bin  |  144 KB  |  bin  |  08653004026b2e7c
+brogue/bin/assets/tiles.png  |  396 KB  |  png  |  40bb927cf8f1816f
+brogue/bin/brogue  |  1.3 MB  |  program, aarch64  |  4899789f1e49a8d8

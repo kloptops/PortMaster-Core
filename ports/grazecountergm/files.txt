@@ -1,0 +1,15 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+grazecountergm/game.port  |  3.5 MB  |  archive of 2 files  |  3bd2b1ec762c7dfb
+grazecountergm/game.port > lib/arm64-v8a/libc++_shared.so  |  1003 KB  |  program, aarch64  |  dfdbbc6d633d7d77
+grazecountergm/game.port > lib/arm64-v8a/libyoyo.so  |  8.7 MB  |  program, aarch64  |  46c42206c42fe490
+grazecountergm/gmloadernext.aarch64  |  919 KB  |  program, aarch64  |  9ac0463a4fa4f73c
+grazecountergm/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+grazecountergm/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+grazecountergm/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+grazecountergm/patch/patch.steam  |  53 KB  |  steam  |  dae4781e8ab0e619
+grazecountergm/tools/libs/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+grazecountergm/tools/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+grazecountergm/tools/libs/libvorbis.so.0  |  162 KB  |  program, aarch64  |  9fa2ef36b894c4fc
+grazecountergm/tools/libs/libvorbisenc.so.2  |  638 KB  |  program, aarch64  |  d0584b63037a885a
+grazecountergm/tools/oggdec  |  18 KB  |  program, aarch64  |  ede5c9be81eef6c6
+grazecountergm/tools/oggenc  |  72 KB  |  program, aarch64  |  77451fde8dd8f7b3

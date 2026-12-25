@@ -1,0 +1,8 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+ducklingsmaze/Duckmaze.apk  |  14.2 MB  |  archive of 490 files  |  99389aed3f6b1d6c
+ducklingsmaze/Duckmaze.apk > lib/arm64-v8a/libyoyo.so  |  14.6 MB  |  program, aarch64  |  8e45e1867741f67a
+ducklingsmaze/Duckmaze.apk > lib/armeabi-v7a/libyoyo.so  |  12.8 MB  |  program, armhf  |  fc386cf3be3b28e6
+ducklingsmaze/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+ducklingsmaze/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+ducklingsmaze/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+ducklingsmaze/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de

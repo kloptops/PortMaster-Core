@@ -1,0 +1,19 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+frogforce/frogforce.port  |  11.2 MB  |  archive of 5 files  |  d5315cee468a5314
+frogforce/frogforce.port > lib/arm64-v8a/libc++_shared.so  |  969 KB  |  program, aarch64  |  ef50b47c713cf777
+frogforce/frogforce.port > lib/arm64-v8a/libyoyo.so  |  8.5 MB  |  program, aarch64  |  766bbe50308fc621
+frogforce/frogforce.port > assets/coverart2.pdn  |  12 KB  |  pdn  |  6aab1ee4107b09c2
+frogforce/frogforce.port > assets/game.droid  |  7.8 MB  |  droid  |  71cf20155b6e75d9
+frogforce/frogforce.port > assets/options.ini  |  40 bytes  |  ini  |  d2b6d2ed327bcec3
+frogforce/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+frogforce/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+frogforce/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+frogforce/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+frogforce/libs/findlib  |  13 KB  |  program, aarch64  |  4021f5209d44efac
+frogforce/libs/libX11.so.6  |  1.2 MB  |  program, aarch64  |  53e9b754d4c053f8
+frogforce/libs/libXau.so.6  |  14 KB  |  program, aarch64  |  eda1406d1eff7c70
+frogforce/libs/libXdmcp.so.6  |  22 KB  |  program, aarch64  |  0f32b817e0bcecd7
+frogforce/libs/libbsd.so.0  |  86 KB  |  program, aarch64  |  db1a155fe53084c1
+frogforce/libs/libxcb.so.1  |  150 KB  |  program, aarch64  |  aa47e6d5cf39fac5
+frogforce/libs/sdl_cursor.so  |  30 KB  |  program, aarch64  |  685cfbb5ae6e7e67
+frogforce/license/LICENSE.FROGFORCE.png  |  24 KB  |  png  |  b6e7c35ce937a62f

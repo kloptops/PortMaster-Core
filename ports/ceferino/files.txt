@@ -1,0 +1,62 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+ceferino/ceferino  |  638 KB  |  program, aarch64  |  4c71973e05afbc8f
+ceferino/ceferinosetup  |  94 KB  |  program, aarch64  |  7fb18ee74ae8598c
+ceferino/libs.aarch64/libSDL-1.2.so.0  |  191 KB  |  program, aarch64  |  988845fe3aae88aa
+ceferino/libs.aarch64/libSDL_image-1.2.so.0  |  270 KB  |  program, aarch64  |  8399de48b24b1d19
+ceferino/libs.aarch64/libSDL_mixer-1.2.so.0  |  327 KB  |  program, aarch64  |  233883bb46576f03
+ceferino/share/ceferino/ima/LICENSE-KIND.FILES  |  827 bytes  |  files  |  23e9ea399e75a639
+ceferino/share/ceferino/ima/barra.png  |  23 KB  |  png  |  7852c950f4b57028
+ceferino/share/ceferino/ima/cargando.png  |  2 KB  |  png  |  4e49eafd0cfa1bb3
+ceferino/share/ceferino/ima/editor.png  |  21 KB  |  png  |  271a778872719093
+ceferino/share/ceferino/ima/final1.jpg  |  44 KB  |  jpg  |  9984d597c1d98286
+ceferino/share/ceferino/ima/final2.jpg  |  72 KB  |  jpg  |  3bd58d475788db7a
+ceferino/share/ceferino/ima/final3.jpg  |  33 KB  |  jpg  |  d1ab0ce7436552f9
+ceferino/share/ceferino/ima/final4.jpg  |  49 KB  |  jpg  |  eef87953d7ddae9e
+ceferino/share/ceferino/ima/final5.jpg  |  40 KB  |  jpg  |  f4a955dfbeed2ec9
+ceferino/share/ceferino/ima/final6.jpg  |  51 KB  |  jpg  |  1850923abbc68c51
+ceferino/share/ceferino/ima/fondo.jpg  |  16 KB  |  jpg  |  133d599f6a5d177a
+ceferino/share/ceferino/ima/fondos.jpg  |  16 KB  |  jpg  |  a2cee0847c2d35db
+ceferino/share/ceferino/ima/fuente.png  |  88 KB  |  png  |  066fbf9859a8ec25
+ceferino/share/ceferino/ima/fuente1.png  |  102 KB  |  png  |  cc584a63c1ecd39f
+ceferino/share/ceferino/ima/fuente2.png  |  92 KB  |  png  |  531191d813406385
+ceferino/share/ceferino/ima/fuente_2.png  |  543 KB  |  png  |  6e21d7986f8a0130
+ceferino/share/ceferino/ima/gaucho.png  |  77 KB  |  png  |  177fc9fc97f1b34b
+ceferino/share/ceferino/ima/how_to_play.png  |  52 KB  |  png  |  6f052aa8da4d4aab
+ceferino/share/ceferino/ima/icono.png  |  634 bytes  |  png  |  1c043c34249668a1
+ceferino/share/ceferino/ima/items.png  |  17 KB  |  png  |  191d5fd866b2006b
+ceferino/share/ceferino/ima/mate.png  |  8 KB  |  png  |  3468716cbebfa472
+ceferino/share/ceferino/ima/menu.jpg  |  46 KB  |  jpg  |  a03fbc3ce1e38f13
+ceferino/share/ceferino/ima/niveles.png  |  11 KB  |  png  |  2d0d6572ecfd0953
+ceferino/share/ceferino/ima/op_items.png  |  12 KB  |  png  |  5977ab1de78fc00f
+ceferino/share/ceferino/ima/pelota_1.png  |  2 KB  |  png  |  6d4c993dc4208877
+ceferino/share/ceferino/ima/pelota_2.png  |  5 KB  |  png  |  64521e57ba49ccee
+ceferino/share/ceferino/ima/pelota_3.png  |  12 KB  |  png  |  c2ff280deff42ece
+ceferino/share/ceferino/ima/pelota_4.png  |  33 KB  |  png  |  cd27229e173231c9
+ceferino/share/ceferino/ima/pres_casa.jpg  |  60 KB  |  jpg  |  577b44414e64e434
+ceferino/share/ceferino/ima/pres_lee.jpg  |  47 KB  |  jpg  |  a05086f3a5ad7f68
+ceferino/share/ceferino/ima/pres_losers.jpg  |  113 KB  |  jpg  |  8a2dfe595597f951
+ceferino/share/ceferino/ima/pres_rapto.jpg  |  23 KB  |  jpg  |  6ecf445436b045d8
+ceferino/share/ceferino/ima/pres_sentado.jpg  |  28 KB  |  jpg  |  22ac7d98601babfa
+ceferino/share/ceferino/ima/pres_vs.jpg  |  27 KB  |  jpg  |  d06c83512f3a320e
+ceferino/share/ceferino/ima/tiros.png  |  1 KB  |  png  |  a51c4b8f82ef1015
+ceferino/share/ceferino/ima/tit_1.png  |  11 KB  |  png  |  c26269e1a1168240
+ceferino/share/ceferino/ima/tit_2.png  |  27 KB  |  png  |  62400a5279055ff2
+ceferino/share/ceferino/ima/tit_3.png  |  22 KB  |  png  |  46280db10f2953a2
+ceferino/share/ceferino/levels/LICENSE-KIND.FILES  |  827 bytes  |  files  |  23e9ea399e75a639
+ceferino/share/ceferino/levels/base.map  |  8 KB  |  map  |  3035f4e4db9654dd
+ceferino/share/ceferino/music/LICENSE-KIND.FILES  |  827 bytes  |  files  |  23e9ea399e75a639
+ceferino/share/ceferino/music/menu.xm  |  129 KB  |  xm  |  9d371c6e8af9263c
+ceferino/share/ceferino/sounds/LICENSE-KIND.FILES  |  827 bytes  |  files  |  23e9ea399e75a639
+ceferino/share/ceferino/sounds/alarma.wav  |  19 KB  |  wav  |  606d4b82e7a1dbcb
+ceferino/share/ceferino/sounds/boom.wav  |  56 KB  |  wav  |  2f5b3874abb2532c
+ceferino/share/ceferino/sounds/explo.wav  |  19 KB  |  wav  |  2223daceefc02205
+ceferino/share/ceferino/sounds/gancho.wav  |  6 KB  |  wav  |  ba686203508188f3
+ceferino/share/ceferino/sounds/item.wav  |  6 KB  |  wav  |  42f43d8ab8909c71
+ceferino/share/ceferino/sounds/mata.wav  |  2 KB  |  wav  |  e54c355060fffc90
+ceferino/share/ceferino/sounds/pierde.wav  |  2 KB  |  wav  |  fa5c515cdbd8f906
+ceferino/share/ceferino/sounds/romper.wav  |  9 KB  |  wav  |  d4b2acc24f2dfddd
+ceferino/share/ceferino/sounds/tecla1.wav  |  1 KB  |  wav  |  aabf1421bcd3aca3
+ceferino/share/ceferino/sounds/tecla2.wav  |  3 KB  |  wav  |  bf1f42acb1ae6c09
+ceferino/share/ceferino/sounds/tic.wav  |  858 bytes  |  wav  |  0e0b85f7b80ed786
+ceferino/share/ceferino/sounds/tiro.wav  |  5 KB  |  wav  |  a123792caf8414c5
+ceferino/share/ceferino/sounds/toc.wav  |  124 bytes  |  wav  |  846aae9c7fb13191

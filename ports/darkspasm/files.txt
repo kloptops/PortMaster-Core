@@ -1,0 +1,12 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+darkspasm/assets/data.win  |  11.7 MB  |  win  |  45466f0d11b0dfe3
+darkspasm/darkspasm.port  |  2.2 MB  |  archive of 1 file  |  8aaaefabafe064c8
+darkspasm/darkspasm.port > lib/arm64-v8a/libyoyo.so  |  5.7 MB  |  program, aarch64  |  c271c3616a336ae1
+darkspasm/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+darkspasm/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+darkspasm/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+darkspasm/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+darkspasm/lib/arm64-v8a/libstdc++.so  |  5 KB  |  Android program, aarch64  |  b734556400c11b18
+darkspasm/license/LICENSE.GAME.png  |  37 KB  |  png  |  ecffeb5d0c888a27
+darkspasm/tools/patchenglish.xdelta  |  62 KB  |  xdelta  |  0f748f0f2c18c337
+darkspasm/tools/patchkorean.xdelta  |  62 KB  |  xdelta  |  33c2244ffafda7bb

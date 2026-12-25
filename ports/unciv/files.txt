@@ -1,0 +1,66 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+unciv/Unciv.jar  |  50.9 MB  |  archive of 13161 files  |  91727687b3d72599
+unciv/Unciv.jar > gdx.dll  |  138 KB  |  Windows program  |  1fa9c0f67db97354
+unciv/Unciv.jar > gdx64.dll  |  148 KB  |  Windows program  |  76a4c54a755d12d8
+unciv/Unciv.jar > libgdx64.so  |  134 KB  |  program, x86_64  |  3489973837330c2a
+unciv/Unciv.jar > libgdxarm.so  |  86 KB  |  program, armhf  |  68fe4c5d846deafc
+unciv/Unciv.jar > libgdxarm64.so  |  118 KB  |  program, aarch64  |  2089e1c8a10dfba3
+unciv/Unciv.jar > libgdxriscv64.so  |  102 KB  |  program, riscv  |  216402e6945c1dc9
+unciv/Unciv.jar > com/sun/jna/dragonflybsd-x86-64/libjnidispatch.so  |  114 KB  |  program, x86_64  |  c0c6e64b476d726d
+unciv/Unciv.jar > com/sun/jna/freebsd-aarch64/libjnidispatch.so  |  113 KB  |  program, aarch64  |  bca4aece4b834fd0
+unciv/Unciv.jar > com/sun/jna/freebsd-x86-64/libjnidispatch.so  |  118 KB  |  program, x86_64  |  3c4d14c74bb6798c
+unciv/Unciv.jar > com/sun/jna/freebsd-x86/libjnidispatch.so  |  103 KB  |  program, x86  |  784b2a955b1504de
+unciv/Unciv.jar > com/sun/jna/linux-aarch64/libjnidispatch.so  |  158 KB  |  program, aarch64  |  f18fa2c973b2b9ea
+unciv/Unciv.jar > com/sun/jna/linux-arm/libjnidispatch.so  |  128 KB  |  program, armhf  |  b2a32135dea251fd
+unciv/Unciv.jar > com/sun/jna/linux-armel/libjnidispatch.so  |  136 KB  |  program, armhf  |  d9db010b0336cdbf
+unciv/Unciv.jar > com/sun/jna/linux-loongarch64/libjnidispatch.so  |  334 KB  |  program, another machine  |  6c55d9ec3efaaee1
+unciv/Unciv.jar > com/sun/jna/linux-mips64el/libjnidispatch.so  |  141 KB  |  program, mips  |  0025cd4345faec5a
+unciv/Unciv.jar > com/sun/jna/linux-ppc/libjnidispatch.so  |  125 KB  |  program, another machine  |  fbde8c5b108934e7
+unciv/Unciv.jar > com/sun/jna/linux-ppc64le/libjnidispatch.so  |  142 KB  |  program, another machine  |  aaa31a2220e270f6
+unciv/Unciv.jar > com/sun/jna/linux-riscv64/libjnidispatch.so  |  98 KB  |  program, riscv  |  f817ac611184e31f
+unciv/Unciv.jar > com/sun/jna/linux-s390x/libjnidispatch.so  |  134 KB  |  program, another machine  |  b31df7050aa22907
+unciv/Unciv.jar > com/sun/jna/linux-x86-64/libjnidispatch.so  |  131 KB  |  program, x86_64  |  ca07953d59521008
+unciv/Unciv.jar > com/sun/jna/linux-x86/libjnidispatch.so  |  120 KB  |  program, x86  |  546ec7cc6548de41
+unciv/Unciv.jar > com/sun/jna/openbsd-x86-64/libjnidispatch.so  |  120 KB  |  program, x86_64  |  d0eda029037f25c4
+unciv/Unciv.jar > com/sun/jna/openbsd-x86/libjnidispatch.so  |  106 KB  |  program, x86  |  c1837623157a7b51
+unciv/Unciv.jar > com/sun/jna/sunos-sparc/libjnidispatch.so  |  226 KB  |  program, another machine  |  5ae26c1d50dd6836
+unciv/Unciv.jar > com/sun/jna/sunos-sparcv9/libjnidispatch.so  |  163 KB  |  program, another machine  |  ccd720895968a885
+unciv/Unciv.jar > com/sun/jna/sunos-x86-64/libjnidispatch.so  |  166 KB  |  program, x86_64  |  4a0b0b11369d4f88
+unciv/Unciv.jar > com/sun/jna/sunos-x86/libjnidispatch.so  |  150 KB  |  program, x86  |  fdba3f2f4220fb40
+unciv/Unciv.jar > com/sun/jna/win32-aarch64/jnidispatch.dll  |  268 KB  |  Windows program  |  b8f98be314234cf1
+unciv/Unciv.jar > com/sun/jna/win32-x86-64/jnidispatch.dll  |  267 KB  |  Windows program  |  5a7ff949f6d93d86
+unciv/Unciv.jar > com/sun/jna/win32-x86/jnidispatch.dll  |  221 KB  |  Windows program  |  752d597cee7e95cb
+unciv/Unciv.jar > linux/x64/org/lwjgl/glfw/libglfw.so  |  406 KB  |  program, x86_64  |  f95f570d56ecafc7
+unciv/Unciv.jar > linux/arm32/org/lwjgl/glfw/libglfw.so  |  318 KB  |  program, armhf  |  589fc6e7cb8386df
+unciv/Unciv.jar > linux/arm64/org/lwjgl/glfw/libglfw.so  |  394 KB  |  program, aarch64  |  0fe0470ed78593b4
+unciv/Unciv.jar > windows/x64/org/lwjgl/glfw/glfw.dll  |  484 KB  |  Windows program  |  affa7e54eb0dedce
+unciv/Unciv.jar > windows/x86/org/lwjgl/glfw/glfw.dll  |  446 KB  |  Windows program  |  aefaaede7009b599
+unciv/Unciv.jar > linux/x64/org/lwjgl/jemalloc/libjemalloc.so  |  463 KB  |  program, x86_64  |  26cfa8fa9bef2d5e
+unciv/Unciv.jar > linux/arm32/org/lwjgl/jemalloc/libjemalloc.so  |  278 KB  |  program, armhf  |  6ca654accecdb6e7
+unciv/Unciv.jar > linux/arm64/org/lwjgl/jemalloc/libjemalloc.so  |  395 KB  |  program, aarch64  |  6411c96b7c8ee942
+unciv/Unciv.jar > windows/x64/org/lwjgl/jemalloc/jemalloc.dll  |  389 KB  |  Windows program  |  9abf0095066ebab3
+unciv/Unciv.jar > windows/x86/org/lwjgl/jemalloc/jemalloc.dll  |  328 KB  |  Windows program  |  577a7890889386f5
+unciv/Unciv.jar > linux/x64/org/lwjgl/openal/libopenal.so  |  1.1 MB  |  program, x86_64  |  524b44b55a27a017
+unciv/Unciv.jar > linux/arm32/org/lwjgl/openal/libopenal.so  |  775 KB  |  program, armhf  |  34a008cebd048109
+unciv/Unciv.jar > linux/arm64/org/lwjgl/openal/libopenal.so  |  1.1 MB  |  program, aarch64  |  661b7faf4f1c733f
+unciv/Unciv.jar > windows/x64/org/lwjgl/openal/OpenAL.dll  |  1.3 MB  |  Windows program  |  0630aa42492f7812
+unciv/Unciv.jar > windows/x86/org/lwjgl/openal/OpenAL.dll  |  1.1 MB  |  Windows program  |  71aea8309a1504ab
+unciv/Unciv.jar > linux/x64/org/lwjgl/opengl/liblwjgl_opengl.so  |  350 KB  |  program, x86_64  |  db299a8336fadb6c
+unciv/Unciv.jar > linux/arm32/org/lwjgl/opengl/liblwjgl_opengl.so  |  241 KB  |  program, armhf  |  0bbb388e89efeec8
+unciv/Unciv.jar > linux/arm64/org/lwjgl/opengl/liblwjgl_opengl.so  |  274 KB  |  program, aarch64  |  a6a882dc2ee93340
+unciv/Unciv.jar > windows/x64/org/lwjgl/opengl/lwjgl_opengl.dll  |  356 KB  |  Windows program  |  fe200dc96ab31237
+unciv/Unciv.jar > windows/x86/org/lwjgl/opengl/lwjgl_opengl.dll  |  328 KB  |  Windows program  |  03518c7246ed045c
+unciv/Unciv.jar > linux/x64/org/lwjgl/stb/liblwjgl_stb.so  |  475 KB  |  program, x86_64  |  67bfb70131582e15
+unciv/Unciv.jar > linux/arm32/org/lwjgl/stb/liblwjgl_stb.so  |  230 KB  |  program, armhf  |  cce241cf6217ed6a
+unciv/Unciv.jar > linux/arm64/org/lwjgl/stb/liblwjgl_stb.so  |  375 KB  |  program, aarch64  |  3f0fabed002f93bd
+unciv/Unciv.jar > windows/x64/org/lwjgl/stb/lwjgl_stb.dll  |  498 KB  |  Windows program  |  de03f38f8c7471b4
+unciv/Unciv.jar > windows/x86/org/lwjgl/stb/lwjgl_stb.dll  |  421 KB  |  Windows program  |  ce7a3feef20f1e96
+unciv/Unciv.jar > linux/x64/org/lwjgl/liblwjgl.so  |  467 KB  |  program, x86_64  |  4b1bd42c05e0c11c
+unciv/Unciv.jar > linux/arm32/org/lwjgl/liblwjgl.so  |  282 KB  |  program, armhf  |  f59be42a3c1a8ed2
+unciv/Unciv.jar > linux/arm64/org/lwjgl/liblwjgl.so  |  395 KB  |  program, aarch64  |  7d0fcec9315b7832
+unciv/Unciv.jar > windows/x64/org/lwjgl/lwjgl.dll  |  468 KB  |  Windows program  |  a39adf52947fafd9
+unciv/Unciv.jar > windows/x86/org/lwjgl/lwjgl.dll  |  378 KB  |  Windows program  |  7788cee2b6ddd467
+unciv/Unciv.jar > linux-x86-64/libdiscord-rpc.so  |  646 KB  |  program, x86_64  |  ae74dde38496ca8c
+unciv/Unciv.jar > win32-x86-64/discord-rpc.dll  |  391 KB  |  Windows program  |  dc080eb3d14da1e6
+unciv/Unciv.jar > win32-x86/discord-rpc.dll  |  301 KB  |  Windows program  |  3ade46bd17d6cd11
+unciv/Unciv.jar > linux-x86/libdiscord-rpc.so  |  351 KB  |  program, x86  |  657a497f519012b5

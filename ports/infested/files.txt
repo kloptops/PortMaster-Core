@@ -1,0 +1,19 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+infested/7z  |  544 KB  |  program, aarch64  |  3c3ddbef69b7cc51
+infested/7z.so  |  1.8 MB  |  program, aarch64  |  2f361ef6bc661ae5
+infested/game.apk  |  9.0 MB  |  archive of 8 files  |  29be499060a10bae
+infested/game.apk > lib/armeabi/libopenal.so  |  306 KB  |  program, armhf  |  65c4c4a14b567793
+infested/game.apk > lib/armeabi/libyoyo.so  |  4.8 MB  |  program, armhf  |  66d8ca12447010ff
+infested/game.apk > lib/armeabi-v7a/libopenal.so  |  282 KB  |  program, armhf  |  1be397415ad16652
+infested/game.apk > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  0301111c209d2840
+infested/game.apk > lib/mips/libopenal.so  |  405 KB  |  program, mips  |  5a534ddb6c87bf9d
+infested/game.apk > lib/mips/libyoyo.so  |  6.9 MB  |  program, mips  |  6bdba964416891ec
+infested/game.apk > lib/x86/libopenal.so  |  310 KB  |  program, x86  |  13d4439cbd77fc44
+infested/game.apk > lib/x86/libyoyo.so  |  6.1 MB  |  program, x86  |  c96e10289db44c18
+infested/gamedata/Infested_win_rc_v_1_3_0.exe  |  42.1 MB  |  Windows program  |  cbcf962de124be31
+infested/gamedata/splash.png  |  3 KB  |  png  |  5c8780ab954ff96c
+infested/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+infested/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+infested/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+infested/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+infested/license/LICENSE.infested.png  |  63 KB  |  png  |  f6e4a32135d6a1a5

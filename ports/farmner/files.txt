@@ -1,0 +1,2 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+Farmner/Farmner.x86_64  |  391.3 MB  |  program, x86_64  |  4cf76be9631b02d0

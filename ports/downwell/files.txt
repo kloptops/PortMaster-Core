@@ -1,0 +1,14 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+downwell/game.port  |  6.6 MB  |  archive of 4 files  |  3ccd7a1474a9268a
+downwell/game.port > lib/arm64-v8a/libc++_shared.so  |  969 KB  |  program, aarch64  |  ef50b47c713cf777
+downwell/game.port > lib/arm64-v8a/libyoyo.so  |  8.5 MB  |  program, aarch64  |  766bbe50308fc621
+downwell/game.port > lib/armeabi-v7a/libc++_shared.so  |  587 KB  |  program, armhf  |  7fd089d33cb1ec18
+downwell/game.port > lib/armeabi-v7a/libyoyo.so  |  7.4 MB  |  program, armhf  |  0f0a6b0442fb9340
+downwell/gmloadernext.aarch64  |  940 KB  |  program, aarch64  |  11d6ed6a951fe973
+downwell/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+downwell/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+downwell/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+downwell/splash.png  |  31 KB  |  png  |  d5f7afab87f689de
+downwell/tools/downwellgog.xdelta  |  892 KB  |  xdelta  |  4d30a81674420c53
+downwell/tools/downwellsteam.xdelta  |  93 KB  |  xdelta  |  ea853aa48c50b669
+downwell/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

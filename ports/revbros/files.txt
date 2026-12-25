@@ -1,0 +1,27 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+revbros/gamedata/1_A.lv  |  2 KB  |  lv  |  733a0e3ac06d9419
+revbros/gamedata/1_B.lv  |  2 KB  |  lv  |  5bb623312378f9c1
+revbros/gamedata/1_C.lv  |  2 KB  |  lv  |  88bee4bc54eb28c8
+revbros/gamedata/1_D.lv  |  2 KB  |  lv  |  922a2fbbd6fc1714
+revbros/gamedata/2_A.lv  |  2 KB  |  lv  |  1e0478f43f4b5ac0
+revbros/gamedata/2_B.lv  |  2 KB  |  lv  |  9bda4c307a4f2c1b
+revbros/gamedata/2_C.lv  |  2 KB  |  lv  |  11092576b7a81b05
+revbros/gamedata/2_D.lv  |  2 KB  |  lv  |  c1528e5c5c19e590
+revbros/gamedata/data.win  |  221 KB  |  win  |  82ee88574c5c8314
+revbros/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+revbros/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+revbros/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+revbros/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+revbros/revbros.apk  |  5.8 MB  |  archive of 12 files  |  dc750082f28b750f
+revbros/revbros.apk > AndroidManifest.xml  |  5 KB  |  xml  |  0a458605ff289c81
+revbros/revbros.apk > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  ad2c9de9def225d6
+revbros/revbros.apk > lib/armeabi/libyoyo.so  |  4.7 MB  |  program, armhf  |  d4c6a34c5567b1fa
+revbros/revbros.apk > lib/armeabi-v7a/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+revbros/revbros.apk > assets/ms_game_08.ogg  |  244 KB  |  ogg  |  ec29341001bc78e2
+revbros/revbros.apk > assets/ms_game_07.ogg  |  202 KB  |  ogg  |  51d23f68fe4865a2
+revbros/revbros.apk > assets/ms_game_06.ogg  |  232 KB  |  ogg  |  158c5577c35a1375
+revbros/revbros.apk > assets/ms_game_05.ogg  |  229 KB  |  ogg  |  a82e40ba0e35bc74
+revbros/revbros.apk > assets/ms_game_04.ogg  |  246 KB  |  ogg  |  86c933878041c473
+revbros/revbros.apk > assets/ms_game_03.ogg  |  196 KB  |  ogg  |  80cdb1cec801470e
+revbros/revbros.apk > assets/ms_game_02.ogg  |  223 KB  |  ogg  |  7718c8846c139a1e
+revbros/revbros.apk > assets/ms_game_01.ogg  |  259 KB  |  ogg  |  62f6cae614e4f286

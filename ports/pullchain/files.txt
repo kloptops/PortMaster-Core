@@ -1,0 +1,16 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+pullchain/assets/PATCH_sPrompt_0.png  |  507 bytes  |  png  |  419b417094ba2e5f
+pullchain/assets/game.droid  |  1.3 MB  |  droid  |  bae9e9413e96014f
+pullchain/game.port  |  15.7 MB  |  archive of 7 files  |  b43ee41da11e55c9
+pullchain/game.port > lib/arm64-v8a/libyoyo.so  |  5.7 MB  |  program, aarch64  |  c271c3616a336ae1
+pullchain/game.port > lib/armeabi/libyoyo.so  |  4.8 MB  |  program, armhf  |  7df2afc6c1d75201
+pullchain/game.port > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  812ef945c69d0045
+pullchain/game.port > lib/mips/libyoyo.so  |  6.5 MB  |  program, mips  |  e10ef7260b96a18d
+pullchain/game.port > lib/mips64/libyoyo.so  |  7.5 MB  |  program, mips  |  f6f7651354d2e99f
+pullchain/game.port > lib/x86/libyoyo.so  |  5.8 MB  |  program, x86  |  0c66f74b5bcb8d75
+pullchain/game.port > lib/x86_64/libyoyo.so  |  6.0 MB  |  program, x86_64  |  730cc5673d20412d
+pullchain/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+pullchain/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+pullchain/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+pullchain/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+pullchain/license/LICENSE.game.png  |  19 KB  |  png  |  b40ae2f367de47ed

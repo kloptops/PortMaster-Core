@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+samuraibrothers/gamedata/Place Samurai-Brothers-v1-2.pck here  |  0 bytes  |  pck here  |  e3b0c44298fc1c14
+samuraibrothers/patch/Samurai-Brothers-v1-2.pck.xdelta3  |  9 KB  |  xdelta3  |  63e1976e24d7386c

@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+thelegendoflumina/lumina.patch  |  32 KB  |  patch  |  049ae395c0c3ed4b
+thelegendoflumina/utils/xdelta3  |  135 KB  |  program, aarch64  |  821a2b5989360435

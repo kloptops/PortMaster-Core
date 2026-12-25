@@ -1,0 +1,12 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+coincrypt/game.apk  |  3.4 MB  |  archive of 4 files  |  7025799201afe5b2
+coincrypt/game.apk > lib/armeabi/libopenal.so  |  306 KB  |  program, armhf  |  65c4c4a14b567793
+coincrypt/game.apk > lib/armeabi/libyoyo.so  |  4.0 MB  |  program, armhf  |  a89175cddaee4b77
+coincrypt/game.apk > lib/armeabi-v7a/libopenal.so  |  282 KB  |  program, armhf  |  1be397415ad16652
+coincrypt/game.apk > lib/armeabi-v7a/libyoyo.so  |  3.8 MB  |  program, armhf  |  bd5e83e6f002e4dd
+coincrypt/gamedata/splash.png  |  107 KB  |  png  |  692ef4cc67637441
+coincrypt/gmloader  |  294 KB  |  program, armhf  |  044edf0c881e3132
+coincrypt/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+coincrypt/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+coincrypt/libs/libssl.so.1.1  |  336 KB  |  program, armhf  |  5bea7a23c514704d
+coincrypt/libs/libzip.so.4  |  62 KB  |  program, armhf  |  a4a8e57589e9dcab

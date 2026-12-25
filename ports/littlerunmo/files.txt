@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+littlerunmo/gamedata/data.pck.gz  |  89.8 MB  |  archive of 1 file  |  d11772cc54649416
+littlerunmo/gamedata/data.pck.gz > data.pck  |  111.1 MB  |  pck  |  d3c8e3fc4e6dea76

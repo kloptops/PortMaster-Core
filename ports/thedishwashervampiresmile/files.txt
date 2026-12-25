@@ -1,0 +1,28 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+thedishwashervampiresmile/FNARepacker.exe  |  13 KB  |  Windows program  |  8057d353693a5abc
+thedishwashervampiresmile/MMLoader.exe  |  6 KB  |  Windows program  |  199600f186122368
+thedishwashervampiresmile/dlls/0Harmony.dll  |  110 KB  |  Windows program  |  e271d22a7c32bfca
+thedishwashervampiresmile/dlls/FNA.Steamworks.dll  |  25 KB  |  Windows program  |  c98d624cd390a81b
+thedishwashervampiresmile/dlls/FNA.dll  |  784 KB  |  Windows program  |  5a850b54de3fc975
+thedishwashervampiresmile/dlls/FNA.dll.config  |  380 bytes  |  config  |  0faad8c525b04cd0
+thedishwashervampiresmile/dlls/SDL2-CS.dll.config  |  407 bytes  |  config  |  a5428a16119a6b43
+thedishwashervampiresmile/dlls/Steamworks.NET.dll  |  4 KB  |  Windows program  |  5f13981d439f97f7
+thedishwashervampiresmile/libs.aarch64/CSteamworks  |  19 KB  |  program, aarch64  |  004cbeefbde7a213
+thedishwashervampiresmile/libs.aarch64/libFAudio.so.0  |  276 KB  |  program, aarch64  |  70cd8a690f99201e
+thedishwashervampiresmile/libs.aarch64/libFNA3D.so.0  |  637 KB  |  program, aarch64  |  691880fa59ace2f2
+thedishwashervampiresmile/libs.aarch64/libastcUtil.so  |  1.5 MB  |  program, aarch64  |  83184848eab182e3
+thedishwashervampiresmile/libs.aarch64/libtheorafile.so  |  328 KB  |  program, aarch64  |  6ec294240a10d3aa
+thedishwashervampiresmile/monomod/0Harmony.dll  |  110 KB  |  Windows program  |  e271d22a7c32bfca
+thedishwashervampiresmile/monomod/FixTypeRef.exe  |  8 KB  |  Windows program  |  70fb218322581377
+thedishwashervampiresmile/monomod/Mono.Cecil.Mdb.dll  |  42 KB  |  Windows program  |  411f8ed8c49738fa
+thedishwashervampiresmile/monomod/Mono.Cecil.Pdb.dll  |  88 KB  |  Windows program  |  447ede1984bb4acd
+thedishwashervampiresmile/monomod/Mono.Cecil.Rocks.dll  |  27 KB  |  Windows program  |  2e2623319bdc3629
+thedishwashervampiresmile/monomod/Mono.Cecil.dll  |  350 KB  |  Windows program  |  f66f97866433e688
+thedishwashervampiresmile/monomod/MonoMod.Common.dll  |  158 KB  |  Windows program  |  c6aa735d85568966
+thedishwashervampiresmile/monomod/MonoMod.RuntimeDetour.dll  |  109 KB  |  Windows program  |  007026361014f09e
+thedishwashervampiresmile/monomod/MonoMod.Utils.dll  |  193 KB  |  Windows program  |  1b5bac160abea0e0
+thedishwashervampiresmile/monomod/MonoMod.exe  |  66 KB  |  Windows program  |  2b4a0ea107d8b749
+thedishwashervampiresmile/monomod/MonoMod.exe.config  |  176 bytes  |  config  |  b44739eeff82db2b
+thedishwashervampiresmile/patches/VampireSmile.DishwasherPatches.mm.dll  |  84 KB  |  Windows program  |  bdbf412bf6df6a0b
+thedishwashervampiresmile/patches/first_setup.bash  |  6 KB  |  script  |  4ca8adca3077e452
+thedishwashervampiresmile/patches/sprites-nintendo.xdelta  |  584 KB  |  xdelta  |  25b9149cc097c59b

@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+bananaguyclassic/conf/pulse/cookie  |  256 bytes  |  data  |  454140be80eb6ff9
+bananaguyclassic/gamedata/Bananaguy.pck  |  29.9 MB  |  pck  |  b424872808d6be94

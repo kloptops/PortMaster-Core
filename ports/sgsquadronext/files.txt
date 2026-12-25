@@ -1,0 +1,16 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+sgsquadronext/assets/splash.png  |  323 KB  |  png  |  7361d1e3ad149e46
+sgsquadronext/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+sgsquadronext/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+sgsquadronext/libs/libcrypto.so.1.1  |  1.7 MB  |  program, armhf  |  beb539437ad90e6c
+sgsquadronext/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+sgsquadronext/sgsquadronext.port  |  7.8 MB  |  archive of 8 files  |  aade0cfde4196294
+sgsquadronext/sgsquadronext.port > lib/armeabi-v7a/libopenal.so  |  282 KB  |  program, armhf  |  1be397415ad16652
+sgsquadronext/sgsquadronext.port > lib/armeabi-v7a/libyoyo.so  |  3.8 MB  |  program, armhf  |  bd5e83e6f002e4dd
+sgsquadronext/sgsquadronext.port > lib/armeabi/libopenal.so  |  306 KB  |  program, armhf  |  65c4c4a14b567793
+sgsquadronext/sgsquadronext.port > lib/armeabi/libyoyo.so  |  4.0 MB  |  program, armhf  |  a89175cddaee4b77
+sgsquadronext/sgsquadronext.port > lib/mips/libopenal.so  |  405 KB  |  program, mips  |  5a534ddb6c87bf9d
+sgsquadronext/sgsquadronext.port > lib/mips/libyoyo.so  |  6.0 MB  |  program, mips  |  76cfb3ba99e4170f
+sgsquadronext/sgsquadronext.port > lib/x86/libopenal.so  |  310 KB  |  program, x86  |  13d4439cbd77fc44
+sgsquadronext/sgsquadronext.port > lib/x86/libyoyo.so  |  5.2 MB  |  program, x86  |  eb2a29ad335f6864
+sgsquadronext/tools/patch.xdelta  |  38 KB  |  xdelta  |  7d4c1ef05dcffc0c

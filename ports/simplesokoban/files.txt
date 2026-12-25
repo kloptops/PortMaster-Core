@@ -1,0 +1,243 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+simplesok/assets/font/0.bmp.gz  |  2 KB  |  archive of 1 file  |  3e6b2b67609602ea
+simplesok/assets/font/0.bmp.gz > 0.bmp  |  3 KB  |  bmp  |  129885b5bf4c0204
+simplesok/assets/font/1.bmp.gz  |  1 KB  |  archive of 1 file  |  783fd23d8f120eff
+simplesok/assets/font/1.bmp.gz > 1.bmp  |  2 KB  |  bmp  |  f6c38b4b161330c3
+simplesok/assets/font/2.bmp.gz  |  2 KB  |  archive of 1 file  |  3cdfe285d885608f
+simplesok/assets/font/2.bmp.gz > 2.bmp  |  3 KB  |  bmp  |  a41f02d7999a4b85
+simplesok/assets/font/3.bmp.gz  |  2 KB  |  archive of 1 file  |  91f9d93ff40798b0
+simplesok/assets/font/3.bmp.gz > 3.bmp  |  3 KB  |  bmp  |  e365396674c2c473
+simplesok/assets/font/4.bmp.gz  |  2 KB  |  archive of 1 file  |  109cfbc6b52edc87
+simplesok/assets/font/4.bmp.gz > 4.bmp  |  3 KB  |  bmp  |  cb2e64c5de8319b8
+simplesok/assets/font/5.bmp.gz  |  2 KB  |  archive of 1 file  |  1fed32bc774fcb2b
+simplesok/assets/font/5.bmp.gz > 5.bmp  |  3 KB  |  bmp  |  85709ce85b2abb32
+simplesok/assets/font/6.bmp.gz  |  2 KB  |  archive of 1 file  |  55e656e864f10c70
+simplesok/assets/font/6.bmp.gz > 6.bmp  |  3 KB  |  bmp  |  01b8751d5732ac97
+simplesok/assets/font/7.bmp.gz  |  1 KB  |  archive of 1 file  |  3dcf84faadc0616c
+simplesok/assets/font/7.bmp.gz > 7.bmp  |  3 KB  |  bmp  |  83834026051e09f3
+simplesok/assets/font/8.bmp.gz  |  2 KB  |  archive of 1 file  |  26d18e4387f6cccc
+simplesok/assets/font/8.bmp.gz > 8.bmp  |  3 KB  |  bmp  |  351635727493d9f9
+simplesok/assets/font/9.bmp.gz  |  2 KB  |  archive of 1 file  |  e433c425590d28ee
+simplesok/assets/font/9.bmp.gz > 9.bmp  |  3 KB  |  bmp  |  190d657cec8ae4f3
+simplesok/assets/font/a.bmp.gz  |  1 KB  |  archive of 1 file  |  bde5a3e8905bf9ca
+simplesok/assets/font/a.bmp.gz > a.bmp  |  3 KB  |  bmp  |  27be91f2d922d0ba
+simplesok/assets/font/aa.bmp.gz  |  2 KB  |  archive of 1 file  |  bda17b288ec6a220
+simplesok/assets/font/aa.bmp.gz > aa.bmp  |  3 KB  |  bmp  |  0c4253bde42a0073
+simplesok/assets/font/b.bmp.gz  |  1 KB  |  archive of 1 file  |  60055297e9ea814b
+simplesok/assets/font/b.bmp.gz > b.bmp  |  3 KB  |  bmp  |  a385c6953eb43147
+simplesok/assets/font/bb.bmp.gz  |  2 KB  |  archive of 1 file  |  cf320e61f2282125
+simplesok/assets/font/bb.bmp.gz > bb.bmp  |  3 KB  |  bmp  |  95c53a65c08c5689
+simplesok/assets/font/c.bmp.gz  |  1 KB  |  archive of 1 file  |  d0b5c45251d2207b
+simplesok/assets/font/c.bmp.gz > c.bmp  |  3 KB  |  bmp  |  f3ae110121cc7755
+simplesok/assets/font/cc.bmp.gz  |  2 KB  |  archive of 1 file  |  adc257b8e5d13c3d
+simplesok/assets/font/cc.bmp.gz > cc.bmp  |  3 KB  |  bmp  |  7cc39db9c977189d
+simplesok/assets/font/d.bmp.gz  |  1 KB  |  archive of 1 file  |  a51869275e504c03
+simplesok/assets/font/d.bmp.gz > d.bmp  |  3 KB  |  bmp  |  8098691752494347
+simplesok/assets/font/dd.bmp.gz  |  2 KB  |  archive of 1 file  |  6e1661c2d6a9aefb
+simplesok/assets/font/dd.bmp.gz > dd.bmp  |  4 KB  |  bmp  |  38bc725f4ef70e48
+simplesok/assets/font/e.bmp.gz  |  1 KB  |  archive of 1 file  |  81b55fb629a3a5f3
+simplesok/assets/font/e.bmp.gz > e.bmp  |  3 KB  |  bmp  |  db7af84e81e54ad3
+simplesok/assets/font/ee.bmp.gz  |  1 KB  |  archive of 1 file  |  60a5f156781501de
+simplesok/assets/font/ee.bmp.gz > ee.bmp  |  3 KB  |  bmp  |  ea85d032cd5eb26e
+simplesok/assets/font/f.bmp.gz  |  1 KB  |  archive of 1 file  |  d847db7d65567912
+simplesok/assets/font/f.bmp.gz > f.bmp  |  2 KB  |  bmp  |  154855f9b58835c1
+simplesok/assets/font/ff.bmp.gz  |  1 KB  |  archive of 1 file  |  961b00475785c8c2
+simplesok/assets/font/ff.bmp.gz > ff.bmp  |  3 KB  |  bmp  |  09fff742daf5dd85
+simplesok/assets/font/g.bmp.gz  |  2 KB  |  archive of 1 file  |  12dc085cf6cf9734
+simplesok/assets/font/g.bmp.gz > g.bmp  |  3 KB  |  bmp  |  2694f893baaf1873
+simplesok/assets/font/gg.bmp.gz  |  2 KB  |  archive of 1 file  |  fb17b89e6cd36882
+simplesok/assets/font/gg.bmp.gz > gg.bmp  |  3 KB  |  bmp  |  bd03eb29df9f9634
+simplesok/assets/font/h.bmp.gz  |  1 KB  |  archive of 1 file  |  a54038b0ab249a13
+simplesok/assets/font/h.bmp.gz > h.bmp  |  3 KB  |  bmp  |  fc658ea11e719746
+simplesok/assets/font/hh.bmp.gz  |  2 KB  |  archive of 1 file  |  168515155a2f4743
+simplesok/assets/font/hh.bmp.gz > hh.bmp  |  3 KB  |  bmp  |  8836c8e0678de55f
+simplesok/assets/font/i.bmp.gz  |  654 bytes  |  archive of 1 file  |  78a429cf57de0475
+simplesok/assets/font/i.bmp.gz > i.bmp  |  2 KB  |  bmp  |  58e7eeddd765eac1
+simplesok/assets/font/ii.bmp.gz  |  719 bytes  |  archive of 1 file  |  e7b080b625a5362b
+simplesok/assets/font/ii.bmp.gz > ii.bmp  |  2 KB  |  bmp  |  f0b235b576516e61
+simplesok/assets/font/j.bmp.gz  |  1 KB  |  archive of 1 file  |  9266a53fc77bff47
+simplesok/assets/font/j.bmp.gz > j.bmp  |  2 KB  |  bmp  |  43b46dbf90516ad7
+simplesok/assets/font/jj.bmp.gz  |  2 KB  |  archive of 1 file  |  72b24a23c6ebc127
+simplesok/assets/font/jj.bmp.gz > jj.bmp  |  3 KB  |  bmp  |  8986a3e1588e207b
+simplesok/assets/font/k.bmp.gz  |  2 KB  |  archive of 1 file  |  7fdd942c740d98fc
+simplesok/assets/font/k.bmp.gz > k.bmp  |  3 KB  |  bmp  |  a673e72aa8feda86
+simplesok/assets/font/kk.bmp.gz  |  2 KB  |  archive of 1 file  |  d400dd9539b4b013
+simplesok/assets/font/kk.bmp.gz > kk.bmp  |  3 KB  |  bmp  |  f910b8d97760bb0d
+simplesok/assets/font/l.bmp.gz  |  590 bytes  |  archive of 1 file  |  5a2954122482e3d7
+simplesok/assets/font/l.bmp.gz > l.bmp  |  2 KB  |  bmp  |  78cdc2cdcc07976e
+simplesok/assets/font/ll.bmp.gz  |  1 KB  |  archive of 1 file  |  cbc093c4d331ab4b
+simplesok/assets/font/ll.bmp.gz > ll.bmp  |  3 KB  |  bmp  |  bed69134e0cd5fbf
+simplesok/assets/font/m.bmp.gz  |  2 KB  |  archive of 1 file  |  1dfbf56a0f3de91f
+simplesok/assets/font/m.bmp.gz > m.bmp  |  4 KB  |  bmp  |  85f89535dfaa711a
+simplesok/assets/font/mm.bmp.gz  |  2 KB  |  archive of 1 file  |  854ea37e8e7dec05
+simplesok/assets/font/mm.bmp.gz > mm.bmp  |  3 KB  |  bmp  |  f22951931d37a78c
+simplesok/assets/font/n.bmp.gz  |  1 KB  |  archive of 1 file  |  8aa92dbd7cd00ac3
+simplesok/assets/font/n.bmp.gz > n.bmp  |  3 KB  |  bmp  |  ba8554531ab3a115
+simplesok/assets/font/nn.bmp.gz  |  2 KB  |  archive of 1 file  |  184f2324c8c6213e
+simplesok/assets/font/nn.bmp.gz > nn.bmp  |  3 KB  |  bmp  |  202c25b1591d0bab
+simplesok/assets/font/o.bmp.gz  |  1 KB  |  archive of 1 file  |  5ff2124dad5f5864
+simplesok/assets/font/o.bmp.gz > o.bmp  |  3 KB  |  bmp  |  f6cb05d9f6fbc6d3
+simplesok/assets/font/oo.bmp.gz  |  2 KB  |  archive of 1 file  |  9000890af4096b24
+simplesok/assets/font/oo.bmp.gz > oo.bmp  |  3 KB  |  bmp  |  3c1b77bda62d80ee
+simplesok/assets/font/p.bmp.gz  |  2 KB  |  archive of 1 file  |  1889874740e349c5
+simplesok/assets/font/p.bmp.gz > p.bmp  |  3 KB  |  bmp  |  d5ec0decaa5d69a1
+simplesok/assets/font/pp.bmp.gz  |  2 KB  |  archive of 1 file  |  582273f9fb31cf20
+simplesok/assets/font/pp.bmp.gz > pp.bmp  |  3 KB  |  bmp  |  b13df15a5c2a6c9a
+simplesok/assets/font/q.bmp.gz  |  2 KB  |  archive of 1 file  |  f44f34e440ee86ca
+simplesok/assets/font/q.bmp.gz > q.bmp  |  3 KB  |  bmp  |  7fa646648a6cda37
+simplesok/assets/font/qq.bmp.gz  |  2 KB  |  archive of 1 file  |  d4b10ffb96925f6c
+simplesok/assets/font/qq.bmp.gz > qq.bmp  |  3 KB  |  bmp  |  5427de7f334418c8
+simplesok/assets/font/r.bmp.gz  |  759 bytes  |  archive of 1 file  |  17b943d6afce59a2
+simplesok/assets/font/r.bmp.gz > r.bmp  |  2 KB  |  bmp  |  dfdb637e63395028
+simplesok/assets/font/rr.bmp.gz  |  2 KB  |  archive of 1 file  |  2b47f85731dd8726
+simplesok/assets/font/rr.bmp.gz > rr.bmp  |  3 KB  |  bmp  |  fde9d3c428404bbc
+simplesok/assets/font/s.bmp.gz  |  1 KB  |  archive of 1 file  |  4c6858226d7df46c
+simplesok/assets/font/s.bmp.gz > s.bmp  |  3 KB  |  bmp  |  22776152d62e1181
+simplesok/assets/font/ss.bmp.gz  |  2 KB  |  archive of 1 file  |  63a42f98ea5c90f6
+simplesok/assets/font/ss.bmp.gz > ss.bmp  |  3 KB  |  bmp  |  8b943ba722679de6
+simplesok/assets/font/sym_ampe.bmp.gz  |  2 KB  |  archive of 1 file  |  6feefa68190fe270
+simplesok/assets/font/sym_ampe.bmp.gz > sym_ampe.bmp  |  3 KB  |  bmp  |  2febc6b41b544fd6
+simplesok/assets/font/sym_apos.bmp.gz  |  199 bytes  |  archive of 1 file  |  fcbaaa81cb8cb49c
+simplesok/assets/font/sym_apos.bmp.gz > sym_apos.bmp  |  2 KB  |  bmp  |  9da04fafdc5e84f4
+simplesok/assets/font/sym_at.bmp.gz  |  2 KB  |  archive of 1 file  |  2b287524c76ce170
+simplesok/assets/font/sym_at.bmp.gz > sym_at.bmp  |  3 KB  |  bmp  |  8401977a8759a55a
+simplesok/assets/font/sym_back.bmp.gz  |  199 bytes  |  archive of 1 file  |  4446999cd1e43ad1
+simplesok/assets/font/sym_back.bmp.gz > sym_back.bmp  |  2 KB  |  bmp  |  9fd0b9c35e89d329
+simplesok/assets/font/sym_bksl.bmp.gz  |  389 bytes  |  archive of 1 file  |  02e457d6cccd118f
+simplesok/assets/font/sym_bksl.bmp.gz > sym_bksl.bmp  |  2 KB  |  bmp  |  900795a5300c5ccf
+simplesok/assets/font/sym_bra1.bmp.gz  |  1 KB  |  archive of 1 file  |  9a0c303f9432e39f
+simplesok/assets/font/sym_bra1.bmp.gz > sym_bra1.bmp  |  2 KB  |  bmp  |  5070550e9356d4b3
+simplesok/assets/font/sym_bra2.bmp.gz  |  1 KB  |  archive of 1 file  |  f753c1585bc80f20
+simplesok/assets/font/sym_bra2.bmp.gz > sym_bra2.bmp  |  2 KB  |  bmp  |  e73d678d3cfe3af4
+simplesok/assets/font/sym_care.bmp.gz  |  1 KB  |  archive of 1 file  |  3eebe9751ccc00b4
+simplesok/assets/font/sym_care.bmp.gz > sym_care.bmp  |  3 KB  |  bmp  |  0d2e24fae90fad1f
+simplesok/assets/font/sym_col.bmp.gz  |  530 bytes  |  archive of 1 file  |  c778402cbd0947b3
+simplesok/assets/font/sym_col.bmp.gz > sym_col.bmp  |  2 KB  |  bmp  |  eeb526c96e15384f
+simplesok/assets/font/sym_comm.bmp.gz  |  547 bytes  |  archive of 1 file  |  ce9c4868d1d36f85
+simplesok/assets/font/sym_comm.bmp.gz > sym_comm.bmp  |  2 KB  |  bmp  |  8c369f6973f88834
+simplesok/assets/font/sym_curl1.bmp.gz  |  1 KB  |  archive of 1 file  |  d9532a6aa42bc844
+simplesok/assets/font/sym_curl1.bmp.gz > sym_curl1.bmp  |  2 KB  |  bmp  |  6a5ad44c7296ce25
+simplesok/assets/font/sym_curl2.bmp.gz  |  1 KB  |  archive of 1 file  |  5dc9ac17f2e02fb7
+simplesok/assets/font/sym_curl2.bmp.gz > sym_curl2.bmp  |  2 KB  |  bmp  |  63782f3de8f96f9b
+simplesok/assets/font/sym_doll.bmp.gz  |  2 KB  |  archive of 1 file  |  5f135974eaed768c
+simplesok/assets/font/sym_doll.bmp.gz > sym_doll.bmp  |  3 KB  |  bmp  |  a444645e5ab9cdb8
+simplesok/assets/font/sym_dot.bmp.gz  |  362 bytes  |  archive of 1 file  |  e825116ea2d98e55
+simplesok/assets/font/sym_dot.bmp.gz > sym_dot.bmp  |  2 KB  |  bmp  |  6a42709cccdfc156
+simplesok/assets/font/sym_equa.bmp.gz  |  1010 bytes  |  archive of 1 file  |  df4c15354770240e
+simplesok/assets/font/sym_equa.bmp.gz > sym_equa.bmp  |  3 KB  |  bmp  |  221641c063a47db6
+simplesok/assets/font/sym_excl.bmp.gz  |  1 KB  |  archive of 1 file  |  9d16c5760fa2da2a
+simplesok/assets/font/sym_excl.bmp.gz > sym_excl.bmp  |  2 KB  |  bmp  |  6557bc564fbc0572
+simplesok/assets/font/sym_gt.bmp.gz  |  1 KB  |  archive of 1 file  |  f540a181fdd1bc9a
+simplesok/assets/font/sym_gt.bmp.gz > sym_gt.bmp  |  3 KB  |  bmp  |  aab8e96fef3e7c28
+simplesok/assets/font/sym_hash.bmp.gz  |  2 KB  |  archive of 1 file  |  eee374dbe3bc26ba
+simplesok/assets/font/sym_hash.bmp.gz > sym_hash.bmp  |  3 KB  |  bmp  |  0405f06b16104ac4
+simplesok/assets/font/sym_inter.bmp.gz  |  1 KB  |  archive of 1 file  |  7fba71b8ffe5ef57
+simplesok/assets/font/sym_inter.bmp.gz > sym_inter.bmp  |  3 KB  |  bmp  |  33fc60161dbd7fc5
+simplesok/assets/font/sym_lt.bmp.gz  |  1 KB  |  archive of 1 file  |  e3b469369bbaf845
+simplesok/assets/font/sym_lt.bmp.gz > sym_lt.bmp  |  3 KB  |  bmp  |  2cbb1495cfa4ffca
+simplesok/assets/font/sym_minu.bmp.gz  |  367 bytes  |  archive of 1 file  |  cc50535ccc0a086c
+simplesok/assets/font/sym_minu.bmp.gz > sym_minu.bmp  |  2 KB  |  bmp  |  2fdb842821d8f437
+simplesok/assets/font/sym_par1.bmp.gz  |  1 KB  |  archive of 1 file  |  ccb200a893d6d9c4
+simplesok/assets/font/sym_par1.bmp.gz > sym_par1.bmp  |  2 KB  |  bmp  |  e96630f8430aa680
+simplesok/assets/font/sym_par2.bmp.gz  |  1 KB  |  archive of 1 file  |  7139c5d8406647e3
+simplesok/assets/font/sym_par2.bmp.gz > sym_par2.bmp  |  2 KB  |  bmp  |  3f9d0dbd72ddead9
+simplesok/assets/font/sym_perc.bmp.gz  |  2 KB  |  archive of 1 file  |  e44e0066b77e8da8
+simplesok/assets/font/sym_perc.bmp.gz > sym_perc.bmp  |  4 KB  |  bmp  |  3c6ac662ebd49ce8
+simplesok/assets/font/sym_pipe.bmp.gz  |  563 bytes  |  archive of 1 file  |  be9db792155d96fc
+simplesok/assets/font/sym_pipe.bmp.gz > sym_pipe.bmp  |  2 KB  |  bmp  |  e281b23eed25f9ee
+simplesok/assets/font/sym_plus.bmp.gz  |  1 KB  |  archive of 1 file  |  5d4621e7bd09f11b
+simplesok/assets/font/sym_plus.bmp.gz > sym_plus.bmp  |  3 KB  |  bmp  |  0935f07908f78606
+simplesok/assets/font/sym_quot.bmp.gz  |  1 KB  |  archive of 1 file  |  4bdb3426863915af
+simplesok/assets/font/sym_quot.bmp.gz > sym_quot.bmp  |  2 KB  |  bmp  |  4503756e192122a3
+simplesok/assets/font/sym_scol.bmp.gz  |  654 bytes  |  archive of 1 file  |  8203d5eabbd34105
+simplesok/assets/font/sym_scol.bmp.gz > sym_scol.bmp  |  2 KB  |  bmp  |  be8110a1f5789cad
+simplesok/assets/font/sym_slas.bmp.gz  |  452 bytes  |  archive of 1 file  |  d49e7b8ad74f24fa
+simplesok/assets/font/sym_slas.bmp.gz > sym_slas.bmp  |  2 KB  |  bmp  |  f20e329b23b22e26
+simplesok/assets/font/sym_star.bmp.gz  |  476 bytes  |  archive of 1 file  |  04266f6eb5afd944
+simplesok/assets/font/sym_star.bmp.gz > sym_star.bmp  |  2 KB  |  bmp  |  123996da134b9baa
+simplesok/assets/font/sym_tild.bmp.gz  |  634 bytes  |  archive of 1 file  |  40f990eaae7a3a47
+simplesok/assets/font/sym_tild.bmp.gz > sym_tild.bmp  |  3 KB  |  bmp  |  7f68fd40579abe02
+simplesok/assets/font/sym_unde.bmp.gz  |  143 bytes  |  archive of 1 file  |  5eb7f02c7e062ffc
+simplesok/assets/font/sym_unde.bmp.gz > sym_unde.bmp  |  3 KB  |  bmp  |  8019a1893bbf6626
+simplesok/assets/font/t.bmp.gz  |  1 KB  |  archive of 1 file  |  a31e3f70f17dfbf9
+simplesok/assets/font/t.bmp.gz > t.bmp  |  2 KB  |  bmp  |  750cacd2f5b75eae
+simplesok/assets/font/tt.bmp.gz  |  1 KB  |  archive of 1 file  |  2437ddf6468b634d
+simplesok/assets/font/tt.bmp.gz > tt.bmp  |  3 KB  |  bmp  |  7df7abaa852e5c58
+simplesok/assets/font/u.bmp.gz  |  1 KB  |  archive of 1 file  |  35897c33e942b3f1
+simplesok/assets/font/u.bmp.gz > u.bmp  |  3 KB  |  bmp  |  ffe9fd407d59e52a
+simplesok/assets/font/uu.bmp.gz  |  2 KB  |  archive of 1 file  |  2fd45075edcc753c
+simplesok/assets/font/uu.bmp.gz > uu.bmp  |  3 KB  |  bmp  |  69a0e807903e1073
+simplesok/assets/font/v.bmp.gz  |  1 KB  |  archive of 1 file  |  9505b0db9e7a19d0
+simplesok/assets/font/v.bmp.gz > v.bmp  |  3 KB  |  bmp  |  ba3db5a51ff391a5
+simplesok/assets/font/vv.bmp.gz  |  2 KB  |  archive of 1 file  |  729832ea29a1b414
+simplesok/assets/font/vv.bmp.gz > vv.bmp  |  3 KB  |  bmp  |  7ac0437355fd9a84
+simplesok/assets/font/w.bmp.gz  |  2 KB  |  archive of 1 file  |  e4364a23fb585114
+simplesok/assets/font/w.bmp.gz > w.bmp  |  4 KB  |  bmp  |  7cbced2e507f7b5e
+simplesok/assets/font/ww.bmp.gz  |  2 KB  |  archive of 1 file  |  a19f6f2dd5162ede
+simplesok/assets/font/ww.bmp.gz > ww.bmp  |  4 KB  |  bmp  |  e37c789f8da25759
+simplesok/assets/font/x.bmp.gz  |  2 KB  |  archive of 1 file  |  eaa429e5176a1786
+simplesok/assets/font/x.bmp.gz > x.bmp  |  3 KB  |  bmp  |  96f6e527442c8006
+simplesok/assets/font/xx.bmp.gz  |  2 KB  |  archive of 1 file  |  c7c57c0050d6167b
+simplesok/assets/font/xx.bmp.gz > xx.bmp  |  3 KB  |  bmp  |  0f38a7d7171a69b6
+simplesok/assets/font/y.bmp.gz  |  2 KB  |  archive of 1 file  |  53a6488fba516846
+simplesok/assets/font/y.bmp.gz > y.bmp  |  3 KB  |  bmp  |  98686638a478b913
+simplesok/assets/font/yy.bmp.gz  |  2 KB  |  archive of 1 file  |  30983bc2d97a18f6
+simplesok/assets/font/yy.bmp.gz > yy.bmp  |  3 KB  |  bmp  |  cc1eaa0a954dda5d
+simplesok/assets/font/z.bmp.gz  |  1 KB  |  archive of 1 file  |  d377655e9d702215
+simplesok/assets/font/z.bmp.gz > z.bmp  |  3 KB  |  bmp  |  e27d014d1cf108e4
+simplesok/assets/font/zz.bmp.gz  |  2 KB  |  archive of 1 file  |  670607774763c546
+simplesok/assets/font/zz.bmp.gz > zz.bmp  |  3 KB  |  bmp  |  f4c6cd827740c27b
+simplesok/assets/font/zz_full_set.png.zip  |  125 KB  |  archive of 1 file  |  49e9d76a108e2751
+simplesok/assets/font/zz_full_set.png.zip > zz_full_set.png  |  125 KB  |  png  |  f0b72426d0286be2
+simplesok/assets/icon.bmp.gz  |  4 KB  |  archive of 1 file  |  c71b70c4da2dd1b9
+simplesok/assets/icon.bmp.gz > icon.bmp  |  9 KB  |  bmp  |  54c730dd8f74c714
+simplesok/assets/img/black.bmp.gz  |  42 bytes  |  archive of 1 file  |  65202a217a6f0c0b
+simplesok/assets/img/black.bmp.gz > black.bmp  |  246 bytes  |  bmp  |  e281662b5d53ea5f
+simplesok/assets/img/cleared.bmp.gz  |  25 KB  |  archive of 1 file  |  d7ee41c3c532eaa2
+simplesok/assets/img/cleared.bmp.gz > cleared.bmp  |  273 KB  |  bmp  |  8b471fe94df05a9b
+simplesok/assets/img/cleared.svg  |  5 KB  |  svg  |  9909b080a294bf12
+simplesok/assets/img/congrats.bmp.gz  |  42 KB  |  archive of 1 file  |  9a8583d28eaa9972
+simplesok/assets/img/congrats.bmp.gz > congrats.bmp  |  417 KB  |  bmp  |  9d54414dad9b3135
+simplesok/assets/img/congrats.svg  |  7 KB  |  svg  |  12f4da0c7bb41a87
+simplesok/assets/img/copiedtoclipboard.bmp.gz  |  13 KB  |  archive of 1 file  |  f9839d43a7a47996
+simplesok/assets/img/copiedtoclipboard.bmp.gz > copiedtoclipboard.bmp  |  203 KB  |  bmp  |  fdfc9e8a97daa655
+simplesok/assets/img/copiedtoclipboard.svg  |  5 KB  |  svg  |  e75c77a6b1d02116
+simplesok/assets/img/help.bmp.gz  |  45 KB  |  archive of 1 file  |  4548252c2fc80bdf
+simplesok/assets/img/help.bmp.gz > help.bmp  |  683 KB  |  bmp  |  3568eafef709d6b1
+simplesok/assets/img/help.svg  |  8 KB  |  svg  |  272dc6f6d3fb2397
+simplesok/assets/img/loaded.bmp.gz  |  12 KB  |  archive of 1 file  |  a9ce3d874ba30730
+simplesok/assets/img/loaded.bmp.gz > loaded.bmp  |  203 KB  |  bmp  |  e011f0c09cebe3c3
+simplesok/assets/img/loaded.svg  |  4 KB  |  svg  |  2923b2651b5e4a4c
+simplesok/assets/img/nosave.bmp.gz  |  16 KB  |  archive of 1 file  |  94b585cb95834326
+simplesok/assets/img/nosave.bmp.gz > nosave.bmp  |  203 KB  |  bmp  |  f9ea38be5f3f3835
+simplesok/assets/img/nosave.svg  |  4 KB  |  svg  |  cabe3c0934b44a92
+simplesok/assets/img/nosol.bmp.gz  |  17 KB  |  archive of 1 file  |  817f6609e72ab5a6
+simplesok/assets/img/nosol.bmp.gz > nosol.bmp  |  203 KB  |  bmp  |  7ef952f6ad0954b7
+simplesok/assets/img/nosol.svg  |  4 KB  |  svg  |  f684a613e1aad229
+simplesok/assets/img/playfromclipboard.bmp.gz  |  12 KB  |  archive of 1 file  |  6a20dc9ce4f82e56
+simplesok/assets/img/playfromclipboard.bmp.gz > playfromclipboard.bmp  |  203 KB  |  bmp  |  59f67057345755de
+simplesok/assets/img/playfromclipboard.svg  |  5 KB  |  svg  |  3bbd8cb13d2a8740
+simplesok/assets/img/saved.bmp.gz  |  12 KB  |  archive of 1 file  |  5451517361484b7b
+simplesok/assets/img/saved.bmp.gz > saved.bmp  |  203 KB  |  bmp  |  89ff4f1b96388cae
+simplesok/assets/img/saved.svg  |  4 KB  |  svg  |  0215cdfca855ba8b
+simplesok/assets/img/snapshottoclipboard.bmp.gz  |  13 KB  |  archive of 1 file  |  2b04c77a6242a4b1
+simplesok/assets/img/snapshottoclipboard.bmp.gz > snapshottoclipboard.bmp  |  203 KB  |  bmp  |  bb0845876527cdc6
+simplesok/assets/img/snapshottoclipboard.svg  |  5 KB  |  svg  |  2310547983234a4b
+simplesok/assets/img/solved.bmp.gz  |  8 KB  |  archive of 1 file  |  56ad409bb6e157cf
+simplesok/assets/img/solved.bmp.gz > solved.bmp  |  241 KB  |  bmp  |  5f568bed2a0153bc
+simplesok/assets/img/solved.svg  |  8 KB  |  svg  |  8394d55747ac739e
+simplesok/assets/levels/microban.xsb.gz  |  4 KB  |  archive of 1 file  |  54fd50370fc28009
+simplesok/assets/levels/microban.xsb.gz > microban.xsb  |  16 KB  |  xsb  |  9029954a844d28bf
+simplesok/assets/levels/sasquatch.xsb.gz  |  3 KB  |  archive of 1 file  |  fe7351225be0f857
+simplesok/assets/levels/sasquatch.xsb.gz > sasquatch.xsb  |  13 KB  |  xsb  |  e7ae1eb96ee142c5
+simplesok/assets/levels/sasquatch3.xsb.gz  |  3 KB  |  archive of 1 file  |  5c1b219995ee3ed1
+simplesok/assets/levels/sasquatch3.xsb.gz > sasquatch3.xsb  |  15 KB  |  xsb  |  53ebc689c20b7b90
+simplesok/simplesok  |  463 KB  |  program, aarch64  |  d49d0c7edf1fe0a2
+simplesok/skins/antique3.bmp.gz  |  57 KB  |  archive of 1 file  |  328a57cf80aaef79
+simplesok/skins/antique3.bmp.gz > antique3.bmp  |  328 KB  |  bmp  |  9039e57648dc1430
+simplesok/skins/ibm-cga.bmp.gz  |  1 KB  |  archive of 1 file  |  73199bcbf7a9f673
+simplesok/skins/ibm-cga.bmp.gz > ibm-cga.bmp  |  56 KB  |  bmp  |  002068b625f3d8ff
+simplesok/skins/mikrus.bmp.gz  |  860 bytes  |  archive of 1 file  |  f80713282056fe56
+simplesok/skins/mikrus.bmp.gz > mikrus.bmp  |  11 KB  |  bmp  |  41a10d5518a4b587
+simplesok/skins/yoshi.bmp.gz  |  5 KB  |  archive of 1 file  |  4bc803fab76e97ff
+simplesok/skins/yoshi.bmp.gz > yoshi.bmp  |  138 KB  |  bmp  |  9abc92cd51535678

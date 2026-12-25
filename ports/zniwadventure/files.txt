@@ -1,0 +1,37 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+zniwadventure/ags.aarch64  |  6.7 MB  |  program, aarch64  |  40858ee4cb4b0d04
+zniwadventure/ags.x86_64  |  4.5 MB  |  program, x86_64  |  967b672c6a4e67f5
+zniwadventure/licenses/SIL Open Font License.txt  |  4 KB  |  txt  |  2cb6c14168470dc6
+zniwadventure/zniw.demo  |  286.4 MB  |  archive of 32 files  |  0c0625ca9d8e84ca
+zniwadventure/zniw.demo > CTGAME.001  |  181.3 MB  |  001  |  f75972772ae72063
+zniwadventure/zniw.demo > CTGAME.002  |  14.3 MB  |  002  |  4e9e005bd2024a80
+zniwadventure/zniw.demo > CTGAME.003  |  1.4 MB  |  003  |  5f28796ba34c217f
+zniwadventure/zniw.demo > CTGAME.004  |  14.5 MB  |  004  |  560da297d6d9d083
+zniwadventure/zniw.demo > CTGAME.005  |  14.4 MB  |  005  |  d8c4b57d08aba578
+zniwadventure/zniw.demo > CTGAME.006  |  13.1 MB  |  006  |  868711d2fcba993d
+zniwadventure/zniw.demo > CTGAME.exe  |  10.1 MB  |  Windows program  |  63893762b16a61c6
+zniwadventure/zniw.demo > Czytaj mnie!.txt  |  11 KB  |  txt  |  6df5646ab8e73b3b
+zniwadventure/zniw.demo > Polish.tra  |  308 KB  |  tra  |  b7177113d5214ae8
+zniwadventure/zniw.demo > Read me first!.txt  |  11 KB  |  txt  |  59cb8e6fb5633077
+zniwadventure/zniw.demo > acsetup.cfg  |  343 bytes  |  cfg  |  b28a1c682a512ae0
+zniwadventure/zniw.demo > attract.ogv  |  25.4 MB  |  ogv  |  61ea071b7ca4d6ce
+zniwadventure/zniw.demo > audio.vox  |  17.1 MB  |  vox  |  3478545cf9dadfe6
+zniwadventure/zniw.demo > cavefire_en.ogv  |  2.1 MB  |  ogv  |  7ecb89c8a7a93a53
+zniwadventure/zniw.demo > cavefire_pl.ogv  |  2.2 MB  |  ogv  |  fc70a701748d440c
+zniwadventure/zniw.demo > licenses/SIL Open Font License.txt  |  4 KB  |  txt  |  2cb6c14168470dc6
+zniwadventure/zniw.demo > licenses/ags.txt  |  9 KB  |  txt  |  1d19d625ba031d11
+zniwadventure/zniw.demo > opencut.ogv  |  2.2 MB  |  ogv  |  0aea9f13996cc224
+zniwadventure/zniw.demo > riverbank.ogv  |  995 KB  |  ogv  |  ee3d8aa8c0c41cdf
+zniwadventure/zniw.demo > static/cavesite/world/fnl.cvf  |  1.0 MB  |  cvf  |  c1c9173fd57ce358
+zniwadventure/zniw.demo > static/cavesite/world/fnr.cvf  |  1.0 MB  |  cvf  |  00686399d80b1e38
+zniwadventure/zniw.demo > static/riverbank/local/euloplo.cdf  |  5 KB  |  cdf  |  548d8b6f3ead8f07
+zniwadventure/zniw.demo > static/riverbank/local/euloplo_pl.cdf  |  5 KB  |  cdf  |  b961444cc547f379
+zniwadventure/zniw.demo > static/riverbank/local/hespero2.cdf  |  1 KB  |  cdf  |  9137252fe5173d77
+zniwadventure/zniw.demo > static/riverbank/local/hespero2_pl.cdf  |  1 KB  |  cdf  |  97b59f8f1891454a
+zniwadventure/zniw.demo > static/riverbank/local/snake.cdf  |  6 KB  |  cdf  |  a0f78cce1f03bb7c
+zniwadventure/zniw.demo > static/riverbank/local/snake_f.cdf  |  1 KB  |  cdf  |  e251b8c6ea367ef9
+zniwadventure/zniw.demo > static/riverbank/local/snake_f_pl.cdf  |  1 KB  |  cdf  |  eb0e4972dfdfae0c
+zniwadventure/zniw.demo > static/riverbank/local/snake_pl.cdf  |  6 KB  |  cdf  |  4255431c1c74812e
+zniwadventure/zniw.demo > static/riverbank/world/fnl.cvf  |  1.0 MB  |  cvf  |  c1c9173fd57ce358
+zniwadventure/zniw.demo > static/riverbank/world/fnr.cvf  |  1.0 MB  |  cvf  |  00686399d80b1e38
+zniwadventure/zniw.demo > winsetup.exe  |  220 KB  |  Windows program  |  0361e1d973ac5fd7

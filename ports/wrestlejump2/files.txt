@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+wrestlejump2/LICENSE.wrestlejump2.png  |  67 KB  |  png  |  1fda37986828aec1
+wrestlejump2/wrestlejump2.pck  |  22.0 MB  |  pck  |  227d4a261c08d983

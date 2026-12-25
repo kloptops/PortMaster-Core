@@ -1,0 +1,14 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+thesunandmoon/Place The Sun and Moon.exe here  |  0 bytes  |  exe here  |  e3b0c44298fc1c14
+thesunandmoon/game.port  |  6.0 MB  |  archive of 3 files  |  f7d9525bd7f66c1f
+thesunandmoon/game.port > lib/arm64-v8a/libyoyo.so  |  5.7 MB  |  program, aarch64  |  c271c3616a336ae1
+thesunandmoon/game.port > lib/armeabi/libyoyo.so  |  4.8 MB  |  program, armhf  |  7df2afc6c1d75201
+thesunandmoon/game.port > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  812ef945c69d0045
+thesunandmoon/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+thesunandmoon/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+thesunandmoon/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+thesunandmoon/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+thesunandmoon/splash.png  |  33 KB  |  png  |  7b6ef2e2198b49b0
+thesunandmoon/tools/7zzs  |  1.9 MB  |  program, armhf  |  85a88142d3fc50c3
+thesunandmoon/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829
+thesunandmoon/tools/thesunandmoon.xdelta  |  278 KB  |  xdelta  |  65c869d2e8688841

@@ -1,0 +1,12 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+songo5/gamedata/Songo5.pck  |  18.2 MB  |  pck  |  0f03f77e5f179bf2
+songo5/gamedata/SongoLibmaliWarning.pck  |  28 KB  |  pck  |  02583edcd202f506
+songo5/runtime/brightness/NextUI/nextUiSettings  |  594 KB  |  program, aarch64  |  d232e70288e383f3
+songo5/runtime/brightness/NextUI/nextUiSettings.c  |  2 KB  |  c  |  f5ec43b7a9928307
+songo5/runtime/ffmpeg/libavcodec.so.62  |  53.5 MB  |  program, aarch64  |  e62a309c572968ad
+songo5/runtime/ffmpeg/libavformat.so.62  |  19.5 MB  |  program, aarch64  |  275e5a0f13481ef5
+songo5/runtime/ffmpeg/libavutil.so.60  |  5.6 MB  |  program, aarch64  |  a2496a5bc6771a69
+songo5/runtime/ffmpeg/libswresample.so.6  |  322 KB  |  program, aarch64  |  fa8d307b5c685afe
+songo5/runtime/sbc_4_3_rcv12  |  42.8 MB  |  program, aarch64  |  3b6c074b236aaa3f
+songo5/runtime/volume-indicator/NextUI/vol_listener_v2  |  602 KB  |  program, aarch64  |  33a149e584364ae5
+songo5/runtime/volume-indicator/NextUI/vol_listener_v2.c  |  5 KB  |  c  |  37a37e792404cea7

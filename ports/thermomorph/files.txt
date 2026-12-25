@@ -1,0 +1,57 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+thermomorph/game/assets/graphics/ending.ogv  |  721 KB  |  ogv  |  66cf37333f26072c
+thermomorph/game/assets/graphics/exclamation-triangle.png  |  3 KB  |  png  |  3c5a5f9ee8dd78b5
+thermomorph/game/assets/graphics/forward-left-death.ogv  |  38 KB  |  ogv  |  132ecf1b03d38114
+thermomorph/game/assets/graphics/forward-left.ogv  |  24 KB  |  ogv  |  f3ea5378f2069402
+thermomorph/game/assets/graphics/forward-right-death.ogv  |  36 KB  |  ogv  |  77c85ecb74d2d262
+thermomorph/game/assets/graphics/forward-right.ogv  |  25 KB  |  ogv  |  88ff4e21c2b09e2d
+thermomorph/game/assets/graphics/forward.png  |  65 KB  |  png  |  dd156a488c0b743b
+thermomorph/game/assets/graphics/left-death.ogv  |  19 KB  |  ogv  |  227507b5b2ddd25f
+thermomorph/game/assets/graphics/left-empty.ogv  |  120 KB  |  ogv  |  912f67df7e5a3034
+thermomorph/game/assets/graphics/left-forward.ogv  |  23 KB  |  ogv  |  9925d552dafe6c15
+thermomorph/game/assets/graphics/left-monster.ogv  |  103 KB  |  ogv  |  c40c6cccb65e3397
+thermomorph/game/assets/graphics/left.png  |  42 KB  |  png  |  616dc36267ecdc03
+thermomorph/game/assets/graphics/mainmenu-loop.ogv  |  1.9 MB  |  ogv  |  2f833bffd0211d99
+thermomorph/game/assets/graphics/map.png  |  5 KB  |  png  |  3b78e5ae3a3a5cc5
+thermomorph/game/assets/graphics/right-death.ogv  |  17 KB  |  ogv  |  0a8d8dd85a387b6a
+thermomorph/game/assets/graphics/right-empty.ogv  |  125 KB  |  ogv  |  f1312cb9e9a7b0c7
+thermomorph/game/assets/graphics/right-forward.ogv  |  25 KB  |  ogv  |  0482fb85b531171d
+thermomorph/game/assets/graphics/right-monster.ogv  |  102 KB  |  ogv  |  804e274f680c7c3a
+thermomorph/game/assets/graphics/right.png  |  46 KB  |  png  |  b07aee9f4542aa48
+thermomorph/game/assets/graphics/star.png  |  3 KB  |  png  |  1ab72c9f90c2ffaf
+thermomorph/game/assets/sound/alarm.wav  |  797 KB  |  wav  |  92f23f3d0c3cfca7
+thermomorph/game/assets/sound/bleep.wav  |  14 KB  |  wav  |  8dba8106e35f468e
+thermomorph/game/assets/sound/click.wav  |  22 KB  |  wav  |  da472eb667daf87d
+thermomorph/game/assets/sound/crash.wav  |  48 KB  |  wav  |  811288f4a509cc40
+thermomorph/game/assets/sound/death-screech.wav  |  647 KB  |  wav  |  0997139a1c55c6b7
+thermomorph/game/assets/sound/electrical-hum.ogg  |  173 KB  |  ogg  |  dd11780ff2161f3a
+thermomorph/game/assets/sound/error.wav  |  25 KB  |  wav  |  0a8ad29ad1607acd
+thermomorph/game/assets/sound/flamethrower.wav  |  173 KB  |  wav  |  018a5fedb70b6e69
+thermomorph/game/assets/sound/hour-1-call.mp3  |  377 KB  |  mp3  |  cbcb7f5451648c7f
+thermomorph/game/assets/sound/hour-2-call.mp3  |  234 KB  |  mp3  |  106ef0e12ace2803
+thermomorph/game/assets/sound/hour-3-call.mp3  |  200 KB  |  mp3  |  5875050a2a4dcd9a
+thermomorph/game/assets/sound/hurt-screech.wav  |  1.1 MB  |  wav  |  f714aa65807fa74d
+thermomorph/game/assets/sound/morse-1.wav  |  223 KB  |  wav  |  3b78fe340c27503d
+thermomorph/game/assets/sound/morse-2.wav  |  565 KB  |  wav  |  225e71f865c12f77
+thermomorph/game/assets/sound/morse-3.wav  |  411 KB  |  wav  |  c47929363671fe35
+thermomorph/game/assets/sound/shutdown.wav  |  2.1 MB  |  wav  |  0854099aa90aebef
+thermomorph/game/assets/sound/vents-ambience.wav  |  11.5 MB  |  wav  |  7776c4d77b2c8008
+thermomorph/game/assets/ui/chevron-left.png  |  1 KB  |  png  |  0c456a265918ea08
+thermomorph/game/assets/ui/chevron-right.png  |  1 KB  |  png  |  102a3dbd8053b96e
+thermomorph/game/assets/ui/digital-font.ttf  |  34 KB  |  ttf  |  ec3ac662132b9a60
+thermomorph/game/assets/ui/end-call.png  |  4 KB  |  png  |  b3664ec7eda16bb9
+thermomorph/game/assets/ui/flamethrower.png  |  4 KB  |  png  |  100a94e15b2a3f88
+thermomorph/game/assets/ui/icon.png  |  5 KB  |  png  |  7ec0e75f3a41fbca
+thermomorph/game/assets/ui/keyboard-arrow-left.png  |  1 KB  |  png  |  bf988ce687bbdce8
+thermomorph/game/assets/ui/keyboard-arrow-right.png  |  1 KB  |  png  |  2abe4944e3ba1643
+thermomorph/game/assets/ui/keyboard-enter.png  |  2 KB  |  png  |  ccd91bea61c30a97
+thermomorph/game/assets/ui/keyboard-esc.png  |  2 KB  |  png  |  24e3e83c9270f537
+thermomorph/game/assets/ui/keyboard-f.png  |  1 KB  |  png  |  052f17279cff437e
+thermomorph/game/assets/ui/keyboard-space.png  |  3 KB  |  png  |  ebd6b78679f781fd
+thermomorph/game/assets/ui/roboto.ttf  |  159 KB  |  ttf  |  ef2ab0e402d5cb9d
+thermomorph/libs/liblove-11.4.so  |  5.1 MB  |  program, aarch64  |  06807bb0c494cbee
+thermomorph/libs/libluajit-5.1.so.2  |  475 KB  |  program, aarch64  |  256284414573afd6
+thermomorph/libs/libmodplug.so.1  |  271 KB  |  program, aarch64  |  e4edbf9ed42132b6
+thermomorph/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+thermomorph/libs/libtheoradec.so.1  |  98 KB  |  program, aarch64  |  c8f699cf8c0a5175
+thermomorph/love  |  48 KB  |  program, aarch64  |  660b03a982f39f7c

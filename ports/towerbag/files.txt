@@ -1,0 +1,20 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+towerbag/gmloadernext.aarch64  |  875 KB  |  program, aarch64  |  70ab3acb64bdd7df
+towerbag/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+towerbag/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+towerbag/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+towerbag/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+towerbag/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+towerbag/lib/libzip.so.5  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+towerbag/licences/LICENSE.towerbag.png  |  9 KB  |  png  |  6ce93549e4ded53a
+towerbag/towerbag.port  |  10.0 MB  |  archive of 10 files  |  b6845bf225a22c2f
+towerbag/towerbag.port > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  1d3551513b78695a
+towerbag/towerbag.port > lib/arm64-v8a/libyoyo.so  |  5.9 MB  |  program, aarch64  |  8aa7a48cf3e2ac2a
+towerbag/towerbag.port > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  27e29db36ef5010c
+towerbag/towerbag.port > lib/armeabi-v7a/libyoyo.so  |  5.3 MB  |  program, armhf  |  bfc1d8f11580e6ae
+towerbag/towerbag.port > lib/x86/libc++_shared.so  |  1.0 MB  |  program, x86  |  13a43027e170745b
+towerbag/towerbag.port > lib/x86/libyoyo.so  |  5.9 MB  |  program, x86  |  958ed2dd5d80b72d
+towerbag/towerbag.port > lib/x86_64/libc++_shared.so  |  1.1 MB  |  program, x86_64  |  b8623f3ca279671f
+towerbag/towerbag.port > lib/x86_64/libyoyo.so  |  6.1 MB  |  program, x86_64  |  588f26c995414974
+towerbag/towerbag.port > assets/.gitkeep  |  0 bytes  |  data  |  e3b0c44298fc1c14
+towerbag/towerbag.port > assets/game.droid  |  530 KB  |  droid  |  8602ca79cd960ddd

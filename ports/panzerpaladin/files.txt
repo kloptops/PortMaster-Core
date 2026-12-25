@@ -1,0 +1,42 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+panzerpaladin/MMLoader.exe  |  6 KB  |  Windows program  |  552bb1f935d55062
+panzerpaladin/dlls/0Harmony.dll  |  886 KB  |  Windows program  |  fd5f3e54c0b49acf
+panzerpaladin/dlls/DotNetZip.dll  |  461 KB  |  Windows program  |  8e9c0362e9bfb3c4
+panzerpaladin/dlls/FNA.dll  |  814 KB  |  Windows program  |  1360b1c4c74277ba
+panzerpaladin/dlls/FNA.dll.config  |  637 bytes  |  config  |  f9c22a8fa140d5ea
+panzerpaladin/dlls/FNA.dll.so  |  2.0 MB  |  program, aarch64  |  a2af5ecfd64b980e
+panzerpaladin/dlls/SDL2-CS.dll  |  142 KB  |  Windows program  |  b4dbe403f811462d
+panzerpaladin/dlls/SDL2-CS.dll.config  |  1 KB  |  config  |  bf214a501150b341
+panzerpaladin/dlls/SDL2-CS.dll.so  |  155 KB  |  program, aarch64  |  91de43a17878e1c6
+panzerpaladin/libs/libFAudio.so.0  |  276 KB  |  program, aarch64  |  70cd8a690f99201e
+panzerpaladin/libs/libFNA3D.so.0  |  637 KB  |  program, aarch64  |  691880fa59ace2f2
+panzerpaladin/libs/libsteam_api.so  |  20 KB  |  program, aarch64  |  38d835eb43817c8f
+panzerpaladin/libs/libtheorafile.so  |  328 KB  |  program, aarch64  |  6ec294240a10d3aa
+panzerpaladin/licenses/astc-encoder.LICENSE  |  10 KB  |  license  |  494accc32e50eb52
+panzerpaladin/licenses/fna.LICENSE  |  3 KB  |  license  |  956883a4e1fb2402
+panzerpaladin/licenses/fnapatches.LICENSE  |  1 KB  |  license  |  2f7b73bc135def58
+panzerpaladin/licenses/libogg.LICENSE  |  1 KB  |  license  |  4556caac1f48b1de
+panzerpaladin/licenses/libtheora.LICENSE  |  1 KB  |  license  |  93cc9628ee8d9d99
+panzerpaladin/licenses/libvorbis.LICENSE  |  1 KB  |  license  |  45a08be0c9721d6f
+panzerpaladin/licenses/lzxdecoder.LICENSE  |  1 KB  |  license  |  7a53e82fccc27ee1
+panzerpaladin/licenses/mono.LICENSE  |  72 KB  |  license  |  844242559dbdb96c
+panzerpaladin/licenses/monomod.LICENSE  |  1 KB  |  license  |  0b64833222e3c6a4
+panzerpaladin/licenses/monoxna.LICENSE  |  1 KB  |  license  |  96fd21a0b6a9c3cd
+panzerpaladin/licenses/theorafile.LICENSE  |  1 KB  |  license  |  93ff5e4252976322
+panzerpaladin/monomod/0Harmony.dll  |  110 KB  |  Windows program  |  e271d22a7c32bfca
+panzerpaladin/monomod/0Harmony.xml  |  144 KB  |  xml  |  2a6b679256710596
+panzerpaladin/monomod/Mono.Cecil.Mdb.dll  |  42 KB  |  Windows program  |  411f8ed8c49738fa
+panzerpaladin/monomod/Mono.Cecil.Pdb.dll  |  88 KB  |  Windows program  |  447ede1984bb4acd
+panzerpaladin/monomod/Mono.Cecil.Rocks.dll  |  27 KB  |  Windows program  |  2e2623319bdc3629
+panzerpaladin/monomod/Mono.Cecil.dll  |  350 KB  |  Windows program  |  f66f97866433e688
+panzerpaladin/monomod/MonoMod.Common.dll  |  158 KB  |  Windows program  |  c6aa735d85568966
+panzerpaladin/monomod/MonoMod.DebugIL.exe  |  21 KB  |  Windows program  |  1d0e7bd7066641dd
+panzerpaladin/monomod/MonoMod.DebugIL.exe.config  |  171 bytes  |  config  |  cd01de75bd5626c1
+panzerpaladin/monomod/MonoMod.RuntimeDetour.HookGen.exe  |  24 KB  |  Windows program  |  30b0c504fd5471ef
+panzerpaladin/monomod/MonoMod.RuntimeDetour.HookGen.exe.config  |  171 bytes  |  config  |  cd01de75bd5626c1
+panzerpaladin/monomod/MonoMod.RuntimeDetour.dll  |  109 KB  |  Windows program  |  007026361014f09e
+panzerpaladin/monomod/MonoMod.UnitTest.dll  |  143 KB  |  Windows program  |  a5c12833d64f8d8a
+panzerpaladin/monomod/MonoMod.Utils.dll  |  193 KB  |  Windows program  |  1b5bac160abea0e0
+panzerpaladin/monomod/MonoMod.exe  |  66 KB  |  Windows program  |  2b4a0ea107d8b749
+panzerpaladin/monomod/MonoMod.exe.config  |  171 bytes  |  config  |  cd01de75bd5626c1
+panzerpaladin/patches/ParisEngine.PanzerPaladinsPatches.mm.dll  |  6 KB  |  Windows program  |  44e93e4a63ebee35

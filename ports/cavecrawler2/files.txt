@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+cavecrawler2/CaveCrawler2.pck  |  11.8 MB  |  pck  |  4903535c2ef62d40
+cavecrawler2/licenses/R2Rpermission.png  |  117 KB  |  png  |  eb49040425107318

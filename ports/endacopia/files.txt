@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+endacopia/ags.aarch64  |  6.0 MB  |  program, aarch64  |  aebd5b1cd1490707
+endacopia/libs.aarch64/libomni_osk.so  |  1.3 MB  |  program, aarch64  |  ad285e4abfa020f9

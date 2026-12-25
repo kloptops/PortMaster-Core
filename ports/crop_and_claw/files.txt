@@ -1,0 +1,2 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+crop_and_claw/crop_and_claw.pck  |  38.3 MB  |  pck  |  a0ac987fd47479a5

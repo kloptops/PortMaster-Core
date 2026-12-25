@@ -1,0 +1,37 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+nox-decomp/ffmpeg.armhf/libavcodec.so.61  |  9.4 MB  |  program, armhf  |  53cb970d19f9d557
+nox-decomp/ffmpeg.armhf/libavdevice.so.61  |  38 KB  |  program, armhf  |  8c377b525fc91d82
+nox-decomp/ffmpeg.armhf/libavfilter.so.10  |  2.5 MB  |  program, armhf  |  0d1f2f024108b33e
+nox-decomp/ffmpeg.armhf/libavformat.so.61  |  1.8 MB  |  program, armhf  |  3945bd815b4ba385
+nox-decomp/ffmpeg.armhf/libavutil.so.59  |  566 KB  |  program, armhf  |  c5e4fc0251974ee9
+nox-decomp/ffmpeg.armhf/libswresample.so.5  |  66 KB  |  program, armhf  |  b22180381d6be1fe
+nox-decomp/ffmpeg.armhf/libswscale.so.8  |  306 KB  |  program, armhf  |  dc1084cc25005755
+nox-decomp/ffmpeg.i386/libavcodec.so.61  |  14.2 MB  |  program, x86  |  5b77433ac8144ede
+nox-decomp/ffmpeg.i386/libavdevice.so.61  |  58 KB  |  program, x86  |  bf5ff50dff77a8c9
+nox-decomp/ffmpeg.i386/libavfilter.so.10  |  4.0 MB  |  program, x86  |  33b9727f0b89c61b
+nox-decomp/ffmpeg.i386/libavformat.so.61  |  2.8 MB  |  program, x86  |  f87759085052bfa2
+nox-decomp/ffmpeg.i386/libavutil.so.59  |  858 KB  |  program, x86  |  8fc3f7a7c23e0bb4
+nox-decomp/ffmpeg.i386/libswresample.so.5  |  130 KB  |  program, x86  |  76f053bfd7b9785d
+nox-decomp/ffmpeg.i386/libswscale.so.8  |  574 KB  |  program, x86  |  ce7a9443a3b27701
+nox-decomp/gl4es.armhf/libGL.so.1  |  5.3 MB  |  program, armhf  |  9a76065e7841e793
+nox-decomp/nox.cfg.hires  |  2 KB  |  hires  |  89f6f4348b23f48e
+nox-decomp/noxd.armhf  |  6.4 MB  |  program, armhf  |  8a80397b3d5ff71b
+nox-decomp/noxd.i386  |  6.6 MB  |  program, x86  |  020215723f4b6065
+nox-decomp/openal.armhf/libopenal.so.1  |  642 KB  |  program, armhf  |  9d5e3034ee3dc316
+nox-decomp/src/nox-decomp-main.tar.gz  |  3.8 MB  |  archive of 120 files  |  859d41fe8ae96554
+nox-decomp/src/nox-decomp-main.tar.gz > ./lightbuild.sh  |  2 KB  |  script  |  319ee4296ca0a3ff
+nox-decomp/src/nox-decomp-main.tar.gz > ./build.sh  |  1 KB  |  script  |  9b6c967673c15899
+nox-decomp/src/nox-decomp-main.tar.gz > ./nativebuild.sh  |  366 bytes  |  script  |  97501583efd0e0ce
+nox-decomp/src/nox-decomp-main.tar.gz > ./dist-scripts/server_build.sh  |  787 bytes  |  script  |  cc52629a03149675
+nox-decomp/src/nox-decomp-main.tar.gz > ./dist-scripts/start.sh  |  35 KB  |  script  |  1e7143295af2091d
+nox-decomp/src/nox-decomp-main.tar.gz > ./dist-scripts/startgen.sh  |  23 KB  |  script  |  75492b6601e4d43b
+nox-decomp/src/nox-decomp-main.tar.gz > ./dist-scripts/innoextract/build.sh  |  95 bytes  |  script  |  e4cb951b0eb445ba
+nox-decomp/src/nox-decomp-main.tar.gz > ./dist-scripts/docker-flatpak.sh  |  1 KB  |  script  |  349349bd87b48976
+nox-decomp/src/nox-decomp-main.tar.gz > ./dist-scripts/Noxd.bat  |  6 KB  |  script  |  106179819be0e3b2
+nox-decomp/src/nox-decomp-main.tar.gz > ./dist-scripts/flathub/build-docker.sh  |  135 bytes  |  script  |  8b34074c440114dc
+nox-decomp/src/nox-decomp-main.tar.gz > ./dist-scripts/flathub/install.sh  |  1 KB  |  script  |  a0a161cbeb051382
+nox-decomp/src/nox-decomp-main.tar.gz > ./dist-scripts/flathub/build.sh  |  395 bytes  |  script  |  dc9143167ff015e5
+nox-decomp/src/nox-decomp-main.tar.gz > ./dist-scripts/flathub/deps.sh  |  289 bytes  |  script  |  018370a2f57a18fe
+nox-decomp/src/nox-decomp-main.tar.gz > ./dist-scripts/steam_shortcut.py  |  55 KB  |  script  |  ca9e8657bce14400
+nox-decomp/src/nox-decomp-main.tar.gz > ./dist-scripts/server.sh  |  22 KB  |  script  |  45890c0b4be6b8cb
+nox-decomp/src/nox-decomp-main.tar.gz > ./dist-scripts/portmasterstart.sh  |  11 KB  |  script  |  168b80ad044bd673

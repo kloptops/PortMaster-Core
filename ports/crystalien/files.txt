@@ -1,0 +1,11 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+crystalien/Licenses/Screenshot 2026-02-06 155913.png  |  37 KB  |  png  |  a48928f492c46673
+crystalien/conf/crystalien/directories.sav  |  95 bytes  |  sav  |  391344676d98bade
+crystalien/crystalien.pck  |  466.2 MB  |  pck  |  89de250533c66db5
+crystalien/lib/findlib  |  13 KB  |  program, aarch64  |  4021f5209d44efac
+crystalien/lib/libX11.so.6  |  1.2 MB  |  program, aarch64  |  53e9b754d4c053f8
+crystalien/lib/libXau.so.6  |  14 KB  |  program, aarch64  |  eda1406d1eff7c70
+crystalien/lib/libXdmcp.so.6  |  22 KB  |  program, aarch64  |  0f32b817e0bcecd7
+crystalien/lib/libbsd.so.0  |  86 KB  |  program, aarch64  |  db1a155fe53084c1
+crystalien/lib/libxcb.so.1  |  150 KB  |  program, aarch64  |  aa47e6d5cf39fac5
+crystalien/lib/sdl_cursor.so  |  30 KB  |  program, aarch64  |  685cfbb5ae6e7e67

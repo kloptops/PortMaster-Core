@@ -1,0 +1,29 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+jumpking/dlls/MonoGame.Framework.dll  |  1.8 MB  |  Windows program  |  0b8f67c59ae05328
+jumpking/dlls/SlimDX.dll  |  8 KB  |  Windows program  |  1bd0ba9dea50045d
+jumpking/dlls/System.Windows.Forms.dll  |  5 KB  |  Windows program  |  c149eb878da9652c
+jumpking/gl4es.aarch64/libEGL.so.1  |  36 KB  |  program, aarch64  |  05a8d63535350ecd
+jumpking/gl4es.aarch64/libGL.so.1  |  1.8 MB  |  program, aarch64  |  9bbb2fe16da8b20e
+jumpking/monomod/0Harmony.dll  |  110 KB  |  Windows program  |  e271d22a7c32bfca
+jumpking/monomod/Mono.Cecil.Mdb.dll  |  42 KB  |  Windows program  |  411f8ed8c49738fa
+jumpking/monomod/Mono.Cecil.Pdb.dll  |  88 KB  |  Windows program  |  447ede1984bb4acd
+jumpking/monomod/Mono.Cecil.Rocks.dll  |  27 KB  |  Windows program  |  2e2623319bdc3629
+jumpking/monomod/Mono.Cecil.dll  |  350 KB  |  Windows program  |  f66f97866433e688
+jumpking/monomod/MonoMod.Common.dll  |  158 KB  |  Windows program  |  c6aa735d85568966
+jumpking/monomod/MonoMod.RuntimeDetour.dll  |  109 KB  |  Windows program  |  007026361014f09e
+jumpking/monomod/MonoMod.Utils.dll  |  193 KB  |  Windows program  |  1b5bac160abea0e0
+jumpking/monomod/MonoMod.exe  |  66 KB  |  Windows program  |  2b4a0ea107d8b749
+jumpking/monomod/MonoMod.exe.config  |  176 bytes  |  config  |  b44739eeff82db2b
+jumpking/patches/JumpKing.mm.cs  |  4 KB  |  cs  |  cb28ab6ba6be337e
+jumpking/patches/JumpKing.mm.csproj  |  905 bytes  |  csproj  |  f756a4344d758016
+jumpking/patches/JumpKing.mm.dll  |  6 KB  |  Windows program  |  2c6f2b9a313d0ec9
+jumpking/patches/Mask.fx  |  768 bytes  |  fx  |  aa542f0167220d23
+jumpking/patches/SlimDX.stub.cs  |  3 KB  |  cs  |  cb82164fb3b2651d
+jumpking/patches/System.Windows.Forms.stub.cs  |  2 KB  |  cs  |  d52e83b5953b0071
+jumpking/patches/jk_astc_patch.c  |  15 KB  |  c  |  973cad5b44eaca72
+jumpking/patches/ms.pub.snk  |  16 bytes  |  snk  |  f7548c023e431138
+jumpking/patches/slimdx.pub.snk  |  160 bytes  |  snk  |  3f32f28745bb9afe
+jumpking/tools/Mask.xnb  |  958 bytes  |  xnb  |  3f083c1c25d57f05
+jumpking/tools/astcenc  |  2.0 MB  |  program, aarch64  |  50b57281171bb0b1
+jumpking/tools/jk_astc_patch  |  648 KB  |  program, aarch64  |  dc0f166ee19f5cd8
+jumpking/tools/patch.bash  |  5 KB  |  script  |  d5a4e487df97e05d

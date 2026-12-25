@@ -1,0 +1,17 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+torustrooper/images/title.bmp  |  24 KB  |  bmp  |  2392aae41596ca02
+torustrooper/sounds/chunks/boss_dest.wav  |  179 KB  |  wav  |  76d0151aa41353a2
+torustrooper/sounds/chunks/charge.wav  |  109 KB  |  wav  |  052d7fedf9780d0b
+torustrooper/sounds/chunks/charge_shot.wav  |  86 KB  |  wav  |  71a2469a539eb48f
+torustrooper/sounds/chunks/extend.wav  |  94 KB  |  wav  |  3fda635fef4eb709
+torustrooper/sounds/chunks/hit.wav  |  12 KB  |  wav  |  5289f4ab97b09af6
+torustrooper/sounds/chunks/middle_dest.wav  |  60 KB  |  wav  |  a603293c25756f08
+torustrooper/sounds/chunks/myship_dest.wav  |  100 KB  |  wav  |  0090cde9733dda2d
+torustrooper/sounds/chunks/shot.wav  |  40 KB  |  wav  |  1ca9ed577d5eea53
+torustrooper/sounds/chunks/small_dest.wav  |  16 KB  |  wav  |  e11ec2e171057970
+torustrooper/sounds/chunks/timeup_beep.wav  |  14 KB  |  wav  |  30f653c5946a2f66
+torustrooper/sounds/musics/tt1.ogg  |  1.1 MB  |  ogg  |  9d1c2deaa8fc8bec
+torustrooper/sounds/musics/tt2.ogg  |  1.1 MB  |  ogg  |  70f48d6a020befbd
+torustrooper/sounds/musics/tt3.ogg  |  1.1 MB  |  ogg  |  0056e9f2e12ec2b5
+torustrooper/sounds/musics/tt4.ogg  |  1.3 MB  |  ogg  |  2070b168b2940a03
+torustrooper/torustrooper.aarch64  |  2.0 MB  |  program, aarch64  |  d1288ffc22034b05

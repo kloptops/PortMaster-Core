@@ -1,0 +1,90 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+sonic1sms/gmloader  |  294 KB  |  program, armhf  |  044edf0c881e3132
+sonic1sms/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+sonic1sms/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+sonic1sms/libs/libssl.so.1.1  |  332 KB  |  program, armhf  |  b0a354dd088c8916
+sonic1sms/libs/libzip.so.4  |  62 KB  |  program, armhf  |  a4a8e57589e9dcab
+sonic1sms/sonic1sms.apk  |  38.0 MB  |  archive of 83 files  |  cdef38265b8c3f0e
+sonic1sms/sonic1sms.apk > assets/game.droid  |  7.4 MB  |  droid  |  52762b52dfbf36db
+sonic1sms/sonic1sms.apk > assets/portrait_splash.png  |  159 bytes  |  png  |  6d242de6d7105db0
+sonic1sms/sonic1sms.apk > assets/sfx_badnik.ogg  |  16 KB  |  ogg  |  c0d604b27d4aa82e
+sonic1sms/sonic1sms.apk > assets/sfx_badnik_12_explosao.ogg  |  11 KB  |  ogg  |  d583f45394de253f
+sonic1sms/sonic1sms.apk > assets/sfx_bumper.ogg  |  15 KB  |  ogg  |  ebfd92f15c303ef4
+sonic1sms/sonic1sms.apk > assets/sfx_clique.ogg  |  7 KB  |  ogg  |  eaccc7ee913e33c2
+sonic1sms/sonic1sms.apk > assets/sfx_correntes.ogg  |  7 KB  |  ogg  |  c1f460a6c955d9b5
+sonic1sms/sonic1sms.apk > assets/sfx_ending_fade.ogg  |  25 KB  |  ogg  |  9035cf1da1c2839f
+sonic1sms/sonic1sms.apk > assets/sfx_explosao.ogg  |  12 KB  |  ogg  |  d04f566039f85deb
+sonic1sms/sonic1sms.apk > assets/sfx_go.ogg  |  15 KB  |  ogg  |  96f8502591971da4
+sonic1sms/sonic1sms.apk > assets/sfx_lab_lanca.ogg  |  16 KB  |  ogg  |  cb853b303b45cb50
+sonic1sms/sonic1sms.apk > assets/sfx_level_alarme.ogg  |  717 KB  |  ogg  |  6b768ef20309d8fc
+sonic1sms/sonic1sms.apk > assets/sfx_level_bomba.ogg  |  15 KB  |  ogg  |  f5ecfdce1db66a2e
+sonic1sms/sonic1sms.apk > assets/sfx_level_fogo.ogg  |  49 KB  |  ogg  |  4bc4358325c3f6ac
+sonic1sms/sonic1sms.apk > assets/sfx_level_grass.ogg  |  22 KB  |  ogg  |  fb69a9223f3e6f08
+sonic1sms/sonic1sms.apk > assets/sfx_level_plat_subir.ogg  |  18 KB  |  ogg  |  e63224f7e7083337
+sonic1sms/sonic1sms.apk > assets/sfx_level_ponte_caindo.ogg  |  28 KB  |  ogg  |  854793629022612e
+sonic1sms/sonic1sms.apk > assets/sfx_level_porta.ogg  |  19 KB  |  ogg  |  e0a533bdb5c6e43e
+sonic1sms/sonic1sms.apk > assets/sfx_level_raio.ogg  |  31 KB  |  ogg  |  863b4081e453562a
+sonic1sms/sonic1sms.apk > assets/sfx_level_raio_boss.ogg  |  10 KB  |  ogg  |  87e5ea0736349b45
+sonic1sms/sonic1sms.apk > assets/sfx_level_tiro.ogg  |  12 KB  |  ogg  |  c1b4f0d5b7ebd8a1
+sonic1sms/sonic1sms.apk > assets/sfx_placa_giro.ogg  |  801 KB  |  ogg  |  6926d4971d2cbab2
+sonic1sms/sonic1sms.apk > assets/sfx_placa_no_chao.ogg  |  17 KB  |  ogg  |  c5641b149dc6a635
+sonic1sms/sonic1sms.apk > assets/sfx_rings.ogg  |  12 KB  |  ogg  |  f2fccae5e9645ae7
+sonic1sms/sonic1sms.apk > assets/sfx_score1.ogg  |  6 KB  |  ogg  |  b516bd9eec0852e6
+sonic1sms/sonic1sms.apk > assets/sfx_score2.ogg  |  14 KB  |  ogg  |  48e94255bf92725d
+sonic1sms/sonic1sms.apk > assets/sfx_sonic_agua.ogg  |  13 KB  |  ogg  |  0ff3a8a64617c7f2
+sonic1sms/sonic1sms.apk > assets/sfx_sonic_air_bubble.ogg  |  12 KB  |  ogg  |  57ce16a41f85ab3d
+sonic1sms/sonic1sms.apk > assets/sfx_sonic_break.ogg  |  13 KB  |  ogg  |  4d17c24509844b17
+sonic1sms/sonic1sms.apk > assets/sfx_sonic_giro.ogg  |  27 KB  |  ogg  |  5e1321346a5b1937
+sonic1sms/sonic1sms.apk > assets/sfx_sonic_lost_rings.ogg  |  18 KB  |  ogg  |  6a404bb54c8c4a90
+sonic1sms/sonic1sms.apk > assets/sfx_sonic_mola.ogg  |  18 KB  |  ogg  |  1fd97da3cbe01a86
+sonic1sms/sonic1sms.apk > assets/sfx_sonic_pulo.ogg  |  13 KB  |  ogg  |  92f241475e30ef0a
+sonic1sms/sonic1sms.apk > assets/sfx_sonic_super_jump.ogg  |  19 KB  |  ogg  |  a8c209a1097ad371
+sonic1sms/sonic1sms.apk > assets/sfx_vida.ogg  |  24 KB  |  ogg  |  7022fc8dc203c85e
+sonic1sms/sonic1sms.apk > assets/snd_bonus.ogg  |  1.1 MB  |  ogg  |  c97fbb180ae97b3a
+sonic1sms/sonic1sms.apk > assets/snd_boss.ogg  |  212 KB  |  ogg  |  ceb3cda1447d0e8b
+sonic1sms/sonic1sms.apk > assets/snd_bz.ogg  |  966 KB  |  ogg  |  1bceba0ce2389bc6
+sonic1sms/sonic1sms.apk > assets/snd_ending.ogg  |  1.7 MB  |  ogg  |  d8c88d4dd99cc01a
+sonic1sms/sonic1sms.apk > assets/snd_esmeralda.ogg  |  80 KB  |  ogg  |  b2d84eb32c9bfafe
+sonic1sms/sonic1sms.apk > assets/snd_fm_bonus.ogg  |  1.9 MB  |  ogg  |  ba40ac9c9921f894
+sonic1sms/sonic1sms.apk > assets/snd_fm_boss.ogg  |  182 KB  |  ogg  |  c0e068352cb4e926
+sonic1sms/sonic1sms.apk > assets/snd_fm_bz.ogg  |  388 KB  |  ogg  |  a9e16f561847d547
+sonic1sms/sonic1sms.apk > assets/snd_fm_ending.ogg  |  1.4 MB  |  ogg  |  f1195dfd533fa391
+sonic1sms/sonic1sms.apk > assets/snd_fm_esmeralda.ogg  |  66 KB  |  ogg  |  036031e9e2c1e286
+sonic1sms/sonic1sms.apk > assets/snd_fm_ghz.ogg  |  882 KB  |  ogg  |  1859fe214a14d233
+sonic1sms/sonic1sms.apk > assets/snd_fm_home.ogg  |  135 KB  |  ogg  |  4ae46dc877dddde9
+sonic1sms/sonic1sms.apk > assets/snd_fm_incrivel.ogg  |  386 KB  |  ogg  |  bea3b016546e66c2
+sonic1sms/sonic1sms.apk > assets/snd_fm_jz.ogg  |  434 KB  |  ogg  |  699537bdc461ceb1
+sonic1sms/sonic1sms.apk > assets/snd_fm_lz.ogg  |  433 KB  |  ogg  |  c89077fe586a7721
+sonic1sms/sonic1sms.apk > assets/snd_fm_map.ogg  |  42 KB  |  ogg  |  a10795ff95c21816
+sonic1sms/sonic1sms.apk > assets/snd_fm_morte.ogg  |  72 KB  |  ogg  |  74e63e228039d561
+sonic1sms/sonic1sms.apk > assets/snd_fm_mz.ogg  |  1021 KB  |  ogg  |  6a80141c923aadbc
+sonic1sms/sonic1sms.apk > assets/snd_fm_placa_act_clear.ogg  |  89 KB  |  ogg  |  f824b96cb63240e6
+sonic1sms/sonic1sms.apk > assets/snd_fm_sbz.ogg  |  1.7 MB  |  ogg  |  3bfde97b4417156d
+sonic1sms/sonic1sms.apk > assets/snd_fm_skybz.ogg  |  264 KB  |  ogg  |  42ec6011f6d49f27
+sonic1sms/sonic1sms.apk > assets/snd_fm_slz.ogg  |  776 KB  |  ogg  |  4c095d528496cb8a
+sonic1sms/sonic1sms.apk > assets/snd_fm_super_sonic.ogg  |  1.2 MB  |  ogg  |  9d75abc404ae0b41
+sonic1sms/sonic1sms.apk > assets/snd_fm_syz.ogg  |  1.0 MB  |  ogg  |  c7dcaf5bb8f9d822
+sonic1sms/sonic1sms.apk > assets/snd_ghz.ogg  |  985 KB  |  ogg  |  1dd09b1cb2e1d53c
+sonic1sms/sonic1sms.apk > assets/snd_home.ogg  |  142 KB  |  ogg  |  d6a1eb402e68122a
+sonic1sms/sonic1sms.apk > assets/snd_incrivel.ogg  |  436 KB  |  ogg  |  ebed430d78bbe73b
+sonic1sms/sonic1sms.apk > assets/snd_jz.ogg  |  533 KB  |  ogg  |  12962260568bd5bf
+sonic1sms/sonic1sms.apk > assets/snd_lz.ogg  |  541 KB  |  ogg  |  4530fc42396db188
+sonic1sms/sonic1sms.apk > assets/snd_map.ogg  |  56 KB  |  ogg  |  31814940846918dc
+sonic1sms/sonic1sms.apk > assets/snd_morte.ogg  |  76 KB  |  ogg  |  c8fde0acb7cc283a
+sonic1sms/sonic1sms.apk > assets/snd_mz.ogg  |  1.3 MB  |  ogg  |  a3790fee49c1d79d
+sonic1sms/sonic1sms.apk > assets/snd_placa_act_clear.ogg  |  104 KB  |  ogg  |  746ed15a4f8e5d16
+sonic1sms/sonic1sms.apk > assets/snd_sbz.ogg  |  1.6 MB  |  ogg  |  f6dbfbf753e14327
+sonic1sms/sonic1sms.apk > assets/snd_skybz.ogg  |  301 KB  |  ogg  |  709b8be64cb8c055
+sonic1sms/sonic1sms.apk > assets/snd_slz.ogg  |  666 KB  |  ogg  |  b0cfbfd9e4b55ef2
+sonic1sms/sonic1sms.apk > assets/snd_super_sonic.ogg  |  865 KB  |  ogg  |  6a76602585ed5c9d
+sonic1sms/sonic1sms.apk > assets/snd_super_sonic_trans.ogg  |  107 KB  |  ogg  |  b6bec3187d4ebb18
+sonic1sms/sonic1sms.apk > assets/snd_syz.ogg  |  667 KB  |  ogg  |  d8d6ee89c54f1c4b
+sonic1sms/sonic1sms.apk > assets/splash.png  |  120 KB  |  png  |  f40d3018db6c08d8
+sonic1sms/sonic1sms.apk > lib/armeabi/libopenal.so  |  306 KB  |  program, armhf  |  65c4c4a14b567793
+sonic1sms/sonic1sms.apk > lib/armeabi/libyoyo.so  |  4.8 MB  |  program, armhf  |  20261d5e933cf96e
+sonic1sms/sonic1sms.apk > lib/armeabi-v7a/libopenal.so  |  282 KB  |  program, armhf  |  1be397415ad16652
+sonic1sms/sonic1sms.apk > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  9ac3d40119c773e9
+sonic1sms/sonic1sms.apk > lib/mips/libopenal.so  |  405 KB  |  program, mips  |  5a534ddb6c87bf9d
+sonic1sms/sonic1sms.apk > lib/mips/libyoyo.so  |  6.9 MB  |  program, mips  |  fedf9fbb488f7ae1
+sonic1sms/sonic1sms.apk > lib/x86/libopenal.so  |  310 KB  |  program, x86  |  13d4439cbd77fc44
+sonic1sms/sonic1sms.apk > lib/x86/libyoyo.so  |  6.1 MB  |  program, x86  |  344ca33587ed342c

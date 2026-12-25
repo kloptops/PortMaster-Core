@@ -1,0 +1,25 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+lxdredhoney/assets/data.win  |  16.9 MB  |  win  |  1e5c383f48ae1741
+lxdredhoney/assets/musAquatic.ogg  |  1.5 MB  |  ogg  |  81205ae872cab850
+lxdredhoney/assets/musBoss.ogg  |  1.6 MB  |  ogg  |  ad1ee447585f6b32
+lxdredhoney/assets/musCity.ogg  |  2.1 MB  |  ogg  |  40e2b2cff8dc5132
+lxdredhoney/assets/musDeep.ogg  |  1.5 MB  |  ogg  |  c836569c97dab9b2
+lxdredhoney/assets/musFinalBoss.ogg  |  2.8 MB  |  ogg  |  30476457bcf82066
+lxdredhoney/assets/musGameBeat.ogg  |  526 KB  |  ogg  |  dda111bb06e7bfa6
+lxdredhoney/assets/musNeon.ogg  |  2.4 MB  |  ogg  |  535317edd307d842
+lxdredhoney/assets/musNight.ogg  |  2.3 MB  |  ogg  |  b904f4ab2d334d10
+lxdredhoney/assets/musRed.ogg  |  1.8 MB  |  ogg  |  f9b5811aedd85757
+lxdredhoney/assets/musTitlescreen.ogg  |  1.8 MB  |  ogg  |  54720ea04546760b
+lxdredhoney/assets/musWhite.ogg  |  2.1 MB  |  ogg  |  e71f9d1c3a4cf451
+lxdredhoney/assets/place game data.win here  |  0 bytes  |  win here  |  e3b0c44298fc1c14
+lxdredhoney/assets/sndSelfDestruct.ogg  |  215 KB  |  ogg  |  6c68369695e564c7
+lxdredhoney/gmloadernext.aarch64  |  940 KB  |  program, aarch64  |  9c770b04bcd4e53c
+lxdredhoney/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+lxdredhoney/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+lxdredhoney/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+lxdredhoney/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+lxdredhoney/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+lxdredhoney/lib/libzip.so.4  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+lxdredhoney/license/LICENSE.sarn.png  |  239 KB  |  png  |  5ad02fd78e8e2974
+lxdredhoney/lxdredhoney.port  |  12.7 MB  |  archive of 1 file  |  aa4b9fb7f9573296
+lxdredhoney/lxdredhoney.port > lib/arm64-v8a/libyoyo.so  |  12.7 MB  |  program, aarch64  |  dd7a8218c60b79d5

@@ -1,0 +1,109 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+opentyrian/data/cubetxt1.dat  |  35 KB  |  dat  |  2a0bc26ac4a8cdcb
+opentyrian/data/cubetxt2.dat  |  8 KB  |  dat  |  6604a1dcc264e8b8
+opentyrian/data/cubetxt3.dat  |  12 KB  |  dat  |  fcfc9762cd4cfad4
+opentyrian/data/cubetxt4.dat  |  61 KB  |  dat  |  f77ac5509d7d6445
+opentyrian/data/demo.1  |  3 KB  |  1  |  9128c9276325191a
+opentyrian/data/demo.2  |  2 KB  |  2  |  516be02853d416e8
+opentyrian/data/demo.3  |  2 KB  |  3  |  b742a1acf9b64d9d
+opentyrian/data/demo.4  |  699 bytes  |  4  |  68acfd9f1078cbc5
+opentyrian/data/demo.5  |  1 KB  |  5  |  0c708cc80abdf8bd
+opentyrian/data/dpmi16bi.ovl  |  49 KB  |  Windows program  |  afea669e007ff79c
+opentyrian/data/estsc.shp  |  113 KB  |  shp  |  d4368490c9191442
+opentyrian/data/exitmsg.bin  |  4 KB  |  bin  |  5e09eccbdc6eef0a
+opentyrian/data/file0001.exe  |  230 KB  |  Windows program  |  0f51a58732e47a8a
+opentyrian/data/file0002.exe  |  83 KB  |  Windows program  |  4941c19d2b366cde
+opentyrian/data/file_id.diz  |  304 bytes  |  diz  |  b7a987e1c335c313
+opentyrian/data/helpme.doc  |  13 KB  |  doc  |  bfa40668e083cb44
+opentyrian/data/helpme.exe  |  15 KB  |  Windows program  |  b4da7bab01b03a49
+opentyrian/data/levels1.dat  |  9 KB  |  dat  |  e82164c96abb9944
+opentyrian/data/levels2.dat  |  5 KB  |  dat  |  9aa94b70aae2b24b
+opentyrian/data/levels3.dat  |  6 KB  |  dat  |  0d935cd7bb3c8445
+opentyrian/data/levels4.dat  |  11 KB  |  dat  |  891b9ecbdd223df2
+opentyrian/data/license.doc  |  8 KB  |  doc  |  a81955ec129cac3b
+opentyrian/data/loudness.awe  |  34 KB  |  awe  |  fae838f0dad4894b
+opentyrian/data/manual.doc  |  32 KB  |  doc  |  6d61e5b4ddb5af6a
+opentyrian/data/music.mus  |  150 KB  |  mus  |  b06a509bd8576f63
+opentyrian/data/netarena.exe  |  73 KB  |  Windows program  |  2af257308e67bbe0
+opentyrian/data/netarena.pcx  |  22 KB  |  pcx  |  1b8dffbb1d17af08
+opentyrian/data/netfont1.pcx  |  8 KB  |  pcx  |  13cecff9b2bb01c4
+opentyrian/data/netfont2.pcx  |  10 KB  |  pcx  |  9d99299c4b224b64
+opentyrian/data/netipx.exe  |  26 KB  |  Windows program  |  e92b1f1a57c48527
+opentyrian/data/netmega.pcx  |  32 KB  |  pcx  |  275291eaf4666aba
+opentyrian/data/netmodem.exe  |  41 KB  |  Windows program  |  24329b1c3278f192
+opentyrian/data/netset.pcx  |  53 KB  |  pcx  |  bcb12dff1a6b845f
+opentyrian/data/netterm.exe  |  96 KB  |  Windows program  |  42926dcfdefd7f02
+opentyrian/data/netterm.int  |  633 bytes  |  int  |  58fec99ab9512c58
+opentyrian/data/newsh#.shp  |  17 KB  |  shp  |  45c9e26a7742ce3e
+opentyrian/data/newsh0.shp  |  14 KB  |  shp  |  c443ec4e268205e6
+opentyrian/data/newsh1.shp  |  29 KB  |  shp  |  77827c137462ebaa
+opentyrian/data/newsh2.shp  |  34 KB  |  shp  |  8773ebcae4be992e
+opentyrian/data/newsh3.shp  |  36 KB  |  shp  |  f5ac183f48907950
+opentyrian/data/newsh4.shp  |  29 KB  |  shp  |  05fd4174fa1041db
+opentyrian/data/newsh5.shp  |  35 KB  |  shp  |  1e6854ccde0e6b0e
+opentyrian/data/newsh6.shp  |  17 KB  |  shp  |  79098b156a9a1cc1
+opentyrian/data/newsh7.shp  |  43 KB  |  shp  |  52c40a2438373f9f
+opentyrian/data/newsh8.shp  |  34 KB  |  shp  |  1fb3f52d36bf3d05
+opentyrian/data/newsh9.shp  |  38 KB  |  shp  |  371650303f8b93ae
+opentyrian/data/newsh^.shp  |  34 KB  |  shp  |  e9884ec4debe73f0
+opentyrian/data/newsha.shp  |  25 KB  |  shp  |  6fee07e22d028831
+opentyrian/data/newshb.shp  |  38 KB  |  shp  |  9bae3eccd4e8793d
+opentyrian/data/newshc.shp  |  40 KB  |  shp  |  16db0d5faa13c935
+opentyrian/data/newshd.shp  |  41 KB  |  shp  |  08c7c81b4ed59060
+opentyrian/data/newshe.shp  |  28 KB  |  shp  |  4be2df495007fc21
+opentyrian/data/newshf.shp  |  33 KB  |  shp  |  852c2fb552c9077a
+opentyrian/data/newshg.shp  |  36 KB  |  shp  |  3d4cb3d7e3b6547b
+opentyrian/data/newshh.shp  |  46 KB  |  shp  |  d5bc9e5a6f8a2098
+opentyrian/data/newshi.shp  |  30 KB  |  shp  |  226da9b33b9b16f7
+opentyrian/data/newshj.shp  |  43 KB  |  shp  |  013fbc96bfba79be
+opentyrian/data/newshk.shp  |  22 KB  |  shp  |  cc61abb548a4015d
+opentyrian/data/newshl.shp  |  14 KB  |  shp  |  9c8ee60bc111a9eb
+opentyrian/data/newshm.shp  |  22 KB  |  shp  |  ba6998cb74ba1228
+opentyrian/data/newshn.shp  |  40 KB  |  shp  |  612c38b9d93220d9
+opentyrian/data/newsho.shp  |  24 KB  |  shp  |  47dbee09f4c94660
+opentyrian/data/newshp.shp  |  45 KB  |  shp  |  4bd9a72339e30440
+opentyrian/data/newshr.shp  |  28 KB  |  shp  |  7869a88236e46dea
+opentyrian/data/newshs.shp  |  45 KB  |  shp  |  f0bccf154a436ba4
+opentyrian/data/newsht.shp  |  14 KB  |  shp  |  133fe424165eacbe
+opentyrian/data/newshu.shp  |  35 KB  |  shp  |  762c328b99a82494
+opentyrian/data/newshv.shp  |  23 KB  |  shp  |  b23f634db62c1db5
+opentyrian/data/newsh~.shp  |  16 KB  |  shp  |  17519efb2aec555a
+opentyrian/data/order.doc  |  6 KB  |  doc  |  283347e26fc1b760
+opentyrian/data/order.exe  |  20 KB  |  Windows program  |  3648ae05c9963b84
+opentyrian/data/order.tfp  |  266 KB  |  tfp  |  26f5f3d8e403676f
+opentyrian/data/palette.dat  |  17 KB  |  dat  |  6f0be74cb1b0026e
+opentyrian/data/rtm.exe  |  118 KB  |  Windows program  |  10acd85af3767634
+opentyrian/data/setup.box  |  24 bytes  |  box  |  f87854991cd8ba82
+opentyrian/data/setup.exe  |  61 KB  |  Windows program  |  010fff01150ef7b7
+opentyrian/data/setup.int  |  7 KB  |  int  |  a972a5253a3c3ce5
+opentyrian/data/shapes).dat  |  116 KB  |  dat  |  36173a95248ed1f6
+opentyrian/data/shapesw.dat  |  168 KB  |  dat  |  d06514348982ad36
+opentyrian/data/shapesx.dat  |  212 KB  |  dat  |  53530149c2757324
+opentyrian/data/shapesy.dat  |  149 KB  |  dat  |  cff7f670d85ea735
+opentyrian/data/shapesz.dat  |  238 KB  |  dat  |  26aa6ab954391714
+opentyrian/data/shipedit.doc  |  17 KB  |  doc  |  31d1bb057ccb7a20
+opentyrian/data/shipedit.exe  |  81 KB  |  Windows program  |  9be5f168ee0e0743
+opentyrian/data/shipedit.pcx  |  13 KB  |  pcx  |  29caa6ad955f6381
+opentyrian/data/tshp2.pcx  |  61 KB  |  pcx  |  1a7b841ce799fac1
+opentyrian/data/tyrend.anm  |  3.2 MB  |  anm  |  0477bb711d2373c3
+opentyrian/data/tyrian.cdt  |  1 KB  |  cdt  |  deb2c35297d89a1b
+opentyrian/data/tyrian.exe  |  4 KB  |  Windows program  |  a7e3075d5b18b917
+opentyrian/data/tyrian.hdt  |  150 KB  |  hdt  |  c816055863eb91d2
+opentyrian/data/tyrian.ico  |  766 bytes  |  ico  |  5aa58773ef65ac75
+opentyrian/data/tyrian.pic  |  357 KB  |  pic  |  5bda2ba46511f835
+opentyrian/data/tyrian.shp  |  433 KB  |  shp  |  b9602b6dd42c1bf4
+opentyrian/data/tyrian.snd  |  258 KB  |  snd  |  0f5c37f97f099202
+opentyrian/data/tyrian1.lvl  |  526 KB  |  lvl  |  b41e532214fa8cea
+opentyrian/data/tyrian2.lvl  |  372 KB  |  lvl  |  3e18b124cd4ff5f7
+opentyrian/data/tyrian3.lvl  |  384 KB  |  lvl  |  0995c7e227999548
+opentyrian/data/tyrian4.lvl  |  781 KB  |  lvl  |  181fde04387ba47e
+opentyrian/data/tyrianc.shp  |  434 KB  |  shp  |  7c1666a748f7b8f7
+opentyrian/data/tyrset.pcx  |  53 KB  |  pcx  |  bcb12dff1a6b845f
+opentyrian/data/user1.shp  |  27 KB  |  shp  |  d78f5d084f3a2a08
+opentyrian/data/user2.shp  |  27 KB  |  shp  |  7ac900995a588386
+opentyrian/data/voices.snd  |  130 KB  |  snd  |  c709ca1e74be6bd4
+opentyrian/data/voicesc.snd  |  184 KB  |  snd  |  949d2a2131d230c3
+opentyrian/opentyrian.aarch64  |  537 KB  |  program, aarch64  |  1fa902decce671f1
+opentyrian/opentyrian.x86_64  |  611 KB  |  program, x86_64  |  ff5ccc08abf62de8
+opentyrian/tyrian.cfg  |  28 bytes  |  cfg  |  973a1b5449c52f4d
+opentyrian/tyrian.sav  |  2 KB  |  sav  |  a7baf79a9fe275f5

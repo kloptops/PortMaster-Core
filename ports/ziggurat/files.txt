@@ -1,0 +1,5 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+ziggurat/gamedata/Ziggurat.pck GOES HERE  |  0 bytes  |  pck goes here  |  e3b0c44298fc1c14
+ziggurat/gamedata/Ziggurat.xdelta  |  7 KB  |  xdelta  |  a00cacc6203b7f2a
+ziggurat/lib/liblzma.so.5  |  147 KB  |  program, aarch64  |  1693b36bda61f60a
+ziggurat/xdelta3  |  135 KB  |  program, aarch64  |  821a2b5989360435

@@ -1,0 +1,422 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+wargus/data/campaigns/human-exp/levelx01h_c.sms  |  2 KB  |  sms  |  40a7ba3c5da4dce8
+wargus/data/campaigns/human-exp/levelx02h_c.sms  |  8 KB  |  sms  |  4d88af044a54a0ed
+wargus/data/campaigns/human-exp/levelx03h_c.sms  |  11 KB  |  sms  |  2df1ec165dbcae44
+wargus/data/campaigns/human-exp/levelx04h_c.sms  |  7 KB  |  sms  |  8b32a1c2e58aad4c
+wargus/data/campaigns/human-exp/levelx05h_c.sms  |  9 KB  |  sms  |  032f6cb2bfa150ca
+wargus/data/campaigns/human-exp/levelx06h_c.sms  |  11 KB  |  sms  |  1ae5ff6694ddfbb8
+wargus/data/campaigns/human-exp/levelx07h_c.sms  |  6 KB  |  sms  |  d84181d62247c4b9
+wargus/data/campaigns/human-exp/levelx08h_c.sms  |  10 KB  |  sms  |  81c2bb9ccfcfd309
+wargus/data/campaigns/human-exp/levelx09h_c.sms  |  8 KB  |  sms  |  a6b5f7d829926f5c
+wargus/data/campaigns/human-exp/levelx10h_c.sms  |  9 KB  |  sms  |  a714d67b17b406cc
+wargus/data/campaigns/human-exp/levelx11h_c.sms  |  7 KB  |  sms  |  335660a8ff9a88df
+wargus/data/campaigns/human-exp/levelx12h_c.sms  |  7 KB  |  sms  |  d48cc161888dbd58
+wargus/data/campaigns/human/level01h_c.sms  |  2 KB  |  sms  |  9361e013f95c5c7b
+wargus/data/campaigns/human/level02h_c.sms  |  2 KB  |  sms  |  6186fd35c0c8f189
+wargus/data/campaigns/human/level03h_c.sms  |  2 KB  |  sms  |  7931d6bdd71a7101
+wargus/data/campaigns/human/level04h_c.sms  |  4 KB  |  sms  |  29d6be1685da5fdd
+wargus/data/campaigns/human/level05h_c.sms  |  5 KB  |  sms  |  ef0facc43e314b1a
+wargus/data/campaigns/human/level06h_c.sms  |  6 KB  |  sms  |  2c78fe03b7953167
+wargus/data/campaigns/human/level07h_c.sms  |  4 KB  |  sms  |  4944ac14270275e0
+wargus/data/campaigns/human/level08h_c.sms  |  6 KB  |  sms  |  04a0a1014a2dad40
+wargus/data/campaigns/human/level09h_c.sms  |  3 KB  |  sms  |  acc43098956e13ed
+wargus/data/campaigns/human/level10h_c.sms  |  8 KB  |  sms  |  6b21ad58fbb8164b
+wargus/data/campaigns/human/level11h_c.sms  |  8 KB  |  sms  |  22be487fb79ed77d
+wargus/data/campaigns/human/level12h_c.sms  |  9 KB  |  sms  |  2d166b91ce50633b
+wargus/data/campaigns/human/level13h_c.sms  |  9 KB  |  sms  |  e0d5cdc65ffb38fb
+wargus/data/campaigns/human/level14h_c.sms  |  10 KB  |  sms  |  511decd7b8c3ab78
+wargus/data/campaigns/orc-exp/levelx01o_c.sms  |  1 KB  |  sms  |  3032483103cad9d0
+wargus/data/campaigns/orc-exp/levelx02o_c.sms  |  4 KB  |  sms  |  9b3e3742b1d9fef3
+wargus/data/campaigns/orc-exp/levelx03o_c.sms  |  5 KB  |  sms  |  36164b12b026cc81
+wargus/data/campaigns/orc-exp/levelx04o_c.sms  |  9 KB  |  sms  |  2ffbf3028c0f04f7
+wargus/data/campaigns/orc-exp/levelx05o_c.sms  |  5 KB  |  sms  |  e31a9639d3c886d0
+wargus/data/campaigns/orc-exp/levelx06o_c.sms  |  7 KB  |  sms  |  3f2853379aaad3f8
+wargus/data/campaigns/orc-exp/levelx07o_c.sms  |  5 KB  |  sms  |  0cc62b635c960ddd
+wargus/data/campaigns/orc-exp/levelx08o_c.sms  |  5 KB  |  sms  |  f1f495e4c3b7047e
+wargus/data/campaigns/orc-exp/levelx09o_c.sms  |  980 bytes  |  sms  |  05330e4f819b5bef
+wargus/data/campaigns/orc-exp/levelx10o_c.sms  |  5 KB  |  sms  |  ab2050542b72239e
+wargus/data/campaigns/orc-exp/levelx11o_c.sms  |  9 KB  |  sms  |  4a7924a02d9a2308
+wargus/data/campaigns/orc-exp/levelx12o_c.sms  |  11 KB  |  sms  |  2106514d4efc9c42
+wargus/data/campaigns/orc/level01o_c.sms  |  1 KB  |  sms  |  61c5b39ddafbffcb
+wargus/data/campaigns/orc/level02o_c.sms  |  2 KB  |  sms  |  fb9f71ce4a43f079
+wargus/data/campaigns/orc/level03o_c.sms  |  2 KB  |  sms  |  555a67c4f5d39351
+wargus/data/campaigns/orc/level04o_c.sms  |  5 KB  |  sms  |  ce98a82a6466739e
+wargus/data/campaigns/orc/level05o_c.sms  |  4 KB  |  sms  |  96d950a635e6b6ce
+wargus/data/campaigns/orc/level06o_c.sms  |  4 KB  |  sms  |  378a9ecf261b912d
+wargus/data/campaigns/orc/level07o_c.sms  |  6 KB  |  sms  |  f630b0273e7267ca
+wargus/data/campaigns/orc/level08o_c.sms  |  7 KB  |  sms  |  c06c1124b558bcf8
+wargus/data/campaigns/orc/level09o_c.sms  |  9 KB  |  sms  |  125ee056f9d5ff14
+wargus/data/campaigns/orc/level10o_c.sms  |  5 KB  |  sms  |  8e3620d2cc404900
+wargus/data/campaigns/orc/level11o_c.sms  |  7 KB  |  sms  |  4789444fb264b922
+wargus/data/campaigns/orc/level12o_c.sms  |  7 KB  |  sms  |  2cf3e97668e2d17d
+wargus/data/campaigns/orc/level13o_c.sms  |  9 KB  |  sms  |  1555dfa03e4a40f8
+wargus/data/campaigns/orc/level14o_c.sms  |  11 KB  |  sms  |  0101c5c9db3fe4b0
+wargus/data/contrib/6x12_espruino.png  |  1 KB  |  png  |  89f859161e292c8e
+wargus/data/contrib/black_title.png  |  3 KB  |  png  |  90a515e2a5791241
+wargus/data/contrib/cross.png  |  1 KB  |  png  |  b360fdf8fe1f6b64
+wargus/data/contrib/food.png  |  1023 bytes  |  png  |  6b3a6d4049dab26f
+wargus/data/contrib/health.png  |  1 KB  |  png  |  6030ba32e7a7ab3e
+wargus/data/contrib/health2.png  |  1020 bytes  |  png  |  47a787b4af103a1d
+wargus/data/contrib/mana.png  |  1 KB  |  png  |  afe42e4693bc2b0c
+wargus/data/contrib/mana2.png  |  1004 bytes  |  png  |  40028ca3b7aa1d0f
+wargus/data/contrib/ore,stone,coal.png  |  1 KB  |  png  |  005a600e64804745
+wargus/data/contrib/red_cross.png  |  2 KB  |  png  |  902b0f9cc38dd4f1
+wargus/data/contrib/score.png  |  978 bytes  |  png  |  4cfbef2fcad865ca
+wargus/data/contrib/workers.png  |  280 bytes  |  png  |  906d78a2e6f9d287
+wargus/data/maps/fl/(6)canyon-way.smp  |  2 KB  |  smp  |  3b48630e9e23af0e
+wargus/data/maps/fl/(6)canyon-way.sms  |  391 KB  |  sms  |  faedfcbc63e9e856
+wargus/data/maps/fl/(8)rockfort-arena.png  |  2 KB  |  png  |  f6bef55c2e91f18f
+wargus/data/maps/fl/(8)rockfort-arena.smp  |  2 KB  |  smp  |  a278003f1e419a70
+wargus/data/maps/fl/(8)rockfort-arena.sms  |  315 KB  |  sms  |  c53aa716ec5510aa
+wargus/data/maps/ftm/(2)forgotten-forest.png  |  3 KB  |  png  |  70934016e391aec8
+wargus/data/maps/ftm/(2)forgotten-forest.smp  |  259 bytes  |  smp  |  7ac72592456fed52
+wargus/data/maps/ftm/(2)forgotten-forest.sms  |  412 KB  |  sms  |  4da8b765c3e734ad
+wargus/data/maps/ftm/(2)less-than-three.smp  |  1 KB  |  smp  |  1e78a6478f905a54
+wargus/data/maps/ftm/(2)less-than-three.sms  |  397 KB  |  sms  |  1ccef47b6bf6f66d
+wargus/data/maps/ftm/(2)mushroom-panic.png  |  2 KB  |  png  |  babf48a4c4b6cba7
+wargus/data/maps/ftm/(2)mushroom-panic.smp  |  242 bytes  |  smp  |  41b2b4e8ff7998ca
+wargus/data/maps/ftm/(2)mushroom-panic.sms  |  404 KB  |  sms  |  8dcedf91094f408f
+wargus/data/maps/ftm/(2)nicks-duel.png  |  6 KB  |  png  |  51e07e99b070d3c3
+wargus/data/maps/ftm/(2)nicks-duel.smp  |  2 KB  |  smp  |  680217232a72b9e7
+wargus/data/maps/ftm/(2)nicks-duel.sms  |  28 KB  |  sms  |  d3ad4c18356b5430
+wargus/data/maps/ftm/(2)one-way-through.png  |  5 KB  |  png  |  b75908c275f04d50
+wargus/data/maps/ftm/(2)one-way-through.smp  |  2 KB  |  smp  |  b8647c705ee770e4
+wargus/data/maps/ftm/(2)one-way-through.sms  |  108 KB  |  sms  |  5617303e1bc9b2ec
+wargus/data/maps/ftm/(4)beethoven-day.png  |  7 KB  |  png  |  244999c9e7acad2c
+wargus/data/maps/ftm/(4)beethoven-day.smp  |  2 KB  |  smp  |  87cdcabbc76e71f3
+wargus/data/maps/ftm/(4)beethoven-day.sms  |  412 KB  |  sms  |  a58d6d177293a327
+wargus/data/maps/ftm/(4)coastal-crusade.smp  |  2 KB  |  smp  |  9cedbdd9176a9538
+wargus/data/maps/ftm/(4)coastal-crusade.sms  |  223 KB  |  sms  |  3031600cd1e56554
+wargus/data/maps/ftm/(4)river-crossing.png  |  3 KB  |  png  |  8c829e5d418b37d4
+wargus/data/maps/ftm/(4)river-crossing.smp  |  253 bytes  |  smp  |  4d55a411c97ed8f5
+wargus/data/maps/ftm/(4)river-crossing.sms  |  615 KB  |  sms  |  d3bcefd9995c2f5b
+wargus/data/maps/ftm/(4)rockfort-arena.png  |  5 KB  |  png  |  ceae8b1b5fb74087
+wargus/data/maps/ftm/(4)rockfort-arena.smp  |  2 KB  |  smp  |  d96739c82aa58505
+wargus/data/maps/ftm/(4)rockfort-arena.sms  |  231 KB  |  sms  |  ebde7f9cd4924633
+wargus/data/maps/ftm/(4)winter-bloodbath.png  |  3 KB  |  png  |  9890c355eba173b0
+wargus/data/maps/ftm/(4)winter-bloodbath.smp  |  254 bytes  |  smp  |  3a9c4d66a60fb07c
+wargus/data/maps/ftm/(4)winter-bloodbath.sms  |  608 KB  |  sms  |  3ea0cbb4a0eeecb7
+wargus/data/maps/ftm/(5)black-flood.png  |  2 KB  |  png  |  2b3f1421bc9ea1ab
+wargus/data/maps/ftm/(5)black-flood.smp  |  2 KB  |  smp  |  9b377ba6da18c6c4
+wargus/data/maps/ftm/(5)black-flood.sms  |  226 KB  |  sms  |  ceec974f0c2a3231
+wargus/data/maps/ftm/(8)darius.png  |  2 KB  |  png  |  202efd682906fd76
+wargus/data/maps/ftm/(8)darius.smp  |  2 KB  |  smp  |  2c2c8c952ef515f2
+wargus/data/maps/ftm/(8)darius.sms  |  219 KB  |  sms  |  76e12d025637fc4f
+wargus/data/maps/king/(4)reticle.png  |  4 KB  |  png  |  8021863a365fda0f
+wargus/data/maps/king/(4)reticle.smp  |  280 bytes  |  smp  |  e42bf0571d3b383f
+wargus/data/maps/king/(4)reticle.sms  |  99 KB  |  sms  |  8fd70b30e533ff24
+wargus/data/maps/king/(4)tournament-forest.png  |  3 KB  |  png  |  3a65ee8df4b1aefb
+wargus/data/maps/king/(4)tournament-forest.smp  |  305 bytes  |  smp  |  1a6b3faf2878a46c
+wargus/data/maps/king/(4)tournament-forest.sms  |  396 KB  |  sms  |  c57f2d297d07cefa
+wargus/data/maps/skirmish/multiplayer/(2)timeless-isle.smp.gz  |  726 bytes  |  archive of 1 file  |  0890fd7a69cf79e8
+wargus/data/maps/skirmish/multiplayer/(2)timeless-isle.smp.gz > (2)timeless-isle.smp  |  2 KB  |  smp  |  21ddbb3b06b6cfea
+wargus/data/maps/skirmish/multiplayer/(2)timeless-isle.sms.gz  |  48 KB  |  archive of 1 file  |  5fe69ba002b28fae
+wargus/data/maps/skirmish/multiplayer/(2)timeless-isle.sms.gz > (2)timeless-isle.sms  |  401 KB  |  sms  |  cf40ff07503194ec
+wargus/data/maps/skirmish/multiplayer/(4)central-park.smp.gz  |  149 bytes  |  archive of 1 file  |  170ce897470d7582
+wargus/data/maps/skirmish/multiplayer/(4)central-park.smp.gz > (4)central-park.smp  |  175 bytes  |  smp  |  0edce1013b1481a6
+wargus/data/maps/skirmish/multiplayer/(4)central-park.sms.gz  |  60 KB  |  archive of 1 file  |  27e53976dc941d5a
+wargus/data/maps/skirmish/multiplayer/(4)central-park.sms.gz > (4)central-park.sms  |  391 KB  |  sms  |  b0ec5a050e0e0c78
+wargus/data/maps/skirmish/multiplayer/(4)just-land.png  |  2 KB  |  png  |  5132d01bec30de5d
+wargus/data/maps/skirmish/multiplayer/(4)just-land.smp  |  279 bytes  |  smp  |  af7ec2cb3b2a5849
+wargus/data/maps/skirmish/multiplayer/(4)just-land.sms  |  391 KB  |  sms  |  e80cd66d3e7a32ed
+wargus/data/maps/skirmish/multiplayer/(4)lake-in-the-middle.smp.gz  |  149 bytes  |  archive of 1 file  |  170ce897470d7582
+wargus/data/maps/skirmish/multiplayer/(4)lake-in-the-middle.smp.gz > (4)lake-in-the-middle.smp  |  175 bytes  |  smp  |  0edce1013b1481a6
+wargus/data/maps/skirmish/multiplayer/(4)lake-in-the-middle.sms.gz  |  58 KB  |  archive of 1 file  |  3e8ea36873e4dd4b
+wargus/data/maps/skirmish/multiplayer/(4)lake-in-the-middle.sms.gz > (4)lake-in-the-middle.sms  |  387 KB  |  sms  |  99c1cdc4f9a08b58
+wargus/data/maps/skirmish/multiplayer/(6)many-ways-to-rome.bmp  |  48 KB  |  bmp  |  82a33e8f886c8959
+wargus/data/maps/skirmish/multiplayer/(6)many-ways-to-rome.smp.gz  |  156 bytes  |  archive of 1 file  |  64aa2141a7f1f2a0
+wargus/data/maps/skirmish/multiplayer/(6)many-ways-to-rome.smp.gz > (6)many-ways-to-rome.smp  |  211 bytes  |  smp  |  56ee56c44fc80cdb
+wargus/data/maps/skirmish/multiplayer/(6)many-ways-to-rome.sms.gz  |  56 KB  |  archive of 1 file  |  38511794aa70fb6a
+wargus/data/maps/skirmish/multiplayer/(6)many-ways-to-rome.sms.gz > (6)many-ways-to-rome.sms  |  390 KB  |  sms  |  e61ddd4e976dd039
+wargus/data/maps/skirmish/multiplayer/(7)socotra.png  |  3 KB  |  png  |  22499ee2a5881c81
+wargus/data/maps/skirmish/multiplayer/(7)socotra.smp  |  266 bytes  |  smp  |  9c1bcf86d4ee0aca
+wargus/data/maps/skirmish/multiplayer/(7)socotra.sms  |  1.6 MB  |  sms  |  20c39b36d3d790ec
+wargus/data/maps/skirmish/multiplayer/(8)farscape2006.png  |  3 KB  |  png  |  6ebf99ead8ed0ece
+wargus/data/maps/skirmish/multiplayer/(8)farscape2006.pud  |  70 KB  |  pud  |  866af8760d617e52
+wargus/data/maps/skirmish/multiplayer/(8)farscape2006.smp.gz  |  157 bytes  |  archive of 1 file  |  012215f36ee3fa82
+wargus/data/maps/skirmish/multiplayer/(8)farscape2006.smp.gz > (8)farscape2006.smp  |  220 bytes  |  smp  |  0a8c0504c3d79b01
+wargus/data/maps/skirmish/multiplayer/(8)farscape2006.sms.gz  |  33 KB  |  archive of 1 file  |  ded4066cdfc824af
+wargus/data/maps/skirmish/multiplayer/(8)farscape2006.sms.gz > (8)farscape2006.sms  |  222 KB  |  sms  |  6e5672451e7b8832
+wargus/data/maps/skirmish/multiplayer/(8)farscape2008.smp.gz  |  760 bytes  |  archive of 1 file  |  f67de7ec2f329a42
+wargus/data/maps/skirmish/multiplayer/(8)farscape2008.smp.gz > (8)farscape2008.smp  |  2 KB  |  smp  |  9c59ef42cce717c4
+wargus/data/maps/skirmish/multiplayer/(8)farscape2008.sms.gz  |  32 KB  |  archive of 1 file  |  7730a5bbc8177b23
+wargus/data/maps/skirmish/multiplayer/(8)farscape2008.sms.gz > (8)farscape2008.sms  |  225 KB  |  sms  |  2fa6090f3d83b1d3
+wargus/data/maps/skirmish/singleplayer/(2)blick-nach-oben.smp.gz  |  150 bytes  |  archive of 1 file  |  b7461d1ad4f334c4
+wargus/data/maps/skirmish/singleplayer/(2)blick-nach-oben.smp.gz > (2)blick-nach-oben.smp  |  159 bytes  |  smp  |  98b4cf1b7b42634f
+wargus/data/maps/skirmish/singleplayer/(2)blick-nach-oben.sms.gz  |  58 KB  |  archive of 1 file  |  f2c7add290b6970c
+wargus/data/maps/skirmish/singleplayer/(2)blick-nach-oben.sms.gz > (2)blick-nach-oben.sms  |  389 KB  |  sms  |  6ef7b464c2dd9a9a
+wargus/data/maps/skirmish/singleplayer/(2)east-west-conflict.bmp  |  48 KB  |  bmp  |  2bc849fc121e9417
+wargus/data/maps/skirmish/singleplayer/(2)east-west-conflict.smp.gz  |  158 bytes  |  archive of 1 file  |  8ed986b8dccb009f
+wargus/data/maps/skirmish/singleplayer/(2)east-west-conflict.smp.gz > (2)east-west-conflict.smp  |  195 bytes  |  smp  |  24f0ad23f3fccae9
+wargus/data/maps/skirmish/singleplayer/(2)east-west-conflict.sms.gz  |  54 KB  |  archive of 1 file  |  ed76f09dc297cc4f
+wargus/data/maps/skirmish/singleplayer/(2)east-west-conflict.sms.gz > (2)east-west-conflict.sms  |  390 KB  |  sms  |  5785d906acde8660
+wargus/data/maps/skirmish/singleplayer/(2)king-in-stone.bmp  |  48 KB  |  bmp  |  ff7868e738ba7115
+wargus/data/maps/skirmish/singleplayer/(2)king-in-stone.smp.gz  |  172 bytes  |  archive of 1 file  |  ee9bd7f8ea2039f3
+wargus/data/maps/skirmish/singleplayer/(2)king-in-stone.smp.gz > (2)king-in-stone.smp  |  220 bytes  |  smp  |  14afb7520e734601
+wargus/data/maps/skirmish/singleplayer/(2)king-in-stone.sms.gz  |  59 KB  |  archive of 1 file  |  e0118972d15764c7
+wargus/data/maps/skirmish/singleplayer/(2)king-in-stone.sms.gz > (2)king-in-stone.sms  |  395 KB  |  sms  |  46e39040bda9a1a4
+wargus/data/maps/skirmish/singleplayer/(2)no-mans-land.bmp  |  48 KB  |  bmp  |  eb303f4804aa6a1e
+wargus/data/maps/skirmish/singleplayer/(2)no-mans-land.smp.gz  |  172 bytes  |  archive of 1 file  |  977bc510d7c372f6
+wargus/data/maps/skirmish/singleplayer/(2)no-mans-land.smp.gz > (2)no-mans-land.smp  |  227 bytes  |  smp  |  cdfd65f8cbc26f4e
+wargus/data/maps/skirmish/singleplayer/(2)no-mans-land.sms.gz  |  56 KB  |  archive of 1 file  |  c449e97060ec68a2
+wargus/data/maps/skirmish/singleplayer/(2)no-mans-land.sms.gz > (2)no-mans-land.sms  |  391 KB  |  sms  |  e3b0fad5e1adaba5
+wargus/data/maps/skirmish/singleplayer/(2)nord-sued-konflikt.smp.gz  |  150 bytes  |  archive of 1 file  |  b7461d1ad4f334c4
+wargus/data/maps/skirmish/singleplayer/(2)nord-sued-konflikt.smp.gz > (2)nord-sued-konflikt.smp  |  159 bytes  |  smp  |  98b4cf1b7b42634f
+wargus/data/maps/skirmish/singleplayer/(2)nord-sued-konflikt.sms.gz  |  59 KB  |  archive of 1 file  |  54c4c91529341cfe
+wargus/data/maps/skirmish/singleplayer/(2)nord-sued-konflikt.sms.gz > (2)nord-sued-konflikt.sms  |  390 KB  |  sms  |  80719f9b9a0ebec8
+wargus/data/maps/skirmish/singleplayer/(2)nordische-seenplatte.smp.gz  |  150 bytes  |  archive of 1 file  |  b7461d1ad4f334c4
+wargus/data/maps/skirmish/singleplayer/(2)nordische-seenplatte.smp.gz > (2)nordische-seenplatte.smp  |  159 bytes  |  smp  |  98b4cf1b7b42634f
+wargus/data/maps/skirmish/singleplayer/(2)nordische-seenplatte.sms.gz  |  60 KB  |  archive of 1 file  |  a796db5f792a3195
+wargus/data/maps/skirmish/singleplayer/(2)nordische-seenplatte.sms.gz > (2)nordische-seenplatte.sms  |  391 KB  |  sms  |  028ddef026c66b74
+wargus/data/maps/skirmish/singleplayer/(2)oily-wars.smp.gz  |  150 bytes  |  archive of 1 file  |  b7461d1ad4f334c4
+wargus/data/maps/skirmish/singleplayer/(2)oily-wars.smp.gz > (2)oily-wars.smp  |  159 bytes  |  smp  |  98b4cf1b7b42634f
+wargus/data/maps/skirmish/singleplayer/(2)oily-wars.sms.gz  |  59 KB  |  archive of 1 file  |  82be9281621e170e
+wargus/data/maps/skirmish/singleplayer/(2)oily-wars.sms.gz > (2)oily-wars.sms  |  388 KB  |  sms  |  022519a84c330725
+wargus/data/maps/skirmish/singleplayer/(2)the-right-strategy.bmp  |  12 KB  |  bmp  |  f46d56e2f49fcc4f
+wargus/data/maps/skirmish/singleplayer/(2)the-right-strategy.smp.gz  |  149 bytes  |  archive of 1 file  |  20e2bbe12463c38f
+wargus/data/maps/skirmish/singleplayer/(2)the-right-strategy.smp.gz > (2)the-right-strategy.smp  |  157 bytes  |  smp  |  ee1f19b783f11cc5
+wargus/data/maps/skirmish/singleplayer/(2)the-right-strategy.sms.gz  |  14 KB  |  archive of 1 file  |  3f76a520b90c18d1
+wargus/data/maps/skirmish/singleplayer/(2)the-right-strategy.sms.gz > (2)the-right-strategy.sms  |  95 KB  |  sms  |  4b209ca58881857e
+wargus/data/maps/skirmish/singleplayer/(2)zeit-fuer-entscheidungen.smp.gz  |  150 bytes  |  archive of 1 file  |  b7461d1ad4f334c4
+wargus/data/maps/skirmish/singleplayer/(2)zeit-fuer-entscheidungen.smp.gz > (2)zeit-fuer-entscheidungen.smp  |  159 bytes  |  smp  |  98b4cf1b7b42634f
+wargus/data/maps/skirmish/singleplayer/(2)zeit-fuer-entscheidungen.sms.gz  |  58 KB  |  archive of 1 file  |  2c903205c227f4b2
+wargus/data/maps/skirmish/singleplayer/(2)zeit-fuer-entscheidungen.sms.gz > (2)zeit-fuer-entscheidungen.sms  |  390 KB  |  sms  |  38fe46626596b7d2
+wargus/data/maps/skirmish/singleplayer/(3)around-the-sea.bmp  |  48 KB  |  bmp  |  a51945aeff2318c8
+wargus/data/maps/skirmish/singleplayer/(3)calculate.bmp  |  48 KB  |  bmp  |  06e5141710b1e3f2
+wargus/data/maps/skirmish/singleplayer/(3)calculate.smp.gz  |  162 bytes  |  archive of 1 file  |  e24481a92428c19c
+wargus/data/maps/skirmish/singleplayer/(3)calculate.smp.gz > (3)calculate.smp  |  219 bytes  |  smp  |  d8f50a6ed0d62c6c
+wargus/data/maps/skirmish/singleplayer/(3)calculate.sms.gz  |  50 KB  |  archive of 1 file  |  46aad731e8144604
+wargus/data/maps/skirmish/singleplayer/(3)calculate.sms.gz > (3)calculate.sms  |  393 KB  |  sms  |  13786717773420f7
+wargus/data/maps/skirmish/singleplayer/(3)frosty-rescue.smp.gz  |  162 bytes  |  archive of 1 file  |  1220ca58cd243e52
+wargus/data/maps/skirmish/singleplayer/(3)frosty-rescue.smp.gz > (3)frosty-rescue.smp  |  186 bytes  |  smp  |  18e5610dc03e0491
+wargus/data/maps/skirmish/singleplayer/(3)frosty-rescue.sms.gz  |  56 KB  |  archive of 1 file  |  8c2ab25c99fda3ff
+wargus/data/maps/skirmish/singleplayer/(3)frosty-rescue.sms.gz > (3)frosty-rescue.sms  |  387 KB  |  sms  |  c017056c6f2ae5c7
+wargus/data/maps/skirmish/singleplayer/(3)little-ambush.pud.gz  |  3 KB  |  archive of 1 file  |  73b5b85881b4817f
+wargus/data/maps/skirmish/singleplayer/(3)little-ambush.pud.gz > (3)little-ambush.pud  |  31 KB  |  pud  |  9ad93ba29e1aed01
+wargus/data/maps/skirmish/singleplayer/(3)little-ambush.txt  |  911 bytes  |  txt  |  e6c6ee2ee4b21a65
+wargus/data/maps/skirmish/singleplayer/(3)man-on-the-moon.bmp  |  48 KB  |  bmp  |  9052782694e2fbe4
+wargus/data/maps/skirmish/singleplayer/(3)man-on-the-moon.smp.gz  |  161 bytes  |  archive of 1 file  |  de8cbcdafeca7cb0
+wargus/data/maps/skirmish/singleplayer/(3)man-on-the-moon.smp.gz > (3)man-on-the-moon.smp  |  213 bytes  |  smp  |  c63696edb577466d
+wargus/data/maps/skirmish/singleplayer/(3)man-on-the-moon.sms.gz  |  52 KB  |  archive of 1 file  |  071c38e8f87462de
+wargus/data/maps/skirmish/singleplayer/(3)man-on-the-moon.sms.gz > (3)man-on-the-moon.sms  |  389 KB  |  sms  |  fd610e1572110fe8
+wargus/data/maps/skirmish/singleplayer/(3)no-mans-land.smp.gz  |  152 bytes  |  archive of 1 file  |  f7feb4da8832a702
+wargus/data/maps/skirmish/singleplayer/(3)no-mans-land.smp.gz > (3)no-mans-land.smp  |  170 bytes  |  smp  |  fb0b6c54d3e6c1b4
+wargus/data/maps/skirmish/singleplayer/(3)no-mans-land.sms.gz  |  54 KB  |  archive of 1 file  |  acd4f9636a461b45
+wargus/data/maps/skirmish/singleplayer/(3)no-mans-land.sms.gz > (3)no-mans-land.sms  |  390 KB  |  sms  |  b775b817499b02ff
+wargus/data/maps/skirmish/singleplayer/(3)one-two-three.smp.gz  |  152 bytes  |  archive of 1 file  |  f7feb4da8832a702
+wargus/data/maps/skirmish/singleplayer/(3)one-two-three.smp.gz > (3)one-two-three.smp  |  170 bytes  |  smp  |  fb0b6c54d3e6c1b4
+wargus/data/maps/skirmish/singleplayer/(3)one-two-three.sms.gz  |  57 KB  |  archive of 1 file  |  2d54114467b6e86a
+wargus/data/maps/skirmish/singleplayer/(3)one-two-three.sms.gz > (3)one-two-three.sms  |  389 KB  |  sms  |  5028789e656f6c5f
+wargus/data/maps/skirmish/singleplayer/(3)sea-wars.smp.gz  |  152 bytes  |  archive of 1 file  |  f7feb4da8832a702
+wargus/data/maps/skirmish/singleplayer/(3)sea-wars.smp.gz > (3)sea-wars.smp  |  170 bytes  |  smp  |  fb0b6c54d3e6c1b4
+wargus/data/maps/skirmish/singleplayer/(3)sea-wars.sms.gz  |  52 KB  |  archive of 1 file  |  0320ad4e9b6f4af5
+wargus/data/maps/skirmish/singleplayer/(3)sea-wars.sms.gz > (3)sea-wars.sms  |  380 KB  |  sms  |  3c7223c7ca417c72
+wargus/data/maps/skirmish/singleplayer/(3)three-frontiers.smp.gz  |  152 bytes  |  archive of 1 file  |  f7feb4da8832a702
+wargus/data/maps/skirmish/singleplayer/(3)three-frontiers.smp.gz > (3)three-frontiers.smp  |  170 bytes  |  smp  |  fb0b6c54d3e6c1b4
+wargus/data/maps/skirmish/singleplayer/(3)three-frontiers.sms.gz  |  56 KB  |  archive of 1 file  |  0d944bdd61810d59
+wargus/data/maps/skirmish/singleplayer/(3)three-frontiers.sms.gz > (3)three-frontiers.sms  |  389 KB  |  sms  |  7c44c8b4dff57db0
+wargus/data/maps/skirmish/singleplayer/(4)4-corners.pud.gz  |  8 KB  |  archive of 1 file  |  43f250c1b7dd1cc6
+wargus/data/maps/skirmish/singleplayer/(4)4-corners.pud.gz > (4)4-corners.pud  |  103 KB  |  pud  |  c24c6ab6d57857fb
+wargus/data/maps/skirmish/singleplayer/(4)4-corners.txt  |  707 bytes  |  txt  |  87109573f59e7b01
+wargus/data/maps/skirmish/singleplayer/(4)4-isl.pud.gz  |  14 KB  |  archive of 1 file  |  6c10b820408a8f7c
+wargus/data/maps/skirmish/singleplayer/(4)4-isl.pud.gz > (4)4-isl.pud  |  119 KB  |  pud  |  34789fdf37802e5a
+wargus/data/maps/skirmish/singleplayer/(4)arctic-goldrush.bmp  |  48 KB  |  bmp  |  a35595b54264c8c1
+wargus/data/maps/skirmish/singleplayer/(4)arctic-goldrush.smp.gz  |  165 bytes  |  archive of 1 file  |  c1fbe06d0b270ad4
+wargus/data/maps/skirmish/singleplayer/(4)arctic-goldrush.smp.gz > (4)arctic-goldrush.smp  |  217 bytes  |  smp  |  20edbedf691eac7f
+wargus/data/maps/skirmish/singleplayer/(4)arctic-goldrush.sms.gz  |  59 KB  |  archive of 1 file  |  8946d93e2fec9c26
+wargus/data/maps/skirmish/singleplayer/(4)arctic-goldrush.sms.gz > (4)arctic-goldrush.sms  |  390 KB  |  sms  |  e74dfaea8197271e
+wargus/data/maps/skirmish/singleplayer/(4)chop-the-trees.pud.gz  |  7 KB  |  archive of 1 file  |  0ee9c55570eb82d7
+wargus/data/maps/skirmish/singleplayer/(4)chop-the-trees.pud.gz > (4)chop-the-trees.pud  |  103 KB  |  pud  |  93bb5cbb68812cd5
+wargus/data/maps/skirmish/singleplayer/(4)chop-the-trees.txt  |  772 bytes  |  txt  |  c318e056ccee3458
+wargus/data/maps/skirmish/singleplayer/(4)circle-hill.bmp  |  48 KB  |  bmp  |  edfccc8bf46222c9
+wargus/data/maps/skirmish/singleplayer/(4)circle-hill.smp.gz  |  154 bytes  |  archive of 1 file  |  9fee16f4c764ff99
+wargus/data/maps/skirmish/singleplayer/(4)circle-hill.smp.gz > (4)circle-hill.smp  |  181 bytes  |  smp  |  71f97a66f889c4d2
+wargus/data/maps/skirmish/singleplayer/(4)circle-hill.sms.gz  |  60 KB  |  archive of 1 file  |  30e73127d1454432
+wargus/data/maps/skirmish/singleplayer/(4)circle-hill.sms.gz > (4)circle-hill.sms  |  391 KB  |  sms  |  df067cd6c88c0b1d
+wargus/data/maps/skirmish/singleplayer/(4)criss_cross.pud.gz  |  11 KB  |  archive of 1 file  |  719b1cfb64c66dd8
+wargus/data/maps/skirmish/singleplayer/(4)criss_cross.pud.gz > (4)criss_cross.pud  |  119 KB  |  pud  |  3495f526b5ae5cbb
+wargus/data/maps/skirmish/singleplayer/(4)criss_cross2.pud.gz  |  5 KB  |  archive of 1 file  |  06aaf229aaf455e3
+wargus/data/maps/skirmish/singleplayer/(4)criss_cross2.pud.gz > (4)criss_cross2.pud  |  103 KB  |  pud  |  b0c8a08232628b72
+wargus/data/maps/skirmish/singleplayer/(4)east-lakes.bmp  |  48 KB  |  bmp  |  f67d6429caa5f835
+wargus/data/maps/skirmish/singleplayer/(4)green-hell.smp.gz  |  157 bytes  |  archive of 1 file  |  a3ab790644455c03
+wargus/data/maps/skirmish/singleplayer/(4)green-hell.smp.gz > (4)green-hell.smp  |  192 bytes  |  smp  |  44f371af3b755bb8
+wargus/data/maps/skirmish/singleplayer/(4)green-hell.sms.gz  |  57 KB  |  archive of 1 file  |  c25d97c53465d454
+wargus/data/maps/skirmish/singleplayer/(4)green-hell.sms.gz > (4)green-hell.sms  |  394 KB  |  sms  |  c90130a4591ce340
+wargus/data/maps/skirmish/singleplayer/(4)holy-forest.bmp  |  48 KB  |  bmp  |  c3b6afc6b5c70c74
+wargus/data/maps/skirmish/singleplayer/(4)holy-forest.smp.gz  |  166 bytes  |  archive of 1 file  |  d0dbec5a52196564
+wargus/data/maps/skirmish/singleplayer/(4)holy-forest.smp.gz > (4)holy-forest.smp  |  217 bytes  |  smp  |  0853d8eec57caacd
+wargus/data/maps/skirmish/singleplayer/(4)holy-forest.sms.gz  |  54 KB  |  archive of 1 file  |  35987e0ee18a7c6f
+wargus/data/maps/skirmish/singleplayer/(4)holy-forest.sms.gz > (4)holy-forest.sms  |  389 KB  |  sms  |  606e3b7231dac547
+wargus/data/maps/skirmish/singleplayer/(4)little-island.smp.gz  |  154 bytes  |  archive of 1 file  |  9fee16f4c764ff99
+wargus/data/maps/skirmish/singleplayer/(4)little-island.smp.gz > (4)little-island.smp  |  181 bytes  |  smp  |  71f97a66f889c4d2
+wargus/data/maps/skirmish/singleplayer/(4)little-island.sms.gz  |  59 KB  |  archive of 1 file  |  7f965f3365005e64
+wargus/data/maps/skirmish/singleplayer/(4)little-island.sms.gz > (4)little-island.sms  |  387 KB  |  sms  |  b196bb6d430db0a2
+wargus/data/maps/skirmish/singleplayer/(4)look-around.smp.gz  |  167 bytes  |  archive of 1 file  |  4e80655d2ab7b837
+wargus/data/maps/skirmish/singleplayer/(4)look-around.smp.gz > (4)look-around.smp  |  233 bytes  |  smp  |  3008d0c75dedbeab
+wargus/data/maps/skirmish/singleplayer/(4)look-around.sms.gz  |  57 KB  |  archive of 1 file  |  703889f841fbc52b
+wargus/data/maps/skirmish/singleplayer/(4)look-around.sms.gz > (4)look-around.sms  |  396 KB  |  sms  |  95a46d6d38a2833d
+wargus/data/maps/skirmish/singleplayer/(4)pathfinders.bmp  |  48 KB  |  bmp  |  5fe9ff527072bc76
+wargus/data/maps/skirmish/singleplayer/(4)pathfinders.smp.gz  |  165 bytes  |  archive of 1 file  |  52dcde5838fe2128
+wargus/data/maps/skirmish/singleplayer/(4)pathfinders.smp.gz > (4)pathfinders.smp  |  215 bytes  |  smp  |  251f93e0b7e701e0
+wargus/data/maps/skirmish/singleplayer/(4)pathfinders.sms.gz  |  54 KB  |  archive of 1 file  |  18a0f7876844d09a
+wargus/data/maps/skirmish/singleplayer/(4)pathfinders.sms.gz > (4)pathfinders.sms  |  392 KB  |  sms  |  6b7aa0e4551a8145
+wargus/data/maps/skirmish/singleplayer/(4)scandinavia.pud.gz  |  17 KB  |  archive of 1 file  |  98bba9e2a91fbe76
+wargus/data/maps/skirmish/singleplayer/(4)scandinavia.pud.gz > (4)scandinavia.pud  |  119 KB  |  pud  |  e0728309f38a97e5
+wargus/data/maps/skirmish/singleplayer/(4)smile.bmp  |  48 KB  |  bmp  |  41927e0fd6cef67e
+wargus/data/maps/skirmish/singleplayer/(4)smile.smp.gz  |  161 bytes  |  archive of 1 file  |  3f14e7d714a67795
+wargus/data/maps/skirmish/singleplayer/(4)smile.smp.gz > (4)smile.smp  |  199 bytes  |  smp  |  81962c24cf5a7d1c
+wargus/data/maps/skirmish/singleplayer/(4)smile.sms.gz  |  55 KB  |  archive of 1 file  |  38d0eaf18267f044
+wargus/data/maps/skirmish/singleplayer/(4)smile.sms.gz > (4)smile.sms  |  391 KB  |  sms  |  0f219bb1f58df815
+wargus/data/maps/skirmish/singleplayer/(4)think-like-your-enemy.bmp  |  48 KB  |  bmp  |  4cbd30f63f122f06
+wargus/data/maps/skirmish/singleplayer/(4)tournament-continent.bmp  |  48 KB  |  bmp  |  22810718f4c6acce
+wargus/data/maps/skirmish/singleplayer/(4)tournament-continent.smp.gz  |  163 bytes  |  archive of 1 file  |  62844aac668d8527
+wargus/data/maps/skirmish/singleplayer/(4)tournament-continent.smp.gz > (4)tournament-continent.smp  |  208 bytes  |  smp  |  800d1cf03b8b3761
+wargus/data/maps/skirmish/singleplayer/(4)tournament-continent.sms.gz  |  51 KB  |  archive of 1 file  |  8ab8c548c23f7c0a
+wargus/data/maps/skirmish/singleplayer/(4)tournament-continent.sms.gz > (4)tournament-continent.sms  |  390 KB  |  sms  |  e5b6ed252649b5b7
+wargus/data/maps/skirmish/singleplayer/(4)tournament-forest.bmp  |  48 KB  |  bmp  |  9a616c38c39201ef
+wargus/data/maps/skirmish/singleplayer/(4)tournament-forest.smp.gz  |  169 bytes  |  archive of 1 file  |  b878ede96797cc35
+wargus/data/maps/skirmish/singleplayer/(4)tournament-forest.smp.gz > (4)tournament-forest.smp  |  231 bytes  |  smp  |  d2fd59ba89ccbd84
+wargus/data/maps/skirmish/singleplayer/(4)tournament-forest.sms.gz  |  49 KB  |  archive of 1 file  |  2ac9edd37729bb09
+wargus/data/maps/skirmish/singleplayer/(4)tournament-forest.sms.gz > (4)tournament-forest.sms  |  395 KB  |  sms  |  17d9b5f889357cf1
+wargus/data/maps/skirmish/singleplayer/(4)tournament-islands.bmp  |  48 KB  |  bmp  |  ef61f0f46f16e1fa
+wargus/data/maps/skirmish/singleplayer/(4)tournament-islands.smp.gz  |  163 bytes  |  archive of 1 file  |  62844aac668d8527
+wargus/data/maps/skirmish/singleplayer/(4)tournament-islands.smp.gz > (4)tournament-islands.smp  |  208 bytes  |  smp  |  800d1cf03b8b3761
+wargus/data/maps/skirmish/singleplayer/(4)tournament-islands.sms.gz  |  50 KB  |  archive of 1 file  |  9bace61557faaafe
+wargus/data/maps/skirmish/singleplayer/(4)tournament-islands.sms.gz > (4)tournament-islands.sms  |  389 KB  |  sms  |  993dc776ce49b1aa
+wargus/data/maps/skirmish/singleplayer/(4)what-can-you-do.bmp  |  48 KB  |  bmp  |  033b25978491bdbf
+wargus/data/maps/skirmish/singleplayer/(4)what-can-you-do.smp.gz  |  171 bytes  |  archive of 1 file  |  0dc2a1e8e97e15b4
+wargus/data/maps/skirmish/singleplayer/(4)what-can-you-do.smp.gz > (4)what-can-you-do.smp  |  224 bytes  |  smp  |  3631023d07c3edcc
+wargus/data/maps/skirmish/singleplayer/(4)what-can-you-do.sms.gz  |  59 KB  |  archive of 1 file  |  7ffee165744bbe5c
+wargus/data/maps/skirmish/singleplayer/(4)what-can-you-do.sms.gz > (4)what-can-you-do.sms  |  393 KB  |  sms  |  dd83ae8fca64c6c1
+wargus/data/maps/skirmish/singleplayer/(4)woody-islands.bmp  |  48 KB  |  bmp  |  96a6c9dda848a525
+wargus/data/maps/skirmish/singleplayer/(4)woody-islands.smp.gz  |  154 bytes  |  archive of 1 file  |  9fee16f4c764ff99
+wargus/data/maps/skirmish/singleplayer/(4)woody-islands.smp.gz > (4)woody-islands.smp  |  181 bytes  |  smp  |  71f97a66f889c4d2
+wargus/data/maps/skirmish/singleplayer/(4)woody-islands.sms.gz  |  57 KB  |  archive of 1 file  |  b79474b3b4c5d12c
+wargus/data/maps/skirmish/singleplayer/(4)woody-islands.sms.gz > (4)woody-islands.sms  |  389 KB  |  sms  |  7c2962ac4f5e8d3c
+wargus/data/maps/skirmish/singleplayer/(4)you-have-to-look-around.bmp  |  48 KB  |  bmp  |  1a71875456b66aa3
+wargus/data/maps/skirmish/singleplayer/(4)you-have-to-look-around.smp.gz  |  164 bytes  |  archive of 1 file  |  e14c73f82675dfa7
+wargus/data/maps/skirmish/singleplayer/(4)you-have-to-look-around.smp.gz > (4)you-have-to-look-around.smp  |  221 bytes  |  smp  |  65dbbcce5c0715e5
+wargus/data/maps/skirmish/singleplayer/(4)you-have-to-look-around.sms.gz  |  58 KB  |  archive of 1 file  |  df0c0cd2afb110ce
+wargus/data/maps/skirmish/singleplayer/(4)you-have-to-look-around.sms.gz > (4)you-have-to-look-around.sms  |  390 KB  |  sms  |  9fdcf0855b6ce941
+wargus/data/maps/skirmish/singleplayer/(5)diablospiral.pud.gz  |  11 KB  |  archive of 1 file  |  2e6d2bb29a40c911
+wargus/data/maps/skirmish/singleplayer/(5)diablospiral.pud.gz > (5)diablospiral.pud  |  70 KB  |  pud  |  3c02abe95f2635c7
+wargus/data/maps/skirmish/singleplayer/(5)many-ways-to-beat.bmp  |  48 KB  |  bmp  |  30f15da97af6b58d
+wargus/data/maps/skirmish/singleplayer/(5)many-ways-to-beat.smp.gz  |  163 bytes  |  archive of 1 file  |  7bba65eaed1a926b
+wargus/data/maps/skirmish/singleplayer/(5)many-ways-to-beat.smp.gz > (5)many-ways-to-beat.smp  |  219 bytes  |  smp  |  ddf2c4c2c948ffbe
+wargus/data/maps/skirmish/singleplayer/(5)many-ways-to-beat.sms.gz  |  59 KB  |  archive of 1 file  |  7abea8ad3ddd1f51
+wargus/data/maps/skirmish/singleplayer/(5)many-ways-to-beat.sms.gz > (5)many-ways-to-beat.sms  |  391 KB  |  sms  |  385190920558227b
+wargus/data/maps/skirmish/singleplayer/(5)speed-is-the-key.bmp  |  48 KB  |  bmp  |  36bcc7c783e30adb
+wargus/data/maps/skirmish/singleplayer/(5)speed-is-the-key.smp.gz  |  165 bytes  |  archive of 1 file  |  931d5e519eea7246
+wargus/data/maps/skirmish/singleplayer/(5)speed-is-the-key.smp.gz > (5)speed-is-the-key.smp  |  219 bytes  |  smp  |  f2821ec0281133d8
+wargus/data/maps/skirmish/singleplayer/(5)speed-is-the-key.sms.gz  |  58 KB  |  archive of 1 file  |  33c474095983851e
+wargus/data/maps/skirmish/singleplayer/(5)speed-is-the-key.sms.gz > (5)speed-is-the-key.sms  |  391 KB  |  sms  |  c69777660a904425
+wargus/data/maps/skirmish/singleplayer/(5)the-pentagon.bmp  |  48 KB  |  bmp  |  bcfe592786b15aa5
+wargus/data/maps/skirmish/singleplayer/(5)the-pentagon.smp.gz  |  162 bytes  |  archive of 1 file  |  9f0a354fe0bf6934
+wargus/data/maps/skirmish/singleplayer/(5)the-pentagon.smp.gz > (5)the-pentagon.smp  |  219 bytes  |  smp  |  7a5f1c0ae6d33878
+wargus/data/maps/skirmish/singleplayer/(5)the-pentagon.sms.gz  |  50 KB  |  archive of 1 file  |  3b3e4dbe85c06032
+wargus/data/maps/skirmish/singleplayer/(5)the-pentagon.sms.gz > (5)the-pentagon.sms  |  387 KB  |  sms  |  e78a422ae47b3e04
+wargus/data/maps/skirmish/singleplayer/(5)venedig.bmp  |  48 KB  |  bmp  |  25475fe7151cee8b
+wargus/data/maps/skirmish/singleplayer/(5)venedig.smp.gz  |  166 bytes  |  archive of 1 file  |  1e22a6277495cacc
+wargus/data/maps/skirmish/singleplayer/(5)venedig.smp.gz > (5)venedig.smp  |  219 bytes  |  smp  |  433cd354d7cb673c
+wargus/data/maps/skirmish/singleplayer/(5)venedig.sms.gz  |  59 KB  |  archive of 1 file  |  10b087e5be9a2f01
+wargus/data/maps/skirmish/singleplayer/(5)venedig.sms.gz > (5)venedig.sms  |  393 KB  |  sms  |  917d2dc03b39d2b7
+wargus/data/maps/skirmish/singleplayer/(6)all-against-the-floods.bmp  |  48 KB  |  bmp  |  aa69c72860b4dded
+wargus/data/maps/skirmish/singleplayer/(6)all-against-the-floods.smp.gz  |  164 bytes  |  archive of 1 file  |  8b5384e85287d79f
+wargus/data/maps/skirmish/singleplayer/(6)all-against-the-floods.smp.gz > (6)all-against-the-floods.smp  |  221 bytes  |  smp  |  956c4476c7957922
+wargus/data/maps/skirmish/singleplayer/(6)all-against-the-floods.sms.gz  |  56 KB  |  archive of 1 file  |  fa1e8eaa28345673
+wargus/data/maps/skirmish/singleplayer/(6)all-against-the-floods.sms.gz > (6)all-against-the-floods.sms  |  387 KB  |  sms  |  1e63624390c76d73
+wargus/data/maps/skirmish/singleplayer/(6)can-you-swim.bmp  |  48 KB  |  bmp  |  6a1f193337b7a8ca
+wargus/data/maps/skirmish/singleplayer/(6)can-you-swim.smp.gz  |  164 bytes  |  archive of 1 file  |  8b5384e85287d79f
+wargus/data/maps/skirmish/singleplayer/(6)can-you-swim.smp.gz > (6)can-you-swim.smp  |  221 bytes  |  smp  |  956c4476c7957922
+wargus/data/maps/skirmish/singleplayer/(6)can-you-swim.sms.gz  |  55 KB  |  archive of 1 file  |  b9d8a67ce711a1ce
+wargus/data/maps/skirmish/singleplayer/(6)can-you-swim.sms.gz > (6)can-you-swim.sms  |  389 KB  |  sms  |  e6046b8a643cec4e
+wargus/data/maps/skirmish/singleplayer/(6)different-ways.bmp  |  48 KB  |  bmp  |  c85df19ccccbe837
+wargus/data/maps/skirmish/singleplayer/(6)different-ways.smp.gz  |  160 bytes  |  archive of 1 file  |  e3ba599e37a723e7
+wargus/data/maps/skirmish/singleplayer/(6)different-ways.smp.gz > (6)different-ways.smp  |  212 bytes  |  smp  |  e989c7d8fd9f8459
+wargus/data/maps/skirmish/singleplayer/(6)different-ways.sms.gz  |  58 KB  |  archive of 1 file  |  acdbbc01ba726fa0
+wargus/data/maps/skirmish/singleplayer/(6)different-ways.sms.gz > (6)different-ways.sms  |  395 KB  |  sms  |  0f81a55a87c94d5a
+wargus/data/maps/skirmish/singleplayer/(7)many-frontiers.bmp  |  48 KB  |  bmp  |  73aae6f8e225e632
+wargus/data/maps/skirmish/singleplayer/(7)many-frontiers.smp.gz  |  154 bytes  |  archive of 1 file  |  01f0e1cda8936a41
+wargus/data/maps/skirmish/singleplayer/(7)many-frontiers.smp.gz > (7)many-frontiers.smp  |  214 bytes  |  smp  |  0fae920d063bcef7
+wargus/data/maps/skirmish/singleplayer/(7)many-frontiers.sms.gz  |  57 KB  |  archive of 1 file  |  09f43776b98e50bb
+wargus/data/maps/skirmish/singleplayer/(7)many-frontiers.sms.gz > (7)many-frontiers.sms  |  389 KB  |  sms  |  49207df9d4e4ceec
+wargus/data/maps/skirmish/singleplayer/(8)altar-in-the-middle.pud.gz  |  8 KB  |  archive of 1 file  |  e1a94c5afd3c0699
+wargus/data/maps/skirmish/singleplayer/(8)altar-in-the-middle.pud.gz > (8)altar-in-the-middle.pud  |  103 KB  |  pud  |  55a83c934966ad95
+wargus/data/maps/skirmish/singleplayer/(8)are-you-lucky.bmp  |  48 KB  |  bmp  |  ac42ecc778fb46c8
+wargus/data/maps/skirmish/singleplayer/(8)are-you-lucky.smp.gz  |  154 bytes  |  archive of 1 file  |  35e493371bdd730d
+wargus/data/maps/skirmish/singleplayer/(8)are-you-lucky.smp.gz > (8)are-you-lucky.smp  |  225 bytes  |  smp  |  506079bcae7d1bc5
+wargus/data/maps/skirmish/singleplayer/(8)are-you-lucky.sms.gz  |  57 KB  |  archive of 1 file  |  84e3babb95d10ce0
+wargus/data/maps/skirmish/singleplayer/(8)are-you-lucky.sms.gz > (8)are-you-lucky.sms  |  392 KB  |  sms  |  843e62451da0fc69
+wargus/data/maps/skirmish/singleplayer/(8)death-in-the-rocks.bmp  |  48 KB  |  bmp  |  6b62ffaa8f5c01e5
+wargus/data/maps/skirmish/singleplayer/(8)death-in-the-rocks.smp.gz  |  153 bytes  |  archive of 1 file  |  320e2a13f6d1049d
+wargus/data/maps/skirmish/singleplayer/(8)death-in-the-rocks.smp.gz > (8)death-in-the-rocks.smp  |  225 bytes  |  smp  |  c762efa889384c35
+wargus/data/maps/skirmish/singleplayer/(8)death-in-the-rocks.sms.gz  |  57 KB  |  archive of 1 file  |  74329ad2a68f7441
+wargus/data/maps/skirmish/singleplayer/(8)death-in-the-rocks.sms.gz > (8)death-in-the-rocks.sms  |  394 KB  |  sms  |  e9da0eef52446807
+wargus/data/maps/skirmish/singleplayer/(8)diabloarena.pud.gz  |  12 KB  |  archive of 1 file  |  25912dd43ca831e6
+wargus/data/maps/skirmish/singleplayer/(8)diabloarena.pud.gz > (8)diabloarena.pud  |  119 KB  |  pud  |  d2806015909df6cd
+wargus/data/maps/skirmish/singleplayer/(8)diablodarkwood.pud.gz  |  12 KB  |  archive of 1 file  |  47767d92f0df4817
+wargus/data/maps/skirmish/singleplayer/(8)diablodarkwood.pud.gz > (8)diablodarkwood.pud  |  103 KB  |  pud  |  49f42bf7fcefd666
+wargus/data/maps/skirmish/singleplayer/(8)diablomaze.pud.gz  |  65 KB  |  archive of 1 file  |  d55f60ae993522ee
+wargus/data/maps/skirmish/singleplayer/(8)diablomaze.pud.gz > (8)diablomaze.pud  |  455 KB  |  pud  |  9ac5635e897f245d
+wargus/data/maps/skirmish/singleplayer/(8)everywhere.bmp  |  48 KB  |  bmp  |  9cdce656e12b074c
+wargus/data/maps/skirmish/singleplayer/(8)fc-deathmatch-plain.pud.gz  |  9 KB  |  archive of 1 file  |  1b31d361f62d8ec5
+wargus/data/maps/skirmish/singleplayer/(8)fc-deathmatch-plain.pud.gz > (8)fc-deathmatch-plain.pud  |  103 KB  |  pud  |  e0919e1a210cde4b
+wargus/data/maps/skirmish/singleplayer/(8)fc-deathmatch-x.pud.gz  |  14 KB  |  archive of 1 file  |  54f8d4d35dd1c604
+wargus/data/maps/skirmish/singleplayer/(8)fc-deathmatch-x.pud.gz > (8)fc-deathmatch-x.pud  |  119 KB  |  pud  |  f9a95e676dfd4822
+wargus/data/maps/skirmish/singleplayer/(8)oil-is-the-key.bmp  |  48 KB  |  bmp  |  ee9f1d012a865cf2
+wargus/data/maps/skirmish/singleplayer/(8)oil-is-the-key.smp.gz  |  153 bytes  |  archive of 1 file  |  320e2a13f6d1049d
+wargus/data/maps/skirmish/singleplayer/(8)oil-is-the-key.smp.gz > (8)oil-is-the-key.smp  |  225 bytes  |  smp  |  c762efa889384c35
+wargus/data/maps/skirmish/singleplayer/(8)oil-is-the-key.sms.gz  |  53 KB  |  archive of 1 file  |  1226c0f5a6fbae99
+wargus/data/maps/skirmish/singleplayer/(8)oil-is-the-key.sms.gz > (8)oil-is-the-key.sms  |  387 KB  |  sms  |  c785a82915257d99
+wargus/data/maps/skirmish/singleplayer/(8)roads-to-the-coasts.bmp  |  48 KB  |  bmp  |  ffbd621767e5eee9
+wargus/data/maps/skirmish/singleplayer/(8)roads-to-the-coasts.smp.gz  |  153 bytes  |  archive of 1 file  |  320e2a13f6d1049d
+wargus/data/maps/skirmish/singleplayer/(8)roads-to-the-coasts.smp.gz > (8)roads-to-the-coasts.smp  |  225 bytes  |  smp  |  c762efa889384c35
+wargus/data/maps/skirmish/singleplayer/(8)roads-to-the-coasts.sms.gz  |  59 KB  |  archive of 1 file  |  9f49e027e96d2099
+wargus/data/maps/skirmish/singleplayer/(8)roads-to-the-coasts.sms.gz > (8)roads-to-the-coasts.sms  |  392 KB  |  sms  |  8198440338214c49
+wargus/data/maps/skirmish/singleplayer/(8)tournament-continent.bmp  |  48 KB  |  bmp  |  13a63a835b8d38bd
+wargus/data/maps/skirmish/singleplayer/(8)tournament-continent.smp.gz  |  153 bytes  |  archive of 1 file  |  320e2a13f6d1049d
+wargus/data/maps/skirmish/singleplayer/(8)tournament-continent.smp.gz > (8)tournament-continent.smp  |  225 bytes  |  smp  |  c762efa889384c35
+wargus/data/maps/skirmish/singleplayer/(8)tournament-continent.sms.gz  |  51 KB  |  archive of 1 file  |  9bde77eb392234e3
+wargus/data/maps/skirmish/singleplayer/(8)tournament-continent.sms.gz > (8)tournament-continent.sms  |  391 KB  |  sms  |  4f3937d1a8c57061
+wargus/data/maps/skirmish/singleplayer/(8)tournament-islands.bmp  |  48 KB  |  bmp  |  db2083d429cf4201
+wargus/data/maps/skirmish/singleplayer/(8)tournament-islands.smp.gz  |  153 bytes  |  archive of 1 file  |  320e2a13f6d1049d
+wargus/data/maps/skirmish/singleplayer/(8)tournament-islands.smp.gz > (8)tournament-islands.smp  |  225 bytes  |  smp  |  c762efa889384c35
+wargus/data/maps/skirmish/singleplayer/(8)tournament-islands.sms.gz  |  51 KB  |  archive of 1 file  |  c71037f8a9279199
+wargus/data/maps/skirmish/singleplayer/(8)tournament-islands.sms.gz > (8)tournament-islands.sms  |  390 KB  |  sms  |  6e80b07cbdbaa5f2
+wargus/data/scripts/ai/ai_redribbon_2015.lua  |  124 KB  |  lua  |  be5bc1a954ad78f3
+wargus/data/scripts/translate/cz_CZ.po  |  62 KB  |  po  |  3fe2703e45b814e3
+wargus/data/scripts/translate/de_DE.po  |  66 KB  |  po  |  85fcba85a2281d19
+wargus/data/scripts/translate/es_ES.po  |  63 KB  |  po  |  81d2add898dfc71b
+wargus/data/scripts/translate/fr_FR.po  |  64 KB  |  po  |  fee20da66aa2271a
+wargus/data/scripts/translate/it_IT.po  |  63 KB  |  po  |  9eb31539d8cfa06a
+wargus/data/scripts/translate/ru_RU.po  |  70 KB  |  po  |  f835254cb3c7d2cf
+wargus/data/scripts/translate/stratagus-cz.po  |  9 KB  |  po  |  5e8ead98616608a1
+wargus/data/scripts/translate/stratagus-de.po  |  10 KB  |  po  |  a1fd846a703280bd
+wargus/data/scripts/translate/stratagus-es.po  |  9 KB  |  po  |  d6c6b6cb524fcff0
+wargus/data/scripts/translate/stratagus-fr.po  |  9 KB  |  po  |  3068a22cd84fc6d5
+wargus/data/scripts/translate/stratagus-it.po  |  9 KB  |  po  |  5aa94cb6a1582a74
+wargus/data/scripts/translate/stratagus-ru.po  |  10 KB  |  po  |  cbc902abb5c4e54e
+wargus/data/ui/6x12_espruino.png  |  1 KB  |  png  |  89f859161e292c8e
+wargus/data/ui/black_title.png  |  3 KB  |  png  |  90a515e2a5791241
+wargus/data/ui/cross.png  |  1 KB  |  png  |  b360fdf8fe1f6b64
+wargus/data/ui/food.png  |  1023 bytes  |  png  |  6b3a6d4049dab26f
+wargus/data/ui/health.png  |  1 KB  |  png  |  6030ba32e7a7ab3e
+wargus/data/ui/health2.png  |  1020 bytes  |  png  |  47a787b4af103a1d
+wargus/data/ui/mana.png  |  1 KB  |  png  |  afe42e4693bc2b0c
+wargus/data/ui/mana2.png  |  1004 bytes  |  png  |  40028ca3b7aa1d0f
+wargus/data/ui/ore,stone,coal.png  |  1 KB  |  png  |  005a600e64804745
+wargus/data/ui/red_cross.png  |  2 KB  |  png  |  902b0f9cc38dd4f1
+wargus/data/ui/score.png  |  978 bytes  |  png  |  4cfbef2fcad865ca
+wargus/data/ui/workers.png  |  280 bytes  |  png  |  906d78a2e6f9d287
+wargus/libs.aarch64/libboost_filesystem.so.1.67.0  |  102 KB  |  program, aarch64  |  f606fe792dfb8c59
+wargus/libs.aarch64/libboost_iostreams.so.1.67.0  |  106 KB  |  program, aarch64  |  ec88b6ef206de5ae
+wargus/libs.aarch64/libboost_program_options.so.1.67.0  |  518 KB  |  program, aarch64  |  00a5d1004c969d74
+wargus/libs.aarch64/libfluidsynth.so.2  |  446 KB  |  program, aarch64  |  b73e010fecf9076b
+wargus/libs.aarch64/libinstpatch-1.0.so.2  |  755 KB  |  program, aarch64  |  4f9732032cf53c1a
+wargus/libs.aarch64/libjack.so.0  |  292 KB  |  program, aarch64  |  0aeaa48901523687
+wargus/libs.aarch64/liblua5.1.so.0  |  188 KB  |  program, aarch64  |  c494da88404fbd18
+wargus/libs.aarch64/libreadline.so.8  |  312 KB  |  program, aarch64  |  b033d0310cc8297d
+wargus/libs.arkos.aarch64/libSDL2_mixer-2.0.so.0  |  960 KB  |  program, aarch64  |  af05f842d1c33dad
+wargus/sgs  |  72.0 MB  |  program, aarch64  |  c095f7c88c0e95e4
+wargus/utils/ffmpeg  |  7.1 MB  |  program, aarch64  |  a545547edf4d2305
+wargus/wartool.aarch64  |  1.0 MB  |  program, aarch64  |  27e33ec5e0318a5b

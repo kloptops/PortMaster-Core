@@ -1,0 +1,29 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+ltris/gamedata.tar.gz  |  2.5 MB  |  archive of 26 files  |  6864298ab94b3d52
+ltris/gamedata.tar.gz > figures  |  5 KB  |  data  |  bf5a4c831db1931c
+ltris/gamedata.tar.gz > themes/Standard/wallpaper1.jpg  |  334 KB  |  jpg  |  9c2ce9ff2bf01797
+ltris/gamedata.tar.gz > themes/Standard/wallpaper0.jpg  |  105 KB  |  jpg  |  2572fd02f5fb0f2d
+ltris/gamedata.tar.gz > themes/Standard/f_normal.otf  |  224 KB  |  otf  |  6b096b47206d8f78
+ltris/gamedata.tar.gz > themes/Standard/cursor.png  |  15 KB  |  png  |  ffa923c209333156
+ltris/gamedata.tar.gz > themes/Standard/s_tetris.wav  |  18 KB  |  wav  |  e2e7a86a7068eb18
+ltris/gamedata.tar.gz > themes/Standard/s_menuclick.wav  |  3 KB  |  wav  |  fd295372e36ae78c
+ltris/gamedata.tar.gz > themes/Standard/s_shift.wav  |  3 KB  |  wav  |  275f91d69081d0e3
+ltris/gamedata.tar.gz > themes/Standard/s_nextlevel.wav  |  16 KB  |  wav  |  29457fadc17a0986
+ltris/gamedata.tar.gz > themes/Standard/wallpaper2.jpg  |  114 KB  |  jpg  |  f581b8438dfc90ba
+ltris/gamedata.tar.gz > themes/Standard/wallpaper5.jpg  |  105 KB  |  jpg  |  9ac962243a4c2103
+ltris/gamedata.tar.gz > themes/Standard/SIL-OFL.txt  |  4 KB  |  txt  |  d73f22c5f15342b5
+ltris/gamedata.tar.gz > themes/Standard/wallpaper7.jpg  |  96 KB  |  jpg  |  0bc09e39fa952aaa
+ltris/gamedata.tar.gz > themes/Standard/s_menumotion.wav  |  3 KB  |  wav  |  275f91d69081d0e3
+ltris/gamedata.tar.gz > themes/Standard/wallpaper3.jpg  |  248 KB  |  jpg  |  69941fee9a0d31ce
+ltris/gamedata.tar.gz > themes/Standard/wallpaper9.jpg  |  93 KB  |  jpg  |  fdbbcbbb88caba18
+ltris/gamedata.tar.gz > themes/Standard/s_insert.wav  |  666 bytes  |  wav  |  cd03acaf5bb3c1d6
+ltris/gamedata.tar.gz > themes/Standard/f_bold.otf  |  230 KB  |  otf  |  9b8bd174f9741333
+ltris/gamedata.tar.gz > themes/Standard/theme.ini  |  14 bytes  |  ini  |  1db39c618f4aa83d
+ltris/gamedata.tar.gz > themes/Standard/blocks.png  |  33 KB  |  png  |  7d9fa14dc8bef3bb
+ltris/gamedata.tar.gz > themes/Standard/s_explosion.wav  |  44 KB  |  wav  |  731693f63f91d463
+ltris/gamedata.tar.gz > themes/Standard/CREDITS  |  269 bytes  |  data  |  84d3b6d876c0fce7
+ltris/gamedata.tar.gz > themes/Standard/wallpaper4.jpg  |  141 KB  |  jpg  |  906f9f0aa64cab7c
+ltris/gamedata.tar.gz > themes/Standard/wallpaper6.jpg  |  227 KB  |  jpg  |  94300b702db2f12d
+ltris/gamedata.tar.gz > themes/Standard/wallpaper8.jpg  |  303 KB  |  jpg  |  4007ece91fe0fb8b
+ltris/gamedata.tar.gz > themes/Standard/menu.png  |  530 KB  |  png  |  ba4f2793988aedd4
+ltris/ltris2.aarch64  |  234 KB  |  program, aarch64  |  ed11e3eab2b03477

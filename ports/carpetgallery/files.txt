@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+carpetgallery/carpetgallery.pck  |  27.8 MB  |  pck  |  f84dc20253241483
+carpetgallery/patch.xdelta3  |  29 KB  |  xdelta3  |  d09240b384dd1b8d

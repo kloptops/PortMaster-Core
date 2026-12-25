@@ -1,0 +1,26 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+catacomb/CTLPANEL.BAK  |  46 bytes  |  bak  |  252057dfd70c41a3
+catacomb/CTLPANEL.CA2  |  46 bytes  |  ca2  |  252057dfd70c41a3
+catacomb/SCORES.CA2  |  50 bytes  |  ca2  |  899ef24d6014ab61
+catacomb/catacomb.aarch64  |  254 KB  |  program, aarch64  |  dd7a43a9fbb8847f
+catacomb/catacomb.x86_64  |  341 KB  |  program, x86_64  |  73552a47062ce643
+catacomb/catacombsdl-sauce.7z  |  46 KB  |  archive of 19 files  |  1d88e7a0badebeec
+catacomb/catacombsdl-sauce.7z > CMake/FindSDL2.cmake  |  7 KB  |  cmake  |  d97b2f6859f2aa81
+catacomb/catacombsdl-sauce.7z > CMakeLists.txt  |  810 bytes  |  txt  |  b32d3420a13b3a56
+catacomb/catacombsdl-sauce.7z > COPYING  |  18 KB  |  data  |  8177f97513213526
+catacomb/catacombsdl-sauce.7z > README.md  |  997 bytes  |  md  |  17b9e3162f6ba6e0
+catacomb/catacombsdl-sauce.7z > cat_play.c  |  31 KB  |  c  |  cd0b7ded22951f65
+catacomb/catacombsdl-sauce.7z > catacomb.c  |  27 KB  |  c  |  4f802148fa9100fb
+catacomb/catacombsdl-sauce.7z > catacomb.h  |  3 KB  |  h  |  0e96e603ceaeb39b
+catacomb/catacombsdl-sauce.7z > catasm.c  |  6 KB  |  c  |  eae7eaab4c03e389
+catacomb/catacombsdl-sauce.7z > catdefs.h  |  4 KB  |  h  |  a88f001a1a405e27
+catacomb/catacombsdl-sauce.7z > cated.c  |  9 KB  |  c  |  220ccc0f0f2e6925
+catacomb/catacombsdl-sauce.7z > cpanel.c  |  15 KB  |  c  |  98ae09e0b8c7c51c
+catacomb/catacombsdl-sauce.7z > ngrabca2.h  |  1 KB  |  h  |  6e87c02947356784
+catacomb/catacombsdl-sauce.7z > objects.c  |  9 KB  |  c  |  1db176dbd07de88a
+catacomb/catacombsdl-sauce.7z > oldcat.c  |  28 KB  |  c  |  e36179dc733b7bd4
+catacomb/catacombsdl-sauce.7z > pcrlib.h  |  8 KB  |  h  |  9f9253bd6ecefde2
+catacomb/catacombsdl-sauce.7z > pcrlib_a.c  |  15 KB  |  c  |  8b623eb07f457892
+catacomb/catacombsdl-sauce.7z > pcrlib_c.c  |  33 KB  |  c  |  64829ae4efec6d2a
+catacomb/catacombsdl-sauce.7z > rleasm.c  |  1 KB  |  c  |  a32a2e6751a40219
+catacomb/catacombsdl-sauce.7z > sounds.h  |  1 KB  |  h  |  554f685f5f268d6e

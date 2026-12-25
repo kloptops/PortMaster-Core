@@ -1,0 +1,48 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+monochromeworlds/gamedata.tar.gz  |  741 KB  |  archive of 40 files  |  8370d4d2a6fd2162
+monochromeworlds/gamedata.tar.gz > gfx/Background.tga  |  151 KB  |  tga  |  dc1d6a820fdbad47
+monochromeworlds/gamedata.tar.gz > gfx/Blocks.tga  |  11 KB  |  tga  |  4d40a07e3cee1ded
+monochromeworlds/gamedata.tar.gz > gfx/Check.tga  |  2 KB  |  tga  |  591fd943642e2789
+monochromeworlds/gamedata.tar.gz > gfx/Credits.tga  |  11 KB  |  tga  |  997daf3fa111da00
+monochromeworlds/gamedata.tar.gz > gfx/Focus.tga  |  31 KB  |  tga  |  1c2c848f4f78161b
+monochromeworlds/gamedata.tar.gz > gfx/Font.tga  |  27 KB  |  tga  |  fab6aaa653bc2fa0
+monochromeworlds/gamedata.tar.gz > gfx/Goal.tga  |  3 KB  |  tga  |  35a21102a182064f
+monochromeworlds/gamedata.tar.gz > gfx/Guy.tga  |  5 KB  |  tga  |  1d2d08c1ce71cec1
+monochromeworlds/gamedata.tar.gz > gfx/Icon.tga  |  2 KB  |  tga  |  83e4ebe542d74b60
+monochromeworlds/gamedata.tar.gz > gfx/Stage.tga  |  4 KB  |  tga  |  62c49d605b9b9d90
+monochromeworlds/gamedata.tar.gz > gfx/StageClear.tga  |  6 KB  |  tga  |  4dc1fc9b1d68684a
+monochromeworlds/gamedata.tar.gz > gfx/StageMenu.tga  |  22 KB  |  tga  |  4840eafba4bc3cee
+monochromeworlds/gamedata.tar.gz > gfx/StageSelect.tga  |  5 KB  |  tga  |  243f7adf6985bf5c
+monochromeworlds/gamedata.tar.gz > gfx/TipFont.tga  |  12 KB  |  tga  |  91657950f7a13a75
+monochromeworlds/gamedata.tar.gz > gfx/Title.tga  |  13 KB  |  tga  |  1e382d31b37d478d
+monochromeworlds/gamedata.tar.gz > gfx/logo.tga  |  10 KB  |  tga  |  b956bb17c44af086
+monochromeworlds/gamedata.tar.gz > music/bgm.ogg  |  623 KB  |  ogg  |  732f6b6fc7f40e16
+monochromeworlds/gamedata.tar.gz > sfx/block.ogg  |  8 KB  |  ogg  |  5fe8846f57d77cea
+monochromeworlds/gamedata.tar.gz > sfx/select.ogg  |  11 KB  |  ogg  |  aee9b7af9350dd99
+monochromeworlds/gamedata.tar.gz > sfx/world.ogg  |  16 KB  |  ogg  |  c4bfd114a4c153cb
+monochromeworlds/gamedata.tar.gz > stages/stage1.mws  |  278 bytes  |  mws  |  f01c1ff4428cb607
+monochromeworlds/gamedata.tar.gz > stages/stage10.mws  |  402 bytes  |  mws  |  2e28cad3297c7df6
+monochromeworlds/gamedata.tar.gz > stages/stage11.mws  |  414 bytes  |  mws  |  e04b2be1fd70d837
+monochromeworlds/gamedata.tar.gz > stages/stage12.mws  |  164 bytes  |  mws  |  40e7a0e1e3b74a91
+monochromeworlds/gamedata.tar.gz > stages/stage13.mws  |  179 bytes  |  mws  |  22aeabef178125a7
+monochromeworlds/gamedata.tar.gz > stages/stage14.mws  |  238 bytes  |  mws  |  814ee529d4d09cbf
+monochromeworlds/gamedata.tar.gz > stages/stage15.mws  |  181 bytes  |  mws  |  97bcf8db015aa42c
+monochromeworlds/gamedata.tar.gz > stages/stage16.mws  |  248 bytes  |  mws  |  ffb2d8f01649ce9a
+monochromeworlds/gamedata.tar.gz > stages/stage17.mws  |  428 bytes  |  mws  |  96ea8295f8acad65
+monochromeworlds/gamedata.tar.gz > stages/stage18.mws  |  306 bytes  |  mws  |  5cf3de02fdbdbd5e
+monochromeworlds/gamedata.tar.gz > stages/stage19.mws  |  592 bytes  |  mws  |  23e16a8375a817ef
+monochromeworlds/gamedata.tar.gz > stages/stage2.mws  |  161 bytes  |  mws  |  6d860436d3267074
+monochromeworlds/gamedata.tar.gz > stages/stage20.mws  |  464 bytes  |  mws  |  9f55435bead24cf3
+monochromeworlds/gamedata.tar.gz > stages/stage3.mws  |  115 bytes  |  mws  |  ed98065f03eb374c
+monochromeworlds/gamedata.tar.gz > stages/stage4.mws  |  262 bytes  |  mws  |  b596636899d10e83
+monochromeworlds/gamedata.tar.gz > stages/stage5.mws  |  206 bytes  |  mws  |  e40096ad17c9c155
+monochromeworlds/gamedata.tar.gz > stages/stage6.mws  |  298 bytes  |  mws  |  7e7af8d7cb3c7257
+monochromeworlds/gamedata.tar.gz > stages/stage7.mws  |  258 bytes  |  mws  |  a5ab4fad627ee544
+monochromeworlds/gamedata.tar.gz > stages/stage8.mws  |  240 bytes  |  mws  |  32070b7cab474243
+monochromeworlds/gamedata.tar.gz > stages/stage9.mws  |  306 bytes  |  mws  |  77f5012344608bfe
+monochromeworlds/libs.aarch64/libSDL-1.2.so.0  |  231 KB  |  program, aarch64  |  b20a3606c5240654
+monochromeworlds/libs.aarch64/libSDL_mixer-1.2.so.0  |  66 KB  |  program, aarch64  |  6c1092585fb60308
+monochromeworlds/libs.aarch64/libogg.so.0  |  30 KB  |  program, aarch64  |  9fd67c9e20376f87
+monochromeworlds/libs.aarch64/libvorbis.so.0  |  162 KB  |  program, aarch64  |  30b2626064d1c8ad
+monochromeworlds/libs.aarch64/libvorbisfile.so.3  |  34 KB  |  program, aarch64  |  308608cfc71dee5b
+monochromeworlds/monochromeworlds.aarch64  |  398 KB  |  program, aarch64  |  28f28228694400b4

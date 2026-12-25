@@ -1,0 +1,9 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+saprophyte/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+saprophyte/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+saprophyte/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+saprophyte/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+saprophyte/saprophyte.port  |  9.7 MB  |  archive of 3 files  |  d1781979d1e4a87e
+saprophyte/saprophyte.port > lib/arm64-v8a/libc++_shared.so  |  1003 KB  |  program, aarch64  |  28e7a3a306d7fc22
+saprophyte/saprophyte.port > lib/arm64-v8a/libyoyo.so  |  5.8 MB  |  program, aarch64  |  a9e86e97f8f3723c
+saprophyte/saprophyte.port > assets/game.droid  |  2.9 MB  |  droid  |  78a7457f1d940d26

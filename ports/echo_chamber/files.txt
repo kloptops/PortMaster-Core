@@ -1,0 +1,2 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+echo_chamber/echo_chamberx.pck  |  12.5 MB  |  pck  |  acf4aa478f282836

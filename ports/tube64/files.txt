@@ -1,0 +1,35 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+tube64/.gitignore  |  234 bytes  |  data  |  0fa79f212d8ecaa1
+tube64/DATA/3DFACES.DAT  |  10 KB  |  dat  |  f9f39dd9b261e344
+tube64/DATA/3DOBS.DAT  |  800 bytes  |  dat  |  a01bffc23d4f6a83
+tube64/DATA/3DPOINTS.DAT  |  10 KB  |  dat  |  3eed344fac3ee07a
+tube64/DATA/3DS.BAK  |  2 KB  |  bak  |  1b6a77d788dcdccf
+tube64/DATA/BLOCKS.DAT  |  128 KB  |  dat  |  0df03c5b3a5c09b7
+tube64/DATA/GLASS.DAT  |  64 KB  |  dat  |  138ed81c146a3635
+tube64/DATA/HISCORE.DAT  |  832 bytes  |  dat  |  8b4b7560978805f8
+tube64/DATA/JONTY.ASC  |  1 KB  |  asc  |  24206d41f315ac4a
+tube64/DATA/LEV00000.DAT  |  65 KB  |  dat  |  3428d7836f81cb89
+tube64/DATA/LEV00001.DAT  |  65 KB  |  dat  |  24ce0c97a90ce324
+tube64/DATA/LEV00002.DAT  |  65 KB  |  dat  |  2f36690c0650fb61
+tube64/DATA/LEV00003.DAT  |  65 KB  |  dat  |  204092946f26d1e2
+tube64/DATA/LOGO.DAT  |  16 KB  |  dat  |  cfde3d0542cad0fd
+tube64/DATA/LOGO.TAB  |  138 bytes  |  tab  |  6b23ab5e044b7a69
+tube64/DATA/PAL.PAL  |  768 bytes  |  pal  |  3cd7611d86e23806
+tube64/DATA/TABLES.DAT  |  80 KB  |  dat  |  a696038c1aeffbb5
+tube64/DATA/TEX00.DAT  |  64 KB  |  dat  |  9b6db26e73a489e4
+tube64/DATA/TEX01.DAT  |  64 KB  |  dat  |  b6e0c4f3c5ef966a
+tube64/DATA/TUNNEL.DAT  |  128 KB  |  dat  |  a27154f0b990392b
+tube64/DSEG3.bin  |  610 KB  |  bin  |  25118a6c7be9b998
+tube64/DSEG4.bin  |  1 KB  |  bin  |  095862c2d5b0df0a
+tube64/SDL2.dll  |  1.5 MB  |  Windows program  |  347a07643cc6c70a
+tube64/SOUND/DRUM.BNK  |  5 KB  |  bnk  |  c6372e4d594cf39c
+tube64/SOUND/HMIDET.386  |  85 KB  |  386  |  437e3365d9039955
+tube64/SOUND/HMIDRV.386  |  255 KB  |  386  |  3380b0be0ea3c0e0
+tube64/SOUND/HMIMDRV.386  |  113 KB  |  386  |  35ba329d3eecd903
+tube64/SOUND/INST.BNK  |  5 KB  |  bnk  |  bd7771e09a0fd0f7
+tube64/SOUND/MUSICF-0.DAT  |  71 KB  |  dat  |  416b10067f4441dd
+tube64/SOUND/MUSICF-0.TAB  |  96 bytes  |  tab  |  7e238ad2682ebf95
+tube64/SOUND/S822-0.DAT  |  427 KB  |  dat  |  bae4e92a5fc74f0d
+tube64/SOUND/S822-0.TAB  |  512 bytes  |  tab  |  24c7dee08f92387a
+tube64/tube64  |  187 KB  |  program, aarch64  |  7c36b4bbc75af63b
+tube64/tube64.exe  |  392 KB  |  Windows program  |  d4254fc9eddcd1da

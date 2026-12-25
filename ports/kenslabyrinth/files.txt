@@ -1,0 +1,103 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+kenslabyrinth/Lab3D-SDL-3.0.1-Added_Keys_src.7z  |  106 KB  |  archive of 24 files  |  041ece34f4e21c0c
+kenslabyrinth/Lab3D-SDL-3.0.1-Added_Keys_src.7z > Makefile  |  587 bytes  |  data  |  f86771ea519cf36c
+kenslabyrinth/Lab3D-SDL-3.0.1-Added_Keys_src.7z > adlibemu.c  |  17 KB  |  c  |  9c282215d24b193f
+kenslabyrinth/Lab3D-SDL-3.0.1-Added_Keys_src.7z > adlibemu.h  |  246 bytes  |  h  |  3b8fcdc7fbd88092
+kenslabyrinth/Lab3D-SDL-3.0.1-Added_Keys_src.7z > comments.txt  |  27 KB  |  txt  |  22cb0e5fa3b52a15
+kenslabyrinth/Lab3D-SDL-3.0.1-Added_Keys_src.7z > faq.txt  |  2 KB  |  txt  |  bb4f0d8001cd8423
+kenslabyrinth/Lab3D-SDL-3.0.1-Added_Keys_src.7z > graphx.c  |  2 KB  |  c  |  c5ab452a9add813f
+kenslabyrinth/Lab3D-SDL-3.0.1-Added_Keys_src.7z > helpme.doc  |  11 KB  |  doc  |  8e8b5f5deee7a857
+kenslabyrinth/Lab3D-SDL-3.0.1-Added_Keys_src.7z > hints.txt  |  44 KB  |  txt  |  7451c1bb0aa8a35b
+kenslabyrinth/Lab3D-SDL-3.0.1-Added_Keys_src.7z > init.c  |  9 KB  |  c  |  1b98c7b60548272f
+kenslabyrinth/Lab3D-SDL-3.0.1-Added_Keys_src.7z > install.txt  |  3 KB  |  txt  |  8dc4d3247df625d3
+kenslabyrinth/Lab3D-SDL-3.0.1-Added_Keys_src.7z > ken.bmp  |  1 KB  |  bmp  |  b340c90a0818528d
+kenslabyrinth/Lab3D-SDL-3.0.1-Added_Keys_src.7z > ken.ico  |  24 KB  |  ico  |  26699945e49085a4
+kenslabyrinth/Lab3D-SDL-3.0.1-Added_Keys_src.7z > ken.rc  |  61 bytes  |  rc  |  0ad4b1c246da4a7b
+kenslabyrinth/Lab3D-SDL-3.0.1-Added_Keys_src.7z > ksmmidi.txt  |  598 bytes  |  txt  |  448c200f24b6603b
+kenslabyrinth/Lab3D-SDL-3.0.1-Added_Keys_src.7z > lab3d.c  |  83 KB  |  c  |  f7b1d61dac47bc0a
+kenslabyrinth/Lab3D-SDL-3.0.1-Added_Keys_src.7z > lab3d.h  |  21 KB  |  h  |  462363db1f879f7f
+kenslabyrinth/Lab3D-SDL-3.0.1-Added_Keys_src.7z > oldlab3d.c  |  78 KB  |  c  |  c3771f0abb8976d5
+kenslabyrinth/Lab3D-SDL-3.0.1-Added_Keys_src.7z > opengl.c  |  42 KB  |  c  |  ceceb804369f4228
+kenslabyrinth/Lab3D-SDL-3.0.1-Added_Keys_src.7z > readme.txt  |  10 KB  |  txt  |  6f3a9deffeee0697
+kenslabyrinth/Lab3D-SDL-3.0.1-Added_Keys_src.7z > run.txt  |  6 KB  |  txt  |  02d8e4fd80c36fd6
+kenslabyrinth/Lab3D-SDL-3.0.1-Added_Keys_src.7z > setup.c  |  25 KB  |  c  |  152aa03caac34c77
+kenslabyrinth/Lab3D-SDL-3.0.1-Added_Keys_src.7z > software.c  |  28 KB  |  c  |  f29c4b775ed01cbd
+kenslabyrinth/Lab3D-SDL-3.0.1-Added_Keys_src.7z > sparky.ico  |  2 KB  |  ico  |  5d2530e95033e9b8
+kenslabyrinth/Lab3D-SDL-3.0.1-Added_Keys_src.7z > subs.c  |  135 KB  |  c  |  91ce94734600722c
+kenslabyrinth/boards.kzp  |  54 KB  |  kzp  |  4cf55fc511b52ac0
+kenslabyrinth/helpme.doc  |  11 KB  |  doc  |  8e8b5f5deee7a857
+kenslabyrinth/hints.txt  |  44 KB  |  txt  |  7451c1bb0aa8a35b
+kenslabyrinth/insts.dat  |  8 KB  |  dat  |  5aa606bbaede7b24
+kenslabyrinth/ken.aarch64  |  860 KB  |  program, aarch64  |  40068dfd52fe70bf
+kenslabyrinth/ken.armhf  |  621 KB  |  program, armhf  |  f116e8f44780b242
+kenslabyrinth/ken.bmp  |  1 KB  |  bmp  |  b340c90a0818528d
+kenslabyrinth/ken.ico  |  24 KB  |  ico  |  26699945e49085a4
+kenslabyrinth/ken.x86_64  |  825 KB  |  program, x86_64  |  1b7c9955d4f79476
+kenslabyrinth/lab3d.kzp  |  104 KB  |  kzp  |  c42bdfc754eea7ae
+kenslabyrinth/libs.aarch64/libFLAC.so.8  |  202 KB  |  program, aarch64  |  fb84a504580e16a6
+kenslabyrinth/libs.aarch64/libSDL-1.2.so  |  218 KB  |  program, aarch64  |  509c518c8e04d837
+kenslabyrinth/libs.aarch64/libSDL-1.2.so.0  |  218 KB  |  program, aarch64  |  509c518c8e04d837
+kenslabyrinth/libs.aarch64/libSDL-1.2.so.1.2.68  |  218 KB  |  program, aarch64  |  509c518c8e04d837
+kenslabyrinth/libs.aarch64/libasound.so.2  |  998 KB  |  program, aarch64  |  c6ab45741c13144e
+kenslabyrinth/libs.aarch64/libasyncns.so.0  |  22 KB  |  program, aarch64  |  87ea0755fb0c6e57
+kenslabyrinth/libs.aarch64/libgcrypt.so.20  |  751 KB  |  program, aarch64  |  fecd996e7f612344
+kenslabyrinth/libs.aarch64/liblz4.so.1  |  110 KB  |  program, aarch64  |  3b15cb091af2e24f
+kenslabyrinth/libs.aarch64/liblzma.so.5  |  142 KB  |  program, aarch64  |  310e963b9e7a0d66
+kenslabyrinth/libs.aarch64/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+kenslabyrinth/libs.aarch64/libsndfile.so.1  |  464 KB  |  program, aarch64  |  f55589b37f9bec25
+kenslabyrinth/libs.aarch64/libtinfo.so.6  |  183 KB  |  program, aarch64  |  c1ed32420c8c7c72
+kenslabyrinth/libs.aarch64/libvorbis.so.0  |  162 KB  |  program, aarch64  |  dfef336d30bfa1db
+kenslabyrinth/libs.aarch64/libxcb.so.1  |  150 KB  |  program, aarch64  |  aa47e6d5cf39fac5
+kenslabyrinth/libs.aarch64/libz.so.1  |  102 KB  |  program, aarch64  |  981be324472bdf35
+kenslabyrinth/libs.armhf/libFLAC.so.8  |  209 KB  |  program, armhf  |  382c8f443552542c
+kenslabyrinth/libs.armhf/libasound.so.2  |  626 KB  |  program, armhf  |  547dfdc55aeb012d
+kenslabyrinth/libs.armhf/libasyncns.so.0  |  17 KB  |  program, armhf  |  7c2a460047cd158f
+kenslabyrinth/libs.armhf/libgcrypt.so.20  |  649 KB  |  program, armhf  |  ac6045228fe8188b
+kenslabyrinth/libs.armhf/liblz4.so.1  |  82 KB  |  program, armhf  |  8772b3184269b42b
+kenslabyrinth/libs.armhf/liblzma.so.5  |  102 KB  |  program, armhf  |  501b88ca7409e93a
+kenslabyrinth/libs.armhf/libogg.so.0  |  17 KB  |  program, armhf  |  dc51cd78b712ec64
+kenslabyrinth/libs.armhf/libsndfile.so.1  |  331 KB  |  program, armhf  |  4fc6ccd33db993fd
+kenslabyrinth/libs.armhf/libtinfo.so.6  |  114 KB  |  program, armhf  |  a494b68d33bd69b7
+kenslabyrinth/libs.armhf/libxcb.so.1  |  94 KB  |  program, armhf  |  24b597b8f1fa87ce
+kenslabyrinth/libs.armhf/libz.so.1  |  74 KB  |  program, armhf  |  47a978bdaf604e2d
+kenslabyrinth/libs.x86_64/libFLAC.so.8  |  234 KB  |  program, x86_64  |  7f350d720a6ae1e0
+kenslabyrinth/libs.x86_64/libSDL-1.2.so  |  225 KB  |  program, x86_64  |  a083b9a9b1025240
+kenslabyrinth/libs.x86_64/libSDL-1.2.so.0  |  225 KB  |  program, x86_64  |  a083b9a9b1025240
+kenslabyrinth/libs.x86_64/libSDL-1.2.so.1.2.64  |  225 KB  |  program, x86_64  |  a083b9a9b1025240
+kenslabyrinth/libs.x86_64/libSDL_image-1.2.so.0  |  62 KB  |  program, x86_64  |  d340f6baf3bd4d3a
+kenslabyrinth/libs.x86_64/libSDL_mixer-1.2.so.0  |  186 KB  |  program, x86_64  |  40b4d2dc31725dd3
+kenslabyrinth/libs.x86_64/libdb-5.3.so  |  1.7 MB  |  program, x86_64  |  659c3fb811bb0384
+kenslabyrinth/libs.x86_64/libdeflate.so.0  |  138 KB  |  program, x86_64  |  dce39e00c986632f
+kenslabyrinth/libs.x86_64/libffi.so.8  |  47 KB  |  program, x86_64  |  247da4d5d34a91ca
+kenslabyrinth/libs.x86_64/libfluidsynth.so.3  |  538 KB  |  program, x86_64  |  6ef97148241a3c52
+kenslabyrinth/libs.x86_64/libgcrypt.so.20  |  1.2 MB  |  program, x86_64  |  7ff6ae38b83fd19b
+kenslabyrinth/libs.x86_64/libgobject-2.0.so.0  |  378 KB  |  program, x86_64  |  9f2fc8de04012042
+kenslabyrinth/libs.x86_64/libinstpatch-1.0.so.2  |  747 KB  |  program, x86_64  |  a34c2adfcaf7f009
+kenslabyrinth/libs.x86_64/libjack.so.0  |  95 KB  |  program, x86_64  |  966aaa5d51ae905e
+kenslabyrinth/libs.x86_64/libjbig.so.0  |  65 KB  |  program, x86_64  |  32ed19ff3065742c
+kenslabyrinth/libs.x86_64/libjpeg.so.8  |  511 KB  |  program, x86_64  |  2cfbcf67051b3efd
+kenslabyrinth/libs.x86_64/liblz4.so.1  |  122 KB  |  program, x86_64  |  65f47a3dc2cec5f9
+kenslabyrinth/libs.x86_64/liblzma.so.5  |  166 KB  |  program, x86_64  |  493cb401ab4aa3bb
+kenslabyrinth/libs.x86_64/libmad.so.0  |  134 KB  |  program, x86_64  |  070a9850f392d344
+kenslabyrinth/libs.x86_64/libmikmod.so.3  |  271 KB  |  program, x86_64  |  798144e964a49617
+kenslabyrinth/libs.x86_64/libogg.so.0  |  38 KB  |  program, x86_64  |  a499308d738035e8
+kenslabyrinth/libs.x86_64/libpng16.so.16  |  230 KB  |  program, x86_64  |  210ba03c7855715a
+kenslabyrinth/libs.x86_64/libreadline.so.8  |  328 KB  |  program, x86_64  |  57419e3b17763924
+kenslabyrinth/libs.x86_64/libsndfile.so.1  |  497 KB  |  program, x86_64  |  b0e914da223fb7be
+kenslabyrinth/libs.x86_64/libtiff.so.5  |  534 KB  |  program, x86_64  |  4f732bf2dc9a35a8
+kenslabyrinth/libs.x86_64/libtinfo.so.6  |  195 KB  |  program, x86_64  |  1594d475b771bf8c
+kenslabyrinth/libs.x86_64/libwebp.so.7  |  423 KB  |  program, x86_64  |  2cff2529eb932c3b
+kenslabyrinth/libs.x86_64/libxcb.so.1  |  163 KB  |  program, x86_64  |  aabc489094abd96c
+kenslabyrinth/libs.x86_64/libz.so.1  |  106 KB  |  program, x86_64  |  64c206f0146cc58b
+kenslabyrinth/libs.x86_64/libzstd.so.1  |  822 KB  |  program, x86_64  |  5df4f4df42d76270
+kenslabyrinth/readme.txt  |  10 KB  |  txt  |  6f3a9deffeee0697
+kenslabyrinth/savgame4.dat  |  9 KB  |  dat  |  279409cbb8b4a444
+kenslabyrinth/savgame5.dat  |  9 KB  |  dat  |  667cc46206963f88
+kenslabyrinth/savgame6.dat  |  9 KB  |  dat  |  80a28f9c053b8678
+kenslabyrinth/savgame7.dat  |  11 KB  |  dat  |  741f5ae211309aa7
+kenslabyrinth/songs.kzp  |  102 KB  |  kzp  |  92e7c69baee46899
+kenslabyrinth/sounds.kzp  |  287 KB  |  kzp  |  f371359c8a325ec9
+kenslabyrinth/sparky.ico  |  2 KB  |  ico  |  5d2530e95033e9b8
+kenslabyrinth/story.kzp  |  21 KB  |  kzp  |  3d437db09c2dfd6d
+kenslabyrinth/tables.dat  |  13 KB  |  dat  |  0627fdf1cfce4173
+kenslabyrinth/walls.kzp  |  365 KB  |  kzp  |  7643f5f26ed9906f

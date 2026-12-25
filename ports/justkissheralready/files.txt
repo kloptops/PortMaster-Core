@@ -1,0 +1,12 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+justkissheralready/Licenses/LicenseforReadytoRun.PNG  |  107 KB  |  png  |  bc0280a7a4658473
+justkissheralready/game/cache/bytecode-39.rpyb  |  541 KB  |  rpyb  |  5cb9b3232489a847
+justkissheralready/game/cache/py3analysis.rpyb  |  84 KB  |  rpyb  |  09f2d71de733a67d
+justkissheralready/game/cache/screens.rpyb  |  137 KB  |  rpyb  |  378c2f79b1f8bf71
+justkissheralready/game/images.rpa  |  18.4 MB  |  rpa  |  b1613d98e60ba545
+justkissheralready/game/scripts.rpa  |  63.9 MB  |  rpa  |  9be223be96d56f94
+justkissheralready/game/sound.rpa  |  5.1 MB  |  rpa  |  9a154bd9d7f86c4e
+justkissheralready/game/tl/None/common.rpym  |  35 KB  |  rpym  |  02b4c92a01331af6
+justkissheralready/game/tl/None/common.rpymc  |  29 KB  |  rpymc  |  e283c768703a242e
+justkissheralready/gl4es/libEGL.so.1  |  37 KB  |  program, aarch64  |  73cefe4d472c3aea
+justkissheralready/gl4es/libGL.so.1  |  2.2 MB  |  program, aarch64  |  b2b24ebe56b894e4

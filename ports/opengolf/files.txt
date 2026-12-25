@@ -1,0 +1,6 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+opengolf/assets.tar.gz  |  16.4 MB  |  archive of 817 files  |  f4f115872842009b
+opengolf/golf.aarch64  |  1.3 MB  |  program, aarch64  |  22bc85bcbe66acba
+opengolf/golf.x86_64  |  1.5 MB  |  program, x86_64  |  6dc00b94fd07bf23
+opengolf/launcher/controls.png  |  143 KB  |  png  |  9b97ad55eba20fc1
+opengolf/libs.aarch64/libtheoradec.so.1  |  98 KB  |  program, aarch64  |  c8f699cf8c0a5175

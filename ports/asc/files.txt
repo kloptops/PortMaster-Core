@@ -1,0 +1,73 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+asc/asc.aarch64  |  7.6 MB  |  program, aarch64  |  2967f690e1c10a80
+asc/data/asc2_dlg.zip  |  771 KB  |  archive of 46 files  |  53f7a0fbe4c1eecc
+asc/data/asc2_dlg.zip > asc2_dlg.theme  |  32 KB  |  theme  |  a896853da25017b0
+asc/data/asc2_dlg.zip > asc/check_off.bmp  |  582 bytes  |  bmp  |  d565e90574ace001
+asc/data/asc2_dlg.zip > asc/check_off.png  |  219 bytes  |  png  |  4e7e9778c11c5f61
+asc/data/asc2_dlg.zip > asc/check_on.bmp  |  1 KB  |  bmp  |  a71722ddc3b1b9ef
+asc/data/asc2_dlg.zip > asc/check_on.png  |  349 bytes  |  png  |  8568c706454aba7b
+asc/data/asc2_dlg.zip > asc/close_active.bmp  |  1 KB  |  bmp  |  2eba50db921334f1
+asc/data/asc2_dlg.zip > asc/close_clicked.bmp  |  1 KB  |  bmp  |  2b185b7325782a53
+asc/data/asc2_dlg.zip > asc/close_normal.bmp  |  1 KB  |  bmp  |  493850aaec096e6b
+asc/data/asc2_dlg.zip > asc/dialog_background.png  |  240 KB  |  png  |  6348dbaac70795f1
+asc/data/asc2_dlg.zip > asc/dialog_background2.png  |  245 KB  |  png  |  6e38dbb14ad6f907
+asc/data/asc2_dlg.zip > asc/dlg_down_down.bmp  |  1 KB  |  bmp  |  17d3477837075114
+asc/data/asc2_dlg.zip > asc/dlg_down_high.bmp  |  1 KB  |  bmp  |  367a98de4f426e77
+asc/data/asc2_dlg.zip > asc/dlg_down_up.bmp  |  1 KB  |  bmp  |  f749fff03723e78a
+asc/data/asc2_dlg.zip > asc/dlg_up_down.bmp  |  1 KB  |  bmp  |  c1bcebca13a82f08
+asc/data/asc2_dlg.zip > asc/dlg_up_high.bmp  |  1 KB  |  bmp  |  303c34f72ce77d2e
+asc/data/asc2_dlg.zip > asc/dlg_up_up.bmp  |  1 KB  |  bmp  |  2de3b5a974f839f8
+asc/data/asc2_dlg.zip > asc/down_down.bmp  |  774 bytes  |  bmp  |  a586655ecef1dde1
+asc/data/asc2_dlg.zip > asc/down_high.bmp  |  774 bytes  |  bmp  |  2ae02e9d9ee72d92
+asc/data/asc2_dlg.zip > asc/down_up.bmp  |  774 bytes  |  bmp  |  8ae07397353e95e5
+asc/data/asc2_dlg.zip > asc/drag.bmp  |  1 KB  |  bmp  |  0e30414c9a2be345
+asc/data/asc2_dlg.zip > asc/drag.png  |  174 bytes  |  png  |  3776b451332ce15e
+asc/data/asc2_dlg.zip > asc/drop_down.bmp  |  110 bytes  |  bmp  |  4ad4b49a72db9802
+asc/data/asc2_dlg.zip > asc/font.ttf  |  493 KB  |  ttf  |  09716db3a9deecaa
+asc/data/asc2_dlg.zip > asc/hscroll_back.bmp  |  2 KB  |  bmp  |  6ddb71fa3b8ded4d
+asc/data/asc2_dlg.zip > asc/hscroll_back.png  |  345 bytes  |  png  |  5802bf23d60ca3b5
+asc/data/asc2_dlg.zip > asc/left_down.bmp  |  1 KB  |  bmp  |  38b92bb0aac91729
+asc/data/asc2_dlg.zip > asc/left_high.bmp  |  1 KB  |  bmp  |  bdd8baef390e3a91
+asc/data/asc2_dlg.zip > asc/left_up.bmp  |  1 KB  |  bmp  |  b163eaad340dbd32
+asc/data/asc2_dlg.zip > asc/pb_back.bmp  |  3 KB  |  bmp  |  1fda683da6ca68ce
+asc/data/asc2_dlg.zip > asc/pb_indicator.bmp  |  1 KB  |  bmp  |  712e4545c7b33e52
+asc/data/asc2_dlg.zip > asc/radio_off.bmp  |  1 KB  |  bmp  |  1c3e31226094a3da
+asc/data/asc2_dlg.zip > asc/radio_on.bmp  |  1 KB  |  bmp  |  b66b9d9ce7d65df9
+asc/data/asc2_dlg.zip > asc/right_down.bmp  |  1 KB  |  bmp  |  701dfce1ea12504b
+asc/data/asc2_dlg.zip > asc/right_high.bmp  |  1 KB  |  bmp  |  fd648e09a73e58a2
+asc/data/asc2_dlg.zip > asc/right_up.bmp  |  1 KB  |  bmp  |  dfcdb0cfeb994238
+asc/data/asc2_dlg.zip > asc/spin_down.bmp  |  1 KB  |  bmp  |  a67ac911cdc74319
+asc/data/asc2_dlg.zip > asc/spin_up.bmp  |  1 KB  |  bmp  |  cfa5dae2d13ce04f
+asc/data/asc2_dlg.zip > asc/top_grey.bmp  |  1 KB  |  bmp  |  789feefc7d2dcd89
+asc/data/asc2_dlg.zip > asc/top_grey_panel.bmp  |  594 bytes  |  bmp  |  4042e1acd57ea4d1
+asc/data/asc2_dlg.zip > asc/top_panel_close.bmp  |  306 bytes  |  bmp  |  39f59a2da1e1ef93
+asc/data/asc2_dlg.zip > asc/up_down.bmp  |  774 bytes  |  bmp  |  36640a936ecb6363
+asc/data/asc2_dlg.zip > asc/up_high.bmp  |  774 bytes  |  bmp  |  6c002d84fdbeb7cc
+asc/data/asc2_dlg.zip > asc/up_up.bmp  |  774 bytes  |  bmp  |  3bd70d7602d175fd
+asc/data/asc2_dlg.zip > asc/vscroll_back.bmp  |  2 KB  |  bmp  |  8c6cce7a3c7d2119
+asc/data/asc2_dlg.zip > asc/vscroll_back.png  |  361 bytes  |  png  |  99a74fccaf71e801
+asc/data/asc2_dlg.zip > asc/yscroll_back.png  |  149 bytes  |  png  |  708683397d5e4b1b
+asc/data/main.ascdat  |  30.8 MB  |  ascdat  |  333eda73f36c2ec1
+asc/libs.aarch64/libSDL-1.2.so.0  |  195 KB  |  program, aarch64  |  1504dea41c3cc7a7
+asc/libs.aarch64/libSDL_image-1.2.so.0  |  58 KB  |  program, aarch64  |  540e846d6297a9b9
+asc/libs.aarch64/libSDL_mixer-1.2.so.0  |  256 KB  |  program, aarch64  |  ee4dd3f8b835226f
+asc/libs.aarch64/libboost_regex.so.1.74.0  |  866 KB  |  program, aarch64  |  ed34845e6af7e984
+asc/libs.aarch64/libdeflate.so.0  |  106 KB  |  program, aarch64  |  632d76353b45da40
+asc/libs.aarch64/libicudata.so.70  |  28.1 MB  |  program, aarch64  |  727b7186c2197c7f
+asc/libs.aarch64/libicui18n.so.70  |  3.1 MB  |  program, aarch64  |  fe6af7e6ef8c4ad8
+asc/libs.aarch64/libicuuc.so.70  |  1.9 MB  |  program, aarch64  |  6ab538560fba1f82
+asc/libs.aarch64/libjbig.so.0  |  53 KB  |  program, aarch64  |  09cff86160c45334
+asc/libs.aarch64/libjpeg.so.8  |  295 KB  |  program, aarch64  |  bd56375d246a0e3b
+asc/libs.aarch64/liblua5.1.so.0  |  188 KB  |  program, aarch64  |  c494da88404fbd18
+asc/libs.aarch64/liblzma.so.5  |  154 KB  |  program, aarch64  |  1124a0b0207812a4
+asc/libs.aarch64/libmikmod.so.3  |  993 KB  |  program, aarch64  |  9a3279881b132a3b
+asc/libs.aarch64/libogg.so.0  |  30 KB  |  program, aarch64  |  9fd67c9e20376f87
+asc/libs.aarch64/libphysfs.so.1  |  154 KB  |  program, aarch64  |  25d173acd3a63ef2
+asc/libs.aarch64/libsigc-1.2.so.5  |  101 KB  |  program, aarch64  |  4e9e3ed43661ae92
+asc/libs.aarch64/libtiff.so.5  |  506 KB  |  program, aarch64  |  9a8ec1dc574c9dac
+asc/libs.aarch64/libvorbis.so.0  |  162 KB  |  program, aarch64  |  30b2626064d1c8ad
+asc/libs.aarch64/libvorbisfile.so.3  |  34 KB  |  program, aarch64  |  308608cfc71dee5b
+asc/libs.aarch64/libwebp.so.7  |  306 KB  |  program, aarch64  |  157d7b17f241cf3f
+asc/libs.aarch64/libwx_baseu-3.0.so.0  |  2.0 MB  |  program, aarch64  |  afd96821bb939b0e
+asc/libs.aarch64/libzstd.so.1  |  714 KB  |  program, aarch64  |  a1561916ef6f9bfd
+asc/licenses/boost-LICENSE.txt  |  2.0 MB  |  txt  |  17369eeac3938acb

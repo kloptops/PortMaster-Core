@@ -1,0 +1,11 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+ghostris/game.apk  |  2.4 MB  |  archive of 3 files  |  f57324cf6240adf8
+ghostris/game.apk > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  42f25893644c27da
+ghostris/game.apk > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  a601533605075c6e
+ghostris/game.apk > lib/armeabi-v7a/libyoyo.so  |  5.6 MB  |  program, armhf  |  906ce452e577bde9
+ghostris/gamedata/place Ghostris_2020HalloweenUpdate.zip here  |  0 bytes  |  zip here  |  e3b0c44298fc1c14
+ghostris/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+ghostris/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+ghostris/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+ghostris/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+ghostris/patch/ghostrispatch.xdelta  |  1.9 MB  |  xdelta  |  29784f751eb4e253

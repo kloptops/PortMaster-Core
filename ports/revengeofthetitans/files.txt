@@ -1,0 +1,51 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+revengeofthetitans/aarch64/libjinput-linux64.so  |  67 KB  |  program, aarch64  |  cfde2295a76d1ecf
+revengeofthetitans/aarch64/liblwjgl.so  |  441 KB  |  program, aarch64  |  d6dc10dcee71c2da
+revengeofthetitans/aarch64/libopenal.so  |  899 KB  |  program, aarch64  |  9bcff6eeedfd4054
+revengeofthetitans/aarch64/libopenal.so.1  |  899 KB  |  program, aarch64  |  9bcff6eeedfd4054
+revengeofthetitans/aarch64/lwjgl.jar  |  1000 KB  |  archive of 619 files  |  5c7e56889fff3117
+revengeofthetitans/alert-override.jar  |  127 KB  |  archive of 44 files  |  bca3251a70c2fdb6
+revengeofthetitans/alert-override.jar > META-INF/MANIFEST.MF  |  64 bytes  |  mf  |  243b9108f4d93f39
+revengeofthetitans/alert-override.jar > com/fix/AlertOverrider$1$1$1.class  |  1 KB  |  class  |  342608037fd61e7e
+revengeofthetitans/alert-override.jar > com/fix/AlertOverrider$1$1.class  |  1 KB  |  class  |  cfcd6f6d07c6245e
+revengeofthetitans/alert-override.jar > com/fix/AlertOverrider$1.class  |  2 KB  |  class  |  3c704534f363b2f2
+revengeofthetitans/alert-override.jar > com/fix/AlertOverrider.class  |  699 bytes  |  class  |  e54332901d946901
+revengeofthetitans/alert-override.jar > module-info.class  |  190 bytes  |  class  |  3bb7231dfdaf67bb
+revengeofthetitans/alert-override.jar > org/objectweb/asm/AnnotationVisitor.class  |  2 KB  |  class  |  15073449f977e824
+revengeofthetitans/alert-override.jar > org/objectweb/asm/AnnotationWriter.class  |  8 KB  |  class  |  66353a77dc9c05ad
+revengeofthetitans/alert-override.jar > org/objectweb/asm/Attribute$Set.class  |  1 KB  |  class  |  6ce598f58aacb75c
+revengeofthetitans/alert-override.jar > org/objectweb/asm/Attribute.class  |  5 KB  |  class  |  f0e0e32afbe5744b
+revengeofthetitans/alert-override.jar > org/objectweb/asm/ByteVector.class  |  5 KB  |  class  |  c4d9f08a01a857f4
+revengeofthetitans/alert-override.jar > org/objectweb/asm/ClassReader.class  |  45 KB  |  class  |  ce5296eef2d9e7ee
+revengeofthetitans/alert-override.jar > org/objectweb/asm/ClassTooLargeException.class  |  1 KB  |  class  |  b0a8a196c0f73592
+revengeofthetitans/alert-override.jar > org/objectweb/asm/ClassVisitor.class  |  5 KB  |  class  |  e70c222065f1ff31
+revengeofthetitans/alert-override.jar > org/objectweb/asm/ClassWriter.class  |  17 KB  |  class  |  28f40dd40505d7b0
+revengeofthetitans/alert-override.jar > org/objectweb/asm/ConstantDynamic.class  |  3 KB  |  class  |  15bbadb41aa4a421
+revengeofthetitans/alert-override.jar > org/objectweb/asm/Constants.class  |  7 KB  |  class  |  244f814493557249
+revengeofthetitans/alert-override.jar > org/objectweb/asm/Context.class  |  1 KB  |  class  |  7c0fbf463b5f1a99
+revengeofthetitans/alert-override.jar > org/objectweb/asm/CurrentFrame.class  |  904 bytes  |  class  |  162b132ef9a8c3dc
+revengeofthetitans/alert-override.jar > org/objectweb/asm/Edge.class  |  583 bytes  |  class  |  3696c658c770877f
+revengeofthetitans/alert-override.jar > org/objectweb/asm/FieldVisitor.class  |  2 KB  |  class  |  dc414384ba0b2a4f
+revengeofthetitans/alert-override.jar > org/objectweb/asm/FieldWriter.class  |  5 KB  |  class  |  066fef446646d0bd
+revengeofthetitans/alert-override.jar > org/objectweb/asm/Frame.class  |  18 KB  |  class  |  f8289e22ffd7a6d2
+revengeofthetitans/alert-override.jar > org/objectweb/asm/Handle.class  |  2 KB  |  class  |  4669317c1db4940b
+revengeofthetitans/alert-override.jar > org/objectweb/asm/Handler.class  |  2 KB  |  class  |  c6b617a7bddc2324
+revengeofthetitans/alert-override.jar > org/objectweb/asm/Label.class  |  6 KB  |  class  |  279a53701f7ef3f5
+revengeofthetitans/alert-override.jar > org/objectweb/asm/MethodTooLargeException.class  |  1 KB  |  class  |  467721aa24198042
+revengeofthetitans/alert-override.jar > org/objectweb/asm/MethodVisitor.class  |  8 KB  |  class  |  d1cc1391b1983d24
+revengeofthetitans/alert-override.jar > org/objectweb/asm/MethodWriter.class  |  31 KB  |  class  |  7c7d74f29d65c9dc
+revengeofthetitans/alert-override.jar > org/objectweb/asm/ModuleVisitor.class  |  3 KB  |  class  |  1d6d55ded696c56b
+revengeofthetitans/alert-override.jar > org/objectweb/asm/ModuleWriter.class  |  4 KB  |  class  |  5a5a7eeece4b1ca3
+revengeofthetitans/alert-override.jar > org/objectweb/asm/Opcodes.class  |  8 KB  |  class  |  74bc80ceaaa82e34
+revengeofthetitans/alert-override.jar > org/objectweb/asm/RecordComponentVisitor.class  |  2 KB  |  class  |  94e25b952c137d7c
+revengeofthetitans/alert-override.jar > org/objectweb/asm/RecordComponentWriter.class  |  4 KB  |  class  |  2322a6350b5d82df
+revengeofthetitans/alert-override.jar > org/objectweb/asm/Symbol.class  |  2 KB  |  class  |  39aef9901ad8b536
+revengeofthetitans/alert-override.jar > org/objectweb/asm/SymbolTable$Entry.class  |  1 KB  |  class  |  daad4fb1920b8cfb
+revengeofthetitans/alert-override.jar > org/objectweb/asm/SymbolTable$LabelEntry.class  |  568 bytes  |  class  |  9603f30090dda861
+revengeofthetitans/alert-override.jar > org/objectweb/asm/SymbolTable.class  |  21 KB  |  class  |  54bfa98136d12d20
+revengeofthetitans/alert-override.jar > org/objectweb/asm/Type.class  |  11 KB  |  class  |  282547d85fa24798
+revengeofthetitans/alert-override.jar > org/objectweb/asm/TypePath.class  |  3 KB  |  class  |  9445f17849afa9eb
+revengeofthetitans/alert-override.jar > org/objectweb/asm/TypeReference.class  |  4 KB  |  class  |  d69777c25fe92be8
+revengeofthetitans/alert-override.jar > org/objectweb/asm/signature/SignatureReader.class  |  3 KB  |  class  |  918cdf3d27d53859
+revengeofthetitans/alert-override.jar > org/objectweb/asm/signature/SignatureVisitor.class  |  2 KB  |  class  |  66d7a5ab1ffad99d
+revengeofthetitans/alert-override.jar > org/objectweb/asm/signature/SignatureWriter.class  |  3 KB  |  class  |  9083ee9c3bfb0715

@@ -1,0 +1,21 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+thestarlitescape/game.port  |  31.6 MB  |  archive of 13 files  |  f392ed0094d578d0
+thestarlitescape/game.port > lib/arm64-v8a/libyoyo.so  |  5.7 MB  |  program, aarch64  |  c271c3616a336ae1
+thestarlitescape/game.port > lib/armeabi/libyoyo.so  |  4.8 MB  |  program, armhf  |  7df2afc6c1d75201
+thestarlitescape/game.port > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  812ef945c69d0045
+thestarlitescape/game.port > assets/mus_preservatory.ogg  |  809 KB  |  ogg  |  fe9fced4416ad00d
+thestarlitescape/game.port > assets/mus_deepfreezer_intro.ogg  |  204 KB  |  ogg  |  1160ff55da93ada9
+thestarlitescape/game.port > assets/mus_deepfreezer.ogg  |  808 KB  |  ogg  |  aa3374c5fc42abbf
+thestarlitescape/game.port > assets/mus_startunnels.ogg  |  1.2 MB  |  ogg  |  ca105201251173ad
+thestarlitescape/game.port > assets/mus_thecore.ogg  |  667 KB  |  ogg  |  a31c9bcc7b17633a
+thestarlitescape/game.port > assets/mus_thecorebasement.ogg  |  517 KB  |  ogg  |  96df646d0bae6528
+thestarlitescape/game.port > assets/options.ini  |  97 bytes  |  ini  |  e267293f58d257d2
+thestarlitescape/game.port > assets/game.droid  |  21.3 MB  |  droid  |  9c590e18914b0b79
+thestarlitescape/game.port > assets/mus_deepfreezer_basement.ogg  |  93 KB  |  ogg  |  2b018ba3dca63c42
+thestarlitescape/game.port > assets/mus_thecoreintro.ogg  |  7 KB  |  ogg  |  1fd526422ee1de0b
+thestarlitescape/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+thestarlitescape/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+thestarlitescape/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+thestarlitescape/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+thestarlitescape/splash.png  |  7 KB  |  png  |  a27483c59bde4591
+thestarlitescape/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

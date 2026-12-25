@@ -1,0 +1,34 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+celeste/FiraCode-Regular.ttf  |  283 KB  |  ttf  |  5992ab9640e2df49
+celeste/celeste-repacker  |  394 KB  |  program, aarch64  |  d3a42b07982a1af4
+celeste/common.src  |  1 KB  |  script  |  4c0da15e002f0603
+celeste/dlls/0Harmony.dll  |  886 KB  |  Windows program  |  fd5f3e54c0b49acf
+celeste/dlls/CelestePatches.dll  |  14 KB  |  Windows program  |  5be4bbe34d848cbc
+celeste/dlls/FNA.dll  |  802 KB  |  Windows program  |  c3259026c03480a2
+celeste/dlls/FNA.dll.config  |  637 bytes  |  config  |  f9c22a8fa140d5ea
+celeste/dlls/SDL2-CS.dll  |  138 KB  |  Windows program  |  9f331921d3768501
+celeste/dlls/SDL2-CS.dll.config  |  1 KB  |  config  |  bf214a501150b341
+celeste/dlls/SDL2-CS.dll.mdb  |  11 KB  |  mdb  |  c272c426549fc690
+celeste/libs/Celeste.exe.config  |  822 bytes  |  config  |  f58aa735f72ed8ce
+celeste/libs/fmodstudio_fix.so  |  8 KB  |  program, aarch64  |  e9c6dd885005aa49
+celeste/libs/libFAudio.so.0  |  235 KB  |  program, aarch64  |  5dfda74d3ea24857
+celeste/libs/libFNA3D.so.0  |  637 KB  |  program, aarch64  |  691880fa59ace2f2
+celeste/libs/libfmod.so.13  |  1.2 MB  |  program, aarch64  |  da0af80dbd4055e3
+celeste/libs/libfmod_SDL.so  |  13 KB  |  program, aarch64  |  2c63a0f76c8bfe58
+celeste/libs/libfmodstudio.so.13  |  1.2 MB  |  program, aarch64  |  bc3f3364ef15e273
+celeste/libs/libtheorafile.so  |  323 KB  |  program, aarch64  |  7d1b66b0bad39f75
+celeste/licenses/astc-encoder.LICENSE  |  10 KB  |  license  |  a2aea85fac9ba9ed
+celeste/licenses/celesterepacker.LICENSE  |  10 KB  |  license  |  a2aea85fac9ba9ed
+celeste/licenses/fmod_sdl.LICENSE  |  1 KB  |  license  |  4a3ff92fe5404e20
+celeste/licenses/fna.LICENSE  |  3 KB  |  license  |  956883a4e1fb2402
+celeste/licenses/fnapatches.LICENSE  |  1 KB  |  license  |  47475efa7b4058ad
+celeste/licenses/libogg.LICENSE  |  1 KB  |  license  |  89ce280bcfcec3f2
+celeste/licenses/libtheora.LICENSE  |  1 KB  |  license  |  dd80d2d8e7a8dc71
+celeste/licenses/libvorbis.LICENSE  |  1 KB  |  license  |  6011a60d81d2c185
+celeste/licenses/lzxdecoder.LICENSE  |  1 KB  |  license  |  7a53e82fccc27ee1
+celeste/licenses/mono.LICENSE  |  72 KB  |  license  |  844242559dbdb96c
+celeste/licenses/monoxna.LICENSE  |  1 KB  |  license  |  96fd21a0b6a9c3cd
+celeste/licenses/theorafile.LICENSE  |  1 KB  |  license  |  93ff5e4252976322
+celeste/progressor  |  134 KB  |  program, aarch64  |  8f43e5df1be68680
+celeste/repack.src  |  664 bytes  |  script  |  060716ee47f753dc
+celeste/utils/base64  |  38 KB  |  program, aarch64  |  7774c5eaec29a788

@@ -1,0 +1,5 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+reminiscence/fb  |  1.1 MB  |  program, aarch64  |  61d0e89e730a1bd3
+reminiscence/libs/libmodplug.so.1  |  259 KB  |  program, aarch64  |  54e494273f144cdb
+reminiscence/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+reminiscence/libs/libvorbisidec.so.1  |  114 KB  |  program, aarch64  |  86eb783aebeee31b

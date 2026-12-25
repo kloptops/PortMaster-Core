@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+cleavingcaliber/cleavingcaliber.apk  |  7.1 MB  |  archive of 338 files  |  7b4467acaac7a506
+cleavingcaliber/cleavingcaliber.apk > lib/armeabi-v7a/libc++_shared.so  |  596 KB  |  program, armhf  |  4d48066957347b44
+cleavingcaliber/cleavingcaliber.apk > lib/armeabi-v7a/libyoyo.so  |  7.6 MB  |  program, armhf  |  ec08a533a3ba13cc
+cleavingcaliber/gamedata/game.droid  |  2.2 MB  |  droid  |  9f3a4c66e102344c
+cleavingcaliber/gamedata/splash.png  |  28 KB  |  png  |  60f32da92a38d4cf
+cleavingcaliber/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+cleavingcaliber/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+cleavingcaliber/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+cleavingcaliber/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f

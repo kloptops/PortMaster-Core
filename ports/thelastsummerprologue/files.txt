@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+thelastsummerprologue/gamedata.tar.gz  |  47.5 MB  |  archive of 3262 files  |  26896352a1cd83d3
+thelastsummerprologue/the-last-summer  |  5.3 MB  |  program, aarch64  |  d769410271d84972

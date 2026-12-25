@@ -1,0 +1,6 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+zoombinis/GeneralUser-GS.sf2  |  30.8 MB  |  sf2  |  9575028c7a1f589f
+zoombinis/libs.aarch64/libomni_osk.so  |  1017 KB  |  program, aarch64  |  0533d04188d22f0a
+zoombinis/patches/zbinstall.cpp  |  32 KB  |  cpp  |  bcf1eee64308b41c
+zoombinis/zbinstall.aarch64  |  1.1 MB  |  program, aarch64  |  34f13fb856afc375
+zoombinis/zoombinis.aarch64  |  2.2 MB  |  program, aarch64  |  3306060237a55c30

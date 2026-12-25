@@ -1,0 +1,6 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+retrocityrampagedx/box64  |  24.2 MB  |  program, aarch64  |  6d64cd5ef7c6e967
+retrocityrampagedx/libs.x86_64/libgcc_s.so.1  |  182 KB  |  program, x86_64  |  cb0260a8a4c456c7
+retrocityrampagedx/libs.x86_64/libstdc++.so.6  |  2.6 MB  |  program, x86_64  |  0ef958eccf4fdd05
+retrocityrampagedx/libsteam_api.so  |  14 KB  |  program, x86_64  |  762d8688f17dc5df
+retrocityrampagedx/steam_api_stub.c  |  3 KB  |  c  |  fcde2b439be34202

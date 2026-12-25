@@ -1,0 +1,28 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+streetsofrage4/libs.aarch64/fallback/libharfbuzz.so.0  |  913 KB  |  program, aarch64  |  7584eca1f6d029a9
+streetsofrage4/libs.aarch64/libWwise.so  |  119 KB  |  program, aarch64  |  ce9f605c4316caad
+streetsofrage4/libs.aarch64/libastc-repack.so  |  497 KB  |  program, aarch64  |  9bed89b84dc3ddaf
+streetsofrage4/libs.aarch64/libsorage4astc.so  |  401 KB  |  program, aarch64  |  c074e1877f211f37
+streetsofrage4/patches/EnableVideo.dll  |  8 KB  |  Windows program  |  7cda6b35357fda27
+streetsofrage4/patches/MenuCompatibility.dll  |  10 KB  |  Windows program  |  b7f8f09ddd5ce096
+streetsofrage4/patches/coopsplit.dll  |  13 KB  |  Windows program  |  9013d1f8f9e325df
+streetsofrage4/patches/fixplatform.dll  |  14 KB  |  Windows program  |  5331b05804badc67
+streetsofrage4/patches/patchgam.dll  |  10 KB  |  Windows program  |  09ccc0616858ac30
+streetsofrage4/patches/prepare.src  |  12 KB  |  script  |  13c9a98d4973e033
+streetsofrage4/patches/runtime.src  |  3 KB  |  script  |  989ca04a13a0018d
+streetsofrage4/patches/setup-screen.src  |  628 bytes  |  script  |  02797a835098052c
+streetsofrage4/patches/skipcall.dll  |  10 KB  |  Windows program  |  5e071e1f3c2cc681
+streetsofrage4/repack.src  |  301 bytes  |  script  |  5316f28bd992d219
+streetsofrage4/runtime.aarch64/Java.Interop.dll  |  124 KB  |  Windows program  |  41ed9fe1f38da592
+streetsofrage4/runtime.aarch64/Mono.Android.dll  |  55 KB  |  Windows program  |  4465552131b1ccce
+streetsofrage4/runtime.aarch64/Mono.Cecil.dll  |  351 KB  |  Windows program  |  e5d680f0a85bd63a
+streetsofrage4/runtime.aarch64/MonoGame.Framework.dll  |  1.1 MB  |  Windows program  |  bf95e490efc285dc
+streetsofrage4/runtime.aarch64/NVorbis.dll  |  79 KB  |  Windows program  |  84fd905926d5d229
+streetsofrage4/runtime.aarch64/SORAGE4Bridge.dll  |  6 KB  |  Windows program  |  ff071eabb9a0d3fb
+streetsofrage4/runtime.aarch64/SorageVideo.dll  |  14 KB  |  Windows program  |  db0ec6c3a656df0a
+streetsofrage4/runtime.aarch64/StbImageSharp.dll  |  75 KB  |  Windows program  |  ae6ebf17fd15620a
+streetsofrage4/runtime.aarch64/StbImageWriteSharp.dll  |  37 KB  |  Windows program  |  383ae0a063900c91
+streetsofrage4/runtime.aarch64/sorage4host.dll  |  8 KB  |  Windows program  |  9c6512e083bf2008
+streetsofrage4/sorage4  |  73 KB  |  program, aarch64  |  db97f83c55632f80
+streetsofrage4/utils/display-probe  |  14 KB  |  program, aarch64  |  10706b4e22dc9b45
+streetsofrage4/utils/sorage-video  |  3.3 MB  |  program, aarch64  |  a655476dadf9a62e

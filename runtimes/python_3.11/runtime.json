@@ -1,0 +1,7 @@
+{
+  "name": "Python 3.11",
+  "default": "aarch64",
+  "arch": [
+    "aarch64"
+  ]
+}

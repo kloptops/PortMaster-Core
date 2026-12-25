@@ -1,0 +1,5 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+shamogu/shamogu.aarch64  |  3.7 MB  |  program, aarch64  |  6f82b80cb3f6eb43
+shamogu/shamogu.png  |  144 KB  |  png  |  97a9aa21fb8b3b37
+shamogu/shamogu.svg  |  37 KB  |  svg  |  52629ae73a6ac669
+shamogu/shamogu.x86_64  |  3.9 MB  |  program, x86_64  |  edf97b6b7a608a65

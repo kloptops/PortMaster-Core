@@ -1,0 +1,9 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+Cannonball-st/cannonball  |  731 KB  |  program, aarch64  |  14395d802876dfc1
+Cannonball-st/res/cannonball.ico  |  1 KB  |  ico  |  cc56d521d128d705
+Cannonball-st/res/cannonball.rc  |  44 bytes  |  rc  |  20678bc635717978
+Cannonball-st/res/cannonball2.ico  |  103 KB  |  ico  |  727ee7c57e7ffe32
+Cannonball-st/res/gamecontrollerdb.txt  |  392 KB  |  txt  |  0524c31f9bd7f3a4
+Cannonball-st/res/icon.png  |  5 KB  |  png  |  6c2daac157f05f91
+Cannonball-st/res/tilemap.bin  |  3 KB  |  bin  |  0c6a490157702668
+Cannonball-st/res/tilepatch.bin  |  2 KB  |  bin  |  211c5443b21a51b7

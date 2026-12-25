@@ -1,0 +1,11 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+bunnysflowers/bunnysflowers.apk  |  4.0 MB  |  archive of 515 files  |  a0b9dd249e33a767
+bunnysflowers/bunnysflowers.apk > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  2e83be42eda730ec
+bunnysflowers/bunnysflowers.apk > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  dba37eaed921f95f
+bunnysflowers/bunnysflowers.apk > lib/armeabi-v7a/libyoyo.so  |  5.7 MB  |  program, armhf  |  1ac19979fa72beed
+bunnysflowers/bunnysflowers.patch  |  45 KB  |  patch  |  e3efca0b080d17a6
+bunnysflowers/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+bunnysflowers/hash.md5  |  52 bytes  |  md5  |  a92ea805354053e3
+bunnysflowers/lib/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+bunnysflowers/lib/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+bunnysflowers/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e

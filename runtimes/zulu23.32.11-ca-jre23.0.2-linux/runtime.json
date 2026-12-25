@@ -1,0 +1,7 @@
+{
+  "name": "Java jre23.0.2",
+  "default": "aarch64",
+  "arch": [
+    "aarch64"
+  ]
+}

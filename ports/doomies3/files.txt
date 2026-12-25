@@ -1,0 +1,14 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+doomies3/doomies.port  |  23.5 MB  |  archive of 7 files  |  4957a2d61601dcd1
+doomies3/doomies.port > lib/arm64-v8a/libc++_shared.so  |  1003 KB  |  program, aarch64  |  28e7a3a306d7fc22
+doomies3/doomies.port > lib/arm64-v8a/libyoyo.so  |  9.1 MB  |  program, aarch64  |  35aa412d9b79035c
+doomies3/doomies.port > lib/armeabi-v7a/libc++_shared.so  |  596 KB  |  program, armhf  |  b216ebebe5303bbd
+doomies3/doomies.port > lib/armeabi-v7a/libyoyo.so  |  7.9 MB  |  program, armhf  |  a1431d0d9016746d
+doomies3/doomies.port > assets/audiogroup1.dat  |  8.7 MB  |  dat  |  d872edd33c8c800c
+doomies3/doomies.port > assets/game.droid  |  8.0 MB  |  droid  |  eb44c50886119e20
+doomies3/doomies.port > assets/options.ini  |  40 bytes  |  ini  |  d2b6d2ed327bcec3
+doomies3/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+doomies3/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+doomies3/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+doomies3/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+doomies3/license/LICENSE-DOOMIES.png  |  41 KB  |  png  |  553c8f12a81dbfa2

@@ -1,0 +1,12 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+snailworld/gmloadernext.aarch64  |  823 KB  |  program, aarch64  |  436e242761117651
+snailworld/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+snailworld/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+snailworld/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+snailworld/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+snailworld/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+snailworld/lib/libzip.so.4  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+snailworld/snail.port  |  2.1 MB  |  archive of 1 file  |  b35e5b71f52f7290
+snailworld/snail.port > lib/arm64-v8a/libyoyo.so  |  5.7 MB  |  program, aarch64  |  c271c3616a336ae1
+snailworld/splash.png  |  8 KB  |  png  |  00f2743c49f0a702
+snailworld/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

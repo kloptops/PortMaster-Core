@@ -1,0 +1,27 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+xroar/LICENSE.libGLXlibGLU.rst  |  4 KB  |  rst  |  a00275a53178e264
+xroar/fonts/Mini Sans 2X-table-18-20.png  |  2 KB  |  png  |  a29494e6dbacac9c
+xroar/fonts/Mini Sans 2X.fnt  |  616 bytes  |  fnt  |  89b33ba79ed0e0ff
+xroar/fonts/Mini Sans 2X.ttf  |  17 KB  |  ttf  |  b802ae3cf20844fe
+xroar/libs.aarch64/libGL.so.1  |  918 KB  |  program, aarch64  |  7f5c67e9c3a497ed
+xroar/libs.aarch64/libGLU.so.1  |  395 KB  |  program, aarch64  |  e05a487fbf7de78d
+xroar/libs.aarch64/libGLX.so.0  |  134 KB  |  program, aarch64  |  9e9f8d746287f973
+xroar/libs.aarch64/libGLdispatch.so.0  |  1.4 MB  |  program, aarch64  |  8037b0ba93ccea00
+xroar/libs.aarch64/libX11.so.6  |  1.2 MB  |  program, aarch64  |  53e9b754d4c053f8
+xroar/libs.aarch64/libXau.so.6  |  14 KB  |  program, aarch64  |  eda1406d1eff7c70
+xroar/libs.aarch64/libXdmcp.so.6  |  22 KB  |  program, aarch64  |  0f32b817e0bcecd7
+xroar/libs.aarch64/libbsd.so.0  |  86 KB  |  program, aarch64  |  db1a155fe53084c1
+xroar/libs.aarch64/libxcb.so.1  |  150 KB  |  program, aarch64  |  aa47e6d5cf39fac5
+xroar/roms/coco2bus/Xsnake.cas  |  19 KB  |  cas  |  2eaa2a561e4668de
+xroar/xroar.aarch64  |  3.8 MB  |  program, aarch64  |  58b665c41da16841
+xroar/xroar.png  |  915 bytes  |  png  |  d2cc2a5484972982
+xroar/xroar.x86_64  |  3.2 MB  |  program, x86_64  |  0230e76f032736b6
+xroar/xroarmenu.aarch64  |  60 KB  |  program, aarch64  |  42f2bf08498f18dd
+xroar/xroarmenu.x86_64  |  63 KB  |  program, x86_64  |  bda2f33648642b22
+xroar/xroarmenu_sauce.7z  |  10 KB  |  archive of 6 files  |  c20fee6ea51eb762
+xroar/xroarmenu_sauce.7z > Makefile  |  412 bytes  |  data  |  67faf2cc32c55d05
+xroar/xroarmenu_sauce.7z > fonts/Mini Sans 2X-table-18-20.png  |  2 KB  |  png  |  a29494e6dbacac9c
+xroar/xroarmenu_sauce.7z > fonts/Mini Sans 2X.fnt  |  616 bytes  |  fnt  |  89b33ba79ed0e0ff
+xroar/xroarmenu_sauce.7z > fonts/Mini Sans 2X.ttf  |  17 KB  |  ttf  |  b802ae3cf20844fe
+xroar/xroarmenu_sauce.7z > xroarmenu.c  |  20 KB  |  c  |  9ee87592dea85588
+xroar/xroarmenu_sauce.7z > xroarmenu.h  |  2 KB  |  h  |  f0823f2ec2319f82

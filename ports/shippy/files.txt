@@ -1,0 +1,25 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+shippy/data/LiberationSans-Bold.ttf  |  405 KB  |  ttf  |  f1691690fc82149e
+shippy/data/die.wav  |  63 KB  |  wav  |  2e00e5ef58f3718d
+shippy/data/fanfare.wav  |  34 KB  |  wav  |  421f2eac9d4dbc6c
+shippy/data/gamerzilla/chicken1.png  |  1 KB  |  png  |  abea389ae3aa35d4
+shippy/data/gamerzilla/level10.png  |  959 bytes  |  png  |  ced1a1a45bd38746
+shippy/data/gamerzilla/level20.png  |  1 KB  |  png  |  8ab8c79252bcd5f4
+shippy/data/gamerzilla/marksman1.png  |  1 KB  |  png  |  eec88d4c0ce0c13e
+shippy/data/gamerzilla/notachieved.png  |  719 bytes  |  png  |  3b3b5500f9f1aedf
+shippy/data/gamerzilla/shippy.game  |  916 bytes  |  game  |  1efa84b37834c345
+shippy/data/gamerzilla/shippy1984.png  |  9 KB  |  png  |  c0351fb5648a2a66
+shippy/data/graphics.bmp  |  120 KB  |  bmp  |  244611d3a32f4ceb
+shippy/data/graphics2.bmp  |  640 KB  |  bmp  |  2c108475081bab5f
+shippy/data/helix.wav  |  4 KB  |  wav  |  b214f3855d77344c
+shippy/data/hit.wav  |  40 KB  |  wav  |  a2e057a38ca0286f
+shippy/data/shippy.ogg  |  1.8 MB  |  ogg  |  4ff6a6de412bf093
+shippy/data/shippy.xm  |  65 KB  |  xm  |  42b6e04a2a85d4e0
+shippy/data/shot.wav  |  10 KB  |  wav  |  96d6651edede83ea
+shippy/data/splash.bmp  |  39 KB  |  bmp  |  f570251d497d7e4e
+shippy/data/splash.wav  |  37 KB  |  wav  |  dec497f5151cac82
+shippy/data/splash2.bmp  |  450 KB  |  bmp  |  61ce13c5ed5490e6
+shippy/data/title.ogg  |  609 KB  |  ogg  |  ed817c990ac72cd1
+shippy/data/title.xm  |  39 KB  |  xm  |  52382859fb16a9e9
+shippy/shippy  |  78 KB  |  program, aarch64  |  3505bb594b68a47b
+shippy/shippy.hs  |  364 bytes  |  hs  |  089efbf79abdbaab

@@ -1,0 +1,25 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+puzzlescriptpm/licenses/LICENSE.node.txt  |  153 KB  |  txt  |  d94dd7496d4de9cd
+puzzlescriptpm/node.7z  |  21.5 MB  |  archive of 1 file  |  f3701eb96c3028a3
+puzzlescriptpm/node.7z > node  |  94.3 MB  |  program, aarch64  |  05a69ccdcb795f2a
+puzzlescriptpm/pruntime-node/main.js  |  25 KB  |  script  |  30ee278a7d32dbec
+puzzlescriptpm/pruntime-node/src/js/bitvec.js  |  9 KB  |  js  |  51e1fdd82fc4f82e
+puzzlescriptpm/pruntime-node/src/js/codemirror/stringstream.js  |  3 KB  |  js  |  78947b75195ee9b0
+puzzlescriptpm/pruntime-node/src/js/colors.js  |  8 KB  |  js  |  b842cef3c8252d43
+puzzlescriptpm/pruntime-node/src/js/compiler.js  |  124 KB  |  js  |  977c4b3adb387113
+puzzlescriptpm/pruntime-node/src/js/debug.js  |  3 KB  |  js  |  8171973b6d5d0f38
+puzzlescriptpm/pruntime-node/src/js/engine.js  |  87 KB  |  js  |  ebb94e8107eed097
+puzzlescriptpm/pruntime-node/src/js/font.js  |  32 KB  |  js  |  da17f798ddf0b4a1
+puzzlescriptpm/pruntime-node/src/js/globalVariables.js  |  3 KB  |  js  |  2bf86edcc90c5c14
+puzzlescriptpm/pruntime-node/src/js/graphics.js  |  24 KB  |  js  |  84b574ae005c9c1e
+puzzlescriptpm/pruntime-node/src/js/inputoutput.js  |  24 KB  |  js  |  f400dd7bfae985a5
+puzzlescriptpm/pruntime-node/src/js/languageConstants.js  |  4 KB  |  js  |  f6556cb9b0a4fc0a
+puzzlescriptpm/pruntime-node/src/js/level.js  |  3 KB  |  js  |  47b3531846e8ec58
+puzzlescriptpm/pruntime-node/src/js/parser.js  |  69 KB  |  js  |  074e8164c11d938f
+puzzlescriptpm/pruntime-node/src/js/riffwave.js  |  4 KB  |  js  |  960e4337169f9db6
+puzzlescriptpm/pruntime-node/src/js/rng.js  |  6 KB  |  js  |  9570e7354eb86fe1
+puzzlescriptpm/pruntime-node/src/js/sfxr.js  |  31 KB  |  js  |  ef22624b39d49921
+puzzlescriptpm/pruntime-node/src/js/soundbar.js  |  925 bytes  |  js  |  8dc24f1d4f2d14b4
+puzzlescriptpm/pruntime-node/src/js/storagewrapper.js  |  532 bytes  |  js  |  3b6b3dfee738beef
+puzzlescriptpm/sdl2fb  |  17 KB  |  program, x86_64  |  aa7ecae41ab5c898
+puzzlescriptpm/sdl2fb.c  |  3 KB  |  c  |  bbd11f85cbeb9754

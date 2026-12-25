@@ -1,0 +1,218 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+quakespasm/ad.jpg  |  60 KB  |  jpg  |  75b94ffd71fda0b2
+quakespasm/ad/ad_1_8.def  |  392 KB  |  def  |  da5fbc6e19b49987
+quakespasm/ad/ad_1_8.fgd  |  245 KB  |  fgd  |  2fdaef42f02c3737
+quakespasm/ad/ad_v1_80_credits.txt  |  15 KB  |  txt  |  c933fa278cb49c1c
+quakespasm/ad/ad_v1_80_documentation.txt  |  148 KB  |  txt  |  df1888f36c5df5cb
+quakespasm/ad/quake.rc  |  8 KB  |  rc  |  144a1e6d7b93c160
+quakespasm/as.jpg  |  61 KB  |  jpg  |  48f35732dc03fda4
+quakespasm/as/demo1.dem  |  108 KB  |  dem  |  0f99e7f024b6fb9e
+quakespasm/as/demo2.dem  |  506 KB  |  dem  |  6b758090730d09ee
+quakespasm/as/demo3.dem  |  428 KB  |  dem  |  07ae4d47016bc88c
+quakespasm/as/glquake/enforcer.ms2  |  9 KB  |  ms2  |  455fad2804bbd990
+quakespasm/as/glquake/fish.ms2  |  3 KB  |  ms2  |  18ca16fec3072c40
+quakespasm/as/glquake/h_hellkn.ms2  |  2 KB  |  ms2  |  e4eb0cc933cdcda6
+quakespasm/as/glquake/h_mega.ms2  |  1 KB  |  ms2  |  d2a87681bee47c3c
+quakespasm/as/glquake/h_shal.ms2  |  2 KB  |  ms2  |  63552e9b2da860e2
+quakespasm/as/glquake/hknight.ms2  |  9 KB  |  ms2  |  6f7e263b602aaf75
+quakespasm/as/glquake/k_spike.ms2  |  564 bytes  |  ms2  |  f6d2d3d02c0b2682
+quakespasm/as/glquake/laser.ms2  |  240 bytes  |  ms2  |  9a658a3ac23866c4
+quakespasm/as/glquake/shalrath.ms2  |  8 KB  |  ms2  |  e4cfa4fc6fc107e0
+quakespasm/as/glquake/v_spike.ms2  |  2 KB  |  ms2  |  3227c15f849f1e2f
+quakespasm/as/maps/dmas01.bsp  |  212 KB  |  bsp  |  3578b513206f0b55
+quakespasm/as/maps/dmas02.bsp  |  740 KB  |  bsp  |  361d640765521170
+quakespasm/as/maps/dmas03.bsp  |  1.0 MB  |  bsp  |  281a2eaf7fe76702
+quakespasm/as/maps/dmas04.bsp  |  374 KB  |  bsp  |  fe93ee4f7f14e3a1
+quakespasm/as/maps/dmas05.bsp  |  510 KB  |  bsp  |  9b946f4927916bfe
+quakespasm/as/maps/dmas06.bsp  |  392 KB  |  bsp  |  63ed7218d4d5fefd
+quakespasm/as/maps/dmas07.bsp  |  204 KB  |  bsp  |  ee9027af278933f4
+quakespasm/as/maps/dmas08.bsp  |  698 KB  |  bsp  |  bc4d2beab076a016
+quakespasm/as/maps/dmas09.bsp  |  364 KB  |  bsp  |  c8b83e0d111bc216
+quakespasm/as/maps/dmas10.bsp  |  354 KB  |  bsp  |  f7229ce47f8d1214
+quakespasm/as/maps/dmas11.bsp  |  318 KB  |  bsp  |  271d8ca611b27a8e
+quakespasm/as/maps/dmas12.bsp  |  305 KB  |  bsp  |  fc9ae97b17fdc38e
+quakespasm/as/maps/dmas13.bsp  |  534 KB  |  bsp  |  47551fd7ab717419
+quakespasm/as/maps/e1m1.bsp  |  728 KB  |  bsp  |  35ccc267b529f751
+quakespasm/as/maps/e1m2.bsp  |  648 KB  |  bsp  |  aaeb734da20a8be6
+quakespasm/as/maps/e1m3.bsp  |  672 KB  |  bsp  |  b80e443929876817
+quakespasm/as/maps/e1m4.bsp  |  603 KB  |  bsp  |  97283bb54a6c7a0d
+quakespasm/as/maps/e2m1.bsp  |  403 KB  |  bsp  |  abca3bcd86b53d5f
+quakespasm/as/maps/e2m2.bsp  |  682 KB  |  bsp  |  2542152788187f49
+quakespasm/as/maps/e2m3.bsp  |  663 KB  |  bsp  |  894cb9f0ce631aa6
+quakespasm/as/maps/e2m4.bsp  |  455 KB  |  bsp  |  0a2a3ca4eb5a2622
+quakespasm/as/maps/e2m5.bsp  |  518 KB  |  bsp  |  bcfda34c86ff274f
+quakespasm/as/maps/e3m1.bsp  |  953 KB  |  bsp  |  7594c81d645c4221
+quakespasm/as/maps/e3m2.bsp  |  1.0 MB  |  bsp  |  af9ee62b133f7c37
+quakespasm/as/maps/e3m3.bsp  |  1.3 MB  |  bsp  |  1f5e32946faf1b6e
+quakespasm/as/maps/e3m4.bsp  |  1.2 MB  |  bsp  |  8b98e608c4d15dc4
+quakespasm/as/maps/e3m5.bsp  |  829 KB  |  bsp  |  bfcd18846f2a88bd
+quakespasm/as/maps/start.bsp  |  601 KB  |  bsp  |  aea4820256f6a2a4
+quakespasm/dopa.jpg  |  49 KB  |  jpg  |  d41930c9a2b9bb4f
+quakespasm/gamecontrollerdb.txt  |  461 KB  |  txt  |  4238023705e73ea9
+quakespasm/gl4es.aarch64/libEGL.so.1  |  26 KB  |  program, aarch64  |  b260588d8a4f67f7
+quakespasm/gl4es.aarch64/libGL.so.1  |  1.4 MB  |  program, aarch64  |  a63efb11497978e3
+quakespasm/gl4es.armhf/libEGL.so.1  |  18 KB  |  program, armhf  |  376a9d9c6ef2ceb5
+quakespasm/gl4es.armhf/libGL.so.1  |  1.4 MB  |  program, armhf  |  086d0a598051488a
+quakespasm/hipnotic.jpg  |  51 KB  |  jpg  |  cb93621120adaf2d
+quakespasm/id1/bigass1.dem  |  1.7 MB  |  dem  |  0d8489aae63f8226
+quakespasm/id1/glquake/15to8.pal  |  32 KB  |  pal  |  1c22dbf76a30d333
+quakespasm/id1/glquake/armor.ms2  |  2 KB  |  ms2  |  0ead8c010913b58b
+quakespasm/id1/glquake/backpack.ms2  |  2 KB  |  ms2  |  c063e92c8d9a7e43
+quakespasm/id1/glquake/bolt.ms2  |  688 bytes  |  ms2  |  6e3257c10f8ffebb
+quakespasm/id1/glquake/bolt2.ms2  |  520 bytes  |  ms2  |  780e5292f3e214cf
+quakespasm/id1/glquake/bolt3.ms2  |  520 bytes  |  ms2  |  780e5292f3e214cf
+quakespasm/id1/glquake/demon.ms2  |  5 KB  |  ms2  |  0f97f3f1894c0c32
+quakespasm/id1/glquake/dog.ms2  |  9 KB  |  ms2  |  5948350fc3a40e86
+quakespasm/id1/glquake/enforcer.ms2  |  9 KB  |  ms2  |  455fad2804bbd990
+quakespasm/id1/glquake/eyes.ms2  |  316 bytes  |  ms2  |  7cb1f480ade1fccc
+quakespasm/id1/glquake/fish.ms2  |  3 KB  |  ms2  |  18ca16fec3072c40
+quakespasm/id1/glquake/flame.ms2  |  2 KB  |  ms2  |  49f4c87b18901bda
+quakespasm/id1/glquake/flame2.ms2  |  2 KB  |  ms2  |  64932e308afb3615
+quakespasm/id1/glquake/g_light.ms2  |  5 KB  |  ms2  |  d0439795afc6792f
+quakespasm/id1/glquake/g_nail.ms2  |  5 KB  |  ms2  |  1dde88662e52b501
+quakespasm/id1/glquake/g_nail2.ms2  |  5 KB  |  ms2  |  d5fbea42e586f704
+quakespasm/id1/glquake/g_rock.ms2  |  4 KB  |  ms2  |  a376011edf534c37
+quakespasm/id1/glquake/g_rock2.ms2  |  4 KB  |  ms2  |  6d20d87f3b45629e
+quakespasm/id1/glquake/g_shot.ms2  |  2 KB  |  ms2  |  f465919950e4b649
+quakespasm/id1/glquake/gib1.ms2  |  600 bytes  |  ms2  |  ad5e1d7dfdc33292
+quakespasm/id1/glquake/gib2.ms2  |  2 KB  |  ms2  |  298f9a7db42c449f
+quakespasm/id1/glquake/gib3.ms2  |  420 bytes  |  ms2  |  90490816eafc3cd8
+quakespasm/id1/glquake/grenade.ms2  |  320 bytes  |  ms2  |  1b98f8893adf68f0
+quakespasm/id1/glquake/h_demon.ms2  |  2 KB  |  ms2  |  d97fd89822f527fd
+quakespasm/id1/glquake/h_dog.ms2  |  2 KB  |  ms2  |  7423196516a04d78
+quakespasm/id1/glquake/h_guard.ms2  |  800 bytes  |  ms2  |  1f214d9dcfa52064
+quakespasm/id1/glquake/h_hellkn.ms2  |  2 KB  |  ms2  |  e4eb0cc933cdcda6
+quakespasm/id1/glquake/h_knight.ms2  |  620 bytes  |  ms2  |  ead9cbc44f9c4725
+quakespasm/id1/glquake/h_mega.ms2  |  1 KB  |  ms2  |  d2a87681bee47c3c
+quakespasm/id1/glquake/h_ogre.ms2  |  732 bytes  |  ms2  |  bb596946a495f6db
+quakespasm/id1/glquake/h_player.ms2  |  828 bytes  |  ms2  |  4aadc5b2c4c0fcb6
+quakespasm/id1/glquake/h_shal.ms2  |  2 KB  |  ms2  |  63552e9b2da860e2
+quakespasm/id1/glquake/h_shams.ms2  |  1 KB  |  ms2  |  165f62b2033e403d
+quakespasm/id1/glquake/h_wizard.ms2  |  544 bytes  |  ms2  |  211d96175048a897
+quakespasm/id1/glquake/h_zombie.ms2  |  936 bytes  |  ms2  |  2b3cdbbb66b2b466
+quakespasm/id1/glquake/hknight.ms2  |  9 KB  |  ms2  |  6f7e263b602aaf75
+quakespasm/id1/glquake/invisibl.ms2  |  916 bytes  |  ms2  |  2ec843310fcc9aa8
+quakespasm/id1/glquake/invulner.ms2  |  2 KB  |  ms2  |  ee50a96e18b0fb14
+quakespasm/id1/glquake/k_spike.ms2  |  564 bytes  |  ms2  |  f6d2d3d02c0b2682
+quakespasm/id1/glquake/knight.ms2  |  4 KB  |  ms2  |  08a827b7abe5ae25
+quakespasm/id1/glquake/laser.ms2  |  240 bytes  |  ms2  |  9a658a3ac23866c4
+quakespasm/id1/glquake/lavaball.ms2  |  420 bytes  |  ms2  |  0959a3dc7b4a2ea6
+quakespasm/id1/glquake/m_g_key.ms2  |  2 KB  |  ms2  |  6102dca6a32ebff3
+quakespasm/id1/glquake/m_s_key.ms2  |  2 KB  |  ms2  |  6102dca6a32ebff3
+quakespasm/id1/glquake/missile.ms2  |  1 KB  |  ms2  |  adad559049c832fb
+quakespasm/id1/glquake/ogre.ms2  |  6 KB  |  ms2  |  0b4a7d01b1e9c1bc
+quakespasm/id1/glquake/player.ms2  |  8 KB  |  ms2  |  f871b1bc8333754f
+quakespasm/id1/glquake/quaddama.ms2  |  2 KB  |  ms2  |  092a97d634573161
+quakespasm/id1/glquake/s_light.ms2  |  1 KB  |  ms2  |  33a4667df97f5d8d
+quakespasm/id1/glquake/s_spike.ms2  |  116 bytes  |  ms2  |  6b5985792db2b72b
+quakespasm/id1/glquake/shalrath.ms2  |  8 KB  |  ms2  |  e4cfa4fc6fc107e0
+quakespasm/id1/glquake/shambler.ms2  |  5 KB  |  ms2  |  3d3b3d80532b2568
+quakespasm/id1/glquake/soldier.ms2  |  6 KB  |  ms2  |  31822b86ce2f3834
+quakespasm/id1/glquake/spike.ms2  |  116 bytes  |  ms2  |  6b5985792db2b72b
+quakespasm/id1/glquake/suit.ms2  |  6 KB  |  ms2  |  f692ce32d2796dc1
+quakespasm/id1/glquake/v_axe.ms2  |  4 KB  |  ms2  |  4280b2780ac7d991
+quakespasm/id1/glquake/v_light.ms2  |  4 KB  |  ms2  |  4be9ae36582d5faf
+quakespasm/id1/glquake/v_nail.ms2  |  4 KB  |  ms2  |  5ea38cf51a5b5c64
+quakespasm/id1/glquake/v_nail2.ms2  |  4 KB  |  ms2  |  f007caca5db7ef41
+quakespasm/id1/glquake/v_rock.ms2  |  1 KB  |  ms2  |  daee17476ae4100b
+quakespasm/id1/glquake/v_rock2.ms2  |  3 KB  |  ms2  |  8b0cca6b4a78a510
+quakespasm/id1/glquake/v_shot.ms2  |  2 KB  |  ms2  |  416174ba0f2a1bb2
+quakespasm/id1/glquake/v_shot2.ms2  |  3 KB  |  ms2  |  29f01167f63b6bfb
+quakespasm/id1/glquake/v_spike.ms2  |  2 KB  |  ms2  |  3227c15f849f1e2f
+quakespasm/id1/glquake/w_g_key.ms2  |  2 KB  |  ms2  |  b10b9b9a8ba2c526
+quakespasm/id1/glquake/w_s_key.ms2  |  2 KB  |  ms2  |  b10b9b9a8ba2c526
+quakespasm/id1/glquake/w_spike.ms2  |  2 KB  |  ms2  |  3227c15f849f1e2f
+quakespasm/id1/glquake/wizard.ms2  |  3 KB  |  ms2  |  f1d4e397a6ed8507
+quakespasm/id1/glquake/zom_gib.ms2  |  420 bytes  |  ms2  |  18b9cc83eaf1cd0a
+quakespasm/id1/glquake/zombie.ms2  |  7 KB  |  ms2  |  d87e0651a955cd24
+quakespasm/id1/pak0.pak  |  17.8 MB  |  pak  |  35a9c55e5e5a284a
+quakespasm/insomnia.jpg  |  33 KB  |  jpg  |  f3127bd5a45b7ea5
+quakespasm/insomnia/czg07.txt  |  8 KB  |  txt  |  3c47de6ac6b0b8f2
+quakespasm/insomnia/pak0.pak  |  13.9 MB  |  pak  |  d0dd560035cc43c7
+quakespasm/insomnia/progs.dat  |  363 KB  |  dat  |  6cae3ed5852d70ca
+quakespasm/libs.aarch64/libFLAC.so.8  |  202 KB  |  program, aarch64  |  fb84a504580e16a6
+quakespasm/libs.aarch64/libmad.so.0  |  122 KB  |  program, aarch64  |  bebe6276f539c0c0
+quakespasm/libs.aarch64/libmikmod.so.3  |  243 KB  |  program, aarch64  |  f6d652f2e4bd8907
+quakespasm/libs.aarch64/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+quakespasm/libs.armhf/libFLAC.so.8  |  209 KB  |  program, armhf  |  382c8f443552542c
+quakespasm/libs.armhf/libICE.so.6  |  58 KB  |  program, armhf  |  b79fd3b05f78a11d
+quakespasm/libs.armhf/libSM.so.6  |  22 KB  |  program, armhf  |  3a86254d180b6f07
+quakespasm/libs.armhf/libX11-xcb.so.1  |  5 KB  |  program, armhf  |  9d6ca9578f2d96ca
+quakespasm/libs.armhf/libX11.so.6  |  907 KB  |  program, armhf  |  3aaab2118559b6da
+quakespasm/libs.armhf/libXau.so.6  |  9 KB  |  program, armhf  |  1c31e93a19b9eff9
+quakespasm/libs.armhf/libXdmcp.so.6  |  13 KB  |  program, armhf  |  f810c74d45b6bc4a
+quakespasm/libs.armhf/libXext.so.6  |  42 KB  |  program, armhf  |  75853d4bb1f35687
+quakespasm/libs.armhf/libXi.so.6  |  38 KB  |  program, armhf  |  d8b30c9bc108069d
+quakespasm/libs.armhf/libXtst.so.6  |  14 KB  |  program, armhf  |  7f96b56d65ab5217
+quakespasm/libs.armhf/libasyncns.so.0  |  17 KB  |  program, armhf  |  7c2a460047cd158f
+quakespasm/libs.armhf/libcap.so.2  |  13 KB  |  program, armhf  |  8b46d3741d54becc
+quakespasm/libs.armhf/libgcrypt.so.20  |  649 KB  |  program, armhf  |  ac6045228fe8188b
+quakespasm/libs.armhf/liblz4.so.1  |  82 KB  |  program, armhf  |  8772b3184269b42b
+quakespasm/libs.armhf/libmad.so.0  |  78 KB  |  program, armhf  |  0bcfbdc579e9fb48
+quakespasm/libs.armhf/libmikmod.so.3  |  169 KB  |  program, armhf  |  1e89024abc806c5f
+quakespasm/libs.armhf/libnsl.so.1  |  54 KB  |  program, armhf  |  60f4ce782649cc0a
+quakespasm/libs.armhf/libogg.so.0  |  17 KB  |  program, armhf  |  dc51cd78b712ec64
+quakespasm/libs.armhf/libpulse-simple.so.0  |  13 KB  |  program, armhf  |  4c0edf7214497440
+quakespasm/libs.armhf/libpulse.so.0  |  210 KB  |  program, armhf  |  87d45ff4d457adee
+quakespasm/libs.armhf/libpulsecommon-12.2.so  |  346 KB  |  program, armhf  |  df2766e3fa1e552d
+quakespasm/libs.armhf/libsystemd.so.0  |  411 KB  |  program, armhf  |  5cbb746fa2833e24
+quakespasm/libs.armhf/libwrap.so.0  |  26 KB  |  program, armhf  |  8ed120e1f07b1cab
+quakespasm/libs.armhf/libxcb.so.1  |  94 KB  |  program, armhf  |  24b597b8f1fa87ce
+quakespasm/libs.x86_64/libFLAC.so.8  |  474 KB  |  program, x86_64  |  2662af5c1459ef97
+quakespasm/libs.x86_64/libXau.so.6  |  14 KB  |  program, x86_64  |  ee691e035b6f4bf5
+quakespasm/libs.x86_64/libXdmcp.so.6  |  22 KB  |  program, x86_64  |  e79eafb78c766471
+quakespasm/libs.x86_64/libbsd.so.0  |  78 KB  |  program, x86_64  |  8e668c0954d85986
+quakespasm/libs.x86_64/libmad.so.0  |  126 KB  |  program, x86_64  |  ca146e76d119e38d
+quakespasm/libs.x86_64/libmikmod.so.3  |  259 KB  |  program, x86_64  |  605368846c83e599
+quakespasm/libs.x86_64/libogg.so.0  |  34 KB  |  program, x86_64  |  cf609408d756a71d
+quakespasm/libs.x86_64/libsndfile.so.1  |  476 KB  |  program, x86_64  |  d3d89d3cc5fc5bb5
+quakespasm/libs.x86_64/libvorbis.so.0  |  170 KB  |  program, x86_64  |  c6c9cb830039d519
+quakespasm/libs.x86_64/libvorbisenc.so.2  |  674 KB  |  program, x86_64  |  446fc1183546f900
+quakespasm/libs.x86_64/libvorbisfile.so.3  |  30 KB  |  program, x86_64  |  efd4ee8dd237b23c
+quakespasm/libs.x86_64/libxcb.so.1  |  158 KB  |  program, x86_64  |  acfb1c3a6ca36052
+quakespasm/localization/loc_english.txt  |  105 KB  |  txt  |  3db2edf4b5768165
+quakespasm/localization/loc_french.txt  |  119 KB  |  txt  |  dda2a82d9be70c21
+quakespasm/localization/loc_german.txt  |  117 KB  |  txt  |  c5add0d6c19d955b
+quakespasm/localization/loc_italian.txt  |  114 KB  |  txt  |  14b299df9f37e7d8
+quakespasm/localization/loc_russian.txt  |  162 KB  |  txt  |  c122b164c6757210
+quakespasm/localization/loc_spanish.txt  |  116 KB  |  txt  |  894ecb73d4540cb4
+quakespasm/marquee.png  |  65 KB  |  png  |  476065e50280f8c2
+quakespasm/mg1.jpg  |  70 KB  |  jpg  |  36ecf063d3243c43
+quakespasm/mg3.jpg  |  75 KB  |  jpg  |  626251b80dcdf055
+quakespasm/pakexplorer.7z  |  47 KB  |  archive of 3 files  |  9ac5ab3dd6c60287
+quakespasm/pakexplorer.7z > PakExpl.exe  |  152 KB  |  Windows program  |  77cb27576618f0a7
+quakespasm/pakexplorer.7z > instruct.txt  |  3 KB  |  txt  |  91695cd762fc0aff
+quakespasm/pakexplorer.7z > readme.txt  |  7 KB  |  txt  |  83db2759791160a6
+quakespasm/quakespasm-for-gl4es_src.7z  |  821 KB  |  archive of 251 files  |  5077a3f44d40d580
+quakespasm/quakespasm-for-gl4es_src.7z > Linux/sgml/sgml2rawtxt  |  106 bytes  |  script  |  d344da197f8cb07c
+quakespasm/quakespasm-for-gl4es_src.7z > Misc/qs_pak/mkpak.sh  |  3 KB  |  script  |  908c810574d7e13d
+quakespasm/quakespasm-for-gl4es_src.7z > Quake/build_cross_osx-sdl2.sh  |  1 KB  |  script  |  abd9358e2055fcff
+quakespasm/quakespasm-for-gl4es_src.7z > Quake/build_cross_osx.sh  |  1 KB  |  script  |  8465c1b2bd77abaa
+quakespasm/quakespasm-for-gl4es_src.7z > Quake/build_cross_win32-sdl2.sh  |  460 bytes  |  script  |  51538c7decc23120
+quakespasm/quakespasm-for-gl4es_src.7z > Quake/build_cross_win32.sh  |  493 bytes  |  script  |  aebf7b1c6599e8c1
+quakespasm/quakespasm-for-gl4es_src.7z > Quake/build_cross_win64-sdl2.sh  |  451 bytes  |  script  |  d547de4c4aa30ccc
+quakespasm/quakespasm-for-gl4es_src.7z > Quake/build_cross_win64.sh  |  440 bytes  |  script  |  0bcd3e4584b54861
+quakespasm/quakespasm-for-gl4es_src.7z > Quake/detect.sh  |  811 bytes  |  script  |  3f6412855b675c19
+quakespasm/quakespasm.aarch64  |  715 KB  |  program, aarch64  |  22953c9ecbcaf489
+quakespasm/quakespasm.armhf  |  544 KB  |  program, armhf  |  847a3efcd8962886
+quakespasm/quakespasm.pak  |  545 KB  |  pak  |  10d558dacc6c2b95
+quakespasm/quakespasm.x86_64  |  719 KB  |  program, x86_64  |  db88a17eb37563af
+quakespasm/qzone.jpg  |  64 KB  |  jpg  |  1ee8e3b1a068580e
+quakespasm/qzone/glquake/arm2.ms2  |  2 KB  |  ms2  |  3279bef5355632d8
+quakespasm/qzone/glquake/fish.ms2  |  3 KB  |  ms2  |  18ca16fec3072c40
+quakespasm/qzone/glquake/flyer.ms2  |  2 KB  |  ms2  |  a6321b7c9436ad8c
+quakespasm/qzone/glquake/g_slicer.ms2  |  3 KB  |  ms2  |  09f8efc1ddb8f911
+quakespasm/qzone/glquake/headless.ms2  |  7 KB  |  ms2  |  72b57da3c9575fbc
+quakespasm/qzone/glquake/nukebase.ms2  |  380 bytes  |  ms2  |  4c00625d91bfe78a
+quakespasm/qzone/glquake/nukegun.ms2  |  348 bytes  |  ms2  |  aa253ac9f25f5428
+quakespasm/qzone/glquake/nuker.ms2  |  10 KB  |  ms2  |  d417aef551cb419e
+quakespasm/qzone/glquake/nuker2.ms2  |  9 KB  |  ms2  |  5b524148ef31a524
+quakespasm/qzone/glquake/sphere.ms2  |  344 bytes  |  ms2  |  0fc5b4b6b26a52cf
+quakespasm/qzone/glquake/sphere2.ms2  |  344 bytes  |  ms2  |  0fc5b4b6b26a52cf
+quakespasm/qzone/glquake/star.ms2  |  504 bytes  |  ms2  |  1c01daf456d45c8f
+quakespasm/qzone/glquake/v_slicer.ms2  |  2 KB  |  ms2  |  d93679df782041f4
+quakespasm/qzone/maps/start.bsp  |  497 KB  |  bsp  |  e3947da2e376696c
+quakespasm/qzone/pak0.pak  |  22.6 MB  |  pak  |  b5093bbfe753c0cb
+quakespasm/rogue.jpg  |  47 KB  |  jpg  |  be0c6b8a37bcfea1
+quakespasm/text_viewer.aarch64  |  759 KB  |  program, aarch64  |  43c3fa91d54441be
+quakespasm/text_viewer.x86_64  |  819 KB  |  program, x86_64  |  8ebc262b22c6ae13

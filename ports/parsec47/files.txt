@@ -1,0 +1,22 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+parsec47/PARSEC47  |  1.8 MB  |  program, aarch64  |  3812175e6d12ce63
+parsec47/gl4es.aarch64/libEGL.so.1  |  37 KB  |  program, aarch64  |  73cefe4d472c3aea
+parsec47/gl4es.aarch64/libGL.so.1  |  2.2 MB  |  program, aarch64  |  b2b24ebe56b894e4
+parsec47/images/title.bmp  |  48 KB  |  bmp  |  9d1405692746d1d2
+parsec47/libs.aarch64/libbulletml.so.0d2  |  171 KB  |  program, aarch64  |  a725b6b6006f7054
+parsec47/p47.prf  |  368 bytes  |  prf  |  a62396839c4ec41f
+parsec47/sounds/bossdst.wav  |  164 KB  |  wav  |  aba0e3dae2ae1639
+parsec47/sounds/enemydst.wav  |  45 KB  |  wav  |  77a68a7641ac56ec
+parsec47/sounds/extend.wav  |  138 KB  |  wav  |  729a37da45a3db50
+parsec47/sounds/getbonus.wav  |  23 KB  |  wav  |  49ff66acf8fd3181
+parsec47/sounds/largedst.wav  |  87 KB  |  wav  |  316cd17617997c48
+parsec47/sounds/laser.wav  |  32 KB  |  wav  |  8be0711aa139235c
+parsec47/sounds/lock.wav  |  15 KB  |  wav  |  1ff0ee9657feb2af
+parsec47/sounds/ptn0.ogg  |  782 KB  |  ogg  |  b600cfecdeb48a42
+parsec47/sounds/ptn1.ogg  |  776 KB  |  ogg  |  87ca0b4d8e9905fd
+parsec47/sounds/ptn2.ogg  |  1.0 MB  |  ogg  |  f10a04bac57f0349
+parsec47/sounds/ptn3.ogg  |  855 KB  |  ogg  |  84a824c265cfd9ed
+parsec47/sounds/rollchg.wav  |  34 KB  |  wav  |  9865ca5125323171
+parsec47/sounds/rollrls.wav  |  45 KB  |  wav  |  a767d0bfdde7cfbe
+parsec47/sounds/shipdst.wav  |  63 KB  |  wav  |  65fa6c18f6349c3c
+parsec47/sounds/shot.wav  |  14 KB  |  wav  |  4027cde48979ce94

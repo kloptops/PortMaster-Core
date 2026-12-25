@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+guessword/gamedata/assets/fonts/LiberationSans-Regular.ttf  |  401 KB  |  ttf  |  76d04c18ea243f42
+guessword/gamedata/assets/images/atlas.png  |  23 KB  |  png  |  ce245a2a7a6713e2

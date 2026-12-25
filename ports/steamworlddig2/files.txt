@@ -1,0 +1,7 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+steamworlddig2/box64  |  23.8 MB  |  program, aarch64  |  eae688bb0707b54f
+steamworlddig2/libs.x64/libgcc_s.so.1  |  103 KB  |  program, x86_64  |  489803ded8a4d803
+steamworlddig2/libs.x64/libstdc++.so.6  |  1.9 MB  |  program, x86_64  |  26916e7389a56153
+steamworlddig2/tools/libs.aarch64/libbz2.so.1.0  |  69 KB  |  program, aarch64  |  0a206719f432ddec
+steamworlddig2/unzip  |  170 KB  |  program, aarch64  |  5df945abff4bd547
+steamworlddig2/x11sdllib.aarch64/libSDL2-2.0.so.0  |  10.0 MB  |  program, aarch64  |  6aeb6036d81c2618

@@ -1,0 +1,100 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+openttd/7zzs.aarch64  |  1.9 MB  |  program, armhf  |  85a88142d3fc50c3
+openttd/7zzs.x86_64  |  3.6 MB  |  program, x86_64  |  c71efffb2beb8da9
+openttd/OpenTTD-13.4-src.7z  |  6.9 MB  |  archive of 1597 files  |  a9337c55ea76596f
+openttd/OpenTTD-13.4-src.7z > os/macosx/notarize.sh  |  2 KB  |  script  |  e8dce5856175af81
+openttd/OpenTTD-13.4-src.7z > os/os2/build_lang.cmd  |  115 bytes  |  script  |  4ec6aeb9440ce80c
+openttd/OpenTTD-13.4-src.7z > os/os2/dedicated.cmd  |  56 bytes  |  script  |  1c066efe281d0b6d
+openttd/OpenTTD-13.4-src.7z > os/os2/installer/download_nosound.cmd  |  485 bytes  |  script  |  c74e6712783637f5
+openttd/OpenTTD-13.4-src.7z > os/os2/installer/download_opengfx.cmd  |  486 bytes  |  script  |  9f53724faa8050e0
+openttd/OpenTTD-13.4-src.7z > os/os2/installer/download_opensfx.cmd  |  486 bytes  |  script  |  637222e9aa54d814
+openttd/OpenTTD-13.4-src.7z > os/os2/installer/make_installer.cmd  |  2 KB  |  script  |  abf7c72076dd5d3d
+openttd/OpenTTD-13.4-src.7z > os/os2/installer/remove_nosound.cmd  |  240 bytes  |  script  |  cecda75a9580703d
+openttd/OpenTTD-13.4-src.7z > os/os2/installer/remove_opengfx.cmd  |  240 bytes  |  script  |  3ba7b982dd730335
+openttd/OpenTTD-13.4-src.7z > os/os2/installer/remove_opensfx.cmd  |  240 bytes  |  script  |  890f50869767736f
+openttd/OpenTTD-13.4-src.7z > os/os2/svn_version.cmd  |  766 bytes  |  script  |  3a68bad6be70545e
+openttd/OpenTTD-13.4-src.7z > os/windows/sign.bat  |  755 bytes  |  script  |  d5e4ce481ee183f1
+openttd/OpenTTD-13.4-src.7z > os/windows/winstore/generate-assets.bat  |  54 bytes  |  script  |  f484b727d3b35bcc
+openttd/OpenTTD-13.4-src.7z > os/windows/winstore/generate-assets.ps1  |  2 KB  |  script  |  e96b8ead6d1a75a0
+openttd/OpenTTD-13.4-src.7z > os/windows/winstore/generate-key.bat  |  60 bytes  |  script  |  6e3d779f9f29cd2e
+openttd/OpenTTD-13.4-src.7z > os/windows/winstore/generate-key.ps1  |  739 bytes  |  script  |  645ba77eca95167a
+openttd/OpenTTD-13.4-src.7z > os/windows/winstore/prepare-manifests.bat  |  80 bytes  |  script  |  ddd1c18658a6751b
+openttd/OpenTTD-13.4-src.7z > os/windows/winstore/prepare-manifests.ps1  |  2 KB  |  script  |  a865e532a70b765e
+openttd/OpenTTD-13.4-src.7z > os/windows/winstore/set-version.bat  |  355 bytes  |  script  |  07c046531e7c6264
+openttd/OpenTTD-13.4-src.7z > os/windows/winstore/set-version.ps1  |  564 bytes  |  script  |  c47aa408856b7ce4
+openttd/OpenTTD-13.4-src.7z > src/script/api/doxygen_filter.sh  |  968 bytes  |  script  |  97bb6930abe5cc41
+openttd/conf/openttd/hs.dat  |  100 bytes  |  dat  |  d8e70e1d6803a151
+openttd/conf/openttd/openttd.1920x1152  |  10 KB  |  1920x1152  |  438a073e97df7d87
+openttd/conf/openttd/openttd.640x480  |  10 KB  |  640x480  |  a40366554a637570
+openttd/gamedata.7z  |  20.4 MB  |  archive of 160 files  |  0894a7126d962b41
+openttd/gamedata.7z > baseset/opengfx-7.1.tar  |  5.1 MB  |  archive of 10 files  |  87b287d4e9cad5f0
+openttd/gamedata.7z > baseset/opengfx-7.1.tar > opengfx-7.1/ogfxh_tropical.grf  |  461 KB  |  grf  |  b9aa39877daccd41
+openttd/gamedata.7z > baseset/opengfx-7.1.tar > opengfx-7.1/opengfx.obg  |  9 KB  |  obg  |  0ef7ae7620420d1c
+openttd/gamedata.7z > baseset/opengfx-7.1.tar > opengfx-7.1/ogfxi_logos.grf  |  244 KB  |  grf  |  20644db32d97b2e1
+openttd/gamedata.7z > baseset/opengfx-7.1.tar > opengfx-7.1/ogfxt_toyland.grf  |  607 KB  |  grf  |  d01320fdcfc94cf4
+openttd/gamedata.7z > baseset/opengfx-7.1.tar > opengfx-7.1/ogfxe_extra.grf  |  907 KB  |  grf  |  d440ee74584bcd45
+openttd/gamedata.7z > baseset/opengfx-7.1.tar > opengfx-7.1/changelog.txt  |  26 KB  |  txt  |  1b406a6ca89068a1
+openttd/gamedata.7z > baseset/opengfx-7.1.tar > opengfx-7.1/ogfxc_arctic.grf  |  281 KB  |  grf  |  17cf3be5a9410d68
+openttd/gamedata.7z > baseset/opengfx-7.1.tar > opengfx-7.1/ogfx1_base.grf  |  2.6 MB  |  grf  |  f8201e87c7210493
+openttd/gamedata.7z > baseset/opengfx-7.1.tar > opengfx-7.1/license.txt  |  18 KB  |  txt  |  8177f97513213526
+openttd/gamedata.7z > baseset/opengfx-7.1.tar > opengfx-7.1/readme.txt  |  15 KB  |  txt  |  565f3cffa6d1f3ac
+openttd/gamedata.7z > baseset/opensfx-1.0.3.tar  |  12.7 MB  |  archive of 5 files  |  531a243c5f0742e3
+openttd/gamedata.7z > baseset/opensfx-1.0.3.tar > opensfx-1.0.3/license.txt  |  55 KB  |  txt  |  57402ed5e66db888
+openttd/gamedata.7z > baseset/opensfx-1.0.3.tar > opensfx-1.0.3/readme.txt  |  16 KB  |  txt  |  e0613c0a709a741e
+openttd/gamedata.7z > baseset/opensfx-1.0.3.tar > opensfx-1.0.3/opensfx.obs  |  9 KB  |  obs  |  8dbd556814cd4ca8
+openttd/gamedata.7z > baseset/opensfx-1.0.3.tar > opensfx-1.0.3/changelog.txt  |  2 KB  |  txt  |  234a6a77563fd064
+openttd/gamedata.7z > baseset/opensfx-1.0.3.tar > opensfx-1.0.3/opensfx.cat  |  12.6 MB  |  cat  |  cd348625bd82cca1
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar  |  780 KB  |  archive of 35 files  |  d8c8062d1c1cc7df
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/license.txt  |  18 KB  |  txt  |  8177f97513213526
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/busy_schedule.mid  |  27 KB  |  mid  |  e73a46e79cfe4912
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/readme.txt  |  7 KB  |  txt  |  d7a48cdcbdefd66f
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/be_sharp_bw_redfarn.mid  |  30 KB  |  mid  |  cc6b04dcac510645
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/careless_perc_redfarn.mid  |  14 KB  |  mid  |  5b6aa1cb0819b3b3
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/chuggachugga.mid  |  13 KB  |  mid  |  61ca73b32288aa55
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/moo_redfarn.mid  |  21 KB  |  mid  |  90b1a26f7aeca221
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/ttsong_iii_imuh3.mid  |  15 KB  |  mid  |  c567b8b05040d836
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/keep_on_rolling.mid  |  52 KB  |  mid  |  10418b9ee9513766
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/openmsx.obm  |  14 KB  |  obm  |  7e3f499bc776a70b
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/chemistry_lab.mid  |  14 KB  |  mid  |  bdd4c9345e080177
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/modern_motion.mid  |  29 KB  |  mid  |  3e71692481f90cdb
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/the_fast_route.mid  |  29 KB  |  mid  |  4887b02ce648b0d0
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/relax_song.mid  |  39 KB  |  mid  |  e7894f4d73e11fe6
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/flying_scotsman.mid  |  19 KB  |  mid  |  9ecd6ae907e0941b
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/mighty_giant_run.mid  |  21 KB  |  mid  |  8ed5579b55f27bd7
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/train_filled_with_cash.mid  |  8 KB  |  mid  |  f935d8ccf870cf1f
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/the_hobo_redfarn.mid  |  24 KB  |  mid  |  dac97430710472bb
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/coconut_run2.mid  |  8 KB  |  mid  |  b6f46d9cc9ba2ae4
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/tttheme2.mid  |  45 KB  |  mid  |  0641a227115d374c
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/run_for_your_life.mid  |  39 KB  |  mid  |  654f402855dd82d0
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/changelog.txt  |  3 KB  |  txt  |  348cbd8df7ad1d56
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/no_work_song_redfarn.mid  |  29 KB  |  mid  |  b10c6205e3d47c45
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/mosey_along_redfarn.mid  |  20 KB  |  mid  |  9a2ef7782a37e5de
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/ultimate_run.mid  |  9 KB  |  mid  |  b1b8745f04e3f16e
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/wood_whistles.mid  |  13 KB  |  mid  |  4f53b905fde24b37
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/midnight_snow_run.mid  |  22 KB  |  mid  |  a4c4e59cda05c2ae
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/say_what_redfarn.mid  |  18 KB  |  mid  |  ffa6906657b807e9
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/linns_basket.mid  |  40 KB  |  mid  |  fceec03c88eab1e5
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/5432gone_redfarn.mid  |  11 KB  |  mid  |  33df6aa075057c5a
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/ttsong_iv_imuh3.mid  |  20 KB  |  mid  |  4857e4c1d446a707
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/harp_harmony.mid  |  18 KB  |  mid  |  50fea24be39606b6
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/slow_neasy_redfarn.mid  |  15 KB  |  mid  |  03b453a5dc11541b
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/city_blues_redfarn.mid  |  17 KB  |  mid  |  3a321160043bce6b
+openttd/gamedata.7z > gm/openmsx-0.4.2.tar > openmsx-0.4.2/boogi_marabi_redfarn.mid  |  26 KB  |  mid  |  f71b52c041f7f01c
+openttd/libs.aarch64/libdb-5.3.so  |  1.6 MB  |  program, aarch64  |  92b9798d75ae4b50
+openttd/libs.aarch64/libfluidsynth.so.2  |  450 KB  |  program, aarch64  |  af545df440a30a4c
+openttd/libs.aarch64/libicudata.so.67  |  27.1 MB  |  program, aarch64  |  003461133c109219
+openttd/libs.aarch64/libicui18n.so.67  |  3.0 MB  |  program, aarch64  |  d008c1d735f72495
+openttd/libs.aarch64/libicuuc.so.67  |  1.9 MB  |  program, aarch64  |  5c1fd57e944c8441
+openttd/libs.aarch64/libinstpatch-1.0.so.2  |  759 KB  |  program, aarch64  |  30701ee5b231b199
+openttd/libs.aarch64/libjack.so.0  |  328 KB  |  program, aarch64  |  869250f119efee82
+openttd/libs.aarch64/liblzma.so.5  |  142 KB  |  program, aarch64  |  f7cb072a4ae93a60
+openttd/libs.aarch64/libreadline.so.8  |  312 KB  |  program, aarch64  |  170e852880b40c44
+openttd/libs.aarch64/libtinfo.so.6  |  183 KB  |  program, aarch64  |  54ff2a3cdb9e8061
+openttd/libs.x86_64/libfluidsynth.so.1  |  350 KB  |  program, x86_64  |  a056e05b54b87f9e
+openttd/libs.x86_64/libicudata.so.63  |  25.9 MB  |  program, x86_64  |  3116adc6162ca6cd
+openttd/libs.x86_64/libicui18n.so.63  |  2.8 MB  |  program, x86_64  |  6bef04cc2d8d5195
+openttd/libs.x86_64/libicuuc.so.63  |  1.8 MB  |  program, x86_64  |  e84ee1aa456507ea
+openttd/libs.x86_64/libreadline.so.7  |  288 KB  |  program, x86_64  |  f4eee5647a0a9c87
+openttd/libs.x86_64/libtinfo.so.5  |  167 KB  |  program, x86_64  |  12cffc7274190ca1
+openttd/openttd.aarch64  |  11.1 MB  |  program, aarch64  |  9e7f3a956a9e8a44
+openttd/openttd.x86_64  |  9.9 MB  |  program, x86_64  |  f477a44678f9793f

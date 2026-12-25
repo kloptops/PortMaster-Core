@@ -1,0 +1,16 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+caseandbot_murder/casebotitch.port  |  3.3 MB  |  archive of 3 files  |  26c5fafc71a71356
+caseandbot_murder/casebotitch.port > lib/arm64-v8a/libc++_shared.so  |  969 KB  |  program, aarch64  |  01011d4bc0de289a
+caseandbot_murder/casebotitch.port > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  ed4b8c8f8e07a9e8
+caseandbot_murder/casebotitch.port > lib/arm64-v8a/libyoyo.so  |  8.2 MB  |  program, aarch64  |  7a7dc924d4a76153
+caseandbot_murder/casebotsteam.port  |  2.2 MB  |  archive of 1 file  |  8aaaefabafe064c8
+caseandbot_murder/casebotsteam.port > lib/arm64-v8a/libyoyo.so  |  5.7 MB  |  program, aarch64  |  c271c3616a336ae1
+caseandbot_murder/gmloadernext.aarch64  |  930 KB  |  program, aarch64  |  5ccdd662626f4fab
+caseandbot_murder/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+caseandbot_murder/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+caseandbot_murder/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+caseandbot_murder/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+caseandbot_murder/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+caseandbot_murder/lib/libzip.so.4  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+caseandbot_murder/patches/caseandbotmurder_itch.xdelta  |  74 KB  |  xdelta  |  c156e421baf6daaa
+caseandbot_murder/patches/caseandbotmurder_steam.xdelta  |  61 KB  |  xdelta  |  b015ff5d7461709c

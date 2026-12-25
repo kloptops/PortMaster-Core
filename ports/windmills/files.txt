@@ -1,0 +1,16 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+windmills/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+windmills/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+windmills/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+windmills/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+windmills/tools/patch-he.xdelta  |  228 KB  |  xdelta  |  a18b87d4f1465896
+windmills/tools/patch.xdelta  |  26.2 MB  |  xdelta  |  279a51bc469bb094
+windmills/tools/patchdemo-he.xdelta  |  95 KB  |  xdelta  |  490b835338bc072c
+windmills/tools/patchdemo.xdelta  |  16.4 MB  |  xdelta  |  6ca59f64cba9b3d8
+windmills/windmills.port  |  12.6 MB  |  archive of 6 files  |  13415e14ad4e088c
+windmills/windmills.port > lib/armeabi-v7a/libc++_shared.so  |  587 KB  |  program, armhf  |  7fd089d33cb1ec18
+windmills/windmills.port > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  7afb01694250e59a
+windmills/windmills.port > lib/armeabi-v7a/libyoyo.so  |  7.1 MB  |  program, armhf  |  4fa948f2804af1ca
+windmills/windmills.port > lib/arm64-v8a/libc++_shared.so  |  969 KB  |  program, aarch64  |  01011d4bc0de289a
+windmills/windmills.port > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  ed4b8c8f8e07a9e8
+windmills/windmills.port > lib/arm64-v8a/libyoyo.so  |  8.2 MB  |  program, aarch64  |  3986a31066b51538

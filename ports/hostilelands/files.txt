@@ -1,0 +1,11 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+hostilelands/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+hostilelands/hostilelands.port  |  13.6 MB  |  archive of 1 file  |  a0977f28c078c1e6
+hostilelands/hostilelands.port > lib/arm64-v8a/libyoyo.so  |  13.6 MB  |  program, aarch64  |  0a5168c5d850e788
+hostilelands/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+hostilelands/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+hostilelands/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+hostilelands/saves/game_settings-demo.save  |  5 KB  |  save  |  22795a19c3d5e0d6
+hostilelands/saves/game_settings-full.save  |  3 KB  |  save  |  65160ad2fadacaea
+hostilelands/tools/patch.xdelta  |  587 KB  |  xdelta  |  0d30c16c55f10172
+hostilelands/tools/patchdemo.xdelta  |  557 KB  |  xdelta  |  8f523f581a980451

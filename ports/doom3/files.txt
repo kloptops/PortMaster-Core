@@ -1,0 +1,6 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+doom3/COPYING.txt  |  35 KB  |  txt  |  f83520e077c35722
+doom3/base.so  |  33.2 MB  |  program, aarch64  |  6e1e8969805b3c9b
+doom3/d3xp.so  |  35.0 MB  |  program, aarch64  |  a8bf3de8ad54505d
+doom3/default_controls_doom3.png  |  181 KB  |  png  |  19f02b5eaebfc035
+doom3/dhewm3  |  37.8 MB  |  program, aarch64  |  121f8fe1ed8e74df

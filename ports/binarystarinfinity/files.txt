@@ -1,0 +1,16 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+binarystarinfinity/game.apk  |  2.6 MB  |  archive of 5 files  |  03713b14f70a9480
+binarystarinfinity/game.apk > assets/portrait_splash.png  |  15 KB  |  png  |  ccff9bc9810763d9
+binarystarinfinity/game.apk > assets/splash.png  |  34 KB  |  png  |  9eccf1791b0a649a
+binarystarinfinity/game.apk > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  d0248aaa1770b02b
+binarystarinfinity/game.apk > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  2d1624d1e9f363ba
+binarystarinfinity/game.apk > lib/arm64-v8a/libyoyo.so  |  6.3 MB  |  program, aarch64  |  665890812a4963e7
+binarystarinfinity/gmloadernext  |  714 KB  |  program, aarch64  |  2cdd59af73248d3d
+binarystarinfinity/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+binarystarinfinity/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+binarystarinfinity/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+binarystarinfinity/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+binarystarinfinity/lib/libopenal.so.1  |  716 KB  |  program, aarch64  |  8f7842c6ca2316b1
+binarystarinfinity/lib/libzip.so.5  |  99 KB  |  program, aarch64  |  5f10f33e2bfb2e4c
+binarystarinfinity/splash.png  |  164 KB  |  png  |  1aacc0dc11069002
+binarystarinfinity/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

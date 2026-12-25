@@ -1,0 +1,9 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+loopcat/game.port  |  18.3 MB  |  archive of 3 files  |  a73a1182a2898e20
+loopcat/game.port > assets/game.droid  |  14.0 MB  |  droid  |  a2b1095e95f4e459
+loopcat/game.port > assets/options.ini  |  40 bytes  |  ini  |  d2b6d2ed327bcec3
+loopcat/game.port > lib/arm64-v8a/libyoyo.so  |  12.6 MB  |  program, aarch64  |  e425da168eb40cfb
+loopcat/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+loopcat/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+loopcat/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+loopcat/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de

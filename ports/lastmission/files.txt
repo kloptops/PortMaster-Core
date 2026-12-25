@@ -1,0 +1,25 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+lastmission/gendata256/1.ins  |  12 bytes  |  ins  |  e5e58269c35abe47
+lastmission/gendata256/1.rad  |  117 bytes  |  rad  |  90d6d8c8cbd3f633
+lastmission/gendata256/2.ins  |  12 bytes  |  ins  |  a6e99168019a7097
+lastmission/gendata256/Mision.rad  |  5 KB  |  rad  |  7b8e0b24850377af
+lastmission/gendata256/gen256.bas  |  9 KB  |  bas  |  7722acc108ba32d0
+lastmission/gendata256/last-mission.png  |  763 bytes  |  png  |  93a60a17b00578df
+lastmission/gendata256/sprite.bmp  |  95 KB  |  bmp  |  952dea3c011747d8
+lastmission/gendata256/tilefont.bmp  |  95 KB  |  bmp  |  47437ecddb8f53e6
+lastmission/lastmission  |  255 KB  |  program, aarch64  |  fbb797ea944b0bbc
+lastmission/libs.aarch64/libSDL-1.2.so.0  |  191 KB  |  program, aarch64  |  988845fe3aae88aa
+lastmission/libs.aarch64/libSDL_mixer-1.2.so.0  |  327 KB  |  program, aarch64  |  233883bb46576f03
+lastmission/sound/bonus.ogg  |  12 KB  |  ogg  |  7f4069a68e3e934f
+lastmission/sound/cannon_shot.ogg  |  6 KB  |  ogg  |  fda8a4bb22c1f9db
+lastmission/sound/contact.ogg  |  8 KB  |  ogg  |  7dafe55f7ab5a524
+lastmission/sound/elevator.ogg  |  31 KB  |  ogg  |  8107fcdd7ee9ed97
+lastmission/sound/explode0.ogg  |  24 KB  |  ogg  |  81ad2beb859cf867
+lastmission/sound/explode1.ogg  |  15 KB  |  ogg  |  d6ecf5633be20db8
+lastmission/sound/explode2.ogg  |  15 KB  |  ogg  |  7b88f4f18397591e
+lastmission/sound/laser.ogg  |  11 KB  |  ogg  |  05d4999ae238fae3
+lastmission/sound/move.ogg  |  32 KB  |  ogg  |  be199826e7665fef
+lastmission/sound/music.ogg  |  3.7 MB  |  ogg  |  7954a216b2d2d984
+lastmission/sound/music_intro.ogg  |  1.5 MB  |  ogg  |  d0ef03e146755603
+lastmission/sound/rocket_shot.ogg  |  17 KB  |  ogg  |  c69005efd7171ee8
+lastmission/sound/short_laser.ogg  |  9 KB  |  ogg  |  1dfc6f43c8fb6dcf

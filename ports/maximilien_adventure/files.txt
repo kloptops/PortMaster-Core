@@ -1,0 +1,2 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+maximilien_adventure/Maximilien Adventures.pck  |  31.7 MB  |  pck  |  59b581129a1e67b1

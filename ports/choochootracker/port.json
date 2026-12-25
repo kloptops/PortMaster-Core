@@ -1,0 +1,35 @@
+{
+  "version": 4,
+  "name": "choochootracker.zip",
+  "items": [
+    "ChooChooTracker.sh",
+    "choochootracker"
+  ],
+  "items_opt": [],
+  "attr": {
+    "title": "ChooChooTracker",
+    "porter": [
+      "P-E Surga"
+    ],
+    "desc": "A free, open-source 8-track tracker and groovebox for handhelds, based on ChipNomad. Build songs with AY/YM and SID chips, FM, Braids and Plaits synths, Achchid acid bass, Bogie and Sintered drums, wavetables and SoundFonts. Edit and slice samples, record joystick movements, and shape sounds with modulation, track inserts and shared effects. Sync over Ableton Link and export WAV mixes or individual stems.",
+    "desc_md": null,
+    "inst": "Ready to run",
+    "inst_md": null,
+    "genres": [
+      "other"
+    ],
+    "image": "cover.png",
+    "rtr": true,
+    "exp": false,
+    "runtime": [],
+    "store": [],
+    "availability": "full",
+    "reqs": [
+      "!lowres"
+    ],
+    "arch": [
+      "aarch64"
+    ],
+    "min_glibc": "2.29"
+  }
+}

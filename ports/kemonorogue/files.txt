@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+kemonorogue/KemonoRogue/KemonoRogue.sav  |  528 bytes  |  sav  |  6d68248c22231459
+kemonorogue/KemonoRogue_exe  |  240 KB  |  program, aarch64  |  4ca9525ed3dcdb61

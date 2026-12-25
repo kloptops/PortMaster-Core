@@ -1,0 +1,128 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+kobodeluxe/COPYING.LIB  |  25 KB  |  lib  |  3529526731770570
+kobodeluxe/gfx/bigfont3.png  |  96 KB  |  png  |  fb24f3ab4f5b23ca
+kobodeluxe/gfx/bigship.png  |  138 KB  |  png  |  1ae202554fddb2ba
+kobodeluxe/gfx/bmr-green.png  |  31 KB  |  png  |  8b49095c7f3dcef8
+kobodeluxe/gfx/bmr-pink.png  |  30 KB  |  png  |  81956578271da5d8
+kobodeluxe/gfx/bmr-purple.png  |  30 KB  |  png  |  db132e707ee61518
+kobodeluxe/gfx/bolt.png  |  5 KB  |  png  |  38a9263e436d7942
+kobodeluxe/gfx/boltexpl.png  |  9 KB  |  png  |  3dcb82f6427859da
+kobodeluxe/gfx/bomb.png  |  14 KB  |  png  |  a9dfe83df47d75e4
+kobodeluxe/gfx/bombdeto.png  |  12 KB  |  png  |  73a2cacdd8ebf515
+kobodeluxe/gfx/brushes.png  |  234 bytes  |  png  |  29e875c6b917e4a2
+kobodeluxe/gfx/bullet5b.png  |  10 KB  |  png  |  93ee96fa92b25f01
+kobodeluxe/gfx/bulletexpl2.png  |  5 KB  |  png  |  bb779c6c88d6a83a
+kobodeluxe/gfx/counterfont.png  |  47 KB  |  png  |  fb860363828e053e
+kobodeluxe/gfx/crosshair.png  |  484 bytes  |  png  |  1a6ecbd5bb85f9f4
+kobodeluxe/gfx/deluxe.png  |  6 KB  |  png  |  62d120b6cb0c0514
+kobodeluxe/gfx/explo1e.png  |  16 KB  |  png  |  b3647f8f89700f0f
+kobodeluxe/gfx/explo3e.png  |  43 KB  |  png  |  78769c96240c012d
+kobodeluxe/gfx/explo4e.png  |  29 KB  |  png  |  82a596040f21867f
+kobodeluxe/gfx/explo5e.png  |  43 KB  |  png  |  e6d8d51046c9242d
+kobodeluxe/gfx/fighter.png  |  27 KB  |  png  |  e0a4521984db0638
+kobodeluxe/gfx/flatstars1.png  |  3 KB  |  png  |  8feff3c0d9068f25
+kobodeluxe/gfx/focusfx.png  |  18 KB  |  png  |  e2d36c6373937d9e
+kobodeluxe/gfx/goldfont.png  |  24 KB  |  png  |  526bef1993082110
+kobodeluxe/gfx/hitnoise.png  |  6 KB  |  png  |  03ed9bde6ee13e21
+kobodeluxe/gfx/icefont2.png  |  18 KB  |  png  |  0dc1262cd2b5ca79
+kobodeluxe/gfx/loading3.png  |  81 KB  |  png  |  16177808c7a92749
+kobodeluxe/gfx/logo-outline.png  |  40 KB  |  png  |  ab1042541fbec7ef
+kobodeluxe/gfx/logomask3.png  |  7 KB  |  png  |  350fcc8011f1946a
+kobodeluxe/gfx/missile.png  |  22 KB  |  png  |  53a1c9f83fd97625
+kobodeluxe/gfx/missile2.png  |  24 KB  |  png  |  7d6f594015fc21f7
+kobodeluxe/gfx/missile3.png  |  24 KB  |  png  |  cc3e9b0f00cdec66
+kobodeluxe/gfx/noise.png  |  9 KB  |  png  |  06a6a99f19cd28c0
+kobodeluxe/gfx/player.png  |  36 KB  |  png  |  e4c7c1dc649acd66
+kobodeluxe/gfx/ring.png  |  32 KB  |  png  |  2ea7da2167996a5d
+kobodeluxe/gfx/ringexpl2b.png  |  27 KB  |  png  |  774f92d86fd42c0e
+kobodeluxe/gfx/rock1c.png  |  33 KB  |  png  |  213f53d36d32b67d
+kobodeluxe/gfx/rock2.png  |  30 KB  |  png  |  ff30d2ce042ec2bc
+kobodeluxe/gfx/rockexpl.png  |  24 KB  |  png  |  4eb076d49cd45020
+kobodeluxe/gfx/screen2.png  |  87 KB  |  png  |  2d634c65c5002309
+kobodeluxe/gfx/shinyrock.png  |  35 KB  |  png  |  630f5fb0265aa515
+kobodeluxe/gfx/tiles-blood.png  |  25 KB  |  png  |  435131f4315b81fa
+kobodeluxe/gfx/tiles-chrome.png  |  27 KB  |  png  |  94545e16eef07d28
+kobodeluxe/gfx/tiles-double.png  |  21 KB  |  png  |  417fbd75a78c0949
+kobodeluxe/gfx/tiles-green.png  |  15 KB  |  png  |  c35fbac33b11b0c3
+kobodeluxe/gfx/tiles-metal.png  |  19 KB  |  png  |  26d72e15ceda1938
+kobodeluxe/kobodl  |  887 KB  |  program, aarch64  |  57cd924f8e7a3afa
+kobodeluxe/libs/libFLAC.so.8  |  310 KB  |  program, aarch64  |  37f0fabec02bf23c
+kobodeluxe/libs/libSDL-1.2.so.0  |  210 KB  |  program, aarch64  |  189b30cfbb9d33b8
+kobodeluxe/libs/libSDL_image-1.2.so.0  |  58 KB  |  program, aarch64  |  4d1b85df8e423657
+kobodeluxe/libs/libSDL_mixer-1.2.so.0  |  190 KB  |  program, aarch64  |  2a1108dd714c7ca0
+kobodeluxe/libs/libfluidsynth.so.1  |  378 KB  |  program, aarch64  |  3c9ce0a3a8a740ca
+kobodeluxe/libs/libjack.so.0  |  292 KB  |  program, aarch64  |  66bd63a54c1c07e4
+kobodeluxe/libs/libjbig.so.0  |  53 KB  |  program, aarch64  |  53918b1db0ed7002
+kobodeluxe/libs/libjpeg.so.62  |  254 KB  |  program, aarch64  |  8025515784b5ceee
+kobodeluxe/libs/liblzma.so.5  |  147 KB  |  program, aarch64  |  c6a7b9d7bd43f4ec
+kobodeluxe/libs/libmad.so.0  |  122 KB  |  program, aarch64  |  49b3eaa47de1c555
+kobodeluxe/libs/libmikmod.so.3  |  239 KB  |  program, aarch64  |  e896df38571bbd16
+kobodeluxe/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+kobodeluxe/libs/libopus.so.0  |  310 KB  |  program, aarch64  |  4c4e877b2b39f975
+kobodeluxe/libs/libreadline.so.7  |  290 KB  |  program, aarch64  |  13b39df52c87fb9e
+kobodeluxe/libs/libtiff.so.5  |  490 KB  |  program, aarch64  |  6739d4ac0119ba4c
+kobodeluxe/libs/libtinfo.so.6  |  183 KB  |  program, aarch64  |  b509b40b7de377c9
+kobodeluxe/libs/libwebp.so.6  |  319 KB  |  program, aarch64  |  98b4b128ca21e92b
+kobodeluxe/sfx/aguitar1.agw  |  814 bytes  |  agw  |  a95b630525087e1f
+kobodeluxe/sfx/bassdrum5.agw  |  623 bytes  |  agw  |  cb7ebc96bd642fa6
+kobodeluxe/sfx/bleep1.agw  |  643 bytes  |  agw  |  7cddd105f220ae0a
+kobodeluxe/sfx/bleep3.agw  |  642 bytes  |  agw  |  da3615477f273eaf
+kobodeluxe/sfx/boltfire2.agw  |  856 bytes  |  agw  |  c6caec0450d9a890
+kobodeluxe/sfx/boltfire2e.agw  |  525 bytes  |  agw  |  4fc2165089fa3883
+kobodeluxe/sfx/boltfire2o.agw  |  514 bytes  |  agw  |  57fc267d3c892414
+kobodeluxe/sfx/boltfire2s.agw  |  872 bytes  |  agw  |  7ab5bc1e0f3aa7c3
+kobodeluxe/sfx/brass2.agw  |  890 bytes  |  agw  |  e7f3ad8d62299fa2
+kobodeluxe/sfx/bzzzt1.agw  |  669 bytes  |  agw  |  58d14b88ef940935
+kobodeluxe/sfx/cannon1.agw  |  2 KB  |  agw  |  dc3ec5bc41d73ddd
+kobodeluxe/sfx/claps1.agw  |  777 bytes  |  agw  |  bb1b7a5a538622ea
+kobodeluxe/sfx/edge2.agw  |  709 bytes  |  agw  |  a09e6637ed0e6b26
+kobodeluxe/sfx/explo1b-rg.agw  |  955 bytes  |  agw  |  d02d7c346da3118b
+kobodeluxe/sfx/explo1b.agw  |  1 KB  |  agw  |  ea8ea29f27608e16
+kobodeluxe/sfx/explo1c-rg.agw  |  955 bytes  |  agw  |  7b187068a135dab3
+kobodeluxe/sfx/explo1c.agw  |  1 KB  |  agw  |  13dec46a8f561535
+kobodeluxe/sfx/explo3d.agw  |  1 KB  |  agw  |  fbc0be5026dbb26f
+kobodeluxe/sfx/explo4d.agw  |  1 KB  |  agw  |  ae64b1dae829a47a
+kobodeluxe/sfx/explo5.agw  |  790 bytes  |  agw  |  84c77d76e6674cfc
+kobodeluxe/sfx/explo5b.agw  |  780 bytes  |  agw  |  4c2fa6a9a68cfb12
+kobodeluxe/sfx/explo5c.agw  |  761 bytes  |  agw  |  025579da0b442a39
+kobodeluxe/sfx/explo6.agw  |  1 KB  |  agw  |  7b3e147ab5c91696
+kobodeluxe/sfx/fmthump1b.agw  |  539 bytes  |  agw  |  011626334f6f6c21
+kobodeluxe/sfx/gameover1.agw  |  1012 bytes  |  agw  |  650e0f876f1c7a2f
+kobodeluxe/sfx/hardsync1.agw  |  691 bytes  |  agw  |  002e5c6394464878
+kobodeluxe/sfx/impact2.agw  |  446 bytes  |  agw  |  9ff285dd16554dc2
+kobodeluxe/sfx/impact2b.agw  |  449 bytes  |  agw  |  a7728286d68d2389
+kobodeluxe/sfx/impact2c.agw  |  450 bytes  |  agw  |  b9abfe4ef7c72a22
+kobodeluxe/sfx/klank2b.agw  |  535 bytes  |  agw  |  4d67c4c284c6ca6a
+kobodeluxe/sfx/klank3.agw  |  656 bytes  |  agw  |  f250059498f69159
+kobodeluxe/sfx/klank3b.agw  |  658 bytes  |  agw  |  129cb1cc30ac7485
+kobodeluxe/sfx/klank3c.agw  |  657 bytes  |  agw  |  935f03e6a9f6af91
+kobodeluxe/sfx/klank4.agw  |  646 bytes  |  agw  |  b0c236c40b66bfeb
+kobodeluxe/sfx/kobosfx.h  |  1 KB  |  h  |  1c4a6cdf3a32e24e
+kobodeluxe/sfx/launch.agw  |  911 bytes  |  agw  |  56ec82c3054e0e18
+kobodeluxe/sfx/launch2.agw  |  1 KB  |  agw  |  270afee04534b1cb
+kobodeluxe/sfx/launch3b.agw  |  1 KB  |  agw  |  1ee654e33e2cf664
+kobodeluxe/sfx/launch4.agw  |  991 bytes  |  agw  |  55cd98f31c9de3a3
+kobodeluxe/sfx/metallic7.agw  |  862 bytes  |  agw  |  db9292fedcfe08bc
+kobodeluxe/sfx/metallic7rs.agw  |  756 bytes  |  agw  |  9d2d8051893be7a3
+kobodeluxe/sfx/music.agw  |  257 bytes  |  agw  |  689ef98b2ddaf0f6
+kobodeluxe/sfx/music_c.agw  |  379 bytes  |  agw  |  968991256447e5ec
+kobodeluxe/sfx/noiseburst2.agw  |  444 bytes  |  agw  |  00c13be89b22896e
+kobodeluxe/sfx/phattpad2.agw  |  1 KB  |  agw  |  34f6cf78d5149640
+kobodeluxe/sfx/pioing1b.agw  |  795 bytes  |  agw  |  6945f5d4515eaa27
+kobodeluxe/sfx/rockexplo.agw  |  1 KB  |  agw  |  cc1f05274fdec1b2
+kobodeluxe/sfx/save_waves.agw  |  2 KB  |  agw  |  21e2ace865a5e947
+kobodeluxe/sfx/schwoom1.agw  |  781 bytes  |  agw  |  5540a1fb80870ee2
+kobodeluxe/sfx/schwoop2.agw  |  790 bytes  |  agw  |  3f0602f5b4426d48
+kobodeluxe/sfx/schwoop3.agw  |  648 bytes  |  agw  |  0192e3fcf2c7cfa2
+kobodeluxe/sfx/sfx.agw  |  2 KB  |  agw  |  95a904ab007dceb9
+kobodeluxe/sfx/sfx_c.agw  |  2 KB  |  agw  |  2436d4852ee9e016
+kobodeluxe/sfx/sine.agw  |  613 bytes  |  agw  |  cab5174e7d3b71e1
+kobodeluxe/sfx/snare1.agw  |  842 bytes  |  agw  |  9adbcf96ccad9401
+kobodeluxe/sfx/synbass1.agw  |  604 bytes  |  agw  |  2a33877e5ff918d6
+kobodeluxe/sfx/test2.agw  |  379 bytes  |  agw  |  553aade8c169c5fc
+kobodeluxe/sfx/test2.mid  |  27 KB  |  mid  |  ae456a9112a73196
+kobodeluxe/sfx/thunder1.agw  |  470 bytes  |  agw  |  b73aa65dae446a69
+kobodeluxe/sfx/trance1.agw  |  656 bytes  |  agw  |  33f2613f8925919f
+kobodeluxe/sfx/trance1.mid  |  9 KB  |  mid  |  59d262f584988fde
+kobodeluxe/sfx/trance1_c.agw  |  729 bytes  |  agw  |  0bbac33fcf5ec611
+kobodeluxe/sfx/zapp1.agw  |  568 bytes  |  agw  |  75216b22a956a39c

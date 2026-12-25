@@ -1,0 +1,12 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+penumbra/PenumbraOverture  |  6.9 MB  |  program, aarch64  |  129df7fcc500bb7c
+penumbra/libs/libopenal.so.1  |  1.2 MB  |  program, aarch64  |  6426b338adbb1851
+penumbra/rehatched/config/English.lang  |  656 bytes  |  lang  |  9fea2e5452a4d1a8
+penumbra/rehatched/maps/global_script.hps  |  11 KB  |  hps  |  4a6a6a1723ee85aa
+penumbra/rehatched/maps/level00_01_boat_cabin.hps  |  9 KB  |  hps  |  8b16ab274f23787f
+penumbra/rehatched/maps/level01_01_outside.hps  |  7 KB  |  hps  |  486fdce8ec18adb3
+penumbra/rehatched/maps/level01_02_mine_entrance.hps  |  12 KB  |  hps  |  563b6671933db05f
+penumbra/rehatched/maps/level01_03_shafts.hps  |  27 KB  |  hps  |  9392f530b647d93a
+penumbra/rehatched/maps/level01_12_water_cave_tunnels.hps  |  23 KB  |  hps  |  ccc8ba2445483d44
+penumbra/rehatched/maps/level01_14_refinery.hps  |  18 KB  |  hps  |  5e40cece18a16c72
+penumbra/rehatched/sounds/gui/gui_numpanel_button1.wav  |  11 KB  |  wav  |  7d6c7520a2cdd7bd

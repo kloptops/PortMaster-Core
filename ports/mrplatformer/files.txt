@@ -1,0 +1,2 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+mrplatformer/mrplatformer.pck  |  3.7 MB  |  pck  |  4ce9a1363a64dfec

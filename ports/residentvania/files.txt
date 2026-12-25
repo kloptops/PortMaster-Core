@@ -1,0 +1,14 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+residentvania/gamedata/splash.jpg  |  22 KB  |  jpg  |  59a6e7bdbbfea99b
+residentvania/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+residentvania/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+residentvania/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+residentvania/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+residentvania/re8.apk  |  5.1 MB  |  archive of 6 files  |  73665572f20748a1
+residentvania/re8.apk > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  27e29db36ef5010c
+residentvania/re8.apk > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  8d744035e6f8ca7e
+residentvania/re8.apk > lib/armeabi-v7a/libyoyo.so  |  5.7 MB  |  program, armhf  |  3f004618ed22a234
+residentvania/re8.apk > lib/x86/libc++_shared.so  |  1.0 MB  |  program, x86  |  13a43027e170745b
+residentvania/re8.apk > lib/x86/liboboe.so  |  234 KB  |  program, x86  |  550501a5869f231e
+residentvania/re8.apk > lib/x86/libyoyo.so  |  6.4 MB  |  program, x86  |  2a411914e0c0ddc3
+residentvania/re8.xdelta  |  33 KB  |  xdelta  |  48ff22e7791e338b

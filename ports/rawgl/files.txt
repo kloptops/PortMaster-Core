@@ -1,0 +1,27 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+rawgl/convert_3do  |  38 KB  |  program, aarch64  |  1442852facb0fc25
+rawgl/gamedata/AWDEMO.EXE  |  18 KB  |  Windows program  |  8f9418e3bb1efc1c
+rawgl/gamedata/BANK01  |  197 KB  |  data  |  9de819f74f739816
+rawgl/gamedata/BANK02  |  76 KB  |  data  |  be14b7fdceb96437
+rawgl/gamedata/BANK05  |  15 KB  |  data  |  f1476710be477067
+rawgl/gamedata/BANK06  |  43 KB  |  data  |  6e4a6c7a07b14ad2
+rawgl/gamedata/BANK0D  |  159 KB  |  data  |  f900cbbf35d26400
+rawgl/gamedata/COMMAND.COM  |  47 KB  |  com  |  74ad25067e7d9f5c
+rawgl/gamedata/CONFIG.EXE  |  8 KB  |  Windows program  |  4ff14a17b39eeda6
+rawgl/gamedata/CONFIG.LNG  |  1 KB  |  lng  |  c17a413d34cc55d4
+rawgl/gamedata/DEMO3.JOY  |  1 KB  |  joy  |  46f5ec3d7254d1de
+rawgl/gamedata/INSTALL.BAT  |  3 KB  |  script  |  fd3952743678cf00
+rawgl/gamedata/MEMLIST.BIN  |  3 KB  |  bin  |  9143272392397d6d
+rawgl/gamedata/TABVOL.BIN  |  16 bytes  |  bin  |  6c014c89abbc90a6
+rawgl/gamedata/VOL.1  |  4 bytes  |  1  |  560231689713a593
+rawgl/gamedata/VOL.END  |  4 bytes  |  end  |  560231689713a593
+rawgl/gamedata/dosdemoexample.png  |  60 KB  |  png  |  c12ab35b87a29931
+rawgl/gl4es.aarch64/libGL.so.1  |  966 KB  |  program, aarch64  |  bee4bad059075e35
+rawgl/libs/libGLX.so.0  |  70 KB  |  program, aarch64  |  cfb289cb9621a0d5
+rawgl/libs/libGLdispatch.so.0  |  1018 KB  |  program, aarch64  |  f6136de5ffa3929f
+rawgl/libs/libX11.so.6  |  1.2 MB  |  program, aarch64  |  53e9b754d4c053f8
+rawgl/libs/libXau.so.6  |  14 KB  |  program, aarch64  |  eda1406d1eff7c70
+rawgl/libs/libXdmcp.so.6  |  22 KB  |  program, aarch64  |  0f32b817e0bcecd7
+rawgl/libs/libbsd.so.0  |  86 KB  |  program, aarch64  |  db1a155fe53084c1
+rawgl/libs/libxcb.so.1  |  150 KB  |  program, aarch64  |  aa47e6d5cf39fac5
+rawgl/rawgl  |  928 KB  |  program, aarch64  |  3ca7876fb823c64f

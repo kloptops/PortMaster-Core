@@ -1,0 +1,14 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+nfs2se/conf/.nfs2se/config/config.dat  |  684 bytes  |  dat  |  d3939c662b435988
+nfs2se/conf/.nfs2se/stats/oval.stf  |  620 bytes  |  stf  |  f8a174f59d9f08a6
+nfs2se/conf/.nfs2se/tmptrk/main.trk  |  1.1 MB  |  trk  |  76ff987088b0ac81
+nfs2se/conf/.nfs2se/tmptrk/temp.mus  |  3.8 MB  |  mus  |  fb1db93290ab1150
+nfs2se/install.win  |  696 bytes  |  win  |  be813b1fe70b54ea
+nfs2se/nfs2se  |  2.7 MB  |  program, armhf  |  05b8b4f3737b7c59
+nfs2se/nfs2se.conf.template  |  4 KB  |  template  |  7088e9bc5efec85d
+nfs2se/text.eng  |  37 KB  |  eng  |  2d1b243937836622
+nfs2se/text.fre  |  38 KB  |  fre  |  79f97dae064f071a
+nfs2se/text.ger  |  38 KB  |  ger  |  2bdb5d7e9fd2dd92
+nfs2se/text.ita  |  37 KB  |  ita  |  2d79fcdac5414a9b
+nfs2se/text.spa  |  38 KB  |  spa  |  fd094d9191e5e2df
+nfs2se/text.swe  |  38 KB  |  swe  |  2cc38eefa664b54a

@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+koboldkastilla/gamedata/KoboldKastilla.pck  |  33.8 MB  |  pck  |  997ed73ccd63a39f
+koboldkastilla/license/LICENSE.KOBOLDKASTILLA.png  |  387 KB  |  png  |  4eafcddcab070bc9

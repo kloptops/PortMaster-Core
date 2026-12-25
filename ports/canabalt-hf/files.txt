@@ -1,0 +1,15 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+canabalt-hf/gamedata/Put main.zip here  |  0 bytes  |  zip here  |  e3b0c44298fc1c14
+canabalt-hf/gamedata/canabalt-hires  |  27.1 MB  |  program, aarch64  |  fad3650c274b346e
+canabalt-hf/gamedata/canabalt-lores  |  27.1 MB  |  program, aarch64  |  213ed0681c9ccdc0
+canabalt-hf/gamedata/canabalt.x86_64  |  26.2 MB  |  program, x86_64  |  06738b303c978999
+canabalt-hf/gamedata/lime.ndll.aarch64  |  10.0 MB  |  program, aarch64  |  d4213ce65ed4aed0
+canabalt-hf/gamedata/lime.ndll.x86_64  |  11.5 MB  |  program, x86_64  |  55229870e41585ce
+canabalt-hf/tools/libs.aarch64/libcrypto.so.1.1  |  2.5 MB  |  program, aarch64  |  7f78e54add153922
+canabalt-hf/tools/libs.aarch64/libidn2.so.0  |  118 KB  |  program, aarch64  |  d8e281aef2021664
+canabalt-hf/tools/libs.aarch64/libpcre2-8.so.0  |  502 KB  |  program, aarch64  |  eb8611b9582b7f69
+canabalt-hf/tools/libs.aarch64/libpsl.so.5  |  66 KB  |  program, aarch64  |  ebe03d65472de990
+canabalt-hf/tools/libs.aarch64/libssl.so.1.1  |  552 KB  |  program, aarch64  |  278540b39ba74524
+canabalt-hf/tools/libs.aarch64/libuuid.so.1  |  26 KB  |  program, aarch64  |  491b2465f412a139
+canabalt-hf/tools/libs.aarch64/libz.so.1  |  102 KB  |  program, aarch64  |  f7421fde80363917
+canabalt-hf/tools/wget  |  507 KB  |  program, aarch64  |  8a106f6cebf05928

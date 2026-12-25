@@ -1,0 +1,2 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+chargekid/gamedata/chargekid.pck  |  42.0 MB  |  pck  |  88847ef9287bae15

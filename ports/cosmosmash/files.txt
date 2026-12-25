@@ -1,0 +1,46 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+cosmosmash/cosmosmash  |  966 KB  |  program, aarch64  |  a3c5676ec94f46bd
+cosmosmash/data/pixmaps/cosmosmash/base.xpm  |  2 KB  |  xpm  |  8c76339fd9fa272f
+cosmosmash/data/pixmaps/cosmosmash/basebullet.xpm  |  514 bytes  |  xpm  |  9b4e2b5423e9d8a9
+cosmosmash/data/pixmaps/cosmosmash/bigrock0.xpm  |  2 KB  |  xpm  |  203069440d510aab
+cosmosmash/data/pixmaps/cosmosmash/bigrock1.xpm  |  2 KB  |  xpm  |  e161f4ea92272888
+cosmosmash/data/pixmaps/cosmosmash/bigrock2.xpm  |  2 KB  |  xpm  |  7d4d1be22d400f78
+cosmosmash/data/pixmaps/cosmosmash/bigrock3.xpm  |  2 KB  |  xpm  |  b745305081a3cd03
+cosmosmash/data/pixmaps/cosmosmash/bigrock4.xpm  |  2 KB  |  xpm  |  382de8f17191fade
+cosmosmash/data/pixmaps/cosmosmash/bigrock5.xpm  |  2 KB  |  xpm  |  306f9a4a19c47910
+cosmosmash/data/pixmaps/cosmosmash/bigspinner_backslash.xpm  |  3 KB  |  xpm  |  ee38fc7738bd6e9f
+cosmosmash/data/pixmaps/cosmosmash/bigspinner_horizontal.xpm  |  3 KB  |  xpm  |  c8e10805f77e3c1b
+cosmosmash/data/pixmaps/cosmosmash/bigspinner_slash.xpm  |  3 KB  |  xpm  |  db20bbafc06ec348
+cosmosmash/data/pixmaps/cosmosmash/bigspinner_vertical.xpm  |  3 KB  |  xpm  |  de9ee5d2fb75a289
+cosmosmash/data/pixmaps/cosmosmash/boosted-base.xpm  |  2 KB  |  xpm  |  d56a6167537f7f7e
+cosmosmash/data/pixmaps/cosmosmash/cosmosmash.png  |  672 bytes  |  png  |  84b00e4febf57973
+cosmosmash/data/pixmaps/cosmosmash/explosion0.xpm  |  2 KB  |  xpm  |  7a29c5368dc34e71
+cosmosmash/data/pixmaps/cosmosmash/explosion1.xpm  |  2 KB  |  xpm  |  85c3d57929914ce8
+cosmosmash/data/pixmaps/cosmosmash/pulsar_empty.xpm  |  1 KB  |  xpm  |  b544a5a3081fce98
+cosmosmash/data/pixmaps/cosmosmash/pulsar_full.xpm  |  1 KB  |  xpm  |  ba611c868a7b3796
+cosmosmash/data/pixmaps/cosmosmash/pulsar_mid.xpm  |  1 KB  |  xpm  |  42ca5e4742f25d01
+cosmosmash/data/pixmaps/cosmosmash/question0.xpm  |  616 bytes  |  xpm  |  2aa7ebcfe99947f3
+cosmosmash/data/pixmaps/cosmosmash/question1.xpm  |  616 bytes  |  xpm  |  32eb140c1d9d797f
+cosmosmash/data/pixmaps/cosmosmash/saucer0.xpm  |  2 KB  |  xpm  |  03e3d50fd495163f
+cosmosmash/data/pixmaps/cosmosmash/saucer1.xpm  |  2 KB  |  xpm  |  72a4fd5e10162f58
+cosmosmash/data/pixmaps/cosmosmash/saucerbullet_empty.xpm  |  1 KB  |  xpm  |  4c8cbaabc02c14f9
+cosmosmash/data/pixmaps/cosmosmash/saucerbullet_full.xpm  |  1 KB  |  xpm  |  98838fe5fb53ec81
+cosmosmash/data/pixmaps/cosmosmash/saucerbullet_mid.xpm  |  1 KB  |  xpm  |  0001988031dd3a80
+cosmosmash/data/pixmaps/cosmosmash/smallrock0.xpm  |  719 bytes  |  xpm  |  f6d4325cadac1af9
+cosmosmash/data/pixmaps/cosmosmash/smallrock1.xpm  |  719 bytes  |  xpm  |  ee2f75c5e56d166b
+cosmosmash/data/pixmaps/cosmosmash/smallrock2.xpm  |  719 bytes  |  xpm  |  c3e98818bf784a08
+cosmosmash/data/pixmaps/cosmosmash/smallrock3.xpm  |  719 bytes  |  xpm  |  6dfd55aff10a518a
+cosmosmash/data/pixmaps/cosmosmash/smallrock4.xpm  |  719 bytes  |  xpm  |  369ba17fe517ec89
+cosmosmash/data/pixmaps/cosmosmash/smallrock5.xpm  |  719 bytes  |  xpm  |  3b53b31752551843
+cosmosmash/data/pixmaps/cosmosmash/smallspinner_backslash.xpm  |  2 KB  |  xpm  |  45037f1ede888909
+cosmosmash/data/pixmaps/cosmosmash/smallspinner_horizontal.xpm  |  2 KB  |  xpm  |  9fbb15b77ee57737
+cosmosmash/data/pixmaps/cosmosmash/smallspinner_slash.xpm  |  2 KB  |  xpm  |  cc201ad3a2687cca
+cosmosmash/data/pixmaps/cosmosmash/smallspinner_vertical.xpm  |  2 KB  |  xpm  |  bc4ec9a11668f878
+cosmosmash/data/sounds/cosmosmash/hyperspace.wav  |  13 KB  |  wav  |  6d4bc55b5bda4216
+cosmosmash/data/sounds/cosmosmash/player-hit.wav  |  202 KB  |  wav  |  acaf7afe428fa366
+cosmosmash/data/sounds/cosmosmash/pulsar-beep.wav  |  41 KB  |  wav  |  cef4b0033e2e098e
+cosmosmash/data/sounds/cosmosmash/rock-hit-0.wav  |  21 KB  |  wav  |  2aac5b32f4f3fc5b
+cosmosmash/data/sounds/cosmosmash/rock-hit-1.wav  |  20 KB  |  wav  |  e1aa216b26c05374
+cosmosmash/data/sounds/cosmosmash/saucer-shooting.wav  |  26 KB  |  wav  |  4baeb0a1266bce24
+cosmosmash/libs.aarch64/libflatzebra-0.2.so.2  |  1.4 MB  |  program, aarch64  |  dde5eb020a956a20
+cosmosmash/pixmaps/flatzebra-0.2/font_13x7.xpm  |  18 KB  |  xpm  |  34650d765e710e93

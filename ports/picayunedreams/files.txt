@@ -1,0 +1,13 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+picayunedreams/assets/Saira_Condensed-SemiBold.ttf  |  86 KB  |  ttf  |  5ff1f7697e8b0ec1
+picayunedreams/assets/splash.png  |  71 KB  |  png  |  96efad022ffa98bd
+picayunedreams/gmloadernext.aarch64  |  1.1 MB  |  program, aarch64  |  ecf600f8d2ce2f23
+picayunedreams/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+picayunedreams/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+picayunedreams/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+picayunedreams/picayunedreams.port  |  13.4 MB  |  archive of 1 file  |  04cb14d7afe80fd0
+picayunedreams/picayunedreams.port > lib/arm64-v8a/libyoyo.so  |  13.4 MB  |  program, aarch64  |  02259ba3574564d9
+picayunedreams/saves/game.sav  |  1 KB  |  sav  |  9f50de0fae5cfd78
+picayunedreams/tools/gmtoolkit.aarch64  |  18.5 MB  |  program, aarch64  |  240e03a746aed418
+picayunedreams/tools/patch.xdelta  |  5.6 MB  |  xdelta  |  db335c875b6a3754
+picayunedreams/tools/patchlowres.xdelta  |  6.3 MB  |  xdelta  |  0b8e6e7a2e27621b

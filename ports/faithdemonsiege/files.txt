@@ -1,0 +1,15 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+faithdemonsiege/faithdemonsiege.port  |  39.1 MB  |  archive of 6 files  |  4048b4e4fd01eb7f
+faithdemonsiege/faithdemonsiege.port > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  ad2c9de9def225d6
+faithdemonsiege/faithdemonsiege.port > lib/armeabi/libyoyo.so  |  4.7 MB  |  program, armhf  |  d4c6a34c5567b1fa
+faithdemonsiege/faithdemonsiege.port > lib/armeabi-v7a/libc++_shared.so  |  653 KB  |  program, armhf  |  a356ab3e2fb482c0
+faithdemonsiege/faithdemonsiege.port > assets/game.droid  |  43.1 MB  |  droid  |  c70e16ea72849d6e
+faithdemonsiege/faithdemonsiege.port > assets/options.ini  |  97 bytes  |  ini  |  e267293f58d257d2
+faithdemonsiege/faithdemonsiege.port > assets/splash.png  |  9 KB  |  png  |  b42ce2b0b943f9c8
+faithdemonsiege/gmloader  |  294 KB  |  program, armhf  |  044edf0c881e3132
+faithdemonsiege/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+faithdemonsiege/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+faithdemonsiege/libs/libssl.so.1.1  |  336 KB  |  program, armhf  |  5bea7a23c514704d
+faithdemonsiege/libs/libzip.so.4  |  62 KB  |  program, armhf  |  a4a8e57589e9dcab
+faithdemonsiege/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+faithdemonsiege/licenses/R2R permission.jpg  |  125 KB  |  jpg  |  0c9b2523e395bb7b

@@ -1,0 +1,30 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+cognizance/cognizance.apk  |  10.1 MB  |  archive of 24 files  |  7a4f48492f215ebc
+cognizance/cognizance.apk > AndroidManifest.xml  |  6 KB  |  xml  |  1c221f7ffd94995c
+cognizance/cognizance.apk > classes.dex  |  1.3 MB  |  dex  |  6144da2192b8032c
+cognizance/cognizance.apk > lib/armeabi/libopenal.so  |  306 KB  |  program, armhf  |  65c4c4a14b567793
+cognizance/cognizance.apk > lib/armeabi/libyoyo.so  |  4.8 MB  |  program, armhf  |  66d8ca12447010ff
+cognizance/cognizance.apk > lib/armeabi-v7a/libopenal.so  |  282 KB  |  program, armhf  |  1be397415ad16652
+cognizance/cognizance.apk > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  0301111c209d2840
+cognizance/cognizance.apk > lib/mips/libopenal.so  |  405 KB  |  program, mips  |  5a534ddb6c87bf9d
+cognizance/cognizance.apk > lib/mips/libyoyo.so  |  6.9 MB  |  program, mips  |  6bdba964416891ec
+cognizance/cognizance.apk > lib/x86/libopenal.so  |  310 KB  |  program, x86  |  13d4439cbd77fc44
+cognizance/cognizance.apk > lib/x86/libyoyo.so  |  6.1 MB  |  program, x86  |  c96e10289db44c18
+cognizance/cognizance.apk > res/drawable/icon.png  |  1 KB  |  png  |  dd94aa5babc2a4fe
+cognizance/cognizance.apk > res/drawable-hdpi-v4/icon.png  |  1 KB  |  png  |  7295c94d0acc9980
+cognizance/cognizance.apk > res/drawable-ldpi-v4/icon.png  |  734 bytes  |  png  |  d93c4b3e45137797
+cognizance/cognizance.apk > res/drawable-mdpi-v4/icon.png  |  903 bytes  |  png  |  c2d97acdce5582b6
+cognizance/cognizance.apk > res/drawable-xhdpi-v4/icon.png  |  1 KB  |  png  |  dd94aa5babc2a4fe
+cognizance/cognizance.apk > res/drawable-xhdpi-v4/ouya_icon.png  |  529 KB  |  png  |  8bafa3768f7ec10c
+cognizance/cognizance.apk > res/drawable-xxhdpi-v4/icon.png  |  1 KB  |  png  |  a80c850b34da4ec7
+cognizance/cognizance.apk > res/drawable-xxxhdpi-v4/icon.png  |  2 KB  |  png  |  58e74eec90e8a8ed
+cognizance/cognizance.apk > res/layout/download.xml  |  5 KB  |  xml  |  27b100fcc60af09a
+cognizance/cognizance.apk > res/layout/main.xml  |  804 bytes  |  xml  |  d7524423ddc73630
+cognizance/cognizance.apk > res/layout/userpasslayout.xml  |  1 KB  |  xml  |  c97c054caab08750
+cognizance/cognizance.apk > res/xml/preferences.xml  |  1 KB  |  xml  |  a98f7dc40be7cd0c
+cognizance/cognizance.apk > resources.arsc  |  5 KB  |  arsc  |  374c2b1a276fc4b3
+cognizance/cognizance.apk > assets/splash.png  |  28 KB  |  png  |  60f32da92a38d4cf
+cognizance/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+cognizance/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+cognizance/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+cognizance/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f

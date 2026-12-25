@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+mobility/gamedata/splash.png  |  75 KB  |  png  |  a8da358e3c13cb21
+mobility/gmloader  |  294 KB  |  program, armhf  |  044edf0c881e3132
+mobility/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+mobility/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+mobility/libs/libssl.so.1.1  |  336 KB  |  program, armhf  |  5bea7a23c514704d
+mobility/libs/libzip.so.4  |  62 KB  |  program, armhf  |  a4a8e57589e9dcab
+mobility/mobility.apk  |  3.7 MB  |  archive of 482 files  |  8794428c3c8bd7e9
+mobility/mobility.apk > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  27e29db36ef5010c
+mobility/mobility.apk > lib/armeabi-v7a/libyoyo.so  |  5.3 MB  |  program, armhf  |  36d62a0e8e09029a

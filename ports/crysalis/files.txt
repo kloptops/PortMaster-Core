@@ -1,0 +1,21 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+crysalis/libs.aarch64/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+crysalis/libs.aarch64/libSDL_sound-1.0.so.1  |  1.3 MB  |  program, aarch64  |  49e9c4fb0d428c25
+crysalis/libs.aarch64/libboost_filesystem.so.1.67.0  |  102 KB  |  program, aarch64  |  f606fe792dfb8c59
+crysalis/libs.aarch64/libboost_iostreams.so.1.67.0  |  106 KB  |  program, aarch64  |  ec88b6ef206de5ae
+crysalis/libs.aarch64/libboost_program_options.so.1.67.0  |  518 KB  |  program, aarch64  |  00a5d1004c969d74
+crysalis/libs.aarch64/libboost_program_options.so.1.71.0  |  526 KB  |  program, aarch64  |  876dd9dca3ef0332
+crysalis/libs.aarch64/libboost_system.so.1.67.0  |  18 KB  |  program, aarch64  |  2c8d73a0a645fed9
+crysalis/libs.aarch64/libcrypt.so.1  |  194 KB  |  program, aarch64  |  be793443aec05058
+crysalis/libs.aarch64/liblzma.so.5  |  142 KB  |  program, aarch64  |  39295b2a71893ae0
+crysalis/libs.aarch64/libmikmod.so.3  |  243 KB  |  program, aarch64  |  f6d652f2e4bd8907
+crysalis/libs.aarch64/libmodplug.so.1  |  271 KB  |  program, aarch64  |  e4edbf9ed42132b6
+crysalis/libs.aarch64/libmspack.so.0  |  70 KB  |  program, aarch64  |  ac36e54b4c82c32a
+crysalis/libs.aarch64/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+crysalis/libs.aarch64/libphysfs.so.1  |  150 KB  |  program, aarch64  |  ce5695c3102ab10d
+crysalis/libs.aarch64/libruby-2.7.so.2.7  |  3.1 MB  |  program, aarch64  |  40017c46b03e9fa7
+crysalis/libs.aarch64/libsigc-2.0.so.0  |  22 KB  |  program, aarch64  |  105ca23d8866efa2
+crysalis/tools.aarch64/cabextract  |  26 KB  |  program, aarch64  |  fdfde862d6e6dc8d
+crysalis/tools.aarch64/falcon_mkxp.bin  |  5.8 MB  |  program, aarch64  |  646d2f334f80e077
+crysalis/tools.aarch64/innoextract  |  515 KB  |  program, aarch64  |  a0b03d8e4985b67b
+crysalis/tools.aarch64/text_viewer  |  759 KB  |  program, aarch64  |  43c3fa91d54441be

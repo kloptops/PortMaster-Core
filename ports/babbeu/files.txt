@@ -1,0 +1,34 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+babbeu/babbeu.love  |  34.1 MB  |  archive of 3413 files  |  5482967c2eabd431
+babbeu/babbeu.love > lib/libdiscord-rpc.so  |  646 KB  |  program, x86_64  |  fc5fd6b8b7951b43
+babbeu/babbeu.love > lib/discord-rpc.dll  |  391 KB  |  Windows program  |  5cc2e504800cf4ed
+babbeu/babbeu.love > assets/bab be u sprites.zip  |  20 KB  |  archive of 29 files  |  159dd15af0472e57
+babbeu/babbeu.love > assets/bab be u sprites.zip > sprites/bab.png  |  313 bytes  |  png  |  fa3ab994d940a8a4
+babbeu/babbeu.love > assets/bab be u sprites.zip > sprites/dor.png  |  2 KB  |  png  |  2c7f452f2cf52f87
+babbeu/babbeu.love > assets/bab be u sprites.zip > sprites/flog.png  |  265 bytes  |  png  |  dc2c22a72b88f9d5
+babbeu/babbeu.love > assets/bab be u sprites.zip > sprites/ke.png  |  1 KB  |  png  |  9e6352c6eb162be0
+babbeu/babbeu.love > assets/bab be u sprites.zip > sprites/kee.png  |  1 KB  |  png  |  bd78daa4a48fc85b
+babbeu/babbeu.love > assets/bab be u sprites.zip > sprites/key.png  |  1 KB  |  png  |  2939bc08f703d0f9
+babbeu/babbeu.love > assets/bab be u sprites.zip > sprites/roc.png  |  381 bytes  |  png  |  28d357184210eb21
+babbeu/babbeu.love > assets/bab be u sprites.zip > sprites/text_and.png  |  273 bytes  |  png  |  bad2eb86948bc989
+babbeu/babbeu.love > assets/bab be u sprites.zip > sprites/text_bab.png  |  362 bytes  |  png  |  8c235a7c3a1c3d4a
+babbeu/babbeu.love > assets/bab be u sprites.zip > sprites/text_be.png  |  278 bytes  |  png  |  459285c0d760bfd3
+babbeu/babbeu.love > assets/bab be u sprites.zip > sprites/text_dor.png  |  320 bytes  |  png  |  5451687c8defd01e
+babbeu/babbeu.love > assets/bab be u sprites.zip > sprites/text_flog.png  |  342 bytes  |  png  |  045401ab064f0ac4
+babbeu/babbeu.love > assets/bab be u sprites.zip > sprites/text_fordor.png  |  381 bytes  |  png  |  5906e40f35201cfb
+babbeu/babbeu.love > assets/bab be u sprites.zip > sprites/text_goaway.png  |  418 bytes  |  png  |  84378cdd5eb6f10f
+babbeu/babbeu.love > assets/bab be u sprites.zip > sprites/text_good.png  |  318 bytes  |  png  |  932ab095276596c8
+babbeu/babbeu.love > assets/bab be u sprites.zip > sprites/text_got.png  |  317 bytes  |  png  |  88d53536c9e0af5d
+babbeu/babbeu.love > assets/bab be u sprites.zip > sprites/text_kee.png  |  340 bytes  |  png  |  f91670f870665c18
+babbeu/babbeu.love > assets/bab be u sprites.zip > sprites/text_nedkee.png  |  338 bytes  |  png  |  5934cdc9a08d7b97
+babbeu/babbeu.love > assets/bab be u sprites.zip > sprites/text_nedkey.png  |  341 bytes  |  png  |  2a11b0cb4dbf8ff8
+babbeu/babbeu.love > assets/bab be u sprites.zip > sprites/text_no swim.png  |  373 bytes  |  png  |  fdb7db5d782537b4
+babbeu/babbeu.love > assets/bab be u sprites.zip > sprites/text_nogo.png  |  365 bytes  |  png  |  0edb84803276cd31
+babbeu/babbeu.love > assets/bab be u sprites.zip > sprites/text_roc.png  |  345 bytes  |  png  |  4376fb76e6e6bd76
+babbeu/babbeu.love > assets/bab be u sprites.zip > sprites/text_u.png  |  293 bytes  |  png  |  9fb2a07ef43d4785
+babbeu/babbeu.love > assets/bab be u sprites.zip > sprites/text_wal.png  |  335 bytes  |  png  |  0fbe75ef2983b3b3
+babbeu/babbeu.love > assets/bab be u sprites.zip > sprites/text_watr.png  |  367 bytes  |  png  |  396be8e1b9becfbf
+babbeu/babbeu.love > assets/bab be u sprites.zip > sprites/til.png  |  310 bytes  |  png  |  721c6e19d1b33243
+babbeu/babbeu.love > assets/bab be u sprites.zip > sprites/u_r_win.png  |  2 KB  |  png  |  44f1a8259a120389
+babbeu/babbeu.love > assets/bab be u sprites.zip > sprites/wal.png  |  339 bytes  |  png  |  6c7ee28f17de7ed8
+babbeu/babbeu.love > assets/bab be u sprites.zip > sprites/watr.png  |  377 bytes  |  png  |  c0cbb863de0529aa

@@ -1,0 +1,12 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+estigma/estigma.apk  |  2.3 MB  |  archive of 3 files  |  0a55bfbc0c506faa
+estigma/estigma.apk > assets/splash.png  |  173 bytes  |  png  |  991b2612d825aae2
+estigma/estigma.apk > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  27e29db36ef5010c
+estigma/estigma.apk > lib/armeabi-v7a/libyoyo.so  |  5.3 MB  |  program, armhf  |  36d62a0e8e09029a
+estigma/gamedata/game.droid  |  55.7 MB  |  droid  |  82fe2e0a1238351e
+estigma/gamedata/permission.jpg  |  79 KB  |  jpg  |  b6a89aac3042f6d7
+estigma/gamedata/splash.png  |  42 KB  |  png  |  c2ee1eac88852f21
+estigma/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+estigma/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+estigma/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+estigma/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f

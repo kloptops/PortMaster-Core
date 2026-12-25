@@ -1,0 +1,61 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+blockout2/README.txt  |  6 KB  |  txt  |  cda347fb74b56d51
+blockout2/blockout  |  1.2 MB  |  program, aarch64  |  d64eef5ca511e507
+blockout2/conf/res_configs/setup.dat.552  |  590 bytes  |  552  |  e6097d364fb85926
+blockout2/conf/res_configs/setup.dat.640  |  590 bytes  |  640  |  be113ff67b608b3f
+blockout2/conf/res_configs/setup.dat.low  |  590 bytes  |  low  |  e6097d364fb85926
+blockout2/gl4es.aarch64/libEGL.so.1  |  36 KB  |  program, aarch64  |  42f38e26af6cf3d1
+blockout2/gl4es.aarch64/libGL.so.1  |  2.2 MB  |  program, aarch64  |  95ddf00e2ac77598
+blockout2/images/background.png  |  164 KB  |  png  |  4669a31a3de95436
+blockout2/images/background2.png  |  137 KB  |  png  |  81ee23c056857112
+blockout2/images/background3.png  |  537 KB  |  png  |  c5dba7f6e4115c41
+blockout2/images/font.png  |  4 KB  |  png  |  89ba1bbbf8e75ce9
+blockout2/images/gameover.png  |  53 KB  |  png  |  f6f602f4bde8b43d
+blockout2/images/gameovera.png  |  10 KB  |  png  |  8e423da39ac1f292
+blockout2/images/marble.png  |  35 KB  |  png  |  9aae3635e3943197
+blockout2/images/marbleg.png  |  127 KB  |  png  |  8a83fe6faef9060d
+blockout2/images/menuback.png  |  928 bytes  |  png  |  710349f25868d6d7
+blockout2/images/menucredits.png  |  83 KB  |  png  |  e2f6d5aa19184002
+blockout2/images/menufont.png  |  37 KB  |  png  |  928fa14db06bc1e7
+blockout2/images/menufont2.png  |  6 KB  |  png  |  2dd4158f07a4a89a
+blockout2/images/menupit.png  |  20 KB  |  png  |  f6bc878a00292088
+blockout2/images/online.png  |  2 KB  |  png  |  588e7164acfd07e8
+blockout2/images/onlinea.png  |  1 KB  |  png  |  87892012256a9796
+blockout2/images/spark.png  |  3 KB  |  png  |  32e78613316a5983
+blockout2/images/sparka.png  |  2 KB  |  png  |  b8f245dca6103c62
+blockout2/images/sprites.png  |  36 KB  |  png  |  5145ad6753f2be72
+blockout2/images/spritesa.png  |  20 KB  |  png  |  b99b005f09f2146b
+blockout2/images/star_crystal_grid.png  |  35 KB  |  png  |  ec5a327207b58ed4
+blockout2/libs/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+blockout2/libs/libGLU.so.1  |  395 KB  |  program, aarch64  |  e05a487fbf7de78d
+blockout2/libs/libSDL-1.2.so  |  278 KB  |  program, aarch64  |  a12a090f2219a9e2
+blockout2/libs/libSDL-1.2.so.0  |  278 KB  |  program, aarch64  |  a12a090f2219a9e2
+blockout2/libs/libSDL-1.2.so.1.2.59  |  278 KB  |  program, aarch64  |  a12a090f2219a9e2
+blockout2/libs/libSDL_image-1.2.so.0  |  58 KB  |  program, aarch64  |  6544d8dec161308a
+blockout2/libs/libSDL_mixer-1.2.so.0  |  186 KB  |  program, aarch64  |  c303132c30d36582
+blockout2/libs/libfluidsynth.so.2  |  446 KB  |  program, aarch64  |  b73e010fecf9076b
+blockout2/libs/libinstpatch-1.0.so.2  |  755 KB  |  program, aarch64  |  4f9732032cf53c1a
+blockout2/libs/libjack.so.0  |  292 KB  |  program, aarch64  |  d3d680f11545428b
+blockout2/libs/libjbig.so.0  |  53 KB  |  program, aarch64  |  1ac901d3a8dc3d15
+blockout2/libs/liblzma.so.5  |  142 KB  |  program, aarch64  |  f7cb072a4ae93a60
+blockout2/libs/libmad.so.0  |  122 KB  |  program, aarch64  |  bebe6276f539c0c0
+blockout2/libs/libmikmod.so.3  |  243 KB  |  program, aarch64  |  f6d652f2e4bd8907
+blockout2/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+blockout2/libs/libreadline.so.8  |  312 KB  |  program, aarch64  |  170e852880b40c44
+blockout2/libs/libtiff.so.5  |  482 KB  |  program, aarch64  |  f377321629192ad0
+blockout2/libs/libtinfo.so.6  |  183 KB  |  program, aarch64  |  0f7959c5e83412fd
+blockout2/libs/libwebp.so.6  |  314 KB  |  program, aarch64  |  d215bc3d2d6450f0
+blockout2/libs/libzstd.so.1  |  578 KB  |  program, aarch64  |  2b6c1b1fedc02c64
+blockout2/sounds/blub.wav  |  5 KB  |  wav  |  777a3574af563842
+blockout2/sounds/empty.wav  |  47 KB  |  wav  |  0e8c598a44f1b2a0
+blockout2/sounds/empty2.wav  |  11 KB  |  wav  |  151cc7636ee32907
+blockout2/sounds/hit.wav  |  5 KB  |  wav  |  e884f415f1892d78
+blockout2/sounds/level.wav  |  91 KB  |  wav  |  62f0a4952409c21c
+blockout2/sounds/level2.wav  |  5 KB  |  wav  |  4f562f9f77ae1bf3
+blockout2/sounds/line.wav  |  24 KB  |  wav  |  f4db9e53319144e3
+blockout2/sounds/line2.wav  |  18 KB  |  wav  |  a2c65b181a93e7de
+blockout2/sounds/music.ogg  |  2.4 MB  |  ogg  |  0497e6a4c5fedba4
+blockout2/sounds/tchh.wav  |  5 KB  |  wav  |  8fe835cb2ef5ae4e
+blockout2/sounds/welldone.wav  |  58 KB  |  wav  |  758ed6947605cbc0
+blockout2/sounds/welldone2.wav  |  38 KB  |  wav  |  222b8275477ff535
+blockout2/sounds/wozz.wav  |  49 KB  |  wav  |  8f16b8fc9f6071c2

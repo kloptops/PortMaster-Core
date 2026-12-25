@@ -1,0 +1,4 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+madbomber/gamedata.tar.gz  |  2.3 MB  |  archive of 125 files  |  69856bcaa45b8d7e
+madbomber/libs.aarch64/libomni_osk.so  |  908 KB  |  program, aarch64  |  f7e447c125bced1c
+madbomber/madbomber.aarch64  |  54 KB  |  program, aarch64  |  3098afe2a6310b58

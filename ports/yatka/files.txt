@@ -1,0 +1,116 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+yatka/gl4es.aarch64/libGL.so.1  |  918 KB  |  program, aarch64  |  7f5c67e9c3a497ed
+yatka/icon.png  |  827 bytes  |  png  |  3168b19f3c5affd6
+yatka/libs/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+yatka/libs/libGLX.so.0  |  134 KB  |  program, aarch64  |  9e9f8d746287f973
+yatka/libs/libGLdispatch.so.0  |  1.4 MB  |  program, aarch64  |  8037b0ba93ccea00
+yatka/libs/libSDL-1.2.so.0  |  210 KB  |  program, aarch64  |  189b30cfbb9d33b8
+yatka/libs/libSDL_image-1.2.so.0  |  58 KB  |  program, aarch64  |  6544d8dec161308a
+yatka/libs/libSDL_mixer-1.2.so.0  |  186 KB  |  program, aarch64  |  c303132c30d36582
+yatka/libs/libSDL_ttf-2.0.so.0  |  66 KB  |  program, aarch64  |  3f26a382b1b72083
+yatka/libs/libX11.so.6  |  1.2 MB  |  program, aarch64  |  c5b3beea9363897d
+yatka/libs/libXau.so.6  |  14 KB  |  program, aarch64  |  eda1406d1eff7c70
+yatka/libs/libXdmcp.so.6  |  22 KB  |  program, aarch64  |  0f32b817e0bcecd7
+yatka/libs/libbsd.so.0  |  86 KB  |  program, aarch64  |  db1a155fe53084c1
+yatka/libs/libfluidsynth.so.1  |  378 KB  |  program, aarch64  |  3c9ce0a3a8a740ca
+yatka/libs/libfluidsynth.so.2  |  446 KB  |  program, aarch64  |  b73e010fecf9076b
+yatka/libs/libinstpatch-1.0.so.2  |  755 KB  |  program, aarch64  |  4f9732032cf53c1a
+yatka/libs/libjack.so.0  |  292 KB  |  program, aarch64  |  d3d680f11545428b
+yatka/libs/libjbig.so.0  |  53 KB  |  program, aarch64  |  9afaf6ad0b46a0b5
+yatka/libs/libjpeg.so.62  |  254 KB  |  program, aarch64  |  8025515784b5ceee
+yatka/libs/liblzma.so.5  |  142 KB  |  program, aarch64  |  39295b2a71893ae0
+yatka/libs/libmad.so.0  |  122 KB  |  program, aarch64  |  bebe6276f539c0c0
+yatka/libs/libmikmod.so.3  |  243 KB  |  program, aarch64  |  f6d652f2e4bd8907
+yatka/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+yatka/libs/libopus.so.0  |  310 KB  |  program, aarch64  |  4c4e877b2b39f975
+yatka/libs/libreadline.so.8  |  312 KB  |  program, aarch64  |  170e852880b40c44
+yatka/libs/libtiff.so.5  |  486 KB  |  program, aarch64  |  c89665680537ebfe
+yatka/libs/libtinfo.so.6  |  183 KB  |  program, aarch64  |  253a7d8dc1892920
+yatka/libs/libwebp.so.6  |  318 KB  |  program, aarch64  |  15eca075cbcc3f3e
+yatka/libs/libxcb.so.1  |  154 KB  |  program, aarch64  |  0be8eae2a25b4c6c
+yatka/music/bradinsky.ogg  |  1.6 MB  |  ogg  |  38ce7ec928c8cf6e
+yatka/music/kalinka.ogg  |  1.2 MB  |  ogg  |  0bd2d06167414bc5
+yatka/music/korobeyniki.ogg  |  1.2 MB  |  ogg  |  2a2362dde20e15dc
+yatka/music/troika.ogg  |  1.0 MB  |  ogg  |  f634777ebc9b91fd
+yatka/res/bg.xcf  |  183 KB  |  xcf  |  0ea8a82bd0cde7b1
+yatka/res/block.xcf  |  8 KB  |  xcf  |  e50142af32036f1f
+yatka/res/dead-tree.jpg  |  375 KB  |  jpg  |  bee3d9aace7cda29
+yatka/res/icon.xcf  |  9 KB  |  xcf  |  f37c3021d892e51f
+yatka/res/menubg.xcf  |  178 KB  |  xcf  |  e31e3273c617a9be
+yatka/res/mus/VomitroN - 'Korobeyniki' - No NES For The Wicked-H57IkQo3ocw.m4a  |  808 KB  |  m4a  |  cd659a4ba62b7884
+yatka/res/mus/Vomitron - Bradinsky-3O4RcMTM0gM.m4a  |  1.1 MB  |  m4a  |  0817c39811e6d0b7
+yatka/res/mus/Vomitron - Kalinka-eMKNuu6s9kQ.m4a  |  857 KB  |  m4a  |  d4f10f3be6630c7a
+yatka/res/mus/Vomitron - Troika-sj3sLCsvjnQ.m4a  |  708 KB  |  m4a  |  53a6b25762573a7a
+yatka/res/pnp/bricks.xcf  |  6 KB  |  xcf  |  472f3ec021815056
+yatka/res/pnp/circle.png  |  506 bytes  |  png  |  2274446c4895b4e5
+yatka/res/pnp/cross.png  |  512 bytes  |  png  |  68965f2d3ca3b28b
+yatka/res/pnp/heart.png  |  501 bytes  |  png  |  a87faa366d424bb7
+yatka/res/pnp/hollow.png  |  457 bytes  |  png  |  b8a65e90029f9ef9
+yatka/res/pnp/square.png  |  478 bytes  |  png  |  eea7a743f388a69c
+yatka/res/pnp/star.png  |  512 bytes  |  png  |  57b45ce7c26668ba
+yatka/res/pnp/triangle.png  |  502 bytes  |  png  |  84cc6f458a6e5611
+yatka/res/speech/b2b.mp3  |  4 KB  |  mp3  |  738294f51dc03558
+yatka/res/speech/double.mp3  |  3 KB  |  mp3  |  173e86bd0d203361
+yatka/res/speech/minitspin.mp3  |  4 KB  |  mp3  |  6c58aa7bad1ba35e
+yatka/res/speech/single.mp3  |  3 KB  |  mp3  |  491186d4b0597460
+yatka/res/speech/tetris.mp3  |  3 KB  |  mp3  |  a8e6955a73e4575b
+yatka/res/speech/triple.mp3  |  2 KB  |  mp3  |  af7a2247dc449f99
+yatka/res/speech/tspin.mp3  |  3 KB  |  mp3  |  e6afcfe9f2c29a6b
+yatka/sfx/b2b.wav  |  49 KB  |  wav  |  78e037b5f9bcf416
+yatka/sfx/clear.wav  |  19 KB  |  wav  |  707287d34a118a18
+yatka/sfx/click.wav  |  16 KB  |  wav  |  06e05a500f5df04c
+yatka/sfx/combo_1.wav  |  220 KB  |  wav  |  e32dc70f12de321d
+yatka/sfx/combo_2.wav  |  240 KB  |  wav  |  ff022148684f4b12
+yatka/sfx/combo_3.wav  |  248 KB  |  wav  |  6a100ab9d29b6fe0
+yatka/sfx/combo_4.wav  |  252 KB  |  wav  |  778f1392d416a6ff
+yatka/sfx/combo_5.wav  |  248 KB  |  wav  |  98a5474be8cddf3f
+yatka/sfx/combo_6.wav  |  252 KB  |  wav  |  3ebda484e568ddbe
+yatka/sfx/combo_7.wav  |  244 KB  |  wav  |  78ea75d121a24293
+yatka/sfx/double.wav  |  31 KB  |  wav  |  563a52d3e6dd4d96
+yatka/sfx/hit.wav  |  45 KB  |  wav  |  5391bf2c15f5b0a0
+yatka/sfx/minitspin.wav  |  53 KB  |  wav  |  48ea58908ff20e6e
+yatka/sfx/single.wav  |  36 KB  |  wav  |  bb3f4ad5edc30612
+yatka/sfx/tetris.wav  |  32 KB  |  wav  |  15e8e6d52caa495a
+yatka/sfx/triple.wav  |  29 KB  |  wav  |  19cf9f8b96801cd4
+yatka/sfx/tspin.wav  |  35 KB  |  wav  |  d7e2006d0cdd7f1f
+yatka/skins/Classic/arcade.ttf  |  26 KB  |  ttf  |  145ca8092ec8e016
+yatka/skins/Classic/bg.png  |  10 KB  |  png  |  058accd58b7b1d23
+yatka/skins/Classic/bricks.png  |  2 KB  |  png  |  f4db3fbc62492a53
+yatka/skins/DotKom/arcade.ttf  |  26 KB  |  ttf  |  145ca8092ec8e016
+yatka/skins/DotKom/bg.png  |  79 KB  |  png  |  cfed135723834f72
+yatka/skins/DotKom/bricks.png  |  3 KB  |  png  |  20bbe36020930da4
+yatka/skins/Elektronika60/arcade.ttf  |  26 KB  |  ttf  |  145ca8092ec8e016
+yatka/skins/Elektronika60/bg.png  |  2 KB  |  png  |  be0b6ea44b578517
+yatka/skins/Elektronika60/bricks.png  |  96 bytes  |  png  |  ced905f5f5647f51
+yatka/skins/GamBoi/arcade.ttf  |  26 KB  |  ttf  |  145ca8092ec8e016
+yatka/skins/GamBoi/bg.png  |  2 KB  |  png  |  cc5e40f82b1a6b0c
+yatka/skins/GamBoi/bricks.png  |  87 bytes  |  png  |  0e9da7b80cd1fe4a
+yatka/skins/aurora/LiberationSans-Bold.ttf  |  403 KB  |  ttf  |  fbf6289220060c9a
+yatka/skins/aurora/bg.png  |  189 KB  |  png  |  f4a7d017ea379f6f
+yatka/skins/aurora/bricks.png  |  5 KB  |  png  |  d1bdc3e168deb1f5
+yatka/skins/classic light/arcade.ttf  |  26 KB  |  ttf  |  145ca8092ec8e016
+yatka/skins/classic light/bg.png  |  10 KB  |  png  |  3f446e989e42dcba
+yatka/skins/classic light/bricks.png  |  167 bytes  |  png  |  310f4393e4f2b285
+yatka/skins/default/arcade.ttf  |  26 KB  |  ttf  |  145ca8092ec8e016
+yatka/skins/default/bg.png  |  102 KB  |  png  |  c328c4ad66d839dd
+yatka/skins/default/bricks.png  |  255 bytes  |  png  |  cf392ee8add966f1
+yatka/skins/fullblue/LiberationSans-Bold.ttf  |  403 KB  |  ttf  |  fbf6289220060c9a
+yatka/skins/fullblue/bg.png  |  252 KB  |  png  |  d57a901d387dfb6d
+yatka/skins/fullblue/bricks.png  |  6 KB  |  png  |  35d4050804170fa7
+yatka/skins/nintendo/arcade.ttf  |  26 KB  |  ttf  |  145ca8092ec8e016
+yatka/skins/nintendo/bg.png  |  13 KB  |  png  |  d1d4a7ed4ef4cfa9
+yatka/skins/nintendo/bricks.png  |  193 bytes  |  png  |  e20c902058af9b56
+yatka/skins/pen'n'paper/bg.png  |  109 KB  |  png  |  38346994161d4af6
+yatka/skins/pen'n'paper/bricks.png  |  3 KB  |  png  |  27a01fea505ab311
+yatka/skins/pen'n'paper/gooddogp.ttf  |  31 KB  |  ttf  |  6adc273c0f232f58
+yatka/skins/pen'n'paper/gooddogp.txt  |  995 bytes  |  txt  |  a2295bf6196baab8
+yatka/skins/retro/bg.png  |  323 bytes  |  png  |  b44c0cd88de8678c
+yatka/skins/retro/bricks.png  |  255 bytes  |  png  |  cf392ee8add966f1
+yatka/skins/retro/monobit.ttf  |  17 KB  |  ttf  |  0a81960bcaf4ce70
+yatka/skins/tengen/arcade.ttf  |  26 KB  |  ttf  |  145ca8092ec8e016
+yatka/skins/tengen/bg.png  |  3 KB  |  png  |  5dad9812f4fca571
+yatka/skins/tengen/bricks.png  |  327 bytes  |  png  |  eafddea9f4bb5092
+yatka/skins/vika/VeraMono-Bold.ttf  |  48 KB  |  ttf  |  cfd27092561b2386
+yatka/skins/vika/bg.png  |  116 KB  |  png  |  77bf70a5a0fecc7a
+yatka/skins/vika/bricks.png  |  255 bytes  |  png  |  cf392ee8add966f1
+yatka/yatka  |  199 KB  |  program, aarch64  |  e69eace183d9394f

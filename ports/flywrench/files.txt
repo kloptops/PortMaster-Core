@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+flywrench/game.port  |  6.0 MB  |  archive of 3 files  |  f7d9525bd7f66c1f
+flywrench/game.port > lib/arm64-v8a/libyoyo.so  |  5.7 MB  |  program, aarch64  |  c271c3616a336ae1
+flywrench/game.port > lib/armeabi/libyoyo.so  |  4.8 MB  |  program, armhf  |  7df2afc6c1d75201
+flywrench/game.port > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  812ef945c69d0045
+flywrench/gmloadernext.aarch64  |  940 KB  |  program, aarch64  |  11d6ed6a951fe973
+flywrench/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+flywrench/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+flywrench/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+flywrench/patch/flywrench.xdelta  |  147 KB  |  xdelta  |  86e3be887949e906

@@ -1,0 +1,17 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+drilbertiidiggeredoo/bin/love.aarch64  |  10 KB  |  program, aarch64  |  c6c64453ed6163c8
+drilbertiidiggeredoo/bin/love.armhf  |  3.3 MB  |  program, armhf  |  aae38077ae31913c
+drilbertiidiggeredoo/bin/patch.armhf  |  134 KB  |  program, armhf  |  d4b6be92b277611b
+drilbertiidiggeredoo/libs.aarch64/libfontconfig.so.1  |  279 KB  |  program, aarch64  |  0925e5a4d2bcb6c8
+drilbertiidiggeredoo/libs.aarch64/liblove-11.5.so  |  4.0 MB  |  program, aarch64  |  a50c83729cb0e1c4
+drilbertiidiggeredoo/libs.aarch64/libluajit-5.1.so.2  |  419 KB  |  program, aarch64  |  b4b29431056a11fb
+drilbertiidiggeredoo/libs.aarch64/libmodplug.so.1  |  250 KB  |  program, aarch64  |  026b2287c9d68f92
+drilbertiidiggeredoo/libs.aarch64/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+drilbertiidiggeredoo/libs.aarch64/libtheoradec.so.1  |  98 KB  |  program, aarch64  |  c7e5c5a7e406563c
+drilbertiidiggeredoo/libs.armhf/libluajit-5.1.so.2  |  514 KB  |  program, armhf  |  5fc8e50db10de34d
+drilbertiidiggeredoo/libs.armhf/libmpg123.so.0  |  323 KB  |  program, armhf  |  19b640b59008aaf4
+drilbertiidiggeredoo/patch/gfx/next_level.png  |  7 KB  |  png  |  49b9a9c590754ec2
+drilbertiidiggeredoo/patch/gfx/tileset1.png  |  12 KB  |  png  |  d5fb696217e9e4af
+drilbertiidiggeredoo/patch/gfx/tileset2.png  |  12 KB  |  png  |  c6955ec5b463fc70
+drilbertiidiggeredoo/patch/main.lua.diff  |  680 bytes  |  diff  |  b64a74f8e5167fa8
+drilbertiidiggeredoo/patch/render.lua.diff  |  1 KB  |  diff  |  a0767e558c0fb368

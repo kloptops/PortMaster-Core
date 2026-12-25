@@ -1,0 +1,25 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+willyousnail/gmloadernext.aarch64  |  875 KB  |  program, aarch64  |  70ab3acb64bdd7df
+willyousnail/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+willyousnail/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+willyousnail/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+willyousnail/lib/armeabi-v7a/libc++_shared.so  |  4.4 MB  |  Android program, armhf  |  fddd7e9c8363b412
+willyousnail/lib/armeabi-v7a/libcompiler_rt.so  |  44 KB  |  Android program, armhf  |  314b10937bcc5fca
+willyousnail/lib/armeabi-v7a/libm.so  |  134 KB  |  Android program, armhf  |  b3dd7ee7173e3bf7
+willyousnail/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+willyousnail/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+willyousnail/lib/libzip.so.5  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+willyousnail/splash.png  |  189 KB  |  png  |  5d5852fce4fd225e
+willyousnail/tools/libs/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+willyousnail/tools/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+willyousnail/tools/libs/libvorbis.so.0  |  162 KB  |  program, aarch64  |  9fa2ef36b894c4fc
+willyousnail/tools/libs/libvorbisenc.so.2  |  638 KB  |  program, aarch64  |  d0584b63037a885a
+willyousnail/tools/oggdec  |  18 KB  |  program, aarch64  |  ede5c9be81eef6c6
+willyousnail/tools/oggenc  |  72 KB  |  program, aarch64  |  77451fde8dd8f7b3
+willyousnail/tools/patches/snailsteam.xdelta  |  4.0 MB  |  xdelta  |  270fefa385e0a793
+willyousnail/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829
+willyousnail/tools/xdelta3  |  263 KB  |  program, aarch64  |  74a6cb55ed600b23
+willyousnail/willyousnail.port  |  3.3 MB  |  archive of 3 files  |  e1dc097ad504ea99
+willyousnail/willyousnail.port > lib/arm64-v8a/libc++_shared.so  |  969 KB  |  program, aarch64  |  01011d4bc0de289a
+willyousnail/willyousnail.port > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  ed4b8c8f8e07a9e8
+willyousnail/willyousnail.port > lib/arm64-v8a/libyoyo.so  |  8.1 MB  |  program, aarch64  |  d98069b9b47cc5a1

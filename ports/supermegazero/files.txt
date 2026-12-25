@@ -1,0 +1,11 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+supermegazero/gamedata/splash.png  |  127 KB  |  png  |  8550ea651a0d227a
+supermegazero/gmloader  |  294 KB  |  program, armhf  |  044edf0c881e3132
+supermegazero/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+supermegazero/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+supermegazero/libs/libssl.so.1.1  |  336 KB  |  program, armhf  |  5bea7a23c514704d
+supermegazero/libs/libzip.so.4  |  62 KB  |  program, armhf  |  a4a8e57589e9dcab
+supermegazero/supermegazero.apk  |  4.6 MB  |  archive of 448 files  |  5de65ac2b11418e7
+supermegazero/supermegazero.apk > lib/armeabi-v7a/libc++_shared.so  |  587 KB  |  program, armhf  |  7fd089d33cb1ec18
+supermegazero/supermegazero.apk > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  7afb01694250e59a
+supermegazero/supermegazero.apk > lib/armeabi-v7a/libyoyo.so  |  7.0 MB  |  program, armhf  |  74faac0cf6cf59b1

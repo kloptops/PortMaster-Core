@@ -1,0 +1,7 @@
+{
+  "name": "Java jdk11.0.11",
+  "default": "aarch64",
+  "arch": [
+    "aarch64"
+  ]
+}

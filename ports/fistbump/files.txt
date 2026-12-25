@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+fistbump/LICENCE.FISTBUMP.png  |  405 KB  |  png  |  c56dfe5ff4f9b2e3
+fistbump/gamedata/FistBump.pck  |  23.6 MB  |  pck  |  df07144f65a5ca90

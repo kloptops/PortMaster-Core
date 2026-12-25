@@ -1,0 +1,38 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+watercloset/fonts/ubuntu.condensed.ttf  |  342 KB  |  ttf  |  6c1f68d2e85832fe
+watercloset/gfx/atlas/atlas.png  |  247 KB  |  png  |  9967da8c06fd57df
+watercloset/gfx/by-nc-sa.png  |  22 KB  |  png  |  4ea2b02abc7ba1e9
+watercloset/music/Meadow Thoughts.ogg  |  2.3 MB  |  ogg  |  9c55cfadb5acca6e
+watercloset/music/contemplation.ogg  |  2.9 MB  |  ogg  |  e29703c0813467bf
+watercloset/music/puzzle-1-a.mp3  |  1.1 MB  |  mp3  |  274653a396e8d2ec
+watercloset/music/puzzle-1-b.mp3  |  939 KB  |  mp3  |  e78c88e43c6644f6
+watercloset/sound/108413__kyle1katarn__toilet.ogg  |  57 KB  |  ogg  |  9c9d80284b26654a
+watercloset/sound/110043__sandyrb__fart-005.ogg  |  15 KB  |  ogg  |  647b4e5915f9a927
+watercloset/sound/110051__sandyrb__fart-013.ogg  |  12 KB  |  ogg  |  07cb800501979028
+watercloset/sound/135936__bradwesson__collectcoin.ogg  |  14 KB  |  ogg  |  0b6a0da1104dcc73
+watercloset/sound/245242__noirenex__beepping.ogg  |  6 KB  |  ogg  |  f8baaca250e26922
+watercloset/sound/258047__jagadamba__water-spraying-from-a-bottle-02.mp3  |  10 KB  |  mp3  |  b9eedfe7a463585d
+watercloset/sound/25879__acclivity__drip1.ogg  |  8 KB  |  ogg  |  feaef69f51033269
+watercloset/sound/264446__kickhat__open-button-1.ogg  |  17 KB  |  ogg  |  57d99eb276fdb9a0
+watercloset/sound/331381__qubodup__public-domain-jump-sound.ogg  |  8 KB  |  ogg  |  351ed424e4abcbe2
+watercloset/sound/398032__swordofkings128__splash.ogg  |  36 KB  |  ogg  |  98f67cfe717b79a5
+watercloset/sound/426770__cmilan__drawer-close.ogg  |  22 KB  |  ogg  |  e7dc0bd6d806615e
+watercloset/sound/429167__aropson__heavy-clang-1.ogg  |  16 KB  |  ogg  |  cf91a9e426dfcdbc
+watercloset/sound/434479__dersuperanton__splatter.ogg  |  14 KB  |  ogg  |  fccc443ac28fdf99
+watercloset/sound/446115__justinvoke__wet-splat.ogg  |  17 KB  |  ogg  |  384663f7ca8ac3e4
+watercloset/sound/449069__ricniclas__fanfare.ogg  |  22 KB  |  ogg  |  3eeed05059f8b88f
+watercloset/sound/clock.ogg  |  6 KB  |  ogg  |  d552c18465ffee07
+watercloset/sound/clone.ogg  |  14 KB  |  ogg  |  ca8f3995ddac234c
+watercloset/sound/death.ogg  |  14 KB  |  ogg  |  47d7cea93e211de9
+watercloset/sound/expired.ogg  |  45 KB  |  ogg  |  1f9d4a53971d0206
+watercloset/sound/fail.ogg  |  33 KB  |  ogg  |  155787eb6c52e571
+watercloset/sound/item.ogg  |  24 KB  |  ogg  |  ffba648e34827368
+watercloset/sound/mortice_key_drop_on_concrete_floor.ogg  |  17 KB  |  ogg  |  2cb3999095857a63
+watercloset/sound/negative.ogg  |  9 KB  |  ogg  |  524db0c72d8e5547
+watercloset/sound/nudge.ogg  |  7 KB  |  ogg  |  707585c6326efdc9
+watercloset/sound/plunge.ogg  |  6 KB  |  ogg  |  5b387af72dc60d07
+watercloset/sound/plunger.ogg  |  25 KB  |  ogg  |  44faf93378509968
+watercloset/sound/teleport.ogg  |  18 KB  |  ogg  |  6ab90dbcacc6a6b4
+watercloset/sound/tip.ogg  |  6 KB  |  ogg  |  c9a4d5039a2adc74
+watercloset/sound/wipe.ogg  |  22 KB  |  ogg  |  0636355d6805d45c
+watercloset/watercloset.aarch64  |  146 KB  |  program, aarch64  |  f2cc887935d9e22f

@@ -1,0 +1,11 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+caseandbot_express/game.port  |  2.2 MB  |  archive of 1 file  |  8aaaefabafe064c8
+caseandbot_express/game.port > lib/arm64-v8a/libyoyo.so  |  5.7 MB  |  program, aarch64  |  c271c3616a336ae1
+caseandbot_express/gmloadernext.aarch64  |  919 KB  |  program, aarch64  |  9ac0463a4fa4f73c
+caseandbot_express/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+caseandbot_express/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+caseandbot_express/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+caseandbot_express/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+caseandbot_express/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+caseandbot_express/lib/libzip.so.4  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+caseandbot_express/patch/caseandbot_express.xdelta  |  70 KB  |  xdelta  |  2a56afc458d96823

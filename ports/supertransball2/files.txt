@@ -1,0 +1,62 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+supertransball2/data/demos/demo1.rpl  |  14 KB  |  rpl  |  2a448fa965a69cdd
+supertransball2/data/demos/demo2.rpl  |  20 KB  |  rpl  |  94a3ce191b531d53
+supertransball2/data/demos/demo3.rpl  |  92 KB  |  rpl  |  fb6cb87b1b19cefb
+supertransball2/data/demos/demo4.rpl  |  131 KB  |  rpl  |  39e1235807d02e5e
+supertransball2/data/graphics/brain.pcx  |  7 KB  |  pcx  |  f30cc9a56b440a15
+supertransball2/data/graphics/font3.pcx  |  8 KB  |  pcx  |  36c5e67b2370f427
+supertransball2/data/graphics/tiles-mask.pcx  |  16 KB  |  pcx  |  ea9f77b74d365617
+supertransball2/data/graphics/tiles.pcx  |  50 KB  |  pcx  |  b455e1261d7e4a28
+supertransball2/data/graphics/tittle.pcx  |  11 KB  |  pcx  |  f584aa807d956761
+supertransball2/data/maps/canons.map  |  2 KB  |  map  |  a79b9ec9206e3453
+supertransball2/data/maps/map1.map  |  1 KB  |  map  |  96d3fea9ab3e9269
+supertransball2/data/maps/map10.map  |  4 KB  |  map  |  bb6c811f85b00dd3
+supertransball2/data/maps/map11.map  |  4 KB  |  map  |  e4e08a9415a40b81
+supertransball2/data/maps/map12.map  |  9 KB  |  map  |  db1af1e202090561
+supertransball2/data/maps/map13.map  |  8 KB  |  map  |  b9ca14282fd02326
+supertransball2/data/maps/map14.map  |  6 KB  |  map  |  f1d5161e582824c4
+supertransball2/data/maps/map2.map  |  1 KB  |  map  |  a6a1f07f32e9630f
+supertransball2/data/maps/map3.map  |  704 bytes  |  map  |  d61ae05f956204de
+supertransball2/data/maps/map4.map  |  1 KB  |  map  |  cf9777556aa1a235
+supertransball2/data/maps/map5.map  |  1 KB  |  map  |  a75c8ec75dc539eb
+supertransball2/data/maps/map6.map  |  3 KB  |  map  |  b452761da56834c5
+supertransball2/data/maps/map7.map  |  1 KB  |  map  |  6bf20ea4b3638041
+supertransball2/data/maps/map8.map  |  2 KB  |  map  |  f373483571f2102c
+supertransball2/data/maps/map9.map  |  2 KB  |  map  |  19611a5809f1859f
+supertransball2/data/maps/sample-pack.lp  |  548 bytes  |  lp  |  3f0ef08e2158e334
+supertransball2/data/maps/sample-pack/WS_FTP.LOG  |  468 bytes  |  log  |  c87391d761c95a69
+supertransball2/data/maps/sample-pack/directional.map  |  1 KB  |  map  |  76d973ebba284c04
+supertransball2/data/maps/sample-pack/directional2.map  |  2 KB  |  map  |  2be8e7fac264911a
+supertransball2/data/maps/sample-pack/heavy-snow.map  |  3 KB  |  map  |  f5136ea3c0c67348
+supertransball2/data/maps/second-assault.lp  |  1 KB  |  lp  |  8b2bbcfc8b7aa23d
+supertransball2/data/maps/second-assault/WS_FTP.LOG  |  1 KB  |  log  |  14b1eae3e4b2ec8b
+supertransball2/data/maps/second-assault/sa-map1.map  |  2 KB  |  map  |  52c4cf64c13e4392
+supertransball2/data/maps/second-assault/sa-map2.map  |  3 KB  |  map  |  bd52bf933b126404
+supertransball2/data/maps/second-assault/sa-map3.map  |  2 KB  |  map  |  1e94f2d469618974
+supertransball2/data/maps/second-assault/sa-map4.map  |  3 KB  |  map  |  a511cd13282ebc4e
+supertransball2/data/maps/second-assault/sa-map5.map  |  5 KB  |  map  |  0574be5c2076e04a
+supertransball2/data/maps/second-assault/sa-map6.map  |  4 KB  |  map  |  3771f99c7de74fc7
+supertransball2/data/maps/second-assault/sa-map7.map  |  20 KB  |  map  |  1428c30baba1bb64
+supertransball2/data/maps/second-assault/sa-map8.map  |  6 KB  |  map  |  d7724615a831a5c9
+supertransball2/data/maps/transball.lp  |  2 KB  |  lp  |  1b256b088edd5ffa
+supertransball2/data/sound/WS_FTP.LOG  |  1 KB  |  log  |  6729f9d457ebfce3
+supertransball2/data/sound/enemyhit.wav  |  25 KB  |  wav  |  f50ba7864e8b96eb
+supertransball2/data/sound/explosion.wav  |  18 KB  |  wav  |  c7d70603e054faa1
+supertransball2/data/sound/fuel.wav  |  6 KB  |  wav  |  efe03d96b77ac05b
+supertransball2/data/sound/shipshot.wav  |  5 KB  |  wav  |  dea6dfdabe40b923
+supertransball2/data/sound/shot.wav  |  5 KB  |  wav  |  ef7eeceba1116ace
+supertransball2/data/sound/start.wav  |  38 KB  |  wav  |  a403d56830f84904
+supertransball2/data/sound/switch.wav  |  47 KB  |  wav  |  d0d799f3f904715a
+supertransball2/data/sound/takeball.wav  |  8 KB  |  wav  |  d3860ba9f8613723
+supertransball2/data/sound/thrust.wav  |  43 KB  |  wav  |  cbd858204415acbd
+supertransball2/libs.aarch64/libSDL-1.2.so.0  |  191 KB  |  program, aarch64  |  988845fe3aae88aa
+supertransball2/libs.aarch64/libSDL_image-1.2.so.0  |  58 KB  |  program, aarch64  |  6544d8dec161308a
+supertransball2/libs.aarch64/libSDL_mixer-1.2.so.0  |  327 KB  |  program, aarch64  |  233883bb46576f03
+supertransball2/libs.aarch64/libSGE.so.0  |  159 KB  |  program, aarch64  |  d19fc8bb0ff11ddf
+supertransball2/libs.aarch64/libjbig.so.0  |  53 KB  |  program, aarch64  |  9afaf6ad0b46a0b5
+supertransball2/libs.aarch64/liblzma.so.5  |  142 KB  |  program, aarch64  |  39295b2a71893ae0
+supertransball2/libs.aarch64/libmikmod.so.3  |  243 KB  |  program, aarch64  |  f6d652f2e4bd8907
+supertransball2/libs.aarch64/libpng16.so.16  |  206 KB  |  program, aarch64  |  14ba485f3a55c368
+supertransball2/libs.aarch64/libtiff.so.5  |  486 KB  |  program, aarch64  |  c89665680537ebfe
+supertransball2/libs.aarch64/libwebp.so.6  |  314 KB  |  program, aarch64  |  d215bc3d2d6450f0
+supertransball2/supertransball2  |  995 KB  |  program, aarch64  |  5099775c24a141b0

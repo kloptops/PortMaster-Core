@@ -1,0 +1,42 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+2048plus/gamedata.tar.gz  |  890 KB  |  archive of 419 files  |  5c50d5f72651de4e
+2048plus/gamedata/assets/music/All Night - Roa .mp3  |  6.8 MB  |  mp3  |  4d43a60e67320d79
+2048plus/gamedata/assets/music/Beloved - Roa.mp3  |  7.8 MB  |  mp3  |  cc10ee104cf8c5e7
+2048plus/gamedata/assets/music/Carefree - Luke Bergs.mp3  |  8.3 MB  |  mp3  |  c158dad8e69e5a47
+2048plus/gamedata/assets/music/Chillout - AudioCoffee.mp3  |  5.8 MB  |  mp3  |  eecd3ce7b06f4442
+2048plus/gamedata/assets/music/Crescent Moon - Purrple Cat.mp3  |  5.5 MB  |  mp3  |  a862a29be8495c58
+2048plus/gamedata/assets/music/Day Off - Tokyo Music Walker .mp3  |  3.1 MB  |  mp3  |  8bdafea16abc2866
+2048plus/gamedata/assets/music/Downtown Glow - Ghostrifter Official.mp3  |  6.6 MB  |  mp3  |  56d0b14d5df24be0
+2048plus/gamedata/assets/music/Embrace - Roa.mp3  |  7.3 MB  |  mp3  |  714bd6f20a781490
+2048plus/gamedata/assets/music/Golden Hour - Purrple Cat.mp3  |  2.2 MB  |  mp3  |  a229d54540238319
+2048plus/gamedata/assets/music/Green Tea - Purrple Cat.mp3  |  7.5 MB  |  mp3  |  61025dd1a3980018
+2048plus/gamedata/assets/music/Heart Of The Ocean - Purrple Cat.mp3  |  2.7 MB  |  mp3  |  b9bf687696cb3916
+2048plus/gamedata/assets/music/Hope - Ghostrifter Official.mp3  |  2.3 MB  |  mp3  |  4a9d2d2cc2b08595
+2048plus/gamedata/assets/music/Journey - Roa.mp3  |  8.1 MB  |  mp3  |  95dd868a3c817a2a
+2048plus/gamedata/assets/music/Kokua - Luke Bergs.mp3  |  6.1 MB  |  mp3  |  07f1c94ed48dc4ba
+2048plus/gamedata/assets/music/Late At Night - Sakura Girl.mp3  |  8.3 MB  |  mp3  |  b81e7ec772d35af5
+2048plus/gamedata/assets/music/Lights - Sakura Girl.mp3  |  9.7 MB  |  mp3  |  870f0812a772d009
+2048plus/gamedata/assets/music/Missing You - Purrple Cat.mp3  |  3.5 MB  |  mp3  |  922518dee9481aee
+2048plus/gamedata/assets/music/Pearl - Kirara Magic.mp3  |  3.2 MB  |  mp3  |  12f21ddf1c52ffaf
+2048plus/gamedata/assets/music/Purple Dream - Ghostrifter Official.mp3  |  5.1 MB  |  mp3  |  54c71ec61bba7cc8
+2048plus/gamedata/assets/music/Summer Madness - Roa.mp3  |  8.6 MB  |  mp3  |  b6b73404b88d2d24
+2048plus/gamedata/assets/music/Sunset Drive - Tokyo Music Walker.mp3  |  9.1 MB  |  mp3  |  82860f76e7cdf7ce
+2048plus/gamedata/assets/music/When I Was A Boy - Tokyo Music Walker.mp3  |  7.4 MB  |  mp3  |  8a3677a4c2872566
+2048plus/gamedata/assets/music/Winter Magic - Roa.mp3  |  10.7 MB  |  mp3  |  7e260acf30acf1eb
+2048plus/licenses/2048android.LICENSE  |  1 KB  |  license  |  ddbc50287f1583da
+2048plus/licenses/2048original.LICENSE  |  1 KB  |  license  |  57e12c39a6ad9d98
+2048plus/licenses/2048plus.LICENSE  |  1 KB  |  license  |  de7791e6f0450d8f
+2048plus/licenses/ClearSans.LICENSE  |  10 KB  |  license  |  f682f5fa0b14b348
+2048plus/licenses/Mr.Breakfast_license.png  |  636 KB  |  png  |  ee82bb7bb66a5874
+2048plus/licenses/SLAYKIN6_TTV_dino.LICENSE  |  1 KB  |  license  |  1aa0e96738ed7385
+2048plus/licenses/buttons_greenpixels.LICENSE  |  9 KB  |  license  |  f9c7fcb94ace80dc
+2048plus/licenses/buttons_greenpixels_license.png  |  944 KB  |  png  |  2867e222a0997db2
+2048plus/licenses/chosic_license.png  |  322 KB  |  png  |  55f2da932b220998
+2048plus/licenses/chromium_dino.LICENSE  |  2 KB  |  license  |  368cca1106be99d3
+2048plus/licenses/duckhive_license.png  |  375 KB  |  png  |  2462330f41dfcc53
+2048plus/licenses/elthen_license.png  |  498 KB  |  png  |  fadef546051c362d
+2048plus/licenses/flaticon.LICENSE  |  2 KB  |  license  |  36ac8f6321e24b34
+2048plus/licenses/flaticon_license.pdf  |  34 KB  |  pdf  |  5848d7a2764fbf00
+2048plus/licenses/love.LICENSE  |  879 bytes  |  license  |  6efe4f31e9fcb6a1
+2048plus/licenses/material_icons.LICENSE  |  10 KB  |  license  |  e16b6e31c94f90a9
+2048plus/licenses/pixelcave_license.png  |  634 KB  |  png  |  7b3932b5b5c28f68

@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+towerfortress/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+towerfortress/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+towerfortress/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+towerfortress/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+towerfortress/patch/patch.xdelta3  |  108 KB  |  xdelta3  |  e036ada8389f5819
+towerfortress/towerfortress.apk  |  2.2 MB  |  archive of 3 files  |  6ccfe560d0dee7a2
+towerfortress/towerfortress.apk > assets/splash.png  |  298 KB  |  png  |  19b951f3a7ed9f4b
+towerfortress/towerfortress.apk > lib/armeabi-v7a/libopenal.so  |  282 KB  |  program, armhf  |  1be397415ad16652
+towerfortress/towerfortress.apk > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  0301111c209d2840

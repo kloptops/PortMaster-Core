@@ -1,0 +1,22 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+eyecontact/7z  |  544 KB  |  program, aarch64  |  3c3ddbef69b7cc51
+eyecontact/7z.so  |  1.8 MB  |  program, aarch64  |  2f361ef6bc661ae5
+eyecontact/assets/Eye Contact.exe  |  17.3 MB  |  Windows program  |  137c87f8d0685297
+eyecontact/assets/patch.xdelta3  |  12 KB  |  xdelta3  |  c1651e627232c64e
+eyecontact/eyecontact.port  |  15.8 MB  |  archive of 8 files  |  7c70a255612de470
+eyecontact/eyecontact.port > lib/arm64-v8a/libyoyo.so  |  5.7 MB  |  program, aarch64  |  c271c3616a336ae1
+eyecontact/eyecontact.port > lib/armeabi/libyoyo.so  |  4.8 MB  |  program, armhf  |  7df2afc6c1d75201
+eyecontact/eyecontact.port > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  812ef945c69d0045
+eyecontact/eyecontact.port > lib/mips/libyoyo.so  |  6.5 MB  |  program, mips  |  e10ef7260b96a18d
+eyecontact/eyecontact.port > lib/mips64/libyoyo.so  |  7.5 MB  |  program, mips  |  f6f7651354d2e99f
+eyecontact/eyecontact.port > lib/x86/libyoyo.so  |  5.8 MB  |  program, x86  |  0c66f74b5bcb8d75
+eyecontact/eyecontact.port > lib/x86_64/libyoyo.so  |  6.0 MB  |  program, x86_64  |  730cc5673d20412d
+eyecontact/eyecontact.port > assets/splash.png  |  51 KB  |  png  |  13279283516f84c6
+eyecontact/gmloadernext.aarch64  |  823 KB  |  program, aarch64  |  436e242761117651
+eyecontact/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+eyecontact/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+eyecontact/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+eyecontact/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+eyecontact/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+eyecontact/lib/libzip.so.4  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+eyecontact/licences/LICENSE.game.png  |  15 KB  |  png  |  5e2a40997df4ca5e

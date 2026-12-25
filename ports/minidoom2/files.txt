@@ -1,0 +1,20 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+minidoom2/gmloadernext  |  598 KB  |  program, aarch64  |  c0a21691a765faef
+minidoom2/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+minidoom2/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+minidoom2/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+minidoom2/libs.aarch64/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+minidoom2/libs.aarch64/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+minidoom2/libs.aarch64/libzip.so.5  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+minidoom2/minidoom2.apk  |  2.1 MB  |  archive of 1 file  |  c56bced8f32baed4
+minidoom2/minidoom2.apk > lib/arm64-v8a/libyoyo.so  |  5.9 MB  |  program, aarch64  |  8aa7a48cf3e2ac2a
+minidoom2/splash.png  |  41 KB  |  png  |  17a22ac3cf08ff7b
+minidoom2/tools/libs.aarch64/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+minidoom2/tools/libs.aarch64/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+minidoom2/tools/libs.aarch64/libvorbis.so.0  |  162 KB  |  program, aarch64  |  9fa2ef36b894c4fc
+minidoom2/tools/libs.aarch64/libvorbisenc.so.2  |  638 KB  |  program, aarch64  |  d0584b63037a885a
+minidoom2/tools/misc.zip  |  979 KB  |  archive of 299 files  |  3ad9414674aee566
+minidoom2/tools/oggdec  |  18 KB  |  program, aarch64  |  ede5c9be81eef6c6
+minidoom2/tools/oggenc  |  72 KB  |  program, aarch64  |  77451fde8dd8f7b3
+minidoom2/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829
+minidoom2/tools/vgmstream-cli  |  2.9 MB  |  program, aarch64  |  1503a1d0892e754b

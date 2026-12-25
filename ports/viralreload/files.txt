@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+viralreload/gamedata/Viral Reload.pck GOES HERE  |  0 bytes  |  pck goes here  |  e3b0c44298fc1c14
+viralreload/viralreload.xdelta3  |  501 KB  |  xdelta3  |  aab1ed4e3c440b93

@@ -1,0 +1,34 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+hotlinemiami/hmkit.tar.xz  |  20.1 MB  |  archive of 30 files  |  a467d6615e844c8d
+hotlinemiami/hmkit.tar.xz > ./LICENSE.llvm  |  15 KB  |  llvm  |  8d85c1057d742e59
+hotlinemiami/hmkit.tar.xz > ./LICENSE.stb_vorbis  |  3 KB  |  stb_vorbis  |  36df9677aa6a2ae3
+hotlinemiami/hmkit.tar.xz > ./bin/hmlift  |  1.3 MB  |  program, aarch64  |  5968bb87c5eda894
+hotlinemiami/hmkit.tar.xz > ./lib/libhmrt.so  |  373 KB  |  program, aarch64  |  9efae716c8872916
+hotlinemiami/hmkit.tar.xz > ./sysroot/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1  |  142 KB  |  program, aarch64  |  25d7bad1d9c340a9
+hotlinemiami/hmkit.tar.xz > ./sysroot/lib/aarch64-linux-gnu/libc.so.6  |  1.4 MB  |  program, aarch64  |  c7e54b4854eeb27c
+hotlinemiami/hmkit.tar.xz > ./sysroot/lib/aarch64-linux-gnu/libdl.so.2  |  14 KB  |  program, aarch64  |  78ecab2fb2712b9f
+hotlinemiami/hmkit.tar.xz > ./sysroot/lib/aarch64-linux-gnu/libgcc_s.so.1  |  78 KB  |  program, aarch64  |  4fe749ef03239678
+hotlinemiami/hmkit.tar.xz > ./sysroot/lib/aarch64-linux-gnu/libm.so.6  |  618 KB  |  program, aarch64  |  7f4bbd6ba34696d1
+hotlinemiami/hmkit.tar.xz > ./sysroot/lib/aarch64-linux-gnu/libpthread.so.0  |  156 KB  |  program, aarch64  |  db651a9762b5e88d
+hotlinemiami/hmkit.tar.xz > ./sysroot/lib/ld-linux-aarch64.so.1  |  142 KB  |  program, aarch64  |  25d7bad1d9c340a9
+hotlinemiami/hmkit.tar.xz > ./sysroot/usr/lib/aarch64-linux-gnu/Scrt1.o  |  2 KB  |  program, aarch64  |  675ad19366cdfa1a
+hotlinemiami/hmkit.tar.xz > ./sysroot/usr/lib/aarch64-linux-gnu/crt1.o  |  2 KB  |  program, aarch64  |  cc8daa730207ab32
+hotlinemiami/hmkit.tar.xz > ./sysroot/usr/lib/aarch64-linux-gnu/crti.o  |  1 KB  |  program, aarch64  |  5e999dd076731ecf
+hotlinemiami/hmkit.tar.xz > ./sysroot/usr/lib/aarch64-linux-gnu/crtn.o  |  1016 bytes  |  program, aarch64  |  4d3f1d1f9707d078
+hotlinemiami/hmkit.tar.xz > ./sysroot/usr/lib/aarch64-linux-gnu/libc.so  |  291 bytes  |  so  |  cf5d6c74565de8a3
+hotlinemiami/hmkit.tar.xz > ./sysroot/usr/lib/aarch64-linux-gnu/libc_nonshared.a  |  22 KB  |  a with a program in it  |  581a99b5c8fa24aa
+hotlinemiami/hmkit.tar.xz > ./sysroot/usr/lib/aarch64-linux-gnu/libdl.so  |  14 KB  |  program, aarch64  |  78ecab2fb2712b9f
+hotlinemiami/hmkit.tar.xz > ./sysroot/usr/lib/aarch64-linux-gnu/libm.so  |  618 KB  |  program, aarch64  |  7f4bbd6ba34696d1
+hotlinemiami/hmkit.tar.xz > ./sysroot/usr/lib/aarch64-linux-gnu/libpthread.so  |  156 KB  |  program, aarch64  |  db651a9762b5e88d
+hotlinemiami/hmkit.tar.xz > ./sysroot/usr/lib/gcc/aarch64-linux-gnu/10/crtbegin.o  |  3 KB  |  program, aarch64  |  dd57974f0447f6f3
+hotlinemiami/hmkit.tar.xz > ./sysroot/usr/lib/gcc/aarch64-linux-gnu/10/crtbeginS.o  |  3 KB  |  program, aarch64  |  7bc018a05192664c
+hotlinemiami/hmkit.tar.xz > ./sysroot/usr/lib/gcc/aarch64-linux-gnu/10/crtend.o  |  1 KB  |  program, aarch64  |  9e61b48670c8e2d1
+hotlinemiami/hmkit.tar.xz > ./sysroot/usr/lib/gcc/aarch64-linux-gnu/10/crtendS.o  |  1 KB  |  program, aarch64  |  9e61b48670c8e2d1
+hotlinemiami/hmkit.tar.xz > ./sysroot/usr/lib/gcc/aarch64-linux-gnu/10/libgcc.a  |  307 KB  |  a with a program in it  |  df3bc76ee71b5a43
+hotlinemiami/hmkit.tar.xz > ./sysroot/usr/lib/gcc/aarch64-linux-gnu/10/libgcc_eh.a  |  43 KB  |  a with a program in it  |  b79141ff7c359feb
+hotlinemiami/hmkit.tar.xz > ./sysroot/usr/lib/gcc/aarch64-linux-gnu/10/libgcc_s.so  |  78 KB  |  program, aarch64  |  4fe749ef03239678
+hotlinemiami/hmkit.tar.xz > ./tc/bin/clang  |  46 bytes  |  script  |  09b9a6616378c04a
+hotlinemiami/hmkit.tar.xz > ./tc/bin/ld.lld  |  47 bytes  |  script  |  8db648eefb72c030
+hotlinemiami/hmkit.tar.xz > ./tc/bin/llvm  |  77.6 MB  |  program, aarch64  |  8809a742e39de587
+hotlinemiami/tools/hmsplash  |  74 KB  |  program, aarch64  |  b9d5ad71b281c0ef
+hotlinemiami/tools/ko.xdelta  |  2.2 MB  |  xdelta  |  ee1c193ee0ef2d65

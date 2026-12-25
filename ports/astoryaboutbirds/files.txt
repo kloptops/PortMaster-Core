@@ -1,0 +1,2 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+astoryaboutbirds/Place a-story-about-birds.arm64 file here  |  0 bytes  |  arm64 file here  |  e3b0c44298fc1c14

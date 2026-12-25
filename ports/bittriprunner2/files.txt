@@ -1,0 +1,13 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+bittriprunner2/box86/box86  |  14.2 MB  |  program, armhf  |  96e59cba99f1ce24
+bittriprunner2/box86/x86/libgcc_s.so.1  |  118 KB  |  program, x86  |  831401b5fa28ede7
+bittriprunner2/box86/x86/libstdc++.so.6  |  1.8 MB  |  program, x86  |  7ec040c789127219
+bittriprunner2/conf/gaijin_games/runner2/runner2.sav  |  49 KB  |  sav  |  c9456846c37b3dbf
+bittriprunner2/conf/gaijin_games/runner2/scores.dat  |  43 KB  |  dat  |  ffab7672cf277a3c
+bittriprunner2/gl4es/libGL.so.1  |  5.3 MB  |  program, armhf  |  650b1e590bae697d
+bittriprunner2/libs/libSDL-1.2.so.0  |  223 KB  |  program, armhf  |  cbfcc6d6567cce1b
+bittriprunner2/libs/x86/libfmodevent-4.44.08.so  |  559 KB  |  program, x86  |  9f97f32382043591
+bittriprunner2/libs/x86/libfmodevent.so  |  559 KB  |  program, x86  |  9f97f32382043591
+bittriprunner2/libs/x86/libfmodex-4.44.08.so  |  1.3 MB  |  program, x86  |  c0d3058b48f73025
+bittriprunner2/libs/x86/libfmodex.so  |  1.3 MB  |  program, x86  |  c0d3058b48f73025
+bittriprunner2/runner2.patched  |  2.1 MB  |  program, x86  |  eb0115f1705677ea

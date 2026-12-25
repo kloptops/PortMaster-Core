@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+snowyland/gamedata/place the Snowyland.pck here  |  0 bytes  |  pck here  |  e3b0c44298fc1c14
+snowyland/patch/snowylandpatch.xdelta  |  736 bytes  |  xdelta  |  36b34004fffe97ff

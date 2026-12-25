@@ -1,0 +1,2 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+hyperfight/hyperfight.pck  |  10.3 MB  |  pck  |  a11e59a26e0a963b

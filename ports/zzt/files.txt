@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+zzt/DEMO.ZZT  |  26 KB  |  zzt  |  b54610b5a52b125f
+zzt/ZZT  |  540 KB  |  program, aarch64  |  3fee1d868d3d5a39
+zzt/ZZT.DAT  |  63 KB  |  dat  |  cfe7942c55ca247b
+zzt/gamecontrollerdb.txt  |  389 KB  |  txt  |  d80c14b679d96a36
+zzt/libs/libX11.so.6  |  1.2 MB  |  program, aarch64  |  53e9b754d4c053f8
+zzt/libs/libXau.so.6  |  14 KB  |  program, aarch64  |  eda1406d1eff7c70
+zzt/libs/libXdmcp.so.6  |  22 KB  |  program, aarch64  |  0f32b817e0bcecd7
+zzt/libs/libbsd.so.0  |  86 KB  |  program, aarch64  |  db1a155fe53084c1
+zzt/libs/libxcb.so.1  |  150 KB  |  program, aarch64  |  aa47e6d5cf39fac5

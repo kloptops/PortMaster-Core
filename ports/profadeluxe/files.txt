@@ -1,0 +1,47 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+profadeluxe/Data/Fonts/FuenteBlue.png  |  28 KB  |  png  |  b8ffbe5141372c93
+profadeluxe/Data/Fonts/FuenteMulti.png  |  28 KB  |  png  |  0e9d985d10b579e6
+profadeluxe/Data/Graficos/01_Sprites.png  |  146 KB  |  png  |  49808f24f1a2ec8f
+profadeluxe/Data/Graficos/02_Piedras.png  |  90 KB  |  png  |  4eccb02636dad454
+profadeluxe/Data/Graficos/03_Items.png  |  16 KB  |  png  |  424c034431b21b3e
+profadeluxe/Data/Graficos/04_Decorados.png  |  251 KB  |  png  |  c5f416d6bc5da5cd
+profadeluxe/Data/Graficos/05_Profanation.png  |  18 KB  |  png  |  c62d50f7a80fb649
+profadeluxe/Data/Graficos/06_Animaciones.png  |  2 KB  |  png  |  22666de2c80396fa
+profadeluxe/Data/Graficos/07_Esfinge.png  |  57 KB  |  png  |  95d33bc895a669a3
+profadeluxe/Data/Idioma.mpb  |  2 KB  |  mpb  |  32d2fb2cd68ce79f
+profadeluxe/Data/Idioma/Banderas.png  |  74 KB  |  png  |  6212c96dbc5155a4
+profadeluxe/Data/Idioma/Himnos/alemania.ogg  |  724 KB  |  ogg  |  9f4239e9b11b919d
+profadeluxe/Data/Idioma/Himnos/espana.ogg  |  730 KB  |  ogg  |  9ec65472e9368ee5
+profadeluxe/Data/Idioma/Himnos/francia.ogg  |  789 KB  |  ogg  |  8dbbe081f1f89ba8
+profadeluxe/Data/Idioma/Himnos/inglaterra.ogg  |  772 KB  |  ogg  |  f205985d22886243
+profadeluxe/Data/Idioma/Selector.png  |  9 KB  |  png  |  94d2a3ff977c3aaf
+profadeluxe/Data/Idioma/masoft.png  |  66 KB  |  png  |  2d88e8d4ca527ebb
+profadeluxe/Data/Sonidos/caida.wav  |  169 KB  |  wav  |  3e054a4259a94451
+profadeluxe/Data/Sonidos/camina.wav  |  72 KB  |  wav  |  1258a9b553377e4b
+profadeluxe/Data/Sonidos/gota.wav  |  8 KB  |  wav  |  f3484503de814f12
+profadeluxe/Data/Sonidos/grito.wav  |  52 KB  |  wav  |  bdc3b1088d5b9519
+profadeluxe/Data/Sonidos/musica.ogg  |  410 KB  |  ogg  |  98bfebe08dff11e3
+profadeluxe/Data/Sonidos/roca.wav  |  37 KB  |  wav  |  18d33d33813e80f0
+profadeluxe/Data/Sonidos/salto.wav  |  128 KB  |  wav  |  6d5c78a0044a0a62
+profadeluxe/Data/Sonidos/scroll.wav  |  203 KB  |  wav  |  c39cdf99366071ba
+profadeluxe/Data/Sonidos/teletransporte.wav  |  119 KB  |  wav  |  0efe329bf7393be2
+profadeluxe/Data/Sonidos/tesoro.wav  |  78 KB  |  wav  |  a96a076fb48ace41
+profadeluxe/Data/config  |  13 bytes  |  data  |  23eb9447659757c8
+profadeluxe/Data/mapa.mpb  |  74 KB  |  mpb  |  cf5a15c56536c7b0
+profadeluxe/libs/libSDL-1.2.so.0  |  214 KB  |  program, aarch64  |  b65af4cb1576c0de
+profadeluxe/libs/libSDL_gfx.so.15  |  84 KB  |  program, aarch64  |  08568b2846b1cabb
+profadeluxe/libs/libSDL_image-1.2.so.0  |  58 KB  |  program, aarch64  |  6544d8dec161308a
+profadeluxe/libs/libSDL_mixer-1.2.so.0  |  186 KB  |  program, aarch64  |  c303132c30d36582
+profadeluxe/libs/libfluidsynth.so.2  |  446 KB  |  program, aarch64  |  b73e010fecf9076b
+profadeluxe/libs/libinstpatch-1.0.so.2  |  755 KB  |  program, aarch64  |  4f9732032cf53c1a
+profadeluxe/libs/libjack.so.0  |  292 KB  |  program, aarch64  |  d3d680f11545428b
+profadeluxe/libs/libjbig.so.0  |  53 KB  |  program, aarch64  |  9afaf6ad0b46a0b5
+profadeluxe/libs/liblzma.so.5  |  142 KB  |  program, aarch64  |  39295b2a71893ae0
+profadeluxe/libs/libmad.so.0  |  122 KB  |  program, aarch64  |  bebe6276f539c0c0
+profadeluxe/libs/libmikmod.so.3  |  243 KB  |  program, aarch64  |  f6d652f2e4bd8907
+profadeluxe/libs/libreadline.so.8  |  312 KB  |  program, aarch64  |  170e852880b40c44
+profadeluxe/libs/libtiff.so.5  |  486 KB  |  program, aarch64  |  c89665680537ebfe
+profadeluxe/libs/libtinfo.so.6  |  183 KB  |  program, aarch64  |  0f7959c5e83412fd
+profadeluxe/libs/libwebp.so.6  |  314 KB  |  program, aarch64  |  d215bc3d2d6450f0
+profadeluxe/libs/libzstd.so.1  |  578 KB  |  program, aarch64  |  2b6c1b1fedc02c64
+profadeluxe/profanation  |  184 KB  |  program, aarch64  |  4b625286b99c72b5

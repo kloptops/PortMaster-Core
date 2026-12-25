@@ -1,0 +1,17 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+gooptygoo/game.apk  |  9.5 MB  |  archive of 8 files  |  8d37e46173b6b0ec
+gooptygoo/game.apk > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  1d3551513b78695a
+gooptygoo/game.apk > lib/arm64-v8a/libyoyo.so  |  5.9 MB  |  program, aarch64  |  8aa7a48cf3e2ac2a
+gooptygoo/game.apk > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  27e29db36ef5010c
+gooptygoo/game.apk > lib/armeabi-v7a/libyoyo.so  |  5.3 MB  |  program, armhf  |  bfc1d8f11580e6ae
+gooptygoo/game.apk > lib/x86/libc++_shared.so  |  1.0 MB  |  program, x86  |  13a43027e170745b
+gooptygoo/game.apk > lib/x86/libyoyo.so  |  5.9 MB  |  program, x86  |  958ed2dd5d80b72d
+gooptygoo/game.apk > lib/x86_64/libc++_shared.so  |  1.1 MB  |  program, x86_64  |  b8623f3ca279671f
+gooptygoo/game.apk > lib/x86_64/libyoyo.so  |  6.1 MB  |  program, x86_64  |  588f26c995414974
+gooptygoo/gamedata/data.win  |  5.2 MB  |  win  |  7a8974d3a456d0e9
+gooptygoo/gamedata/splash.png  |  3 KB  |  png  |  5c8780ab954ff96c
+gooptygoo/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+gooptygoo/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+gooptygoo/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+gooptygoo/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+gooptygoo/license/LICENSE.goopty-goo.png  |  52 KB  |  png  |  724235a640f44088

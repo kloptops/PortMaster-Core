@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+bloodxthirsty/blood-x-thirsty.pck  |  18.2 MB  |  pck  |  620e8c2785182c98
+bloodxthirsty/licenses/R2R-Permission.png  |  134 KB  |  png  |  75f9daeb9f145c7f

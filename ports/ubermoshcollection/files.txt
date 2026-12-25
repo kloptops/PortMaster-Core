@@ -1,0 +1,161 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+Uber/gamedata/black.run  |  2 KB  |  script  |  b834ed00fcbe95a4
+Uber/gamedata/black/black.port  |  5.0 MB  |  archive of 20 files  |  9c191626c48b729f
+Uber/gamedata/black/black.port > AndroidManifest.xml  |  6 KB  |  xml  |  1c221f7ffd94995c
+Uber/gamedata/black/black.port > assets/splash.png  |  2 KB  |  png  |  a7bcf70fdd625fa5
+Uber/gamedata/black/black.port > classes.dex  |  1.3 MB  |  dex  |  6144da2192b8032c
+Uber/gamedata/black/black.port > lib/armeabi-v7a/libopenal.so  |  282 KB  |  program, armhf  |  1be397415ad16652
+Uber/gamedata/black/black.port > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  0301111c209d2840
+Uber/gamedata/black/black.port > lib/armeabi/libopenal.so  |  306 KB  |  program, armhf  |  65c4c4a14b567793
+Uber/gamedata/black/black.port > lib/armeabi/libyoyo.so  |  4.8 MB  |  program, armhf  |  66d8ca12447010ff
+Uber/gamedata/black/black.port > resources.arsc  |  5 KB  |  arsc  |  374c2b1a276fc4b3
+Uber/gamedata/black/black.port > res/drawable-hdpi-v4/icon.png  |  1 KB  |  png  |  7295c94d0acc9980
+Uber/gamedata/black/black.port > res/drawable-ldpi-v4/icon.png  |  734 bytes  |  png  |  d93c4b3e45137797
+Uber/gamedata/black/black.port > res/drawable-mdpi-v4/icon.png  |  903 bytes  |  png  |  c2d97acdce5582b6
+Uber/gamedata/black/black.port > res/drawable-xhdpi-v4/icon.png  |  1 KB  |  png  |  dd94aa5babc2a4fe
+Uber/gamedata/black/black.port > res/drawable-xhdpi-v4/ouya_icon.png  |  529 KB  |  png  |  8bafa3768f7ec10c
+Uber/gamedata/black/black.port > res/drawable-xxhdpi-v4/icon.png  |  1 KB  |  png  |  a80c850b34da4ec7
+Uber/gamedata/black/black.port > res/drawable-xxxhdpi-v4/icon.png  |  2 KB  |  png  |  58e74eec90e8a8ed
+Uber/gamedata/black/black.port > res/drawable/icon.png  |  1 KB  |  png  |  dd94aa5babc2a4fe
+Uber/gamedata/black/black.port > res/layout/download.xml  |  5 KB  |  xml  |  27b100fcc60af09a
+Uber/gamedata/black/black.port > res/layout/main.xml  |  804 bytes  |  xml  |  d7524423ddc73630
+Uber/gamedata/black/black.port > res/layout/userpasslayout.xml  |  1 KB  |  xml  |  c97c054caab08750
+Uber/gamedata/black/black.port > res/xml/preferences.xml  |  1 KB  |  xml  |  a98f7dc40be7cd0c
+Uber/gamedata/black/gamedata/splash.png  |  2 KB  |  png  |  a7bcf70fdd625fa5
+Uber/gamedata/black/gmloader  |  294 KB  |  program, armhf  |  044edf0c881e3132
+Uber/gamedata/black/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+Uber/gamedata/lib/libcrypto.so.1.1  |  1.7 MB  |  program, armhf  |  beb539437ad90e6c
+Uber/gamedata/lib/libzip.so.4  |  62 KB  |  program, armhf  |  a4a8e57589e9dcab
+Uber/gamedata/lib/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+Uber/gamedata/omega.run  |  2 KB  |  script  |  e463ceb4d2023794
+Uber/gamedata/omega/gamedata/splash.png  |  2 KB  |  png  |  a7bcf70fdd625fa5
+Uber/gamedata/omega/gmloader  |  294 KB  |  program, armhf  |  044edf0c881e3132
+Uber/gamedata/omega/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+Uber/gamedata/omega/omega.port  |  10.1 MB  |  archive of 1128 files  |  771dbab6a9418fbc
+Uber/gamedata/omega/omega.port > lib/armeabi-v7a/libadcolony.so  |  69 KB  |  program, armhf  |  ebf75224b1585c4e
+Uber/gamedata/omega/omega.port > lib/armeabi-v7a/libjs.so  |  914 KB  |  program, armhf  |  5eb5b2609d7f5402
+Uber/gamedata/omega/omega.port > lib/armeabi-v7a/libopenal.so  |  282 KB  |  program, armhf  |  1be397415ad16652
+Uber/gamedata/omega/omega.port > lib/armeabi-v7a/libyoyo.so  |  4.2 MB  |  program, armhf  |  9f3d582c2fe67a25
+Uber/gamedata/omega/omega.port > lib/armeabi/libadcolony.so  |  77 KB  |  program, armhf  |  e0084e9902bc1eb5
+Uber/gamedata/omega/omega.port > lib/armeabi/libjs.so  |  1018 KB  |  program, armhf  |  7c6e96eae32f64c1
+Uber/gamedata/omega/omega.port > lib/armeabi/libopenal.so  |  306 KB  |  program, armhf  |  65c4c4a14b567793
+Uber/gamedata/omega/omega.port > lib/armeabi/libyoyo.so  |  4.4 MB  |  program, armhf  |  ed0148015ba36c38
+Uber/gamedata/santicide.run  |  2 KB  |  script  |  1acf0e6b628c71c1
+Uber/gamedata/santicide/gamedata/splash.png  |  2 KB  |  png  |  a7bcf70fdd625fa5
+Uber/gamedata/santicide/gmloader  |  294 KB  |  program, armhf  |  044edf0c881e3132
+Uber/gamedata/santicide/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+Uber/gamedata/santicide/santicide.port  |  10.1 MB  |  archive of 1127 files  |  66200e0c20e87ac8
+Uber/gamedata/santicide/santicide.port > lib/armeabi-v7a/libadcolony.so  |  69 KB  |  program, armhf  |  ebf75224b1585c4e
+Uber/gamedata/santicide/santicide.port > lib/armeabi-v7a/libjs.so  |  914 KB  |  program, armhf  |  5eb5b2609d7f5402
+Uber/gamedata/santicide/santicide.port > lib/armeabi-v7a/libopenal.so  |  282 KB  |  program, armhf  |  1be397415ad16652
+Uber/gamedata/santicide/santicide.port > lib/armeabi-v7a/libyoyo.so  |  4.2 MB  |  program, armhf  |  9f3d582c2fe67a25
+Uber/gamedata/santicide/santicide.port > lib/armeabi/libadcolony.so  |  77 KB  |  program, armhf  |  e0084e9902bc1eb5
+Uber/gamedata/santicide/santicide.port > lib/armeabi/libjs.so  |  1018 KB  |  program, armhf  |  7c6e96eae32f64c1
+Uber/gamedata/santicide/santicide.port > lib/armeabi/libopenal.so  |  306 KB  |  program, armhf  |  65c4c4a14b567793
+Uber/gamedata/santicide/santicide.port > lib/armeabi/libyoyo.so  |  4.4 MB  |  program, armhf  |  ed0148015ba36c38
+Uber/gamedata/ubermosh.run  |  2 KB  |  script  |  aa30570db9d5e40b
+Uber/gamedata/ubermosh/gamedata/splash.png  |  2 KB  |  png  |  a7bcf70fdd625fa5
+Uber/gamedata/ubermosh/gmloader  |  294 KB  |  program, armhf  |  044edf0c881e3132
+Uber/gamedata/ubermosh/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+Uber/gamedata/ubermosh/ubermosh.port  |  6.5 MB  |  archive of 235 files  |  b8e82486ae433cff
+Uber/gamedata/ubermosh/ubermosh.port > lib/armeabi-v7a/libopenal.so  |  282 KB  |  program, armhf  |  1be397415ad16652
+Uber/gamedata/ubermosh/ubermosh.port > lib/armeabi-v7a/libyoyo.so  |  3.8 MB  |  program, armhf  |  bd5e83e6f002e4dd
+Uber/gamedata/ubermosh/ubermosh.port > lib/armeabi/libopenal.so  |  306 KB  |  program, armhf  |  65c4c4a14b567793
+Uber/gamedata/ubermosh/ubermosh.port > lib/armeabi/libyoyo.so  |  4.0 MB  |  program, armhf  |  a89175cddaee4b77
+Uber/gamedata/vol3.run  |  2 KB  |  script  |  88c6ba7055199598
+Uber/gamedata/vol3/gamedata/splash.png  |  2 KB  |  png  |  a7bcf70fdd625fa5
+Uber/gamedata/vol3/gmloader  |  294 KB  |  program, armhf  |  044edf0c881e3132
+Uber/gamedata/vol3/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+Uber/gamedata/vol3/vol3.port  |  5.0 MB  |  archive of 20 files  |  3da992da6911f9a5
+Uber/gamedata/vol3/vol3.port > AndroidManifest.xml  |  6 KB  |  xml  |  1c221f7ffd94995c
+Uber/gamedata/vol3/vol3.port > assets/splash.png  |  2 KB  |  png  |  a7bcf70fdd625fa5
+Uber/gamedata/vol3/vol3.port > classes.dex  |  1.3 MB  |  dex  |  6144da2192b8032c
+Uber/gamedata/vol3/vol3.port > lib/armeabi-v7a/libopenal.so  |  282 KB  |  program, armhf  |  1be397415ad16652
+Uber/gamedata/vol3/vol3.port > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  0301111c209d2840
+Uber/gamedata/vol3/vol3.port > lib/armeabi/libopenal.so  |  306 KB  |  program, armhf  |  65c4c4a14b567793
+Uber/gamedata/vol3/vol3.port > lib/armeabi/libyoyo.so  |  4.8 MB  |  program, armhf  |  66d8ca12447010ff
+Uber/gamedata/vol3/vol3.port > resources.arsc  |  5 KB  |  arsc  |  374c2b1a276fc4b3
+Uber/gamedata/vol3/vol3.port > res/drawable-hdpi-v4/icon.png  |  1 KB  |  png  |  7295c94d0acc9980
+Uber/gamedata/vol3/vol3.port > res/drawable-ldpi-v4/icon.png  |  734 bytes  |  png  |  d93c4b3e45137797
+Uber/gamedata/vol3/vol3.port > res/drawable-mdpi-v4/icon.png  |  903 bytes  |  png  |  c2d97acdce5582b6
+Uber/gamedata/vol3/vol3.port > res/drawable-xhdpi-v4/icon.png  |  1 KB  |  png  |  dd94aa5babc2a4fe
+Uber/gamedata/vol3/vol3.port > res/drawable-xhdpi-v4/ouya_icon.png  |  529 KB  |  png  |  8bafa3768f7ec10c
+Uber/gamedata/vol3/vol3.port > res/drawable-xxhdpi-v4/icon.png  |  1 KB  |  png  |  a80c850b34da4ec7
+Uber/gamedata/vol3/vol3.port > res/drawable-xxxhdpi-v4/icon.png  |  2 KB  |  png  |  58e74eec90e8a8ed
+Uber/gamedata/vol3/vol3.port > res/drawable/icon.png  |  1 KB  |  png  |  dd94aa5babc2a4fe
+Uber/gamedata/vol3/vol3.port > res/layout/download.xml  |  5 KB  |  xml  |  27b100fcc60af09a
+Uber/gamedata/vol3/vol3.port > res/layout/main.xml  |  804 bytes  |  xml  |  d7524423ddc73630
+Uber/gamedata/vol3/vol3.port > res/layout/userpasslayout.xml  |  1 KB  |  xml  |  c97c054caab08750
+Uber/gamedata/vol3/vol3.port > res/xml/preferences.xml  |  1 KB  |  xml  |  a98f7dc40be7cd0c
+Uber/gamedata/vol5.run  |  2 KB  |  script  |  80fa28b38a7bed56
+Uber/gamedata/vol5/gamedata/splash.png  |  2 KB  |  png  |  a7bcf70fdd625fa5
+Uber/gamedata/vol5/gmloader  |  294 KB  |  program, armhf  |  044edf0c881e3132
+Uber/gamedata/vol5/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+Uber/gamedata/vol5/vol5.port  |  5.0 MB  |  archive of 20 files  |  78cfe197c9325b32
+Uber/gamedata/vol5/vol5.port > AndroidManifest.xml  |  6 KB  |  xml  |  1c221f7ffd94995c
+Uber/gamedata/vol5/vol5.port > assets/splash.png  |  2 KB  |  png  |  a7bcf70fdd625fa5
+Uber/gamedata/vol5/vol5.port > classes.dex  |  1.3 MB  |  dex  |  6144da2192b8032c
+Uber/gamedata/vol5/vol5.port > lib/armeabi-v7a/libopenal.so  |  282 KB  |  program, armhf  |  1be397415ad16652
+Uber/gamedata/vol5/vol5.port > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  0301111c209d2840
+Uber/gamedata/vol5/vol5.port > lib/armeabi/libopenal.so  |  306 KB  |  program, armhf  |  65c4c4a14b567793
+Uber/gamedata/vol5/vol5.port > lib/armeabi/libyoyo.so  |  4.8 MB  |  program, armhf  |  66d8ca12447010ff
+Uber/gamedata/vol5/vol5.port > resources.arsc  |  5 KB  |  arsc  |  374c2b1a276fc4b3
+Uber/gamedata/vol5/vol5.port > res/drawable-hdpi-v4/icon.png  |  1 KB  |  png  |  7295c94d0acc9980
+Uber/gamedata/vol5/vol5.port > res/drawable-ldpi-v4/icon.png  |  734 bytes  |  png  |  d93c4b3e45137797
+Uber/gamedata/vol5/vol5.port > res/drawable-mdpi-v4/icon.png  |  903 bytes  |  png  |  c2d97acdce5582b6
+Uber/gamedata/vol5/vol5.port > res/drawable-xhdpi-v4/icon.png  |  1 KB  |  png  |  dd94aa5babc2a4fe
+Uber/gamedata/vol5/vol5.port > res/drawable-xhdpi-v4/ouya_icon.png  |  529 KB  |  png  |  8bafa3768f7ec10c
+Uber/gamedata/vol5/vol5.port > res/drawable-xxhdpi-v4/icon.png  |  1 KB  |  png  |  a80c850b34da4ec7
+Uber/gamedata/vol5/vol5.port > res/drawable-xxxhdpi-v4/icon.png  |  2 KB  |  png  |  58e74eec90e8a8ed
+Uber/gamedata/vol5/vol5.port > res/drawable/icon.png  |  1 KB  |  png  |  dd94aa5babc2a4fe
+Uber/gamedata/vol5/vol5.port > res/layout/download.xml  |  5 KB  |  xml  |  27b100fcc60af09a
+Uber/gamedata/vol5/vol5.port > res/layout/main.xml  |  804 bytes  |  xml  |  d7524423ddc73630
+Uber/gamedata/vol5/vol5.port > res/layout/userpasslayout.xml  |  1 KB  |  xml  |  c97c054caab08750
+Uber/gamedata/vol5/vol5.port > res/xml/preferences.xml  |  1 KB  |  xml  |  a98f7dc40be7cd0c
+Uber/gamedata/vol7.run  |  2 KB  |  script  |  477c5541c150b313
+Uber/gamedata/vol7/gamedata/splash.png  |  2 KB  |  png  |  a7bcf70fdd625fa5
+Uber/gamedata/vol7/gmloader  |  294 KB  |  program, armhf  |  044edf0c881e3132
+Uber/gamedata/vol7/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+Uber/gamedata/vol7/vol7.port  |  10.1 MB  |  archive of 1128 files  |  771dbab6a9418fbc
+Uber/gamedata/vol7/vol7.port > lib/armeabi-v7a/libadcolony.so  |  69 KB  |  program, armhf  |  ebf75224b1585c4e
+Uber/gamedata/vol7/vol7.port > lib/armeabi-v7a/libjs.so  |  914 KB  |  program, armhf  |  5eb5b2609d7f5402
+Uber/gamedata/vol7/vol7.port > lib/armeabi-v7a/libopenal.so  |  282 KB  |  program, armhf  |  1be397415ad16652
+Uber/gamedata/vol7/vol7.port > lib/armeabi-v7a/libyoyo.so  |  4.2 MB  |  program, armhf  |  9f3d582c2fe67a25
+Uber/gamedata/vol7/vol7.port > lib/armeabi/libadcolony.so  |  77 KB  |  program, armhf  |  e0084e9902bc1eb5
+Uber/gamedata/vol7/vol7.port > lib/armeabi/libjs.so  |  1018 KB  |  program, armhf  |  7c6e96eae32f64c1
+Uber/gamedata/vol7/vol7.port > lib/armeabi/libopenal.so  |  306 KB  |  program, armhf  |  65c4c4a14b567793
+Uber/gamedata/vol7/vol7.port > lib/armeabi/libyoyo.so  |  4.4 MB  |  program, armhf  |  ed0148015ba36c38
+Uber/gamedata/wraith.run  |  2 KB  |  script  |  c967ee0bf371f20f
+Uber/gamedata/wraith/gamedata/splash.png  |  2 KB  |  png  |  a7bcf70fdd625fa5
+Uber/gamedata/wraith/gmloader  |  294 KB  |  program, armhf  |  044edf0c881e3132
+Uber/gamedata/wraith/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+Uber/gamedata/wraith/wraith.port  |  5.0 MB  |  archive of 20 files  |  edc460677e25a684
+Uber/gamedata/wraith/wraith.port > AndroidManifest.xml  |  6 KB  |  xml  |  1c221f7ffd94995c
+Uber/gamedata/wraith/wraith.port > assets/splash.png  |  2 KB  |  png  |  a7bcf70fdd625fa5
+Uber/gamedata/wraith/wraith.port > classes.dex  |  1.3 MB  |  dex  |  6144da2192b8032c
+Uber/gamedata/wraith/wraith.port > lib/armeabi-v7a/libopenal.so  |  282 KB  |  program, armhf  |  1be397415ad16652
+Uber/gamedata/wraith/wraith.port > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  0301111c209d2840
+Uber/gamedata/wraith/wraith.port > lib/armeabi/libopenal.so  |  306 KB  |  program, armhf  |  65c4c4a14b567793
+Uber/gamedata/wraith/wraith.port > lib/armeabi/libyoyo.so  |  4.8 MB  |  program, armhf  |  66d8ca12447010ff
+Uber/gamedata/wraith/wraith.port > resources.arsc  |  5 KB  |  arsc  |  374c2b1a276fc4b3
+Uber/gamedata/wraith/wraith.port > res/drawable-hdpi-v4/icon.png  |  1 KB  |  png  |  7295c94d0acc9980
+Uber/gamedata/wraith/wraith.port > res/drawable-ldpi-v4/icon.png  |  734 bytes  |  png  |  d93c4b3e45137797
+Uber/gamedata/wraith/wraith.port > res/drawable-mdpi-v4/icon.png  |  903 bytes  |  png  |  c2d97acdce5582b6
+Uber/gamedata/wraith/wraith.port > res/drawable-xhdpi-v4/icon.png  |  1 KB  |  png  |  dd94aa5babc2a4fe
+Uber/gamedata/wraith/wraith.port > res/drawable-xhdpi-v4/ouya_icon.png  |  529 KB  |  png  |  8bafa3768f7ec10c
+Uber/gamedata/wraith/wraith.port > res/drawable-xxhdpi-v4/icon.png  |  1 KB  |  png  |  a80c850b34da4ec7
+Uber/gamedata/wraith/wraith.port > res/drawable-xxxhdpi-v4/icon.png  |  2 KB  |  png  |  58e74eec90e8a8ed
+Uber/gamedata/wraith/wraith.port > res/drawable/icon.png  |  1 KB  |  png  |  dd94aa5babc2a4fe
+Uber/gamedata/wraith/wraith.port > res/layout/download.xml  |  5 KB  |  xml  |  27b100fcc60af09a
+Uber/gamedata/wraith/wraith.port > res/layout/main.xml  |  804 bytes  |  xml  |  d7524423ddc73630
+Uber/gamedata/wraith/wraith.port > res/layout/userpasslayout.xml  |  1 KB  |  xml  |  c97c054caab08750
+Uber/gamedata/wraith/wraith.port > res/xml/preferences.xml  |  1 KB  |  xml  |  a98f7dc40be7cd0c
+Uber/gameselector.armhf  |  63 KB  |  program, armhf  |  5ef0fb2ceac8136f
+Uber/gsimages/black.png  |  171 KB  |  png  |  c613604f0c4a078f
+Uber/gsimages/omega.png  |  421 KB  |  png  |  80fc826071155cc2
+Uber/gsimages/santicide.png  |  220 KB  |  png  |  28117e7ed81c3b5e
+Uber/gsimages/ubermosh.png  |  239 KB  |  png  |  712acc4acbf76f44
+Uber/gsimages/vol3.png  |  289 KB  |  png  |  b29da8374cd7b75c
+Uber/gsimages/vol5.png  |  168 KB  |  png  |  3ec9112375a82012
+Uber/gsimages/vol7.png  |  267 KB  |  png  |  7f394c79ebf269ab
+Uber/gsimages/wraith.png  |  253 KB  |  png  |  645eaedd23d4bc41

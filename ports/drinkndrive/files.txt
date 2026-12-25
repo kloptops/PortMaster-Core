@@ -1,0 +1,23 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+drinkndrive/drinkndrive.apk  |  4.1 MB  |  archive of 16 files  |  5ee72868e34b2d7e
+drinkndrive/drinkndrive.apk > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  ad2c9de9def225d6
+drinkndrive/drinkndrive.apk > assets/sound_alliswell.ogg  |  100 KB  |  ogg  |  2e4ec586b4ba65c4
+drinkndrive/drinkndrive.apk > assets/sound_bossintro.ogg  |  22 KB  |  ogg  |  059f603a5a0c9626
+drinkndrive/drinkndrive.apk > assets/sound_explosion.ogg  |  8 KB  |  ogg  |  f15577a3276c09c7
+drinkndrive/drinkndrive.apk > assets/sound_hsmusic.ogg  |  91 KB  |  ogg  |  212c233284023dda
+drinkndrive/drinkndrive.apk > assets/sound_lastboss.ogg  |  195 KB  |  ogg  |  4e7dc59e0e895d54
+drinkndrive/drinkndrive.apk > assets/sound_levels.ogg  |  262 KB  |  ogg  |  3a3714ff9784e179
+drinkndrive/drinkndrive.apk > assets/sound_menu.ogg  |  228 KB  |  ogg  |  079b12bba7632710
+drinkndrive/drinkndrive.apk > assets/sound_ost3.ogg  |  288 KB  |  ogg  |  9303ae2ae3d84d86
+drinkndrive/drinkndrive.apk > assets/sound_ost.ogg  |  333 KB  |  ogg  |  64cae163df798494
+drinkndrive/drinkndrive.apk > assets/sound_over.ogg  |  49 KB  |  ogg  |  b7e59f3c73b18d2d
+drinkndrive/drinkndrive.apk > assets/sound_overost.ogg  |  24 KB  |  ogg  |  cc67763b27612a1e
+drinkndrive/drinkndrive.apk > assets/sound_partysong.ogg  |  119 KB  |  ogg  |  ec64753ff3aa5e4c
+drinkndrive/drinkndrive.apk > assets/sound_sad.ogg  |  122 KB  |  ogg  |  ad5b0244d6be8163
+drinkndrive/drinkndrive.apk > assets/sound_sistabanan.ogg  |  274 KB  |  ogg  |  1cccb18670aa2227
+drinkndrive/drinkndrive.apk > assets/sound_story.ogg  |  206 KB  |  ogg  |  562833c73052112a
+drinkndrive/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+drinkndrive/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+drinkndrive/libs/7zzs  |  1.9 MB  |  program, armhf  |  85a88142d3fc50c3
+drinkndrive/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+drinkndrive/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f

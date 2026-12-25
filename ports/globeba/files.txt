@@ -1,0 +1,25 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+globeba/game.apk  |  33.9 MB  |  archive of 11 files  |  90b07ccdfa853ca9
+globeba/game.apk > assets/portrait_splash.png  |  20 KB  |  png  |  41d4675db796874e
+globeba/game.apk > assets/splash.png  |  14 KB  |  png  |  6d8340c5fa35ee79
+globeba/game.apk > lib/arm64-v8a/libyoyo.so  |  12.5 MB  |  program, aarch64  |  d034e1758ff48d65
+globeba/game.apk > assets/mus_menu.ogg  |  847 KB  |  ogg  |  74513376c008d287
+globeba/game.apk > assets/mus_dungeon3.ogg  |  6.4 MB  |  ogg  |  b15288717bc82307
+globeba/game.apk > assets/mus_dungeon2.ogg  |  5.5 MB  |  ogg  |  e15d3dddf6ee556d
+globeba/game.apk > assets/mus_boss.ogg  |  2.9 MB  |  ogg  |  99b787a0448f3bbb
+globeba/game.apk > assets/mus_win.ogg  |  1.9 MB  |  ogg  |  06ffba8f36f5d324
+globeba/game.apk > assets/mus_dungeon1.ogg  |  8.8 MB  |  ogg  |  35861a87568652db
+globeba/game.apk > assets/mus_intro.ogg  |  694 KB  |  ogg  |  d80b11506e0a5f7b
+globeba/game.apk > assets/mus_world.ogg  |  2.9 MB  |  ogg  |  f454bfbf4b38b67c
+globeba/game.droid  |  4.3 MB  |  droid  |  c92191bf585061aa
+globeba/gmloadernext  |  717 KB  |  program, aarch64  |  440b6f200e98fc75
+globeba/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+globeba/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+globeba/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+globeba/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+globeba/lib/libopenal.so.1  |  716 KB  |  program, aarch64  |  8f7842c6ca2316b1
+globeba/lib/libzip.so.5  |  99 KB  |  program, aarch64  |  5f10f33e2bfb2e4c
+globeba/licenses/LICENSE.bugulon.png  |  34 KB  |  png  |  e455a1e632c7f6c6
+globeba/map/dungeon1.json  |  158 KB  |  json  |  3f95855404bad013
+globeba/map/dungeon2.json  |  115 KB  |  json  |  ef1aa439a6569862
+globeba/map/dungeon3.json  |  163 KB  |  json  |  d904f734882af526

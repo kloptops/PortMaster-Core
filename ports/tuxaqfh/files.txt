@@ -1,0 +1,12 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+tuxaqfh/data.tar.gz  |  3.2 MB  |  archive of 302 files  |  8eb927856203627e
+tuxaqfh/gl4es.aarch64/libEGL.so.1  |  26 KB  |  program, aarch64  |  097dbee07749484d
+tuxaqfh/gl4es.aarch64/libGL.so.1  |  1.4 MB  |  program, aarch64  |  8609fcb37bc619fd
+tuxaqfh/libs.aarch64/libplibfnt.so.1  |  96 KB  |  program, aarch64  |  1ab6fa4ab3c453b1
+tuxaqfh/libs.aarch64/libplibjs.so.1  |  10 KB  |  program, aarch64  |  759d664436e96e54
+tuxaqfh/libs.aarch64/libplibpu.so.1  |  123 KB  |  program, aarch64  |  420d2ebcdf944e7c
+tuxaqfh/libs.aarch64/libplibsg.so.1  |  70 KB  |  program, aarch64  |  3aa4c22dd32aa248
+tuxaqfh/libs.aarch64/libplibsl.so.1  |  67 KB  |  program, aarch64  |  431f950724e05c8d
+tuxaqfh/libs.aarch64/libplibssg.so.1  |  725 KB  |  program, aarch64  |  c85c834646c3d943
+tuxaqfh/libs.aarch64/libplibul.so.1  |  22 KB  |  program, aarch64  |  2291c17575456c2e
+tuxaqfh/tux_aqfh.aarch64  |  278 KB  |  program, aarch64  |  b1aa80ff1de5e112

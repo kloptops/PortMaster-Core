@@ -1,0 +1,24 @@
+{
+  "version": 4,
+  "name": "freedink.zip",
+  "items": ["FreeDink.sh", "freedink"],
+  "items_opt": [],
+  "attr": {
+    "title": "FreeDink",
+    "porter": ["Cebion"],
+    "desc": "Dink Smallwood is a humorous action RPG by RTsoft. Explore a fantasy world as an unlikely hero or play community-made Dink Modules (D-Mods).",
+    "desc_md": null,
+    "inst": "Ready to run. Choose dink in MiniFE for the base game. Download D-Mods from https://www.dinknetwork.com/files/category_dmod/, extract the .dmod archive, and copy its folder into ports/freedink/.",
+    "inst_md": null,
+    "genres": ["rpg"],
+    "image": null,
+    "rtr": true,
+    "exp": false,
+    "runtime": [],
+    "store": [],
+    "availability": "full",
+    "reqs": [],
+    "arch": ["aarch64"],
+    "min_glibc": "2.34"
+  }
+}

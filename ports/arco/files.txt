@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+arco/tools/patch/arco.xdelta  |  28.0 MB  |  xdelta  |  753e9246d79690af
+arco/tools/patch/gamepad.xdelta  |  1 KB  |  xdelta  |  2a05797d1c98aeeb

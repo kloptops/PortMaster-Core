@@ -1,0 +1,19 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+cookservedelicious/gmloadernext  |  714 KB  |  program, aarch64  |  2cdd59af73248d3d
+cookservedelicious/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+cookservedelicious/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+cookservedelicious/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+cookservedelicious/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+cookservedelicious/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+cookservedelicious/lib/libzip.so.5  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+cookservedelicious/lib/splash  |  14 KB  |  program, aarch64  |  9998c15248166829
+cookservedelicious/patch/game.apk.itch  |  23.6 MB  |  archive of 3 files  |  15a3330635f9b050
+cookservedelicious/patch/game.apk.itch > assets/splash.png  |  14 KB  |  png  |  6d8340c5fa35ee79
+cookservedelicious/patch/game.apk.itch > lib/arm64-v8a/libyoyo.so  |  12.5 MB  |  program, aarch64  |  d034e1758ff48d65
+cookservedelicious/patch/game.apk.itch > lib/armeabi-v7a/libyoyo.so  |  11.1 MB  |  program, armhf  |  30a3505452797d52
+cookservedelicious/patch/game.apk.steam  |  21.5 MB  |  archive of 4 files  |  97d5df692066b131
+cookservedelicious/patch/game.apk.steam > lib/arm64-v8a/libc++_shared.so  |  1003 KB  |  program, aarch64  |  28e7a3a306d7fc22
+cookservedelicious/patch/game.apk.steam > lib/arm64-v8a/libyoyo.so  |  11.6 MB  |  program, aarch64  |  2d556eb6a8340cb2
+cookservedelicious/patch/game.apk.steam > lib/armeabi-v7a/libc++_shared.so  |  591 KB  |  program, armhf  |  3da7798b63ad270e
+cookservedelicious/patch/game.apk.steam > lib/armeabi-v7a/libgodot_android.so  |  52.6 MB  |  program, armhf  |  f84e9392831bb961
+cookservedelicious/splash.png  |  38 KB  |  png  |  94343d366de9fb58

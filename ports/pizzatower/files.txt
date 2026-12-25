@@ -1,0 +1,44 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+pizzatower/gmloadernext.aarch64  |  559 KB  |  program, aarch64  |  e4a4fce07c5a3706
+pizzatower/lib/arm64-v8a/libc++_shared.so  |  969 KB  |  Android program, aarch64  |  bf739ae1887a36fe
+pizzatower/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  78777525609f8f66
+pizzatower/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  bf5b73dd8721c967
+pizzatower/libs/Magick.Native-Q8-arm64.dll.so  |  32.7 MB  |  program, aarch64  |  60b85193578b0e55
+pizzatower/libs/libastcUtil.so  |  1.2 MB  |  program, aarch64  |  441a41650319702c
+pizzatower/libs/libfmod.so.13  |  1.2 MB  |  program, aarch64  |  da0af80dbd4055e3
+pizzatower/libs/libfmodstudio.so.13  |  1.2 MB  |  program, aarch64  |  bc3f3364ef15e273
+pizzatower/licenses/bionic.LICENSE  |  11 KB  |  license  |  51c76f796b6f621d
+pizzatower/licenses/dotnet_runtime.LICENSE  |  1 KB  |  license  |  cfc21f5e8bd655ae
+pizzatower/licenses/fna_repacker.LICENSE  |  1 KB  |  license  |  ef7b98a3bded5e06
+pizzatower/licenses/gmloadernext.LICENSE  |  17 KB  |  license  |  5d05a329bdd65bc1
+pizzatower/licenses/llvm.LICENSE  |  15 KB  |  license  |  8d85c1057d742e59
+pizzatower/licenses/magick.net.LICENSE  |  11 KB  |  license  |  cfc7749b96f63bd3
+pizzatower/licenses/undertalemodtool.LICENSE  |  34 KB  |  license  |  8ceb4b9ee5adedde
+pizzatower/pizzatower.port  |  8.9 MB  |  archive of 465 files  |  bfb3b4cf43e56559
+pizzatower/pizzatower.port > lib/arm64-v8a/libc++_shared.so  |  1003 KB  |  program, aarch64  |  dfdbbc6d633d7d77
+pizzatower/pizzatower.port > lib/arm64-v8a/libyoyo.so  |  9.0 MB  |  program, aarch64  |  51cfa76e014bb7fe
+pizzatower/pizzatower.port > lib/armeabi-v7a/libc++_shared.so  |  596 KB  |  program, armhf  |  4d48066957347b44
+pizzatower/pizzatower.port > lib/armeabi-v7a/libyoyo.so  |  7.8 MB  |  program, armhf  |  1c3db6b3d9d07de2
+pizzatower/splash.png  |  653 KB  |  png  |  7dca815c55dfc2b9
+pizzatower/tools/libs/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+pizzatower/tools/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+pizzatower/tools/libs/libvorbis.so.0  |  162 KB  |  program, aarch64  |  9fa2ef36b894c4fc
+pizzatower/tools/libs/libvorbisenc.so.2  |  638 KB  |  program, aarch64  |  d0584b63037a885a
+pizzatower/tools/pepfix.csx  |  4 KB  |  csx  |  717b749d649a7019
+pizzatower/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829
+pizzatower/tools/utmt-cli/ICSharpCode.SharpZipLib.dll  |  252 KB  |  Windows program  |  32ea2d0ce3512e74
+pizzatower/tools/utmt-cli/Magick.NET-Q8-AnyCPU.dll  |  912 KB  |  Windows program  |  07ddfa57213078e0
+pizzatower/tools/utmt-cli/Magick.NET.Core.dll  |  1.5 MB  |  Windows program  |  06c4a477d5af9793
+pizzatower/tools/utmt-cli/Microsoft.CodeAnalysis.CSharp.Scripting.dll  |  33 KB  |  Windows program  |  806ed467c8cc6593
+pizzatower/tools/utmt-cli/Microsoft.CodeAnalysis.CSharp.dll  |  6.2 MB  |  Windows program  |  c46e884a3f2910fd
+pizzatower/tools/utmt-cli/Microsoft.CodeAnalysis.Scripting.dll  |  135 KB  |  Windows program  |  81925ac77599ceca
+pizzatower/tools/utmt-cli/Microsoft.CodeAnalysis.dll  |  2.8 MB  |  Windows program  |  8d919bcf3e2f0e74
+pizzatower/tools/utmt-cli/Newtonsoft.Json.dll  |  696 KB  |  Windows program  |  22c649f75fce5be7
+pizzatower/tools/utmt-cli/PropertyChanged.dll  |  6 KB  |  Windows program  |  8c9ef91497dfef50
+pizzatower/tools/utmt-cli/System.CommandLine.dll  |  213 KB  |  Windows program  |  93ba26ee11fcbee9
+pizzatower/tools/utmt-cli/UndertaleModCli  |  72 KB  |  program, aarch64  |  12bc2fc6f52f7f96
+pizzatower/tools/utmt-cli/UndertaleModCli.dll  |  60 KB  |  Windows program  |  c2a690a9182e16f9
+pizzatower/tools/utmt-cli/UndertaleModCli.pdb  |  26 KB  |  pdb  |  569060145dc61c9f
+pizzatower/tools/utmt-cli/UndertaleModLib.dll  |  968 KB  |  Windows program  |  d1a5c98f899a221a
+pizzatower/tools/utmt-cli/UndertaleModLib.xml  |  365 KB  |  xml  |  dfeefb544578c75a
+pizzatower/tools/utmt-cli/runtime.osx.10.10-x64.CoreCompat.System.Drawing.dll  |  4 KB  |  Windows program  |  68e3ed455b1074cc

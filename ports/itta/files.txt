@@ -1,0 +1,24 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+itta/gamedata/splash.png  |  122 KB  |  png  |  413be0d32ce28c1d
+itta/gmloader  |  294 KB  |  program, armhf  |  044edf0c881e3132
+itta/itta.apk  |  4.6 MB  |  archive of 6 files  |  4f7812f9ae0c261f
+itta/itta.apk > assets/portrait_splash.png  |  263 bytes  |  png  |  d4e61d09cf65b88c
+itta/itta.apk > assets/splash.png  |  265 bytes  |  png  |  92479a3425c77d33
+itta/itta.apk > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  1d3551513b78695a
+itta/itta.apk > lib/arm64-v8a/libyoyo.so  |  5.9 MB  |  program, aarch64  |  8aa7a48cf3e2ac2a
+itta/itta.apk > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  27e29db36ef5010c
+itta/itta.apk > lib/armeabi-v7a/libyoyo.so  |  5.3 MB  |  program, armhf  |  bfc1d8f11580e6ae
+itta/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+itta/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+itta/libs/libssl.so.1.1  |  336 KB  |  program, armhf  |  5bea7a23c514704d
+itta/libs/libzip.so.4  |  62 KB  |  program, armhf  |  a4a8e57589e9dcab
+itta/patch/gogitta.xdelta  |  29.4 MB  |  xdelta  |  f1592b42e25d0a3f
+itta/patch/steamitta.xdelta  |  28.9 MB  |  xdelta  |  386ea530b7191301
+itta/tools/libs/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+itta/tools/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+itta/tools/libs/libvorbis.so.0  |  162 KB  |  program, aarch64  |  9fa2ef36b894c4fc
+itta/tools/libs/libvorbisenc.so.2  |  638 KB  |  program, aarch64  |  d0584b63037a885a
+itta/tools/oggdec  |  18 KB  |  program, aarch64  |  ede5c9be81eef6c6
+itta/tools/oggenc  |  72 KB  |  program, aarch64  |  77451fde8dd8f7b3
+itta/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829
+itta/tools/xdelta3  |  263 KB  |  program, aarch64  |  74a6cb55ed600b23

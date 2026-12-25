@@ -1,0 +1,171 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+gnurobbo/data/levels/76.dat  |  20 KB  |  dat  |  0a627d5111247314
+gnurobbo/data/levels/TreRobbo01_l18.dat  |  16 KB  |  dat  |  139a43685f9d7b50
+gnurobbo/data/levels/TreRobbo02_l32.dat  |  30 KB  |  dat  |  b805027cfb9a073e
+gnurobbo/data/levels/TreRobbo03_l10.dat  |  10 KB  |  dat  |  59ae71f66d20ee5e
+gnurobbo/data/levels/TreRobbo04_l10.dat  |  10 KB  |  dat  |  e7571b1af0159116
+gnurobbo/data/levels/TreRobbo05_l10.dat  |  10 KB  |  dat  |  ecc9c83163d02038
+gnurobbo/data/levels/TreRobbo06_l10.dat  |  9 KB  |  dat  |  b5800db7bc48c20b
+gnurobbo/data/levels/TreRobbo07_l10.dat  |  9 KB  |  dat  |  92882cfbbf99203d
+gnurobbo/data/levels/TreRobbo08_l10.dat  |  9 KB  |  dat  |  729c2ee620be0476
+gnurobbo/data/levels/TreRobbo09_l10.dat  |  10 KB  |  dat  |  fd491efdddca9e25
+gnurobbo/data/levels/TreRobbo10_l10.dat  |  10 KB  |  dat  |  eef89d3f0e29e1dc
+gnurobbo/data/levels/TreRobbo11_l09.dat  |  9 KB  |  dat  |  ba9d1d4b82bb4742
+gnurobbo/data/levels/TreRobbo12_l10.dat  |  8 KB  |  dat  |  4f1900c68587ecb1
+gnurobbo/data/levels/TreRobbo13_l10.dat  |  9 KB  |  dat  |  5c2c1eee635f3a3f
+gnurobbo/data/levels/TreRobbo14_l10.dat  |  8 KB  |  dat  |  748af685732cffb6
+gnurobbo/data/levels/TreRobbo15_l10.dat  |  11 KB  |  dat  |  6e988e9774b088be
+gnurobbo/data/levels/TreRobbo16_l10.dat  |  9 KB  |  dat  |  952d264a3f7035b7
+gnurobbo/data/levels/TreRobbo17_l10.dat  |  8 KB  |  dat  |  7c16f16dfc73e603
+gnurobbo/data/levels/TreRobbo18_l10.dat  |  8 KB  |  dat  |  220e8bacc642db42
+gnurobbo/data/levels/TreRobbo19_l10.dat  |  10 KB  |  dat  |  f7dfb48904885dea
+gnurobbo/data/levels/TreRobbo20_l10.dat  |  12 KB  |  dat  |  c93de14cbb458392
+gnurobbo/data/levels/TreRobbo21_l10.dat  |  9 KB  |  dat  |  8441d1b62b5fffe2
+gnurobbo/data/levels/TreRobbo22_l10.dat  |  8 KB  |  dat  |  ce4516404b73d1b2
+gnurobbo/data/levels/TreRobbo23_l10.dat  |  9 KB  |  dat  |  6e459fccd28c0795
+gnurobbo/data/levels/TreRobbo24_l10.dat  |  10 KB  |  dat  |  7cf3b8bcb37f73e6
+gnurobbo/data/levels/TreRobbo25_l10.dat  |  9 KB  |  dat  |  07903702b8e2baa5
+gnurobbo/data/levels/TreRobbo28_l10.dat  |  9 KB  |  dat  |  56a59096e86999c6
+gnurobbo/data/levels/alex01.dat  |  10 KB  |  dat  |  cb251be2d0f07e73
+gnurobbo/data/levels/boss.dat  |  23 KB  |  dat  |  94677d00327075ba
+gnurobbo/data/levels/demo.dat  |  3 KB  |  dat  |  dabc3c2fb31308e8
+gnurobbo/data/levels/designer.dat  |  10 KB  |  dat  |  96c301ae184c68e2
+gnurobbo/data/levels/forever.dat  |  46 KB  |  dat  |  4a4a08728e968b5d
+gnurobbo/data/levels/gedzior.dat  |  15 KB  |  dat  |  d6be3aa9033d778c
+gnurobbo/data/levels/k-robbo.dat  |  83 KB  |  dat  |  e20ea4d93b0cac9c
+gnurobbo/data/levels/lutry.dat  |  116 KB  |  dat  |  845b5a1cf7c53096
+gnurobbo/data/levels/millenium_demo.dat  |  1 KB  |  dat  |  fbf72c0651499b6b
+gnurobbo/data/levels/original.dat  |  50 KB  |  dat  |  22e3c6b8184a1092
+gnurobbo/data/levels/pandino.dat  |  9 KB  |  dat  |  00a4c029d2ea24ff
+gnurobbo/data/levels/rob653924.dat  |  29 KB  |  dat  |  5cc3c964aa686cfe
+gnurobbo/data/levels/robbo01.dat  |  42 KB  |  dat  |  6250d1b247d4c55a
+gnurobbo/data/levels/robbo02.dat  |  72 KB  |  dat  |  214080c87fda8628
+gnurobbo/data/levels/robbo03.dat  |  45 KB  |  dat  |  bc9d86545fdc76e1
+gnurobbo/data/levels/robbo04.dat  |  50 KB  |  dat  |  8f1b24cf4d4876bb
+gnurobbo/data/levels/robbo05.dat  |  73 KB  |  dat  |  31d1389b3b3b78b6
+gnurobbo/data/levels/robbo07.dat  |  17 KB  |  dat  |  83c74ff47e7986f1
+gnurobbo/data/levels/robbo08.dat  |  4 KB  |  dat  |  375045f1abce7d5e
+gnurobbo/data/levels/robbo09.dat  |  28 KB  |  dat  |  4af682c2a20a712c
+gnurobbo/data/levels/robbo10.dat  |  34 KB  |  dat  |  e55cc578546303bc
+gnurobbo/data/levels/robbo11.dat  |  37 KB  |  dat  |  26e9510207a604c9
+gnurobbo/data/levels/robbo12.dat  |  26 KB  |  dat  |  924276b8229571cf
+gnurobbo/data/levels/robbo13.dat  |  26 KB  |  dat  |  34dd9d812d364fd1
+gnurobbo/data/levels/robbo14.dat  |  28 KB  |  dat  |  9d312dd2be648be3
+gnurobbo/data/levels/robbo15.dat  |  31 KB  |  dat  |  d1cf67534fa3aa3c
+gnurobbo/data/levels/robbo2001.dat  |  13 KB  |  dat  |  74fcc762436b4208
+gnurobbo/data/levels/robbo2009.dat  |  23 KB  |  dat  |  5cebd3ba68d48a3a
+gnurobbo/data/levels/robbo3cs.dat  |  45 KB  |  dat  |  24489d61c2ba28bc
+gnurobbo/data/levels/robbo97.dat  |  95 KB  |  dat  |  20b4a3c552d3f94a
+gnurobbo/data/levels/robbo98.dat  |  71 KB  |  dat  |  f29ff4de15893ccc
+gnurobbo/data/levels/robbo_b.dat  |  19 KB  |  dat  |  da06613735058231
+gnurobbo/data/levels/sws01.dat  |  9 KB  |  dat  |  d9c9e16ffbcefd42
+gnurobbo/data/levels/sws02.dat  |  9 KB  |  dat  |  d62baeec178d4551
+gnurobbo/data/levels/sws03.dat  |  9 KB  |  dat  |  d33010b11593e3f8
+gnurobbo/data/levels/sws04.dat  |  8 KB  |  dat  |  f2dc9f247ed7928d
+gnurobbo/data/levels/swsMagnetic.dat  |  9 KB  |  dat  |  367d9b8df769db0d
+gnurobbo/data/levels/swsTheBest.dat  |  28 KB  |  dat  |  3715c297b1471e45
+gnurobbo/data/levels/to.dat  |  31 KB  |  dat  |  b5ef0f719c3388ac
+gnurobbo/data/levels/warsaw.dat  |  39 KB  |  dat  |  743d07a155c20c92
+gnurobbo/data/rob/robsprites.bmp  |  370 bytes  |  bmp  |  a68471bad55efac2
+gnurobbo/data/skins/oily/EFX16.png  |  33 KB  |  png  |  5cdd99ca10317cef
+gnurobbo/data/skins/oily/EFX32.png  |  88 KB  |  png  |  3fc06dd563271f90
+gnurobbo/data/skins/oily/alpha16.bmp  |  2 KB  |  bmp  |  6beebf326c8831c7
+gnurobbo/data/skins/oily/alpha32.bmp  |  8 KB  |  bmp  |  313ca4c46c717e66
+gnurobbo/data/skins/oily/background16.png  |  13 KB  |  png  |  37774277d88bcbf3
+gnurobbo/data/skins/oily/background32.png  |  140 KB  |  png  |  0351e7731f13cfeb
+gnurobbo/data/skins/oily/ciphers16.bmp  |  886 bytes  |  bmp  |  d42e006538f09d2e
+gnurobbo/data/skins/oily/ciphers32.bmp  |  3 KB  |  bmp  |  ea8b9740b7c5438e
+gnurobbo/data/skins/oily/font12x16.bmp  |  22 KB  |  bmp  |  dc713f0d23c036d7
+gnurobbo/data/skins/oily/font24x32.bmp  |  89 KB  |  bmp  |  56b016e596a7b3d2
+gnurobbo/data/skins/oily/icons16.png  |  40 KB  |  png  |  5807dbf30abe1b99
+gnurobbo/data/skins/oily/icons32.png  |  123 KB  |  png  |  c97f52d53b70f455
+gnurobbo/data/skins/oily/k_icons16.png  |  27 KB  |  png  |  db7c66b3e7ac632c
+gnurobbo/data/skins/oily/k_icons32.png  |  84 KB  |  png  |  47bc557156853b6b
+gnurobbo/data/skins/oily/robbo.ttf  |  40 KB  |  ttf  |  d321c19647a5ec49
+gnurobbo/data/skins/oily/wm_icon.bmp  |  594 bytes  |  bmp  |  915466c44dc61919
+gnurobbo/data/skins/original/EFX16.png  |  33 KB  |  png  |  5cdd99ca10317cef
+gnurobbo/data/skins/original/EFX32.png  |  85 KB  |  png  |  a77bded6923bea98
+gnurobbo/data/skins/original/alpha16.bmp  |  2 KB  |  bmp  |  2c81db865177885f
+gnurobbo/data/skins/original/alpha32.bmp  |  8 KB  |  bmp  |  1c87340dce9f3fc7
+gnurobbo/data/skins/original/ciphers16.bmp  |  834 bytes  |  bmp  |  6a7e389e306713d3
+gnurobbo/data/skins/original/ciphers32.bmp  |  3 KB  |  bmp  |  14740f808c5a0176
+gnurobbo/data/skins/original/font12x16.bmp  |  22 KB  |  bmp  |  dc713f0d23c036d7
+gnurobbo/data/skins/original/font24x32.bmp  |  89 KB  |  bmp  |  56b016e596a7b3d2
+gnurobbo/data/skins/original/icons16.png  |  7 KB  |  png  |  01e8ab6404bd1160
+gnurobbo/data/skins/original/icons32.png  |  7 KB  |  png  |  c68cf9529e063ffd
+gnurobbo/data/skins/original/k_icons16.png  |  25 KB  |  png  |  06028cac0e69f0a8
+gnurobbo/data/skins/original/k_icons32.png  |  79 KB  |  png  |  81767a8760e1ab98
+gnurobbo/data/skins/original/robbo.ttf  |  40 KB  |  ttf  |  d321c19647a5ec49
+gnurobbo/data/skins/original/wm_icon.bmp  |  582 bytes  |  bmp  |  8d12d144cda88168
+gnurobbo/data/skins/tronic/EFX16.png  |  33 KB  |  png  |  5cdd99ca10317cef
+gnurobbo/data/skins/tronic/EFX32.png  |  85 KB  |  png  |  a77bded6923bea98
+gnurobbo/data/skins/tronic/alpha16.bmp  |  2 KB  |  bmp  |  f56e9bb0ee7f584d
+gnurobbo/data/skins/tronic/alpha32.bmp  |  8 KB  |  bmp  |  29b6d61363a95391
+gnurobbo/data/skins/tronic/background16.png  |  441 bytes  |  png  |  280321cfb5051d12
+gnurobbo/data/skins/tronic/background32.png  |  605 bytes  |  png  |  654536df5d81604c
+gnurobbo/data/skins/tronic/ciphers16.bmp  |  838 bytes  |  bmp  |  12175071ca332c6c
+gnurobbo/data/skins/tronic/ciphers32.bmp  |  3 KB  |  bmp  |  d4220746a455df79
+gnurobbo/data/skins/tronic/font12x16.bmp  |  22 KB  |  bmp  |  dc713f0d23c036d7
+gnurobbo/data/skins/tronic/font24x32.bmp  |  89 KB  |  bmp  |  56b016e596a7b3d2
+gnurobbo/data/skins/tronic/icons16.png  |  5 KB  |  png  |  8319a64099e6531a
+gnurobbo/data/skins/tronic/icons32.png  |  7 KB  |  png  |  2f7fa604bb3097fe
+gnurobbo/data/skins/tronic/k_icons16.png  |  3 KB  |  png  |  8576491832fc6938
+gnurobbo/data/skins/tronic/k_icons32.png  |  3 KB  |  png  |  c8ce0051bc5dd372
+gnurobbo/data/skins/tronic/robbo.ttf  |  529 KB  |  ttf  |  125f1f4c3c76e030
+gnurobbo/data/skins/tronic/wm_icon.bmp  |  602 bytes  |  bmp  |  68ce8bdf50da7d74
+gnurobbo/data/sounds/default/ammo.ogg  |  15 KB  |  ogg  |  3ca82d9dededb5ce
+gnurobbo/data/sounds/default/bird.ogg  |  6 KB  |  ogg  |  45a33a5e2603f8fc
+gnurobbo/data/sounds/default/bomb.ogg  |  17 KB  |  ogg  |  3f873419e962ebe1
+gnurobbo/data/sounds/default/box.ogg  |  10 KB  |  ogg  |  c54f90a672c401bc
+gnurobbo/data/sounds/default/capsule.ogg  |  12 KB  |  ogg  |  478d377c9b16a264
+gnurobbo/data/sounds/default/door_default.ogg  |  11 KB  |  ogg  |  0e437197e7a9159b
+gnurobbo/data/sounds/default/end_default.ogg  |  14 KB  |  ogg  |  672d55d55c80a0bf
+gnurobbo/data/sounds/default/gun_default.ogg  |  9 KB  |  ogg  |  4ef24cc368e64be8
+gnurobbo/data/sounds/default/key.ogg  |  14 KB  |  ogg  |  fb5adef2c448940a
+gnurobbo/data/sounds/default/kill.ogg  |  9 KB  |  ogg  |  89fde8721b6a590b
+gnurobbo/data/sounds/default/magnet.ogg  |  10 KB  |  ogg  |  d39e7af3ad7bd567
+gnurobbo/data/sounds/default/screw.ogg  |  9 KB  |  ogg  |  786c52ab5de34bba
+gnurobbo/data/sounds/default/shoot_default.ogg  |  9 KB  |  ogg  |  aa97d7f5d7fc1a53
+gnurobbo/data/sounds/default/teleport.ogg  |  14 KB  |  ogg  |  bb3d3b5a34eec2b3
+gnurobbo/data/sounds/default/walk_default.ogg  |  10 KB  |  ogg  |  e33c5bafb60c3696
+gnurobbo/data/sounds/free/ammo2.ogg  |  32 KB  |  ogg  |  a4dadf4897fdbaf2
+gnurobbo/data/sounds/free/bomb2.ogg  |  20 KB  |  ogg  |  34932db8681d06f1
+gnurobbo/data/sounds/free/box2.ogg  |  7 KB  |  ogg  |  82b75449260559f0
+gnurobbo/data/sounds/free/capsule2.ogg  |  7 KB  |  ogg  |  bb3e2cec7aeb6a4f
+gnurobbo/data/sounds/free/door2.ogg  |  26 KB  |  ogg  |  7f965e2efa1d7b87
+gnurobbo/data/sounds/free/exit2.ogg  |  29 KB  |  ogg  |  539f4a5827f61057
+gnurobbo/data/sounds/free/key2.ogg  |  16 KB  |  ogg  |  fe5c86b1ae050e67
+gnurobbo/data/sounds/free/kill2.ogg  |  7 KB  |  ogg  |  7666511a0ca1e2db
+gnurobbo/data/sounds/free/magnet.ogg  |  6 KB  |  ogg  |  b626ddb7dff5bb56
+gnurobbo/data/sounds/free/screw2.ogg  |  11 KB  |  ogg  |  eea9e22f20e91981
+gnurobbo/data/sounds/free/shoot2.ogg  |  9 KB  |  ogg  |  763ba8aa65f39b56
+gnurobbo/data/sounds/free/shoot3.ogg  |  14 KB  |  ogg  |  5b7576218b85b9cc
+gnurobbo/data/sounds/free/teleport2.ogg  |  21 KB  |  ogg  |  eccc433f4ca33aa2
+gnurobbo/data/sounds/free/walk2.ogg  |  9 KB  |  ogg  |  6301ab1ede64d60d
+gnurobbo/data/sounds/oily/door.ogg  |  22 KB  |  ogg  |  f64fdc550e507f5a
+gnurobbo/data/sounds/oily/end.ogg  |  9 KB  |  ogg  |  1de8c78017125866
+gnurobbo/data/sounds/oily/gun.ogg  |  6 KB  |  ogg  |  be291289126e185d
+gnurobbo/data/sounds/oily/shoot.ogg  |  10 KB  |  ogg  |  18045eb323469278
+gnurobbo/data/sounds/oily/walk.ogg  |  5 KB  |  ogg  |  a0487532ad8813ba
+gnurobbo/data/sounds/skins/default.dat  |  540 bytes  |  dat  |  374f8569f0603795
+gnurobbo/data/sounds/skins/free.dat  |  413 bytes  |  dat  |  afd2e30ae82fb832
+gnurobbo/data/sounds/skins/oily.dat  |  455 bytes  |  dat  |  26f3a3ae94e8be58
+gnurobbo/gnurobbo  |  390 KB  |  program, aarch64  |  a749c73540d421e5
+gnurobbo/libs/libFLAC.so.8  |  310 KB  |  program, aarch64  |  37f0fabec02bf23c
+gnurobbo/libs/libSDL-1.2.so.0  |  214 KB  |  program, aarch64  |  b65af4cb1576c0de
+gnurobbo/libs/libSDL_image-1.2.so.0  |  58 KB  |  program, aarch64  |  6544d8dec161308a
+gnurobbo/libs/libSDL_mixer-1.2.so.0  |  186 KB  |  program, aarch64  |  c303132c30d36582
+gnurobbo/libs/libSDL_ttf-2.0.so.0  |  26 KB  |  program, aarch64  |  3ffc118417f42cb7
+gnurobbo/libs/libfluidsynth.so.2  |  446 KB  |  program, aarch64  |  b73e010fecf9076b
+gnurobbo/libs/libinstpatch-1.0.so.2  |  755 KB  |  program, aarch64  |  4f9732032cf53c1a
+gnurobbo/libs/libjack.so.0  |  292 KB  |  program, aarch64  |  d3d680f11545428b
+gnurobbo/libs/libjbig.so.0  |  53 KB  |  program, aarch64  |  9afaf6ad0b46a0b5
+gnurobbo/libs/liblzma.so.5  |  142 KB  |  program, aarch64  |  39295b2a71893ae0
+gnurobbo/libs/libmad.so.0  |  122 KB  |  program, aarch64  |  bebe6276f539c0c0
+gnurobbo/libs/libmikmod.so.3  |  243 KB  |  program, aarch64  |  f6d652f2e4bd8907
+gnurobbo/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+gnurobbo/libs/libopus.so.0  |  310 KB  |  program, aarch64  |  4c4e877b2b39f975
+gnurobbo/libs/libreadline.so.8  |  312 KB  |  program, aarch64  |  170e852880b40c44
+gnurobbo/libs/libtiff.so.5  |  486 KB  |  program, aarch64  |  c89665680537ebfe
+gnurobbo/libs/libtinfo.so.6  |  183 KB  |  program, aarch64  |  253a7d8dc1892920
+gnurobbo/libs/libwebp.so.6  |  318 KB  |  program, aarch64  |  15eca075cbcc3f3e

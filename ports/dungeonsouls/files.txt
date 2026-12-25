@@ -1,0 +1,32 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+dungeonsouls/dungeonsouls.apk  |  15.2 MB  |  archive of 1134 files  |  89274c3dddeac9c8
+dungeonsouls/dungeonsouls.apk > lib/armeabi-v7a/libadcolony.so  |  69 KB  |  program, armhf  |  ebf75224b1585c4e
+dungeonsouls/dungeonsouls.apk > lib/armeabi-v7a/libjs.so  |  914 KB  |  program, armhf  |  5eb5b2609d7f5402
+dungeonsouls/dungeonsouls.apk > lib/armeabi-v7a/libopenal.so  |  282 KB  |  program, armhf  |  1be397415ad16652
+dungeonsouls/dungeonsouls.apk > lib/armeabi-v7a/libyoyo.so  |  4.2 MB  |  program, armhf  |  9f3d582c2fe67a25
+dungeonsouls/dungeonsouls.apk > lib/armeabi/libadcolony.so  |  77 KB  |  program, armhf  |  e0084e9902bc1eb5
+dungeonsouls/dungeonsouls.apk > lib/armeabi/libjs.so  |  1018 KB  |  program, armhf  |  7c6e96eae32f64c1
+dungeonsouls/dungeonsouls.apk > lib/armeabi/libopenal.so  |  306 KB  |  program, armhf  |  65c4c4a14b567793
+dungeonsouls/dungeonsouls.apk > lib/armeabi/libyoyo.so  |  4.4 MB  |  program, armhf  |  ed0148015ba36c38
+dungeonsouls/dungeonsouls.apk > lib/mips/libopenal.so  |  405 KB  |  program, mips  |  5a534ddb6c87bf9d
+dungeonsouls/dungeonsouls.apk > lib/mips/libyoyo.so  |  6.1 MB  |  program, mips  |  84b1e4ce9520c012
+dungeonsouls/dungeonsouls.apk > lib/x86/libadcolony.so  |  97 KB  |  program, x86  |  b87f58f62b96ae42
+dungeonsouls/dungeonsouls.apk > lib/x86/libjs.so  |  1.5 MB  |  program, x86  |  2e5e877e34c6a02b
+dungeonsouls/dungeonsouls.apk > lib/x86/libopenal.so  |  310 KB  |  program, x86  |  13d4439cbd77fc44
+dungeonsouls/dungeonsouls.apk > lib/x86/libyoyo.so  |  5.4 MB  |  program, x86  |  d67dd858a4ea43e8
+dungeonsouls/dungeonsouls.screenshot.png  |  110 KB  |  png  |  8a34c98e10e49116
+dungeonsouls/gamedata/DGS.back.ds  |  228 bytes  |  ds  |  585c3edcdf1431bc
+dungeonsouls/gamedata/DGSC.ds  |  159 bytes  |  ds  |  6813936bc947e38c
+dungeonsouls/gamedata/DUNGEON_SOULS.log  |  3 KB  |  log  |  0eed77ffe64aaef9
+dungeonsouls/gamedata/arc_frg.ds  |  196 bytes  |  ds  |  33a03d368a8a0b5d
+dungeonsouls/gamedata/arc_frg_eqp.ds  |  40 bytes  |  ds  |  730514639f786391
+dungeonsouls/gamedata/arc_frg_itm.ds  |  0 bytes  |  ds  |  e3b0c44298fc1c14
+dungeonsouls/gamedata/arc_frg_rcp.ds  |  0 bytes  |  ds  |  e3b0c44298fc1c14
+dungeonsouls/gamedata/arg_frg_ing.ds  |  75 bytes  |  ds  |  775fb28c348aba83
+dungeonsouls/gamedata/crdsmm.crsh  |  34 bytes  |  crsh  |  89a8c5e4d0ae8754
+dungeonsouls/gamedata/dungeonsouls.ds  |  238 bytes  |  ds  |  a1bffe030d531d6c
+dungeonsouls/gamedata/splash.png  |  268 KB  |  png  |  be3cc991587c28aa
+dungeonsouls/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+dungeonsouls/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+dungeonsouls/libs/libcrypto.so.1.1  |  1.7 MB  |  program, armhf  |  beb539437ad90e6c
+dungeonsouls/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f

@@ -1,0 +1,21 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+supercakeboy/game.port  |  12.5 MB  |  archive of 13 files  |  3f2a33581128eba1
+supercakeboy/game.port > assets/bgm_CB_factory.ogg  |  531 KB  |  ogg  |  50d33710de32378d
+supercakeboy/game.port > assets/bgm_CB_gameOver.ogg  |  55 KB  |  ogg  |  9bededf41d769fa2
+supercakeboy/game.port > assets/bgm_CB_over1.ogg  |  490 KB  |  ogg  |  2fc8aa3bbc9ac55b
+supercakeboy/game.port > assets/bgm_CB_over2.ogg  |  769 KB  |  ogg  |  f91dd5c0b4d1bbfc
+supercakeboy/game.port > assets/bgm_CB_under.ogg  |  519 KB  |  ogg  |  5a23171aa744600c
+supercakeboy/game.port > assets/bgm_CB_victory.ogg  |  36 KB  |  ogg  |  d5cdcade940abc29
+supercakeboy/game.port > assets/bgm_pause.ogg  |  408 KB  |  ogg  |  9716c91eb9b7413c
+supercakeboy/game.port > assets/bgm_snowy.ogg  |  1.5 MB  |  ogg  |  c1ba19928c9646ab
+supercakeboy/game.port > assets/game.droid  |  2.2 MB  |  droid  |  2b87ae983fdf1a2b
+supercakeboy/game.port > assets/options.ini  |  92 bytes  |  ini  |  66bfdf3b00df28cf
+supercakeboy/game.port > lib/arm64-v8a/libyoyo.so  |  5.7 MB  |  program, aarch64  |  c271c3616a336ae1
+supercakeboy/game.port > lib/armeabi/libyoyo.so  |  4.8 MB  |  program, armhf  |  7df2afc6c1d75201
+supercakeboy/game.port > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  812ef945c69d0045
+supercakeboy/gmloadernext.aarch64  |  940 KB  |  program, aarch64  |  11d6ed6a951fe973
+supercakeboy/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+supercakeboy/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+supercakeboy/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+supercakeboy/splash.png  |  105 KB  |  png  |  e1d7617554f26cd5
+supercakeboy/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

@@ -1,0 +1,5 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+critter/critter.aarch64  |  702 KB  |  program, aarch64  |  10ba43d995ce22f9
+critter/data.tar.gz  |  5.2 MB  |  archive of 214 files  |  b7502f602548c902
+critter/libs.aarch64/libomni_osk.so  |  892 KB  |  program, aarch64  |  c4c5ce708af9731c
+critter/libs.aarch64/libphysfs.so.1  |  154 KB  |  program, aarch64  |  25d173acd3a63ef2

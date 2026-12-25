@@ -1,0 +1,7 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+cylindrix/assets.tar.gz  |  196.9 MB  |  archive of 532 files  |  574cadaa1ce1238a
+cylindrix/cylindrix.aarch64  |  618 KB  |  program, aarch64  |  7ab91f0fe7b7ae42
+cylindrix/gl4es.aarch64/libEGL.so.1  |  46 KB  |  program, aarch64  |  470a6bf0d1afc537
+cylindrix/gl4es.aarch64/libGL.so.1  |  2.2 MB  |  program, aarch64  |  a465780f07a14cbf
+cylindrix/libs.aarch64/libyaml-0.so.2  |  130 KB  |  program, aarch64  |  bc8921897ae6d640
+cylindrix/libs.aarch64/libyaml-0.so.2.0.9  |  130 KB  |  program, aarch64  |  bc8921897ae6d640

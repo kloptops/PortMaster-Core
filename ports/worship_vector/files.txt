@@ -1,0 +1,30 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+worship/Beep.wav  |  11 KB  |  wav  |  9961c385339384aa
+worship/Click.wav  |  12 KB  |  wav  |  d80a8b2ce37d664e
+worship/DataSmasher.ogg  |  323 KB  |  ogg  |  cf9ca251f933628c
+worship/Defense.ogg  |  318 KB  |  ogg  |  b2ea5fb6ba3c0812
+worship/MainControl.ogg  |  266 KB  |  ogg  |  635e456d967968b2
+worship/Order.wav  |  36 KB  |  wav  |  1e77f085afe34f98
+worship/Victory.wav  |  68 KB  |  wav  |  f57c82d8264cfdc7
+worship/libs/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+worship/libs/libSDL-1.2.so  |  278 KB  |  program, aarch64  |  a12a090f2219a9e2
+worship/libs/libSDL-1.2.so.0  |  278 KB  |  program, aarch64  |  a12a090f2219a9e2
+worship/libs/libSDL-1.2.so.1.2.59  |  278 KB  |  program, aarch64  |  a12a090f2219a9e2
+worship/libs/libSDL_image-1.2.so.0  |  58 KB  |  program, aarch64  |  6544d8dec161308a
+worship/libs/libSDL_mixer-1.2.so.0  |  186 KB  |  program, aarch64  |  c303132c30d36582
+worship/libs/libfluidsynth.so.2  |  446 KB  |  program, aarch64  |  b73e010fecf9076b
+worship/libs/libinstpatch-1.0.so.2  |  755 KB  |  program, aarch64  |  4f9732032cf53c1a
+worship/libs/libjack.so.0  |  292 KB  |  program, aarch64  |  d3d680f11545428b
+worship/libs/libjbig.so.0  |  53 KB  |  program, aarch64  |  1ac901d3a8dc3d15
+worship/libs/liblzma.so.5  |  142 KB  |  program, aarch64  |  f7cb072a4ae93a60
+worship/libs/libmad.so.0  |  122 KB  |  program, aarch64  |  bebe6276f539c0c0
+worship/libs/libmikmod.so.3  |  243 KB  |  program, aarch64  |  f6d652f2e4bd8907
+worship/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+worship/libs/libreadline.so.8  |  312 KB  |  program, aarch64  |  170e852880b40c44
+worship/libs/libtiff.so.5  |  482 KB  |  program, aarch64  |  f377321629192ad0
+worship/libs/libtinfo.so.6  |  183 KB  |  program, aarch64  |  0f7959c5e83412fd
+worship/libs/libwebp.so.6  |  314 KB  |  program, aarch64  |  d215bc3d2d6450f0
+worship/libs/libzstd.so.1  |  578 KB  |  program, aarch64  |  2b6c1b1fedc02c64
+worship/title.png  |  15 KB  |  png  |  3828037887b088b5
+worship/worship.bin  |  266 KB  |  program, aarch64  |  4a6ef22c5ea7d5b4
+worship/wvector.png  |  412 bytes  |  png  |  773d47eda206a04f

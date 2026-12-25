@@ -1,0 +1,14 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+wizardwizard/assets/splash.png  |  97 KB  |  png  |  d33073560400bdfe
+wizardwizard/game.apk  |  3.4 MB  |  archive of 4 files  |  b1f01c818c232dc8
+wizardwizard/game.apk > lib/armeabi/libopenal.so  |  298 KB  |  program, armhf  |  65fff7d7df06b8de
+wizardwizard/game.apk > lib/armeabi/libyoyo.so  |  4.0 MB  |  program, armhf  |  84f2a19be1e640d4
+wizardwizard/game.apk > lib/armeabi-v7a/libopenal.so  |  274 KB  |  program, armhf  |  cf46ea7ac4f79371
+wizardwizard/game.apk > lib/armeabi-v7a/libyoyo.so  |  3.8 MB  |  program, armhf  |  3f7979df2ff74806
+wizardwizard/gmloader  |  294 KB  |  program, armhf  |  044edf0c881e3132
+wizardwizard/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+wizardwizard/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+wizardwizard/libs/libssl.so.1.1  |  336 KB  |  program, armhf  |  5bea7a23c514704d
+wizardwizard/libs/libzip.so.4  |  62 KB  |  program, armhf  |  a4a8e57589e9dcab
+wizardwizard/tools/7zzs  |  1.9 MB  |  program, armhf  |  85a88142d3fc50c3
+wizardwizard/tools/wizardwizard.xdelta  |  1.5 MB  |  xdelta  |  af5ae7c2773e0c8e

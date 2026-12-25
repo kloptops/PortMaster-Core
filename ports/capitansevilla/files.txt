@@ -1,0 +1,22 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+capitansevilla/capitan.aarch64  |  774 KB  |  program, aarch64  |  5ee7d14bbe4e15f8
+capitansevilla/gamedata.tar.gz  |  21.6 MB  |  archive of 13 files  |  5d2a0fe8c47ed92d
+capitansevilla/gamedata.tar.gz > data/sprites.dat  |  2.1 MB  |  dat  |  0074a675d0c959a0
+capitansevilla/gamedata.tar.gz > data/map.dat  |  25 KB  |  dat  |  445489a3e6a80d2c
+capitansevilla/gamedata.tar.gz > data/music.dat  |  8.3 MB  |  dat  |  e3ed078e90412fb1
+capitansevilla/gamedata.tar.gz > data/bitmaps0.dat  |  331 KB  |  dat  |  66d515e1776df7c8
+capitansevilla/gamedata.tar.gz > data/sfx.dat  |  11.1 MB  |  dat  |  b9b7c5d43a59d9ce
+capitansevilla/gamedata.tar.gz > data/capitan.at1  |  13 KB  |  at1  |  b85c8381cebbd234
+capitansevilla/gamedata.tar.gz > data/loading.dat  |  21 KB  |  dat  |  8d45211c8c2267a0
+capitansevilla/gamedata.tar.gz > data/capitan.at2  |  2 KB  |  at2  |  f85aa3b4446bb1b3
+capitansevilla/gamedata.tar.gz > data/screens.dat  |  497 KB  |  dat  |  dfdcdb4178a02dae
+capitansevilla/gamedata.tar.gz > data/fonts.dat  |  162 KB  |  dat  |  acbe539c760ff7f1
+capitansevilla/gamedata.tar.gz > data/bitmaps1.dat  |  718 KB  |  dat  |  6f4df399aa5a2fb9
+capitansevilla/gamedata.tar.gz > lang/lang0.txt  |  15 KB  |  txt  |  8fcccb833706cbbc
+capitansevilla/gamedata.tar.gz > lang/lang1.txt  |  14 KB  |  txt  |  1cd007d5097ebad8
+capitansevilla/libs.aarch64/liballeg.so.4.4  |  862 KB  |  program, aarch64  |  223cf79c5b299f7f
+capitansevilla/libs.aarch64/liballegro.so.5.2  |  869 KB  |  program, aarch64  |  e3fdab70429154cf
+capitansevilla/libs.aarch64/liballegro_audio.so.5.2  |  91 KB  |  program, aarch64  |  258a02bb007cbc73
+capitansevilla/libs.aarch64/libomni_osk.so  |  908 KB  |  program, aarch64  |  f7e447c125bced1c
+capitansevilla/patches/allegro-flags.mk  |  385 bytes  |  mk  |  1ae4b97faa9e01fd
+capitansevilla/patches/glibc-compat.h  |  434 bytes  |  h  |  a580cd22d592eecc

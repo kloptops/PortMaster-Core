@@ -1,0 +1,20 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+grimstorm/gamedata/splash.png  |  50 KB  |  png  |  8abc418a1ee1c6e9
+grimstorm/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+grimstorm/grimstorm.apk  |  9.2 MB  |  archive of 12 files  |  a03b72a93eb22fc2
+grimstorm/grimstorm.apk > AndroidManifest.xml  |  5 KB  |  xml  |  63572ec3d6956880
+grimstorm/grimstorm.apk > assets/splash.png  |  28 KB  |  png  |  60f32da92a38d4cf
+grimstorm/grimstorm.apk > classes.dex  |  4.0 MB  |  dex  |  7c70b2c5e36e6ea5
+grimstorm/grimstorm.apk > lib/armeabi/libopenal.so  |  298 KB  |  program, armhf  |  65fff7d7df06b8de
+grimstorm/grimstorm.apk > lib/armeabi/libyoyo.so  |  4.0 MB  |  program, armhf  |  84f2a19be1e640d4
+grimstorm/grimstorm.apk > lib/armeabi-v7a/libopenal.so  |  274 KB  |  program, armhf  |  cf46ea7ac4f79371
+grimstorm/grimstorm.apk > lib/armeabi-v7a/libyoyo.so  |  3.8 MB  |  program, armhf  |  3f7979df2ff74806
+grimstorm/grimstorm.apk > lib/mips/libopenal.so  |  405 KB  |  program, mips  |  5f6ed3a953e527be
+grimstorm/grimstorm.apk > lib/mips/libyoyo.so  |  5.8 MB  |  program, mips  |  09611a8953e0a14c
+grimstorm/grimstorm.apk > lib/x86/libopenal.so  |  298 KB  |  program, x86  |  56fde5b7c5d096f5
+grimstorm/grimstorm.apk > lib/x86/libyoyo.so  |  5.1 MB  |  program, x86  |  1a466291818a8fb1
+grimstorm/grimstorm.apk > resources.arsc  |  212 KB  |  arsc  |  f29d1ed660272100
+grimstorm/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+grimstorm/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+grimstorm/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+grimstorm/patch/7zzs  |  1.9 MB  |  program, armhf  |  85a88142d3fc50c3

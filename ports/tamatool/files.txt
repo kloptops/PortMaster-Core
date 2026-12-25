@@ -1,0 +1,5 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+tamatool/res/background.png  |  216 KB  |  png  |  18da4fc7ff6273f7
+tamatool/res/icons.png  |  10 KB  |  png  |  8a8d11a212309da7
+tamatool/res/shell.png  |  690 KB  |  png  |  9d1b829b4cddcdea
+tamatool/tamatool  |  91 KB  |  program, aarch64  |  9b509082eb85aeab

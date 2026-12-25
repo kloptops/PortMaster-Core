@@ -1,0 +1,38 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+scottpilgrimex/FNARepacker.exe  |  14 KB  |  Windows program  |  30be4cb253290078
+scottpilgrimex/FiraCode-Regular.ttf  |  283 KB  |  ttf  |  5992ab9640e2df49
+scottpilgrimex/MMLoader.exe  |  6 KB  |  Windows program  |  199600f186122368
+scottpilgrimex/artwork/letterbox-1x1.png  |  92 KB  |  png  |  c73f990dd8619b8b
+scottpilgrimex/artwork/letterbox-3x2.png  |  29 KB  |  png  |  74e6e8a29f798c06
+scottpilgrimex/artwork/letterbox-4x3.png  |  41 KB  |  png  |  05f0cf0708caabce
+scottpilgrimex/artwork/letterbox-8x5.png  |  15 KB  |  png  |  c5a0d5008b508480
+scottpilgrimex/dlls/DotNetZip.dll  |  461 KB  |  Windows program  |  8e9c0362e9bfb3c4
+scottpilgrimex/dlls/FNA.dll  |  798 KB  |  Windows program  |  52050a456897999e
+scottpilgrimex/dlls/FNA.dll.config  |  637 bytes  |  config  |  f9c22a8fa140d5ea
+scottpilgrimex/dlls/ScottDisplay.dll  |  6 KB  |  Windows program  |  b29858512dd7779f
+scottpilgrimex/dlls/ScottLowMemory.dll  |  10 KB  |  Windows program  |  6f01b66e993e3e1c
+scottpilgrimex/libs/EOSSDK-Win64-Shipping.so  |  150 KB  |  program, aarch64  |  e3f04fbce7e7f2ce
+scottpilgrimex/libs/libEOSSDK-Win64-Shipping.so  |  150 KB  |  program, aarch64  |  e3f04fbce7e7f2ce
+scottpilgrimex/libs/libFAudio.so.0  |  276 KB  |  program, aarch64  |  70cd8a690f99201e
+scottpilgrimex/libs/libFNA3D.so.0  |  637 KB  |  program, aarch64  |  fc6888e8254f421e
+scottpilgrimex/libs/libastcUtil.so  |  147 KB  |  program, aarch64  |  23f288179021c5ff
+scottpilgrimex/libs/libsteam_api64.so  |  20 KB  |  program, aarch64  |  7e5e9c8cd2e01ea6
+scottpilgrimex/libs/libtheorafile.so  |  328 KB  |  program, aarch64  |  6ec294240a10d3aa
+scottpilgrimex/monomod/Mono.Cecil.Mdb.dll  |  42 KB  |  Windows program  |  411f8ed8c49738fa
+scottpilgrimex/monomod/Mono.Cecil.Pdb.dll  |  88 KB  |  Windows program  |  447ede1984bb4acd
+scottpilgrimex/monomod/Mono.Cecil.dll  |  350 KB  |  Windows program  |  f66f97866433e688
+scottpilgrimex/monomod/MonoMod.Utils.dll  |  193 KB  |  Windows program  |  1b5bac160abea0e0
+scottpilgrimex/monomod/MonoMod.exe  |  66 KB  |  Windows program  |  2b4a0ea107d8b749
+scottpilgrimex/monomod/MonoMod.exe.config  |  171 bytes  |  config  |  cd01de75bd5626c1
+scottpilgrimex/patches/ExportDLC.exe  |  6 KB  |  Windows program  |  a4e61b59a552b80b
+scottpilgrimex/patches/Game.ScottPilgrimEXPatches.mm.dll  |  4 KB  |  Windows program  |  f6be1af8e428e538
+scottpilgrimex/patches/Optimize.exe  |  22 KB  |  Windows program  |  8c6b8e64e52ece41
+scottpilgrimex/patches/ParisEngine.ScottPilgrimEXPatches.mm.dll  |  10 KB  |  Windows program  |  b1c0cbd2785d032b
+scottpilgrimex/patches/Prepare.exe  |  11 KB  |  Windows program  |  b6e275110df8dbfa
+scottpilgrimex/patches/build-24607859/Game.ScottPilgrimEXPatches.mm.dll  |  4 KB  |  Windows program  |  a1f5fde740131bb1
+scottpilgrimex/patches/build-24607859/ParisEngine.ScottPilgrimEXPatches.mm.dll  |  12 KB  |  Windows program  |  520444340bd03b2e
+scottpilgrimex/patches/supported-build-24607859.sha256  |  245 bytes  |  sha256  |  f52bd4cda5f8afdd
+scottpilgrimex/patches/supported-build.sha256  |  245 bytes  |  sha256  |  3c775f9cde1cde8e
+scottpilgrimex/progressor  |  327 KB  |  program, aarch64  |  02d50933508d4735
+scottpilgrimex/repack.src  |  4 KB  |  script  |  f6e2736836d511de
+scottpilgrimex/utils/ffmpeg  |  7.1 MB  |  program, aarch64  |  a545547edf4d2305

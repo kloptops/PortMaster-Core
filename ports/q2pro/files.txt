@@ -1,0 +1,100 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+q2pro/baseq2/gamearm64.so  |  2.1 MB  |  program, aarch64  |  ac409c3e757867ca
+q2pro/baseq2/gamex86_64.so  |  1.9 MB  |  program, x86_64  |  aec86831db738ec9
+q2pro/baseq2/maps.lst  |  1 KB  |  lst  |  3649016f324b334f
+q2pro/baseq2/players/laalaa/ctf_b.pcx  |  39 KB  |  pcx  |  a57d78b112f880c5
+q2pro/baseq2/players/laalaa/ctf_b_i.pcx  |  1 KB  |  pcx  |  06456aa5c258d04a
+q2pro/baseq2/players/laalaa/ctf_r.pcx  |  39 KB  |  pcx  |  4b045e0678881260
+q2pro/baseq2/players/laalaa/ctf_r_i.pcx  |  1 KB  |  pcx  |  dffee873ad039ae7
+q2pro/baseq2/players/laalaa/death1.wav  |  28 KB  |  wav  |  5d60a1a55c7d89c0
+q2pro/baseq2/players/laalaa/death2.wav  |  29 KB  |  wav  |  1ee57911923a5d12
+q2pro/baseq2/players/laalaa/death3.wav  |  38 KB  |  wav  |  41bc274fcd0208b5
+q2pro/baseq2/players/laalaa/death4.wav  |  42 KB  |  wav  |  a0008520b54634d5
+q2pro/baseq2/players/laalaa/dipsy.pcx  |  54 KB  |  pcx  |  05c1e9e4aeb48765
+q2pro/baseq2/players/laalaa/dipsy_i.pcx  |  1 KB  |  pcx  |  b00ca91a196a44e1
+q2pro/baseq2/players/laalaa/drown.wav  |  65 KB  |  wav  |  273a9d481ee815e1
+q2pro/baseq2/players/laalaa/fall1.wav  |  6 KB  |  wav  |  cc6c73737b9d8a38
+q2pro/baseq2/players/laalaa/fall2.wav  |  6 KB  |  wav  |  836e34e72d6772c6
+q2pro/baseq2/players/laalaa/gurp1.wav  |  23 KB  |  wav  |  38ecf64d201a128b
+q2pro/baseq2/players/laalaa/gurp2.wav  |  17 KB  |  wav  |  2a51b0db4c888733
+q2pro/baseq2/players/laalaa/jump1.wav  |  6 KB  |  wav  |  0616e6a9ba0a3d77
+q2pro/baseq2/players/laalaa/laalaa.pcx  |  54 KB  |  pcx  |  6e0476f68c1f55fc
+q2pro/baseq2/players/laalaa/laalaa_i.pcx  |  1 KB  |  pcx  |  46d937f4618ae41f
+q2pro/baseq2/players/laalaa/pain100_1.wav  |  20 KB  |  wav  |  432a1da2a2842e66
+q2pro/baseq2/players/laalaa/pain100_2.wav  |  13 KB  |  wav  |  bca35c1f5c5ef869
+q2pro/baseq2/players/laalaa/pain25_1.wav  |  5 KB  |  wav  |  44b7aafb88fc8765
+q2pro/baseq2/players/laalaa/pain25_2.wav  |  8 KB  |  wav  |  4f270a150ac67050
+q2pro/baseq2/players/laalaa/pain50_1.wav  |  8 KB  |  wav  |  f7b2fbd8b62f5c14
+q2pro/baseq2/players/laalaa/pain50_2.wav  |  26 KB  |  wav  |  fc1a307b456ffd86
+q2pro/baseq2/players/laalaa/pain75_1.wav  |  7 KB  |  wav  |  0628f2295514a5e0
+q2pro/baseq2/players/laalaa/pain75_2.wav  |  36 KB  |  wav  |  b581e58dc34909b0
+q2pro/baseq2/players/laalaa/po.pcx  |  39 KB  |  pcx  |  f0f49ee7b7a75723
+q2pro/baseq2/players/laalaa/po_i.pcx  |  2 KB  |  pcx  |  a487b7b7826be9bd
+q2pro/baseq2/players/laalaa/tinkywinky.pcx  |  39 KB  |  pcx  |  637e159963ec4574
+q2pro/baseq2/players/laalaa/tinkywinky_i.pcx  |  2 KB  |  pcx  |  5b8b8cf3bd489cf9
+q2pro/baseq2/players/laalaa/tris.md2  |  201 KB  |  md2  |  0efc623fa129ac9c
+q2pro/baseq2/players/laalaa/tt5.pcx  |  39 KB  |  pcx  |  a2d9a0c5d26a2269
+q2pro/baseq2/players/laalaa/tt5_i.pcx  |  2 KB  |  pcx  |  0396f04e0c0b9a2d
+q2pro/baseq2/players/laalaa/tubzilla.pcx  |  47 KB  |  pcx  |  d1a05a241d7bf96d
+q2pro/baseq2/players/laalaa/tubzilla_i.pcx  |  2 KB  |  pcx  |  88a8656080cc8e75
+q2pro/baseq2/players/laalaa/weapon.md2  |  25 KB  |  md2  |  ef6baec094af71e3
+q2pro/baseq2/players/laalaa/weapon.pcx  |  7 KB  |  pcx  |  f1417546adb58972
+q2pro/baseq2/q2pro.menu  |  12 KB  |  menu  |  7c0a298604c36c46
+q2pro/ctf/ctf.ico  |  766 bytes  |  ico  |  d02bf0e664dc147c
+q2pro/ctf/gamearm64.so  |  407 KB  |  program, aarch64  |  fadf83a567b1e99d
+q2pro/ctf/gamex86_64.so  |  385 KB  |  program, x86_64  |  bf5046c16d747ae5
+q2pro/libs.aarch64/libavcodec.so.59  |  44.7 MB  |  program, aarch64  |  8165af1f82ec0ea9
+q2pro/libs.aarch64/libavformat.so.59  |  16.8 MB  |  program, aarch64  |  30f7eae7b8c3002f
+q2pro/libs.aarch64/libavutil.so.57  |  839 KB  |  program, aarch64  |  40349198cda3b9e1
+q2pro/libs.aarch64/libswresample.so.4  |  322 KB  |  program, aarch64  |  8233b75995464d14
+q2pro/libs.aarch64/libswscale.so.6  |  450 KB  |  program, aarch64  |  3061eb7d8e1449c5
+q2pro/libs.x86_64/libavcodec.so.60  |  13.4 MB  |  program, x86_64  |  9dbb385d0d2dab3a
+q2pro/libs.x86_64/libavformat.so.60  |  2.6 MB  |  program, x86_64  |  890c52473cf7266b
+q2pro/libs.x86_64/libavutil.so.58  |  891 KB  |  program, x86_64  |  fa5fc08d677c1ebe
+q2pro/libs.x86_64/libbz2.so.1.0  |  65 KB  |  program, x86_64  |  60955b0bbb05ef27
+q2pro/libs.x86_64/libjpeg.so.8  |  415 KB  |  program, x86_64  |  724b00137a292828
+q2pro/libs.x86_64/liblzma.so.5  |  150 KB  |  program, x86_64  |  cf2f5872a6c7fd81
+q2pro/libs.x86_64/libnuma.so.1  |  43 KB  |  program, x86_64  |  192574e735cbe162
+q2pro/libs.x86_64/libogg.so.0  |  30 KB  |  program, x86_64  |  74ee541df8173da9
+q2pro/libs.x86_64/libswresample.so.4  |  118 KB  |  program, x86_64  |  64f4b3f42fb6546a
+q2pro/libs.x86_64/libswscale.so.7  |  562 KB  |  program, x86_64  |  8b742966f12ab3a9
+q2pro/libs.x86_64/libvpx.so.11  |  4.0 MB  |  program, x86_64  |  98547dc39d8f51da
+q2pro/libs.x86_64/libx264.so.164  |  1.8 MB  |  program, x86_64  |  745a9e2628ddd49d
+q2pro/libs.x86_64/libx265.so.215  |  15.9 MB  |  program, x86_64  |  a5c86eaebe986443
+q2pro/libs.x86_64/libz.so.1  |  114 KB  |  program, x86_64  |  7d49957222b354be
+q2pro/q2pro_glsl  |  5.5 MB  |  program, aarch64  |  a6bd0270d340191e
+q2pro/q2pro_legacy  |  5.5 MB  |  program, aarch64  |  4a791ec75fbb6761
+q2pro/q2pro_x86_64  |  4.7 MB  |  program, x86_64  |  a2388c7a5f6a8628
+q2pro/rerelease/gamearm64.so  |  5.8 MB  |  program, aarch64  |  ef357edd12b8eb2c
+q2pro/rerelease/gamex86_64.so  |  4.8 MB  |  program, x86_64  |  3615656b1dbca8ab
+q2pro/rerelease/q2pro.menu  |  12 KB  |  menu  |  0122ef29334b755d
+q2pro/rogue/gamearm64.so  |  1.2 MB  |  program, aarch64  |  6baab860151b5fa9
+q2pro/rogue/gamex86_64.so  |  1.1 MB  |  program, x86_64  |  06648cdfc1f5eb3a
+q2pro/rogue/maps/rammo1.ent  |  93 KB  |  ent  |  27716f00337e3dee
+q2pro/rogue/maps/rbase1.ent  |  81 KB  |  ent  |  b53c367a28254d54
+q2pro/rogue/maps/rhangar2.ent  |  112 KB  |  ent  |  ca810c948a583fbe
+q2pro/rogue/maps/rmine1.ent  |  104 KB  |  ent  |  a0decfc3a60bee03
+q2pro/rogue/maps/rsewer1.ent  |  80 KB  |  ent  |  be719d11c91871bb
+q2pro/rogue/maps/rsewer2.ent  |  103 KB  |  ent  |  feb2e53e839d228d
+q2pro/rogue/maps/rware2.ent  |  124 KB  |  ent  |  cf90af17467d571a
+q2pro/smd/gamearm64.so  |  3.3 MB  |  program, aarch64  |  eeda2b068e6bda56
+q2pro/smd/gamex86_64.so  |  1.7 MB  |  program, x86_64  |  ecb83e8660475e71
+q2pro/xatrix/gamearm64.so  |  1.1 MB  |  program, aarch64  |  d5402bbe45ce202b
+q2pro/xatrix/gamex86_64.so  |  1018 KB  |  program, x86_64  |  faa823f88ce70e17
+q2pro/xatrix/maps/industry.ent  |  92 KB  |  ent  |  fd785eeba5732f3d
+q2pro/xatrix/maps/w_treat.ent  |  64 KB  |  ent  |  812ba76fc08c6db3
+q2pro/xatrix/maps/xintell.ent  |  38 KB  |  ent  |  3e02a1671ae42c1f
+q2pro/zaero/gamearm64.so  |  2.2 MB  |  program, aarch64  |  4fe713991ef46a15
+q2pro/zaero/gamex86_64.so  |  1.2 MB  |  program, x86_64  |  8154752cc10793a8
+q2pro/zaero/maps/zdef4.ent  |  112 KB  |  ent  |  35da2e06fde0b581
+q2pro/zaero/maps/ztomb3.ent  |  77 KB  |  ent  |  a5919505f04f49b9
+q2pro/zaero/maps/zwaste1.ent  |  69 KB  |  ent  |  9e4e99f4bba165e9
+q2pro/zaero/sprites/plasma1.sp2  |  332 bytes  |  sp2  |  f6d48de85014265c
+q2pro/zaero/sprites/plasma1_0.pcx  |  8 KB  |  pcx  |  5c5cf4ffe6055270
+q2pro/zaero/sprites/plasma1_1.pcx  |  9 KB  |  pcx  |  7d387962ca8a8354
+q2pro/zaero/sprites/plasma1_2.pcx  |  8 KB  |  pcx  |  5c5cf4ffe6055270
+q2pro/zaero/sprites/plasma1_3.pcx  |  8 KB  |  pcx  |  514f9021fd5684a8
+q2pro/zaero/sprites/plasmashield.sp2  |  92 bytes  |  sp2  |  bc534f26c80aacfd
+q2pro/zaero/sprites/plasmashield_0.pcx  |  5 KB  |  pcx  |  493766008bac06a8
+q2pro/zaero/zaero.ico  |  6 KB  |  ico  |  31a8749a9911d729
+q2pro/zaero/zaero_readme.txt  |  1 KB  |  txt  |  fcf387632c912872

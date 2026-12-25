@@ -1,0 +1,53 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+nanobounce/bounce.aarch64  |  686 KB  |  program, aarch64  |  a914994f645ffc29
+nanobounce/bounce.armhf  |  559 KB  |  program, armhf  |  89bf30c91dd39dfe
+nanobounce/libs.aarch64/libSDL-1.2.so.0  |  210 KB  |  program, aarch64  |  189b30cfbb9d33b8
+nanobounce/libs.aarch64/libSDL_mixer-1.2.so.0  |  190 KB  |  program, aarch64  |  2a1108dd714c7ca0
+nanobounce/libs.aarch64/libboost_filesystem.so.1.74.0  |  126 KB  |  program, aarch64  |  33a7a696f5633d57
+nanobounce/libs.aarch64/libfluidsynth.so.1  |  378 KB  |  program, aarch64  |  3c9ce0a3a8a740ca
+nanobounce/libs.aarch64/libjack.so.0  |  292 KB  |  program, aarch64  |  66bd63a54c1c07e4
+nanobounce/libs.aarch64/libmad.so.0  |  122 KB  |  program, aarch64  |  49b3eaa47de1c555
+nanobounce/libs.aarch64/libmikmod.so.3  |  239 KB  |  program, aarch64  |  e896df38571bbd16
+nanobounce/libs.aarch64/libopus.so.0  |  310 KB  |  program, aarch64  |  4c4e877b2b39f975
+nanobounce/libs.aarch64/libreadline.so.7  |  290 KB  |  program, aarch64  |  13b39df52c87fb9e
+nanobounce/libs.aarch64/libtinfo.so.6  |  183 KB  |  program, aarch64  |  b509b40b7de377c9
+nanobounce/libs.armhf/libboost_filesystem.so.1.74.0  |  97 KB  |  program, armhf  |  3648e6bdaf232868
+nanobounce/music/Deadpixel.ogg  |  2.4 MB  |  ogg  |  ee4eb3a56a44fe87
+nanobounce/music/Locus Fruit.ogg  |  2.8 MB  |  ogg  |  7f8a05adfb792c78
+nanobounce/music/Loell.ogg  |  2.8 MB  |  ogg  |  c1b6245c95f3c7b5
+nanobounce/music/special/Vulpine Skyflight.ogg  |  419 KB  |  ogg  |  d205ff89910819f4
+nanobounce/samples/boost.ogg  |  5 KB  |  ogg  |  5cd3c462dc554b96
+nanobounce/samples/bounce.ogg  |  3 KB  |  ogg  |  6970776f3629431e
+nanobounce/samples/lost.ogg  |  7 KB  |  ogg  |  0bf564ac0a3ecf88
+nanobounce/samples/nuke.ogg  |  6 KB  |  ogg  |  b4dddb1e89db0ff9
+nanobounce/samples/recycle.ogg  |  4 KB  |  ogg  |  63aa8d928df37749
+nanobounce/samples/toggle.ogg  |  5 KB  |  ogg  |  bdb149db14c60b9f
+nanobounce/samples/unboost.ogg  |  5 KB  |  ogg  |  63565b1e136b9c2d
+nanobounce/samples/wall_jump.ogg  |  4 KB  |  ogg  |  59d92745a589c30a
+nanobounce/samples/won.ogg  |  6 KB  |  ogg  |  3acdd0f51520b36c
+nanobounce/sprites/block.ppm  |  3 KB  |  ppm  |  e8fc9aa663556fb7
+nanobounce/sprites/boost.ppm  |  6 KB  |  ppm  |  06bfe340a39aec34
+nanobounce/sprites/editor/ball.ppm  |  2 KB  |  ppm  |  bffd65a619001ea1
+nanobounce/sprites/editor/exit.ppm  |  2 KB  |  ppm  |  f24ee38319a99e04
+nanobounce/sprites/exit.ppm  |  2 KB  |  ppm  |  5fdbd3c2a8eca292
+nanobounce/sprites/fonts/font_04b21.meta  |  381 bytes  |  meta  |  aa7ea26a598df6fc
+nanobounce/sprites/fonts/font_04b21.pgm  |  9 KB  |  pgm  |  c3f9ed63f78df185
+nanobounce/sprites/fonts/font_gray_2.ppm  |  92 bytes  |  ppm  |  bd6894ddf7158cb3
+nanobounce/sprites/fonts/font_gray_3.ppm  |  128 bytes  |  ppm  |  e191816c41e1946e
+nanobounce/sprites/fonts/font_gray_4.ppm  |  200 bytes  |  ppm  |  6461caec38162d5a
+nanobounce/sprites/fonts/xcf/font_gray_2.xcf  |  870 bytes  |  xcf  |  913a3e9e716a02e2
+nanobounce/sprites/fonts/xcf/font_gray_3.xcf  |  871 bytes  |  xcf  |  f2cfbf9ac4d78203
+nanobounce/sprites/fonts/xcf/font_gray_4.xcf  |  886 bytes  |  xcf  |  cba1d2185f6802ec
+nanobounce/sprites/nuke.ppm  |  2 KB  |  ppm  |  eb058217fc3a3bfd
+nanobounce/sprites/push.ppm  |  5 KB  |  ppm  |  167adaee3079cff1
+nanobounce/sprites/recycle.ppm  |  2 KB  |  ppm  |  01605180a0692e51
+nanobounce/sprites/toggle_b.ppm  |  7 KB  |  ppm  |  3af7889b2d9ebd87
+nanobounce/sprites/toggle_y.ppm  |  7 KB  |  ppm  |  c51b0ef7f19b89fc
+nanobounce/sprites/xcf/ball.xcf  |  2 KB  |  xcf  |  12032d5d34529b16
+nanobounce/sprites/xcf/block.xcf  |  1 KB  |  xcf  |  f6c10f2fdb5be36a
+nanobounce/sprites/xcf/boost.xcf  |  3 KB  |  xcf  |  b7b8cc0b759565c2
+nanobounce/sprites/xcf/exit.xcf  |  2 KB  |  xcf  |  9d14225dc393f615
+nanobounce/sprites/xcf/nuke.xcf  |  2 KB  |  xcf  |  34fd6e0c60ce3648
+nanobounce/sprites/xcf/push.xcf  |  2 KB  |  xcf  |  5e7e77b82e7217e3
+nanobounce/sprites/xcf/recycle.xcf  |  2 KB  |  xcf  |  9ec9d14e8a6aef35
+nanobounce/sprites/xcf/toggle.xcf  |  3 KB  |  xcf  |  176d3d1976bbe292

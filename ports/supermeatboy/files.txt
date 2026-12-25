@@ -1,0 +1,6 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+supermeatboy/box86/box86  |  6.3 MB  |  program, armhf  |  71d01ff3e1a46e03
+supermeatboy/box86/x86/libgcc_s.so.1  |  118 KB  |  program, x86  |  831401b5fa28ede7
+supermeatboy/box86/x86/libstdc++.so.6  |  1.8 MB  |  program, x86  |  7ec040c789127219
+supermeatboy/conf/SuperMeatBoy/UserData/reg0.default  |  144 bytes  |  default  |  e483a752f2b8ea0c
+supermeatboy/gl4es/libGL.so.1  |  1.0 MB  |  program, armhf  |  532360b73a820f8c

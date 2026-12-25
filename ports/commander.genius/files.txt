@@ -1,0 +1,83 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+cgenius/CGeniusExe.aarch64  |  5.0 MB  |  program, aarch64  |  746ee6149263061b
+cgenius/CGeniusExe.x86_64  |  5.0 MB  |  program, x86_64  |  9243e9e01a935a02
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/EGAHEAD.CK1  |  15 KB  |  ck1  |  5f5352d8e2783aec
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/EGALATCH.CK1  |  56 KB  |  ck1  |  628392e9d8afd6f9
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/EGASPRIT.CK1  |  17 KB  |  ck1  |  b8afa7c64b63bea8
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/ENDTEXT.CK1  |  942 bytes  |  ck1  |  a5525005ba9afc2a
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/FINALE.CK1  |  8 KB  |  ck1  |  4f934d78747ca82b
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/HELPTEXT.CK1  |  2 KB  |  ck1  |  d465810f50a3110d
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/KEEN1.EXE  |  50 KB  |  Windows program  |  8b3f829f7eeab18a
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/LEVEL01.CK1  |  1 KB  |  ck1  |  3216a6d9c6f3c643
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/LEVEL02.CK1  |  724 bytes  |  ck1  |  003d235b6c36462d
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/LEVEL03.CK1  |  3 KB  |  ck1  |  f337bb077b3b0a3c
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/LEVEL04.CK1  |  2 KB  |  ck1  |  f679c0a3de3e2db8
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/LEVEL05.CK1  |  810 bytes  |  ck1  |  0cca5186f6854339
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/LEVEL06.CK1  |  928 bytes  |  ck1  |  e41f628df4c7b306
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/LEVEL07.CK1  |  6 KB  |  ck1  |  c768b9d3156b7581
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/LEVEL08.CK1  |  3 KB  |  ck1  |  e4e5d70bf8d5bd7b
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/LEVEL09.CK1  |  2 KB  |  ck1  |  4a4aeb19d06e6663
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/LEVEL10.CK1  |  2 KB  |  ck1  |  8adcead150f09bd3
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/LEVEL11.CK1  |  2 KB  |  ck1  |  b8580bbf00d91298
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/LEVEL12.CK1  |  2 KB  |  ck1  |  6a794cad6f67013f
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/LEVEL13.CK1  |  10 KB  |  ck1  |  dc73938ebe313859
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/LEVEL14.CK1  |  7 KB  |  ck1  |  1219d11fa0d21b5a
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/LEVEL15.CK1  |  2 KB  |  ck1  |  c9113bb116664088
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/LEVEL16.CK1  |  6 KB  |  ck1  |  43e33c77d4b2bf83
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/LEVEL80.CK1  |  6 KB  |  ck1  |  a86188084bc06bb4
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/LEVEL81.CK1  |  758 bytes  |  ck1  |  eb6b815e6c6406c0
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/LEVEL90.CK1  |  1 KB  |  ck1  |  6900afc98ffc76f2
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/ORDER.FRM  |  6 KB  |  frm  |  e0596c5390896a27
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/PREVIEW2.CK1  |  27 KB  |  ck1  |  6952b775fd769f56
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/PREVIEW3.CK1  |  25 KB  |  ck1  |  efe1f4181d4623a8
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/PREVIEWS.CK1  |  2 KB  |  ck1  |  0f7898ae1eef3e51
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/SCORES.CK1  |  204 bytes  |  ck1  |  140ca8c6b2093e7a
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/SOUNDS.CK1  |  9 KB  |  ck1  |  5a9cdc1cc3e7bb3d
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/STORYTXT.CK1  |  3 KB  |  ck1  |  5cd4a43fb4936f05
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/VENDOR.DOC  |  9 KB  |  doc  |  214abcbae7045291
+cgenius/conf/.CommanderGenius/games/Keen 1/keen1/preview.bmp  |  116 KB  |  bmp  |  8cc3eb6a05f9d4cc
+cgenius/conf/.CommanderGenius/games/Keen 4/keen4/AUDIO.CK4  |  33 KB  |  ck4  |  66dcf6070a4bc5c8
+cgenius/conf/.CommanderGenius/games/Keen 4/keen4/CHKLIST.MS  |  27 bytes  |  ms  |  94c4a46b59329c8b
+cgenius/conf/.CommanderGenius/games/Keen 4/keen4/CONFIG.CK4  |  557 bytes  |  ck4  |  461448e7ef772455
+cgenius/conf/.CommanderGenius/games/Keen 4/keen4/DOPEFISH.ANS  |  5 KB  |  ans  |  26d67aed88ec0452
+cgenius/conf/.CommanderGenius/games/Keen 4/keen4/EGAGRAPH.CK4  |  508 KB  |  ck4  |  9805168fb910385a
+cgenius/conf/.CommanderGenius/games/Keen 4/keen4/GAMEMAPS.CK4  |  97 KB  |  ck4  |  01186f8cb99257b6
+cgenius/conf/.CommanderGenius/games/Keen 4/keen4/KEEN4E.EXE  |  103 KB  |  Windows program  |  bdbb46746e02c0dd
+cgenius/conf/.CommanderGenius/games/Keen 4/keen4/ORDER.FRM  |  2 KB  |  frm  |  0f5236fbb2990c20
+cgenius/conf/.CommanderGenius/games/Keen 4/keen4/preview.bmp  |  250 KB  |  bmp  |  1b3577baccee8154
+cgenius/conf/.CommanderGenius/games/Keen 6 Demo/K6DEMO/AUDIO.CK6  |  36 KB  |  ck6  |  518ff3c0b1b144b2
+cgenius/conf/.CommanderGenius/games/Keen 6 Demo/K6DEMO/BBS.TXT  |  369 bytes  |  txt  |  c73ecf8e0dd13f57
+cgenius/conf/.CommanderGenius/games/Keen 6 Demo/K6DEMO/EGAGRAPH.CK6  |  285 KB  |  ck6  |  8838c6f6f34bbca2
+cgenius/conf/.CommanderGenius/games/Keen 6 Demo/K6DEMO/GAMEMAPS.CK6  |  19 KB  |  ck6  |  fb413c47e5efa7aa
+cgenius/conf/.CommanderGenius/games/Keen 6 Demo/K6DEMO/K6DEMO.DOC  |  4 KB  |  doc  |  a8f45bb83732169d
+cgenius/conf/.CommanderGenius/games/Keen 6 Demo/K6DEMO/K6DEMO.EXE  |  90 KB  |  Windows program  |  318606e433ef2770
+cgenius/conf/.CommanderGenius/games/Keen 6 Demo/K6DEMO/preview.bmp  |  64 KB  |  bmp  |  6bd0d893b015e198
+cgenius/conf/.CommanderGenius/games/Keen Dreams/KeenDreams/BKGND.SHL  |  285 bytes  |  shl  |  d681aeb0a6353064
+cgenius/conf/.CommanderGenius/games/Keen Dreams/KeenDreams/CONTEXT.KDR  |  1 KB  |  kdr  |  6738374cc10b930e
+cgenius/conf/.CommanderGenius/games/Keen Dreams/KeenDreams/EGADICT.KDR  |  1 KB  |  kdr  |  42733c9b282c7556
+cgenius/conf/.CommanderGenius/games/Keen Dreams/KeenDreams/EGAHEAD.KDR  |  12 KB  |  kdr  |  e95726c3ed3e1250
+cgenius/conf/.CommanderGenius/games/Keen Dreams/KeenDreams/FILE_ID.DIZ  |  508 bytes  |  diz  |  2216d0207d7e2cd1
+cgenius/conf/.CommanderGenius/games/Keen Dreams/KeenDreams/GAMETEXT.KDR  |  413 bytes  |  kdr  |  5050ce234119f0d1
+cgenius/conf/.CommanderGenius/games/Keen Dreams/KeenDreams/HELP.BAT  |  34 bytes  |  script  |  bf0de2ed8830afa2
+cgenius/conf/.CommanderGenius/games/Keen Dreams/KeenDreams/INSTRUCT.SHL  |  3 KB  |  shl  |  08ec12a8acb0306c
+cgenius/conf/.CommanderGenius/games/Keen Dreams/KeenDreams/KDREAMS.AUD  |  3 KB  |  aud  |  b21ccdbb07428ada
+cgenius/conf/.CommanderGenius/games/Keen Dreams/KeenDreams/KDREAMS.CFG  |  656 bytes  |  cfg  |  beb06ce49c89bb33
+cgenius/conf/.CommanderGenius/games/Keen Dreams/KeenDreams/KDREAMS.CMP  |  14 KB  |  cmp  |  fb00b8bf928d5a2c
+cgenius/conf/.CommanderGenius/games/Keen Dreams/KeenDreams/KDREAMS.EGA  |  208 KB  |  ega  |  b37744937f21aa07
+cgenius/conf/.CommanderGenius/games/Keen Dreams/KeenDreams/KDREAMS.EXE  |  80 KB  |  Windows program  |  574d49b882af9ac1
+cgenius/conf/.CommanderGenius/games/Keen Dreams/KeenDreams/KDREAMS.MAP  |  64 KB  |  map  |  3bc5828d3385f5e0
+cgenius/conf/.CommanderGenius/games/Keen Dreams/KeenDreams/LAST.SHL  |  2 KB  |  shl  |  b310c0dac4ddb30f
+cgenius/conf/.CommanderGenius/games/Keen Dreams/KeenDreams/LICENSE.DOC  |  8 KB  |  doc  |  4dc552ea5bcafd50
+cgenius/conf/.CommanderGenius/games/Keen Dreams/KeenDreams/LOADSCN.EXE  |  10 KB  |  Windows program  |  d8afe118ab9ad8e2
+cgenius/conf/.CommanderGenius/games/Keen Dreams/KeenDreams/MAPDICT.KDR  |  1020 bytes  |  kdr  |  a4bed05e9f51e337
+cgenius/conf/.CommanderGenius/games/Keen Dreams/KeenDreams/MAPHEAD.KDR  |  12 KB  |  kdr  |  7167f89918a23e1d
+cgenius/conf/.CommanderGenius/games/Keen Dreams/KeenDreams/MENU.SHL  |  447 bytes  |  shl  |  9e01b1a2a35e3574
+cgenius/conf/.CommanderGenius/games/Keen Dreams/KeenDreams/NAME.SHL  |  21 bytes  |  shl  |  126a2eae9ecfdc20
+cgenius/conf/.CommanderGenius/games/Keen Dreams/KeenDreams/ORDER.SHL  |  1 KB  |  shl  |  94390c4b9a131179
+cgenius/conf/.CommanderGenius/games/Keen Dreams/KeenDreams/PRODUCTS.SHL  |  5 KB  |  shl  |  f264332c317cbbaa
+cgenius/conf/.CommanderGenius/games/Keen Dreams/KeenDreams/QUICK.SHL  |  3 KB  |  shl  |  6a450adc31f34d7b
+cgenius/conf/.CommanderGenius/games/Keen Dreams/KeenDreams/START.EXE  |  17 KB  |  Windows program  |  d498d4cb4565364c
+cgenius/conf/.CommanderGenius/games/Keen Dreams/KeenDreams/STORY.KDR  |  2 KB  |  kdr  |  22f337795e5bc83f
+cgenius/conf/.CommanderGenius/games/Keen Dreams/KeenDreams/VENDOR.BAT  |  32 bytes  |  script  |  3987651a59df06c9
+cgenius/conf/.CommanderGenius/games/Keen Dreams/KeenDreams/VENDOR.DOC  |  11 KB  |  doc  |  fe254f8108a8404e
+cgenius/conf/.CommanderGenius/games/Keen Dreams/KeenDreams/preview.bmp  |  31 KB  |  bmp  |  b46fd3d984a0255a

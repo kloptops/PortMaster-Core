@@ -1,0 +1,32 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+rlvm/fonts/DejaVuSans.ttf  |  739 KB  |  ttf  |  7da195a74c55bef9
+rlvm/fonts/sazanami-gothic.ttf  |  7.3 MB  |  ttf  |  6cf284760704dde6
+rlvm/gl4es.aarch64/libEGL.so.1  |  36 KB  |  program, aarch64  |  e226b0cbe6e249ad
+rlvm/gl4es.aarch64/libGL.so.1  |  2.1 MB  |  program, aarch64  |  35147ca618fdfdb1
+rlvm/gl4es.armhf/libEGL.so.1  |  35 KB  |  program, armhf  |  c28a3f64a1fcbfda
+rlvm/gl4es.armhf/libGL.so.1  |  2.2 MB  |  program, armhf  |  62ed2ac6669d2a1b
+rlvm/libs.armhf/libGLU.so.1  |  386 KB  |  program, armhf  |  bd6424034f04d388
+rlvm/libs.armhf/libOpenGL.so.0  |  2.2 MB  |  program, armhf  |  62ed2ac6669d2a1b
+rlvm/libs.armhf/libSDL-1.2.so.0  |  285 KB  |  program, armhf  |  e51aee36e54fff44
+rlvm/libs.armhf/libboost_filesystem.so.1.74.0  |  97 KB  |  program, armhf  |  3648e6bdaf232868
+rlvm/libs.armhf/libboost_iostreams.so.1.74.0  |  73 KB  |  program, armhf  |  61038b6a270c7773
+rlvm/libs.armhf/libboost_program_options.so.1.74.0  |  353 KB  |  program, armhf  |  410e26ca7f246208
+rlvm/libs.armhf/libboost_serialization.so.1.74.0  |  230 KB  |  program, armhf  |  f103399a6274870b
+rlvm/libs.armhf/libbrotlicommon.so.1  |  129 KB  |  program, armhf  |  13abeb34138878ab
+rlvm/libs.armhf/libbrotlidec.so.1  |  65 KB  |  program, armhf  |  05dacbc6804972d2
+rlvm/libs.armhf/libfreetype.so.6  |  641 KB  |  program, armhf  |  f052b63de1ae272b
+rlvm/libs.armhf/liblzma.so.5  |  153 KB  |  program, armhf  |  40c1d6fbb9debfff
+rlvm/libs.armhf/libzstd.so.1  |  629 KB  |  program, armhf  |  4c897b928069a62f
+rlvm/libs/libGLU.so.1  |  395 KB  |  program, aarch64  |  08ec0e1f44cfa092
+rlvm/libs/libSDL-1.2.so.0  |  278 KB  |  program, aarch64  |  12a21cb75bf46000
+rlvm/libs/libboost_filesystem.so.1.74.0  |  126 KB  |  program, aarch64  |  33a7a696f5633d57
+rlvm/libs/libboost_iostreams.so.1.74.0  |  90 KB  |  program, aarch64  |  01301e722062c33d
+rlvm/libs/libboost_program_options.so.1.74.0  |  402 KB  |  program, aarch64  |  e2aab796535225ad
+rlvm/libs/libboost_serialization.so.1.74.0  |  274 KB  |  program, aarch64  |  1a92671f2f451be4
+rlvm/libs/libbrotlicommon.so.1  |  130 KB  |  program, aarch64  |  857aa7f4aaca29b4
+rlvm/libs/libbrotlidec.so.1  |  42 KB  |  program, aarch64  |  9197b3105f9f7442
+rlvm/libs/libfreetype.so.6  |  722 KB  |  program, aarch64  |  99973b8b25c381e0
+rlvm/libs/liblzma.so.5  |  151 KB  |  program, aarch64  |  8cd9f1ee1383c5a0
+rlvm/libs/libzstd.so.1  |  750 KB  |  program, aarch64  |  f7b2a5ba32b91747
+rlvm/rlvm.aarch64  |  4.7 MB  |  program, aarch64  |  38b9b67a61353d08
+rlvm/rlvm.armhf  |  3.7 MB  |  program, armhf  |  8706d89b2033f3d8

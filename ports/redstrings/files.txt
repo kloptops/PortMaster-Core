@@ -1,0 +1,21 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+redstrings/assets/Roboto_SemiCondensed-ExtraBold.ttf  |  143 KB  |  ttf  |  ca88620e3e45de4d
+redstrings/gmloadernext.aarch64  |  919 KB  |  program, aarch64  |  9ac0463a4fa4f73c
+redstrings/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+redstrings/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+redstrings/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+redstrings/lib/findlib  |  13 KB  |  program, aarch64  |  4021f5209d44efac
+redstrings/lib/libX11.so.6  |  1.2 MB  |  program, aarch64  |  53e9b754d4c053f8
+redstrings/lib/libXau.so.6  |  14 KB  |  program, aarch64  |  eda1406d1eff7c70
+redstrings/lib/libXdmcp.so.6  |  22 KB  |  program, aarch64  |  0f32b817e0bcecd7
+redstrings/lib/libbsd.so.0  |  86 KB  |  program, aarch64  |  db1a155fe53084c1
+redstrings/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+redstrings/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+redstrings/lib/libxcb.so.1  |  150 KB  |  program, aarch64  |  aa47e6d5cf39fac5
+redstrings/lib/libzip.so.4  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+redstrings/lib/sdl_cursor.so  |  30 KB  |  program, aarch64  |  685cfbb5ae6e7e67
+redstrings/redstrings.port  |  2.2 MB  |  archive of 1 file  |  8aaaefabafe064c8
+redstrings/redstrings.port > lib/arm64-v8a/libyoyo.so  |  5.7 MB  |  program, aarch64  |  c271c3616a336ae1
+redstrings/tools/patchgog.xdelta  |  113 KB  |  xdelta  |  da367d483ca6df90
+redstrings/tools/patchsteam.xdelta  |  113 KB  |  xdelta  |  27a4aa11648889b8
+redstrings/tools/xdelta3  |  263 KB  |  program, aarch64  |  74a6cb55ed600b23

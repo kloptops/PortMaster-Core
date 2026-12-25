@@ -1,0 +1,23 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+braid/box86/box86  |  25.1 MB  |  program, armhf  |  b51d8f83ce5ca312
+braid/box86/box86-i386-linux-gnu/libgcc_s.so.1  |  118 KB  |  program, x86  |  831401b5fa28ede7
+braid/box86/box86-i386-linux-gnu/libpng12.so.0  |  162 KB  |  program, x86  |  8841e97870b72f43
+braid/box86/box86-i386-linux-gnu/libstdc++.so.5  |  739 KB  |  program, x86  |  12b1f05db7543bc3
+braid/box86/box86-i386-linux-gnu/libstdc++.so.6  |  1.8 MB  |  program, x86  |  7ec040c789127219
+braid/box86/box86-i386-linux-gnu/libunwind.so.8  |  57 KB  |  program, x86  |  9f8c421d9862f215
+braid/box86/etc/box86.box86rc  |  3 KB  |  box86rc  |  c5ba482e5da93932
+braid/gamedata/Put GoG or humble .sh installer here  |  0 bytes  |  sh installer here  |  e3b0c44298fc1c14
+braid/launcher/assets/braid.jpg  |  87 KB  |  jpg  |  18509bf9993c3fc4
+braid/launcher/assets/font/Proxima Nova Regular Italic.otf  |  93 KB  |  otf  |  3930b63f1ad11d9d
+braid/launcher/libs/libSDL2_ttf-2.0.so.0  |  30 KB  |  program, aarch64  |  c83b538d4e0ea2e2
+braid/launcher/libs/libfreetype.so.6  |  686 KB  |  program, aarch64  |  a39e6397fa61b68c
+braid/launcher/libs/liblove-11.5.so  |  4.0 MB  |  program, aarch64  |  a50c83729cb0e1c4
+braid/launcher/libs/libluajit-5.1.so.2  |  419 KB  |  program, aarch64  |  b4b29431056a11fb
+braid/launcher/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+braid/launcher/libs/libpng16.so.16  |  206 KB  |  program, aarch64  |  aabc860f6ef05c53
+braid/libs.armhf/libSDL2-2.0.so.0.16.0  |  6.5 MB  |  program, armhf  |  e27c4116eb740a4a
+braid/licences/LICENSE.box86  |  1 KB  |  box86  |  56215a2e982c1fde
+braid/licences/LICENSE.love  |  1 KB  |  love  |  56215a2e982c1fde
+braid/love  |  10 KB  |  program, aarch64  |  c6c64453ed6163c8
+braid/tools/libs.aarch64/libbz2.so.1.0  |  69 KB  |  program, aarch64  |  0a206719f432ddec
+braid/tools/unzip  |  170 KB  |  program, aarch64  |  5df945abff4bd547

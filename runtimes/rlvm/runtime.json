@@ -1,0 +1,7 @@
+{
+  "name": "Real Live VM",
+  "default": "aarch64",
+  "arch": [
+    "aarch64"
+  ]
+}

@@ -1,0 +1,24 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+JediAcademy/OpenJK/cgameaarch64.so  |  1.4 MB  |  program, aarch64  |  e722670bf4e101ab
+JediAcademy/OpenJK/jagameaarch64.so  |  4.9 MB  |  program, aarch64  |  0768682c91e7931f
+JediAcademy/OpenJK/jampgameaarch64.so  |  2.2 MB  |  program, aarch64  |  435a9997a420ac46
+JediAcademy/OpenJK/uiaarch64.so  |  725 KB  |  program, aarch64  |  7f70dd50e6e828ca
+JediAcademy/base/cgameaarch64.so  |  1.4 MB  |  program, aarch64  |  e722670bf4e101ab
+JediAcademy/base/jampgameaarch64.so  |  2.2 MB  |  program, aarch64  |  435a9997a420ac46
+JediAcademy/base/uiaarch64.so  |  725 KB  |  program, aarch64  |  7f70dd50e6e828ca
+JediAcademy/conf/openjk/base/openjk_sp.cfg.ogs  |  3 KB  |  ogs  |  5b4419b37496b9f9
+JediAcademy/conf/openjk/base/openjk_sp.cfg.rg552  |  3 KB  |  rg552  |  7e809024631a2c25
+JediAcademy/default_controls_ja.png  |  1.0 MB  |  png  |  a9ae1a8565378331
+JediAcademy/gl4es.aarch64/libEGL.so.1  |  37 KB  |  program, aarch64  |  73cefe4d472c3aea
+JediAcademy/gl4es.aarch64/libGL.so.1  |  2.2 MB  |  program, aarch64  |  b2b24ebe56b894e4
+JediAcademy/libs/libGLU.so.1  |  399 KB  |  program, aarch64  |  615ba7311fdfc49a
+JediAcademy/libs/libSDL2-2.0.so.0.16.0  |  1.0 MB  |  program, aarch64  |  738a72c491f6f6ef
+JediAcademy/libs/libX11.so.6  |  1.2 MB  |  program, aarch64  |  0cbc8e04803170cd
+JediAcademy/libs/libXau.so.6  |  14 KB  |  program, aarch64  |  bf8211be5b10c213
+JediAcademy/libs/libXdmcp.so.6  |  22 KB  |  program, aarch64  |  ef49542b9e5fa092
+JediAcademy/libs/libjpeg.so.62  |  264 KB  |  program, aarch64  |  55baac1c1f5a6ad9
+JediAcademy/libs/libogg.so.0  |  68 KB  |  program, aarch64  |  383271736be1a469
+JediAcademy/libs/libxcb.so.1  |  163 KB  |  program, aarch64  |  29525dd10f138430
+JediAcademy/openjk_sp.aarch64  |  1.6 MB  |  program, aarch64  |  bec8cefd69463f99
+JediAcademy/rd-vanilla_aarch64.so  |  1.3 MB  |  program, aarch64  |  347e105130309c62
+JediAcademy/rdsp-vanilla_aarch64.so  |  1.3 MB  |  program, aarch64  |  5e954cc4594ee905

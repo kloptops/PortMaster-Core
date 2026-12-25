@@ -1,0 +1,17 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+sheepo/game.apk  |  6.9 MB  |  archive of 2 files  |  274e39fef3c45008
+sheepo/game.apk > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  1d3551513b78695a
+sheepo/game.apk > lib/arm64-v8a/libyoyo.so  |  5.9 MB  |  program, aarch64  |  8aa7a48cf3e2ac2a
+sheepo/gmloadernext  |  714 KB  |  program, aarch64  |  2cdd59af73248d3d
+sheepo/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+sheepo/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+sheepo/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+sheepo/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+sheepo/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+sheepo/lib/libzip.so.5  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+sheepo/patch/sheeposteam.xdelta  |  20.3 MB  |  xdelta  |  3e9a2a3a8130a414
+sheepo/splash.png  |  86 KB  |  png  |  ae6ebd56f2abfbc6
+sheepo/tools/oggdec  |  18 KB  |  program, aarch64  |  ede5c9be81eef6c6
+sheepo/tools/oggenc  |  72 KB  |  program, aarch64  |  77451fde8dd8f7b3
+sheepo/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829
+sheepo/tools/xdelta3  |  263 KB  |  program, aarch64  |  74a6cb55ed600b23

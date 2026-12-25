@@ -1,0 +1,29 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+magicvigilante/gamedata/splash.png  |  26 KB  |  png  |  040a4df3fae494e8
+magicvigilante/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+magicvigilante/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+magicvigilante/libs/libcrypto.so.1.1  |  1.7 MB  |  program, armhf  |  beb539437ad90e6c
+magicvigilante/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+magicvigilante/magicvigilante.apk  |  9.0 MB  |  archive of 21 files  |  97904328860b9459
+magicvigilante/magicvigilante.apk > AndroidManifest.xml  |  5 KB  |  xml  |  0a458605ff289c81
+magicvigilante/magicvigilante.apk > META-INF/CERT.RSA  |  1 KB  |  rsa  |  a5dc4eca4bee2470
+magicvigilante/magicvigilante.apk > META-INF/CERT.SF  |  2 KB  |  sf  |  f04a41941454f27b
+magicvigilante/magicvigilante.apk > META-INF/MANIFEST.MF  |  2 KB  |  mf  |  77026b3cf932cb1d
+magicvigilante/magicvigilante.apk > classes.dex  |  1.3 MB  |  dex  |  3299662d6b018a5a
+magicvigilante/magicvigilante.apk > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  ad2c9de9def225d6
+magicvigilante/magicvigilante.apk > lib/armeabi/libyoyo.so  |  4.7 MB  |  program, armhf  |  d4c6a34c5567b1fa
+magicvigilante/magicvigilante.apk > lib/mips/libyoyo.so  |  6.5 MB  |  program, mips  |  35cde9c9a7e93cc6
+magicvigilante/magicvigilante.apk > lib/x86/libyoyo.so  |  5.8 MB  |  program, x86  |  7fadfdc4c3e21cf8
+magicvigilante/magicvigilante.apk > res/drawable-hdpi-v4/icon.png  |  244 bytes  |  png  |  bc0fbde25dd02b21
+magicvigilante/magicvigilante.apk > res/drawable-ldpi-v4/icon.png  |  217 bytes  |  png  |  fead5739ffdae850
+magicvigilante/magicvigilante.apk > res/drawable-mdpi-v4/icon.png  |  228 bytes  |  png  |  ad7c1a64de63d73f
+magicvigilante/magicvigilante.apk > res/drawable-xhdpi-v4/icon.png  |  270 bytes  |  png  |  a7a059c2dc588b91
+magicvigilante/magicvigilante.apk > res/drawable-xxhdpi-v4/icon.png  |  323 bytes  |  png  |  b1970229a9cd9483
+magicvigilante/magicvigilante.apk > res/drawable-xxxhdpi-v4/icon.png  |  392 bytes  |  png  |  f84356108894afaf
+magicvigilante/magicvigilante.apk > res/drawable/icon.png  |  270 bytes  |  png  |  a7a059c2dc588b91
+magicvigilante/magicvigilante.apk > res/layout/download.xml  |  5 KB  |  xml  |  701046ee5b0462b4
+magicvigilante/magicvigilante.apk > res/layout/main.xml  |  808 bytes  |  xml  |  60123ae9873e546a
+magicvigilante/magicvigilante.apk > res/layout/userpasslayout.xml  |  1 KB  |  xml  |  40cf5159d72ed981
+magicvigilante/magicvigilante.apk > res/xml/preferences.xml  |  1 KB  |  xml  |  a4848aed645554c3
+magicvigilante/magicvigilante.apk > resources.arsc  |  5 KB  |  arsc  |  aff1b9d6de11a86d
+magicvigilante/magicvigilante.screenshot.png  |  43 KB  |  png  |  3967784e34dfa8eb

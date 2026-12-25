@@ -1,0 +1,21 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+elechead/game.port  |  2.6 MB  |  archive of 3 files  |  50e78bd2d7b910ff
+elechead/game.port > lib/arm64-v8a/libc++_shared.so  |  969 KB  |  program, aarch64  |  01011d4bc0de289a
+elechead/game.port > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  ed4b8c8f8e07a9e8
+elechead/game.port > lib/arm64-v8a/libyoyo.so  |  6.4 MB  |  program, aarch64  |  d82b3307f7597af4
+elechead/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+elechead/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+elechead/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+elechead/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+elechead/lib/arm64-v8a/libstdc++.so  |  5 KB  |  Android program, aarch64  |  b734556400c11b18
+elechead/lib/libgmlvideo-ffmpeg.so  |  4.0 MB  |  program, aarch64  |  1c1d205d8a9ce35c
+elechead/splash.png  |  229 KB  |  png  |  822416ddb71a2738
+elechead/tools/gml/gml_GlobalScript_scArea.gml  |  967 bytes  |  gml  |  0108742f5c4bbe52
+elechead/tools/gml/gml_Object_oBaseArea_CleanUp_0.gml  |  26 bytes  |  gml  |  132a2b3fe5deb68f
+elechead/tools/gml/gml_Object_oBaseArea_Create_0.gml  |  28 bytes  |  gml  |  e3271262e472dac4
+elechead/tools/gml/gml_Object_oGamePlay_Alarm_1.gml  |  285 bytes  |  gml  |  d2ae0ca7262472fd
+elechead/tools/gml/gml_Object_oGamePlay_Alarm_2.gml  |  518 bytes  |  gml  |  54fe9b9f1d9fcf77
+elechead/tools/gml/gml_Object_oGamePlay_Create_0.gml  |  4 KB  |  gml  |  77862456002f44ce
+elechead/tools/gml/gml_Object_oGamePlay_Step_0.gml  |  296 bytes  |  gml  |  ef115651b2f67f1c
+elechead/tools/gmtoolkit.aarch64  |  18.5 MB  |  program, aarch64  |  9fa32ac38efc233c
+elechead/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

@@ -1,0 +1,14 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+leapyearmarch/assets/Rename data.win to data_potato.win for RK3326  |  0 bytes  |  win for rk3326  |  e3b0c44298fc1c14
+leapyearmarch/game.port  |  4.6 MB  |  archive of 1 file  |  edbd9ea9625e9e49
+leapyearmarch/game.port > lib/arm64-v8a/libyoyo.so  |  13.4 MB  |  program, aarch64  |  12b82a67054a8e5b
+leapyearmarch/gmloadernext.aarch64  |  940 KB  |  program, aarch64  |  1e8a2ea70f133d22
+leapyearmarch/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+leapyearmarch/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+leapyearmarch/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+leapyearmarch/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+leapyearmarch/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+leapyearmarch/lib/libzip.so.5  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+leapyearmarch/splash.png  |  9 KB  |  png  |  1f4b0b4e5d7000b9
+leapyearmarch/tools/patch/itch_patch.xdelta  |  3 KB  |  xdelta  |  c3856fe3fa9d8eaa
+leapyearmarch/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

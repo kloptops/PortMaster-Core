@@ -1,0 +1,32 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+openggs/base/Font.png  |  12 KB  |  png  |  75297f614f0902c5
+openggs/base/Interface.png  |  36 KB  |  png  |  7762859f285cde68
+openggs/base/Options.oi  |  32 bytes  |  oi  |  fb15de780b037d51
+openggs/base/Thumbs.db  |  54 KB  |  db  |  1429fc6e73ffb5c6
+openggs/base/Tilesheetinfo.tsi  |  29 KB  |  tsi  |  d42afd185c113881
+openggs/base/audio/click.wav  |  7 KB  |  wav  |  cbd2e903f2e11a72
+openggs/base/audio/crack.wav  |  24 KB  |  wav  |  03ce454587d9063e
+openggs/base/audio/died.wav  |  175 KB  |  wav  |  794182e16ec88770
+openggs/base/audio/ding.wav  |  6 KB  |  wav  |  06e38c20153ed95f
+openggs/base/audio/disk.wav  |  14 KB  |  wav  |  961d131a688e5759
+openggs/base/audio/jump.wav  |  48 KB  |  wav  |  1fa8cb0fe974bf20
+openggs/base/audio/morphing.wav  |  200 KB  |  wav  |  2b37d051aa5bb82f
+openggs/base/audio/portal.wav  |  34 KB  |  wav  |  8e83a04c72300553
+openggs/base/audio/shoot.wav  |  16 KB  |  wav  |  8095dc79707a0342
+openggs/base/audio/stomp.wav  |  38 KB  |  wav  |  f28d38ad1a8d0e60
+openggs/base/c64/Enemies.png  |  21 KB  |  png  |  67a4fb181e836bc3
+openggs/base/c64/Player.png  |  7 KB  |  png  |  67264d07fe6c9dbb
+openggs/base/c64/PowerUp.png  |  6 KB  |  png  |  f8f4eeaac8270612
+openggs/base/c64/Thumbs.db  |  9 KB  |  db  |  b75775e3f591a0e3
+openggs/base/c64/Tiles.png  |  43 KB  |  png  |  52d88186a22c4c69
+openggs/base/icon.png  |  355 bytes  |  png  |  b61908e78345e30c
+openggs/base/music/highscore.it  |  146 KB  |  it  |  676f72d184dfc897
+openggs/base/music/indoors.it  |  131 KB  |  it  |  0e902c392625c923
+openggs/base/music/outdoors.it  |  246 KB  |  it  |  e87f6f109eb9dbde
+openggs/base/music/title.it  |  166 KB  |  it  |  39efe12cbb51b082
+openggs/base/pick_system.png  |  16 KB  |  png  |  37a90b86997efcf0
+openggs/base/stages/classic.lvl  |  1.3 MB  |  lvl  |  7e85101546769617
+openggs/base/stages/modules.lvl  |  1.3 MB  |  lvl  |  40027c3f54be8587
+openggs/base/stages/new.lvl  |  1.3 MB  |  lvl  |  d1f7a5aa77ea761e
+openggs/openggs.aarch64  |  307 KB  |  program, aarch64  |  48fcb67b562ba28f
+openggs/openggs.x86_64  |  252 KB  |  program, x86_64  |  aebce780af7a7bfd

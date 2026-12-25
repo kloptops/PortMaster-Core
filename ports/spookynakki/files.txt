@@ -1,0 +1,50 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+spookynakki/gmloadernext.aarch64  |  919 KB  |  program, aarch64  |  9ac0463a4fa4f73c
+spookynakki/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+spookynakki/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+spookynakki/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+spookynakki/license/spookynakki.LICENSE.png  |  383 KB  |  png  |  e8ca8a81c6cb64ef
+spookynakki/splash.png  |  75 KB  |  png  |  33b2c785cb2b4e11
+spookynakki/spookynakki.port  |  22.4 MB  |  archive of 41 files  |  d63c8506b69b7e19
+spookynakki/spookynakki.port > assets/game.droid  |  3.3 MB  |  droid  |  630aab53b64f025b
+spookynakki/spookynakki.port > assets/musBoss.ogg  |  666 KB  |  ogg  |  acfde5867cb3cd12
+spookynakki/spookynakki.port > assets/musStage1.ogg  |  1.8 MB  |  ogg  |  15a2b1cfa6dffe3f
+spookynakki/spookynakki.port > assets/musStage2.ogg  |  1020 KB  |  ogg  |  2b7e3cfc87089b1c
+spookynakki/spookynakki.port > assets/musStage3.ogg  |  2.3 MB  |  ogg  |  773919da4528f8d7
+spookynakki/spookynakki.port > assets/musTitle.ogg  |  244 KB  |  ogg  |  be3df709ffa5622d
+spookynakki/spookynakki.port > assets/sndTeamBugulon.ogg  |  21 KB  |  ogg  |  aed993fff5fc04f1
+spookynakki/spookynakki.port > assets/splash.png  |  75 KB  |  png  |  33b2c785cb2b4e11
+spookynakki/spookynakki.port > assets/stage/w1/boardWalk.json  |  176 KB  |  json  |  e77b75a3aa2e46cd
+spookynakki/spookynakki.port > assets/stage/w1/breakAndWake.json  |  29 KB  |  json  |  2158554f4d10b549
+spookynakki/spookynakki.port > assets/stage/w1/coffinFodder.json  |  171 KB  |  json  |  b4d80c70d545df50
+spookynakki/spookynakki.port > assets/stage/w1/darkplace.json  |  173 KB  |  json  |  8641b7180c94f25c
+spookynakki/spookynakki.port > assets/stage/w1/ghost2.json  |  177 KB  |  json  |  a63d346630dc0fdc
+spookynakki/spookynakki.port > assets/stage/w1/level2.json  |  32 KB  |  json  |  b28fefa5d1e2bd87
+spookynakki/spookynakki.port > assets/stage/w1/levels.txt  |  227 bytes  |  txt  |  2bd4c7939de9e904
+spookynakki/spookynakki.port > assets/stage/w1/rookIntro.json  |  21 KB  |  json  |  6c6dbdea29ce2a4a
+spookynakki/spookynakki.port > assets/stage/w1/scaryAAAH.json  |  180 KB  |  json  |  8954f95abd9e6319
+spookynakki/spookynakki.port > assets/stage/w2/bridgeburner.json  |  67 KB  |  json  |  1249bd9f7ea89d79
+spookynakki/spookynakki.port > assets/stage/w2/funShip.json  |  19 KB  |  json  |  a8a01f4161036c4f
+spookynakki/spookynakki.port > assets/stage/w2/Inertial_Coil.json  |  11 KB  |  json  |  fb0a311bc5a18cce
+spookynakki/spookynakki.port > assets/stage/w2/invertWorld.json  |  21 KB  |  json  |  3a338a79acb8c36f
+spookynakki/spookynakki.port > assets/stage/w2/islandLife.json  |  26 KB  |  json  |  21958edb5f14dc8b
+spookynakki/spookynakki.port > assets/stage/w2/levels.txt  |  246 bytes  |  txt  |  5e0c4a833fc1cfcd
+spookynakki/spookynakki.port > assets/stage/w2/semataryGraveWorld.json  |  21 KB  |  json  |  8f507f35721d7676
+spookynakki/spookynakki.port > assets/stage/w2/tearDown.json  |  21 KB  |  json  |  fe570988e6998e2b
+spookynakki/spookynakki.port > assets/stage/w2/theVortex.json  |  50 KB  |  json  |  a863cfb69fc83e3f
+spookynakki/spookynakki.port > assets/stage/w3/boss.json  |  57 KB  |  json  |  e2e881d37250c0ae
+spookynakki/spookynakki.port > assets/stage/w3/burnout.json  |  50 KB  |  json  |  9f371abdee42951c
+spookynakki/spookynakki.port > assets/stage/w3/collateralDamage.json  |  33 KB  |  json  |  5942b005016bc8ce
+spookynakki/spookynakki.port > assets/stage/w3/grabbernacky.json  |  18 KB  |  json  |  cdb2161bcb2d9354
+spookynakki/spookynakki.port > assets/stage/w3/hengry.json  |  31 KB  |  json  |  619a3585994ca460
+spookynakki/spookynakki.port > assets/stage/w3/lastlevel1.json  |  25 KB  |  json  |  ce37235cdd445d47
+spookynakki/spookynakki.port > assets/stage/w3/lastlevel2.json  |  25 KB  |  json  |  65d1cd543b393349
+spookynakki/spookynakki.port > assets/stage/w3/levels.txt  |  219 bytes  |  txt  |  4b8eb2e5119a4eef
+spookynakki/spookynakki.port > assets/stage/w3/UFO.json  |  18 KB  |  json  |  ff2326c0dcb2595f
+spookynakki/spookynakki.port > lib/arm64-v8a/libc++_shared.so  |  969 KB  |  program, aarch64  |  01011d4bc0de289a
+spookynakki/spookynakki.port > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  ed4b8c8f8e07a9e8
+spookynakki/spookynakki.port > lib/arm64-v8a/libyoyo.so  |  8.2 MB  |  program, aarch64  |  3986a31066b51538
+spookynakki/spookynakki.port > lib/armeabi-v7a/libc++_shared.so  |  587 KB  |  program, armhf  |  7fd089d33cb1ec18
+spookynakki/spookynakki.port > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  7afb01694250e59a
+spookynakki/spookynakki.port > lib/armeabi-v7a/libyoyo.so  |  7.1 MB  |  program, armhf  |  4fa948f2804af1ca
+spookynakki/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

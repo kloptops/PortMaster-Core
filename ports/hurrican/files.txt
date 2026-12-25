@@ -1,0 +1,21 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+hurrican/conf/hurrican/Hurrican.cfg  |  537 bytes  |  cfg  |  551eb95d50d6a8e6
+hurrican/hurrican  |  981 KB  |  program, aarch64  |  930a6392e986b6c5
+hurrican/lang/deutsch.lng  |  15 KB  |  lng  |  89522994c411049a
+hurrican/lang/english.lng  |  13 KB  |  lng  |  2e34a5fa26ba8805
+hurrican/lang/espanol.lng  |  14 KB  |  lng  |  27cb2cecb8b92cc3
+hurrican/lang/francais.lng  |  15 KB  |  lng  |  6f0f9501bff550a2
+hurrican/lang/italiano.lng  |  14 KB  |  lng  |  f24d75fdedd92e89
+hurrican/lang/polski.lng  |  13 KB  |  lng  |  e46a3c11846e9b99
+hurrican/lang/portugues.lng  |  12 KB  |  lng  |  8ee31ae0e6beb316
+hurrican/lang/svenska.lng  |  13 KB  |  lng  |  db29c08ace86062c
+hurrican/libs/libSDL2_image-2.0.so.0  |  123 KB  |  program, aarch64  |  1d2abe0db8aab3b8
+hurrican/libs/libepoxy.so.0  |  1.3 MB  |  program, aarch64  |  5b0eca653327037e
+hurrican/libs/libjbig.so.0  |  53 KB  |  program, aarch64  |  9afaf6ad0b46a0b5
+hurrican/libs/libpcre.so.3  |  394 KB  |  program, aarch64  |  3f76148c6b24e12d
+hurrican/libs/libpcre2-8.so.0  |  458 KB  |  program, aarch64  |  630ecd998fc61a6c
+hurrican/libs/libpsl.so.5  |  66 KB  |  program, aarch64  |  fe8bd096e9ab3821
+hurrican/libs/libtiff.so.5  |  486 KB  |  program, aarch64  |  7b6efcd0ddf8c734
+hurrican/libs/libunistring.so.2  |  1.5 MB  |  program, aarch64  |  7dd616369439e726
+hurrican/libs/libwebp.so.6  |  318 KB  |  program, aarch64  |  700338d5189a1962
+hurrican/wget  |  507 KB  |  program, aarch64  |  679fea6e09b5ca07

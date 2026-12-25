@@ -1,0 +1,66 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+botbreak/botbreak.apk  |  9.9 MB  |  archive of 521 files  |  480c2a666e22f30f
+botbreak/botbreak.apk > lib/arm64-v8a/libc++_shared.so  |  969 KB  |  program, aarch64  |  01011d4bc0de289a
+botbreak/botbreak.apk > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  ed4b8c8f8e07a9e8
+botbreak/botbreak.apk > lib/arm64-v8a/libyoyo.so  |  6.4 MB  |  program, aarch64  |  d82b3307f7597af4
+botbreak/botbreak.apk > lib/armeabi-v7a/libc++_shared.so  |  587 KB  |  program, armhf  |  7fd089d33cb1ec18
+botbreak/botbreak.apk > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  7afb01694250e59a
+botbreak/botbreak.apk > lib/armeabi-v7a/libyoyo.so  |  5.6 MB  |  program, armhf  |  255c6fa4cfb01b1a
+botbreak/botbreak.apk > lib/x86_64/libc++_shared.so  |  1015 KB  |  program, x86_64  |  4061e37d076ca6b6
+botbreak/botbreak.apk > lib/x86_64/liboboe.so  |  258 KB  |  program, x86_64  |  05d1eccc9f03ab1f
+botbreak/botbreak.apk > lib/x86_64/libyoyo.so  |  6.8 MB  |  program, x86_64  |  7b2da864a457ee33
+botbreak/botbreak.screenshot.png  |  16 KB  |  png  |  36376d18bba2e3b7
+botbreak/gamedata/au_loop_ambient.wav  |  19.8 MB  |  wav  |  5911f41f61cbfcc9
+botbreak/gamedata/au_sfx_ball_bounce.wav  |  29 KB  |  wav  |  67bced7d675f03e6
+botbreak/gamedata/au_sfx_ball_explode.wav  |  57 KB  |  wav  |  d75811e8a315847a
+botbreak/gamedata/au_sfx_ball_fall.wav  |  121 KB  |  wav  |  fd33e45a38ee4b07
+botbreak/gamedata/au_sfx_ball_hyperfire.wav  |  52 KB  |  wav  |  7c074996a96a3977
+botbreak/gamedata/au_sfx_ball_impact.wav  |  42 KB  |  wav  |  e93b5a2251653146
+botbreak/gamedata/au_sfx_ball_launch.wav  |  44 KB  |  wav  |  7210c93c5514b1c1
+botbreak/gamedata/au_sfx_ball_lock.wav  |  69 KB  |  wav  |  59aa6b3ff44e54bc
+botbreak/gamedata/au_sfx_ball_reload.wav  |  87 KB  |  wav  |  5681b16c0050ffe8
+botbreak/gamedata/au_sfx_ball_reload2.wav  |  57 KB  |  wav  |  cb2f6878264ae2a2
+botbreak/gamedata/au_sfx_ball_reload3.wav  |  65 KB  |  wav  |  e43d3f647e6a4583
+botbreak/gamedata/au_sfx_ball_save.wav  |  50 KB  |  wav  |  7af2b8f23f54e715
+botbreak/gamedata/au_sfx_ball_smg.wav  |  39 KB  |  wav  |  338a7aaf465a32d7
+botbreak/gamedata/au_sfx_minigame_lockon.wav  |  47 KB  |  wav  |  97523d79e5ffe1ba
+botbreak/gamedata/au_sfx_minigame_move.wav  |  35 KB  |  wav  |  1a4335edf78b59be
+botbreak/gamedata/au_sfx_paddle_pullback.wav  |  22 KB  |  wav  |  1b768082fbdc72e0
+botbreak/gamedata/au_sfx_paddle_release.wav  |  43 KB  |  wav  |  d21ecf4b3537ab6a
+botbreak/gamedata/au_sfx_stage_barrier.wav  |  54 KB  |  wav  |  4606c36e39410d3e
+botbreak/gamedata/au_sfx_stage_bell.wav  |  66 KB  |  wav  |  f0511476e30b7548
+botbreak/gamedata/au_sfx_stage_bumper.wav  |  35 KB  |  wav  |  fa39b388f505ce5f
+botbreak/gamedata/au_sfx_stage_crosshair.wav  |  60 KB  |  wav  |  d18d7dc84ceec72e
+botbreak/gamedata/au_sfx_stage_hypermode.wav  |  52 KB  |  wav  |  e196fceed4813c41
+botbreak/gamedata/au_sfx_stage_insertcoin.wav  |  69 KB  |  wav  |  98392e523ea7dc36
+botbreak/gamedata/au_sfx_stage_lose.wav  |  163 KB  |  wav  |  51a0ac4fe4e194b1
+botbreak/gamedata/au_sfx_stage_partdestroyed.wav  |  63 KB  |  wav  |  9393d673569c7a3e
+botbreak/gamedata/au_sfx_stage_payout.wav  |  66 KB  |  wav  |  c98b8d1c81ba994c
+botbreak/gamedata/au_sfx_stage_powerup.wav  |  87 KB  |  wav  |  cf6e69d683106dd5
+botbreak/gamedata/au_sfx_stage_powerup2.wav  |  75 KB  |  wav  |  cc71f6a099264153
+botbreak/gamedata/au_sfx_stage_railgun_fire.wav  |  413 KB  |  wav  |  92ba5a8b608129f7
+botbreak/gamedata/au_sfx_stage_railgun_fire2.wav  |  156 KB  |  wav  |  2c7a5f9f6fca2807
+botbreak/gamedata/au_sfx_stage_railgun_warmup.wav  |  290 KB  |  wav  |  3c16dff764bf14ce
+botbreak/gamedata/au_sfx_stage_railgun_warmup2.wav  |  188 KB  |  wav  |  8bcaddfc6457377f
+botbreak/gamedata/au_sfx_stage_retract.wav  |  55 KB  |  wav  |  5a79bb78c136bc07
+botbreak/gamedata/au_sfx_stage_reveal.wav  |  179 KB  |  wav  |  5d520dd48450e453
+botbreak/gamedata/au_sfx_stage_reveal2.wav  |  179 KB  |  wav  |  94f56d08838ac739
+botbreak/gamedata/au_sfx_stage_rolltarget.wav  |  7 KB  |  wav  |  9e1a28ff0215047d
+botbreak/gamedata/au_sfx_stage_servo.wav  |  74 KB  |  wav  |  a2561343a05552d4
+botbreak/gamedata/au_sfx_stage_slingshot.wav  |  61 KB  |  wav  |  b5e940a8fa6067fb
+botbreak/gamedata/au_sfx_stage_switch.wav  |  44 KB  |  wav  |  b3e96d859b54def5
+botbreak/gamedata/au_sfx_stage_victory.wav  |  281 KB  |  wav  |  691ef8946f6a98eb
+botbreak/gamedata/au_sfx_stage_victory2.wav  |  215 KB  |  wav  |  6df4ccb6885c076c
+botbreak/gamedata/au_sfx_stage_warmup.wav  |  117 KB  |  wav  |  7bf74c89fb7cb942
+botbreak/gamedata/au_sfx_vocoder_evade.wav  |  91 KB  |  wav  |  2b79b350532cf414
+botbreak/gamedata/au_sfx_vocoder_getready.wav  |  99 KB  |  wav  |  e17dc26fa4d56d8a
+botbreak/gamedata/au_sfx_vocoder_hypermode.wav  |  106 KB  |  wav  |  9fb4205a7f1eb793
+botbreak/gamedata/au_sfx_vocoder_missiles.wav  |  92 KB  |  wav  |  157c417121ceedf0
+botbreak/gamedata/au_sfx_vocoder_shield.wav  |  80 KB  |  wav  |  3dbc3635ffc8a5cc
+botbreak/gamedata/au_sfx_vocoder_targetdestroyed.wav  |  135 KB  |  wav  |  c2da8d7b58bcfb50
+botbreak/gamedata/game.droid  |  1.3 MB  |  droid  |  0aca8b4b297fb4f3
+botbreak/gamedata/splash.png  |  70 KB  |  png  |  e1106e1421784e63
+botbreak/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+botbreak/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+botbreak/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+botbreak/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f

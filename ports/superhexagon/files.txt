@@ -1,0 +1,20 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+superhexagon/box64  |  23.8 MB  |  program, aarch64  |  eae688bb0707b54f
+superhexagon/conf/SuperHexagon/scores.dat  |  468 bytes  |  dat  |  20df6d1b7580fe6a
+superhexagon/conf/SuperHexagon/settings.dat  |  538 bytes  |  dat  |  3d39d9b27b76e68f
+superhexagon/conf/SuperHexagon/suphex.dat  |  468 bytes  |  dat  |  20df6d1b7580fe6a
+superhexagon/libs.aarch64/libSDL2-2.0.so.0  |  10.0 MB  |  program, aarch64  |  6aeb6036d81c2618
+superhexagon/libs.aarch64/libbz2.so.1  |  69 KB  |  program, aarch64  |  0a206719f432ddec
+superhexagon/libs.x64/hacksdl.x86_64.so  |  121 KB  |  program, x86_64  |  9c6b3416f3ed9395
+superhexagon/libs.x64/libgcc_s.so.1  |  103 KB  |  program, x86_64  |  489803ded8a4d803
+superhexagon/libs.x64/libstdc++.so.6  |  1.9 MB  |  program, x86_64  |  26916e7389a56153
+superhexagon/libs.x64/steamstub/libsteam_api.so  |  16 KB  |  program, x86_64  |  be0c2d19312fe6d1
+superhexagon/licenses/SDL2.LICENSE  |  883 bytes  |  license  |  b2615567b54a2fd9
+superhexagon/licenses/box64.LICENSE  |  1 KB  |  license  |  18731c3637a3dfc5
+superhexagon/licenses/hacksdl.LICENSE  |  1 KB  |  license  |  86248e92ef4a3470
+superhexagon/licenses/libbz2.LICENSE  |  2 KB  |  license  |  7f7d8f7feaf54cb2
+superhexagon/licenses/libgcc_s.LICENSE  |  34 KB  |  license  |  097082977cbdd324
+superhexagon/licenses/libstdc++.LICENSE  |  34 KB  |  license  |  097082977cbdd324
+superhexagon/licenses/steamstub.LICENSE  |  1 KB  |  license  |  2500199be1038b3c
+superhexagon/licenses/unzip.LICENSE  |  4 KB  |  license  |  7469b81d5d29ac4f
+superhexagon/unzip  |  170 KB  |  program, aarch64  |  5df945abff4bd547

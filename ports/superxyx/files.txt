@@ -1,0 +1,9 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+superxyx/SuperXYXwrapper.apk  |  3.9 MB  |  archive of 485 files  |  dc7b16c45251885c
+superxyx/SuperXYXwrapper.apk > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  27e29db36ef5010c
+superxyx/SuperXYXwrapper.apk > lib/armeabi-v7a/libyoyo.so  |  5.3 MB  |  program, armhf  |  36d62a0e8e09029a
+superxyx/gamedata/splash.png  |  2 KB  |  png  |  5d341c41b78e34fa
+superxyx/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+superxyx/lib/libcrypto.so.1.1  |  1.7 MB  |  program, armhf  |  beb539437ad90e6c
+superxyx/lib/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+superxyx/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e

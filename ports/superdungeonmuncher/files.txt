@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+superdungeonmuncher/game.apk  |  12.9 MB  |  archive of 1 file  |  705f656fad1e09b1
+superdungeonmuncher/game.apk > lib/arm64-v8a/libyoyo.so  |  12.9 MB  |  program, aarch64  |  67c3d40b2626f808
+superdungeonmuncher/gmloadernext  |  714 KB  |  program, aarch64  |  1ccc256dd20f8e7e
+superdungeonmuncher/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+superdungeonmuncher/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+superdungeonmuncher/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+superdungeonmuncher/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+superdungeonmuncher/lib/libopenal.so.1  |  716 KB  |  program, aarch64  |  8f7842c6ca2316b1
+superdungeonmuncher/lib/libzip.so.5  |  99 KB  |  program, aarch64  |  5f10f33e2bfb2e4c

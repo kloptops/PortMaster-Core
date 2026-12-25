@@ -1,0 +1,5 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+guardiansphere/Guardian Sphere Linux.pck  |  14.9 MB  |  pck  |  9e12aa561cbb2d50
+guardiansphere/guardiansphere.LICENSE.png  |  51 KB  |  png  |  9829ffb4a12c0fc2
+guardiansphere/patch.xdelta3  |  14 KB  |  xdelta3  |  4c481b5e2e8d9ab5
+guardiansphere/patch169.xdelta3  |  6 KB  |  xdelta3  |  8f102d6cb372e80a

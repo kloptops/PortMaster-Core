@@ -1,0 +1,15 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+starvsthegame/gamedata/splash.png  |  102 KB  |  png  |  52d206a04a07a035
+starvsthegame/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+starvsthegame/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+starvsthegame/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+starvsthegame/patch.xdelta  |  233 KB  |  xdelta  |  afa330c4f0717d56
+starvsthegame/starvsthegame.apk  |  6.8 MB  |  archive of 537 files  |  3191611da760848d
+starvsthegame/starvsthegame.apk > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  1d3551513b78695a
+starvsthegame/starvsthegame.apk > lib/arm64-v8a/libyoyo.so  |  5.9 MB  |  program, aarch64  |  813c7cb51b3dd042
+starvsthegame/starvsthegame.apk > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  27e29db36ef5010c
+starvsthegame/starvsthegame.apk > lib/armeabi-v7a/libyoyo.so  |  5.3 MB  |  program, armhf  |  36d62a0e8e09029a
+starvsthegame/utils/libs/liblzma.so.5  |  147 KB  |  program, aarch64  |  1693b36bda61f60a
+starvsthegame/utils/unzip  |  163 KB  |  program, aarch64  |  60209dc99cdfce11
+starvsthegame/utils/xdelta3  |  135 KB  |  program, aarch64  |  821a2b5989360435
+starvsthegame/utils/zip  |  216 KB  |  program, aarch64  |  c486cf0298f01ca2

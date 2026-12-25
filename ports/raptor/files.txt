@@ -1,0 +1,4 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+raptor/FILE0000.GLB  |  562 KB  |  glb  |  6933afc73f9d12c8
+raptor/FILE0001.GLB  |  3.8 MB  |  glb  |  0afc45983e79f499
+raptor/raptor  |  1.4 MB  |  program, aarch64  |  2561496c78d950fc

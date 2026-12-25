@@ -1,0 +1,28 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+luftrausers/box64/LICENSE/COPYING.libgcc_s.libstdc++  |  18 KB  |  libstdc++  |  231f7edcc7352d77
+luftrausers/box64/LICENSE/LICENSE.box64  |  1 KB  |  box64  |  b3fde2c5a761a426
+luftrausers/box64/LICENSE/LICENSE.libcrypto.libssl  |  187 KB  |  libssl  |  9fbdbd8c7c8f58e2
+luftrausers/box64/LICENSE/LICENSE.libmbedcrypto  |  1 KB  |  libmbedcrypto  |  a524e5649984ebd0
+luftrausers/box64/LICENSE/LICENSE.libmbedtls.libmbedx509  |  29 KB  |  libmbedx509  |  9b405ef4c89342f5
+luftrausers/box64/LICENSE/LICENSE.libpng  |  5 KB  |  libpng  |  16d9daaafbf63a31
+luftrausers/box64/LICENSE/LICENSE.libunwind  |  1023 bytes  |  libunwind  |  cb5aedb296c5246d
+luftrausers/box64/LICENSE/README.libgcc_s.libstdc++  |  251 bytes  |  libstdc++  |  03d6a386d52435a8
+luftrausers/box64/box64  |  162.3 MB  |  program, aarch64  |  34f6cf21dd5aac06
+luftrausers/box64/box64-x86_64-linux-gnu/libcrypto.so.1.0.0  |  1.9 MB  |  program, x86_64  |  cda9fbd3960ee93c
+luftrausers/box64/box64-x86_64-linux-gnu/libcrypto.so.1.1  |  3.1 MB  |  program, x86_64  |  da836cf56e3d486b
+luftrausers/box64/box64-x86_64-linux-gnu/libgcc_s.so.1  |  138 KB  |  program, x86_64  |  f1af6240bfa354c5
+luftrausers/box64/box64-x86_64-linux-gnu/libmbedcrypto.so.3  |  387 KB  |  program, x86_64  |  238d2d2147328e78
+luftrausers/box64/box64-x86_64-linux-gnu/libmbedcrypto.so.7  |  387 KB  |  program, x86_64  |  238d2d2147328e78
+luftrausers/box64/box64-x86_64-linux-gnu/libmbedtls.so.12  |  165 KB  |  program, x86_64  |  86e066570ea02a84
+luftrausers/box64/box64-x86_64-linux-gnu/libmbedtls.so.14  |  165 KB  |  program, x86_64  |  86e066570ea02a84
+luftrausers/box64/box64-x86_64-linux-gnu/libmbedx509.so.0  |  116 KB  |  program, x86_64  |  be3790261a335124
+luftrausers/box64/box64-x86_64-linux-gnu/libmbedx509.so.1  |  116 KB  |  program, x86_64  |  be3790261a335124
+luftrausers/box64/box64-x86_64-linux-gnu/libpng12.so.0  |  146 KB  |  program, x86_64  |  0e256d12cd303528
+luftrausers/box64/box64-x86_64-linux-gnu/libssl.so.1.0.0  |  383 KB  |  program, x86_64  |  28711dcb90e8f855
+luftrausers/box64/box64-x86_64-linux-gnu/libssl.so.1.1  |  668 KB  |  program, x86_64  |  ba509657818e5650
+luftrausers/box64/box64-x86_64-linux-gnu/libstdc++.so.5  |  1.0 MB  |  program, x86_64  |  cd133ae1989755b5
+luftrausers/box64/box64-x86_64-linux-gnu/libstdc++.so.6  |  2.3 MB  |  program, x86_64  |  d014cbcdd9bd6037
+luftrausers/box64/box64-x86_64-linux-gnu/libunwind.so.8  |  66 KB  |  program, x86_64  |  c66c0e877d919d0c
+luftrausers/patch/patch  |  182 KB  |  program, aarch64  |  6cd2bb8a5ea2c6ab
+luftrausers/tools/libs.aarch64/libbz2.so.1.0  |  69 KB  |  program, aarch64  |  0a206719f432ddec
+luftrausers/tools/unzip  |  170 KB  |  program, aarch64  |  5df945abff4bd547

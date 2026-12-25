@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+xyze/7zzs.aarch64  |  1.9 MB  |  program, armhf  |  85a88142d3fc50c3
+xyze/X-YZE_WIN.7z.001  |  25.0 MB  |  archive of 1 file  |  536f2f51be36a697
+xyze/X-YZE_WIN.7z.001 > X-YZE_WIN.exe  |  180.3 MB  |  Windows program  |  8736b52c067d20b7
+xyze/X-YZE_WIN.7z.002  |  25.0 MB  |  002  |  897f42c4248bb3ba
+xyze/X-YZE_WIN.7z.003  |  25.0 MB  |  003  |  a4c746ae5e22d62d
+xyze/X-YZE_WIN.7z.004  |  25.0 MB  |  004  |  8ad75ba6bcf31744
+xyze/X-YZE_WIN.7z.005  |  15.7 MB  |  005  |  575452fe8a16af21
+xyze/license/LICENSE.xyze.png  |  52 KB  |  png  |  c6cb020a63994b2a
+xyze/patch.xdelta3  |  62 KB  |  xdelta3  |  4e183f3e12d9ffdc

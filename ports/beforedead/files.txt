@@ -1,0 +1,38 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+beforedead/Before.dcb  |  1.1 MB  |  dcb  |  e23940d16708da1c
+beforedead/bgdi  |  758 KB  |  program, aarch64  |  19d5e9838fb7874b
+beforedead/controls.png  |  5 KB  |  png  |  f7f0d405fe3e83dd
+beforedead/gamedata.tar.gz  |  37.2 MB  |  archive of 31 files  |  32807649c874d981
+beforedead/gamedata.tar.gz > Graphics.fpg  |  105.5 MB  |  fpg  |  05e591d33a722584
+beforedead/gamedata.tar.gz > Music/SpipReef.ogg  |  1.7 MB  |  ogg  |  c9396dff933d75db
+beforedead/gamedata.tar.gz > Music/Arturus_Krill.ogg  |  773 KB  |  ogg  |  bb9539bf8ca14499
+beforedead/gamedata.tar.gz > Music/Ending_Theme.ogg  |  704 KB  |  ogg  |  7d7401e5fcf1eb89
+beforedead/gamedata.tar.gz > Music/Sunlit_Sea.ogg  |  2.1 MB  |  ogg  |  8374e87c5c902ab0
+beforedead/gamedata.tar.gz > Music/Menu.ogg  |  675 KB  |  ogg  |  04b373809016d676
+beforedead/gamedata.tar.gz > Music/Silent_Reef.ogg  |  3.0 MB  |  ogg  |  5597f77157c41ec2
+beforedead/gamedata.tar.gz > Music/Start.ogg  |  367 KB  |  ogg  |  8bb1dbc361fea8f1
+beforedead/gamedata.tar.gz > Music/Oppression.ogg  |  31 KB  |  ogg  |  2c646efc017fdeeb
+beforedead/gamedata.tar.gz > Music/Race.ogg  |  1.7 MB  |  ogg  |  6b69f5acebee158f
+beforedead/gamedata.tar.gz > Music/Tribe_Of_The_Deep.ogg  |  2.4 MB  |  ogg  |  aa63749326f2a93c
+beforedead/gamedata.tar.gz > Music/Deep_Roads.ogg  |  2.0 MB  |  ogg  |  b63d86c8da66808a
+beforedead/gamedata.tar.gz > Music/Gelatinum_Caverns.ogg  |  2.7 MB  |  ogg  |  31690b0f28b1f532
+beforedead/gamedata.tar.gz > Music/Ending_Credits.ogg  |  2.3 MB  |  ogg  |  9eab0ed49849c429
+beforedead/gamedata.tar.gz > Music/Arcade_Sea.ogg  |  3.1 MB  |  ogg  |  e0887f0ed562fbeb
+beforedead/gamedata.tar.gz > Music/Intro.ogg  |  2.3 MB  |  ogg  |  545237784bf20ea3
+beforedead/gamedata.tar.gz > Sound/jump2.wav  |  3 KB  |  wav  |  9de6141428633e0c
+beforedead/gamedata.tar.gz > Sound/cage.wav  |  27 KB  |  wav  |  db2cee56fb394ca5
+beforedead/gamedata.tar.gz > Sound/zap.wav  |  40 KB  |  wav  |  d7c3ed14c0f76148
+beforedead/gamedata.tar.gz > Sound/boing.wav  |  32 KB  |  wav  |  90d99d7a314f7f32
+beforedead/gamedata.tar.gz > Sound/mine.wav  |  2 KB  |  wav  |  2dbbba4f0aff3f11
+beforedead/gamedata.tar.gz > Sound/beam.wav  |  24 KB  |  wav  |  a168f898b92f8d55
+beforedead/gamedata.tar.gz > Sound/splash.wav  |  13 KB  |  wav  |  f99997960c1b4770
+beforedead/gamedata.tar.gz > Sound/hurt.wav  |  1 KB  |  wav  |  ae3e6f5df0ce3851
+beforedead/gamedata.tar.gz > Sound/flame.wav  |  53 KB  |  wav  |  519d3335f4ecf076
+beforedead/gamedata.tar.gz > Sound/inspire.wav  |  26 KB  |  wav  |  212a82786ab31742
+beforedead/gamedata.tar.gz > Sound/dark.wav  |  125 KB  |  wav  |  372d234051e01423
+beforedead/gamedata.tar.gz > Sound/mine2.wav  |  4 KB  |  wav  |  a59f533d631b2f8b
+beforedead/gamedata.tar.gz > Sound/jump.wav  |  13 KB  |  wav  |  1e7ff33d018b41c8
+beforedead/gamedata.tar.gz > Sound/beam2.wav  |  58 KB  |  wav  |  1a06c6fa2342b9e4
+beforedead/gamedata.tar.gz > Sound/open.wav  |  19 KB  |  wav  |  e310e56edb763de5
+beforedead/libs.aarch64/libSDL3.so.0  |  3.7 MB  |  program, aarch64  |  4705b2919ce77ec6
+beforedead/libs.aarch64/libSDL3_mixer.so.0  |  159 KB  |  program, aarch64  |  0be81d6d5a08e5f6

@@ -1,0 +1,17 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+arx/arx  |  58.7 MB  |  program, aarch64  |  4793aca101677864
+arx/data.libertatis/misc/dejavusansmono.ttf  |  327 KB  |  ttf  |  67fa085e9e72a756
+arx/data.libertatis/misc/icons.ttf  |  8 KB  |  ttf  |  702c22d6f50387e7
+arx/libs.aarch64/libepoxy.so.0  |  1.3 MB  |  program, aarch64  |  6cabc8dac7533c53
+arx/licenses/COPYING.libepoxy  |  2 KB  |  libepoxy  |  8d5144666f9c4df9
+arx/licenses/LICENSE.DejaVu  |  5 KB  |  dejavu  |  d75938dec098f06f
+arx/licenses/LICENSE.arx  |  35 KB  |  arx  |  c11998395eb53de7
+arx/licenses/LICENSE.fast_float  |  1 KB  |  fast_float  |  e562f3f974ced7e6
+arx/licenses/LICENSE.innoextract  |  886 bytes  |  innoextract  |  7cd6f3bf0c83f2c3
+arx/licenses/LICENSE.stb  |  2 KB  |  stb  |  96e519fbd10ee063
+arx/tools/innoextract  |  515 KB  |  program, aarch64  |  a0b03d8e4985b67b
+arx/tools/libs.aarch64/libboost_filesystem.so.1.67.0  |  102 KB  |  program, aarch64  |  f606fe792dfb8c59
+arx/tools/libs.aarch64/libboost_iostreams.so.1.67.0  |  106 KB  |  program, aarch64  |  ec88b6ef206de5ae
+arx/tools/libs.aarch64/libboost_program_options.so.1.67.0  |  518 KB  |  program, aarch64  |  00a5d1004c969d74
+arx/tools/libs.aarch64/libboost_system.so.1.67.0  |  18 KB  |  program, aarch64  |  2c8d73a0a645fed9
+arx/tools/libs.aarch64/liblzma.so.5  |  142 KB  |  program, aarch64  |  39295b2a71893ae0

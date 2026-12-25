@@ -1,0 +1,11 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+hotlinesanzu/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+hotlinesanzu/hotlinesanzu.port  |  3.6 MB  |  archive of 2 files  |  b5a4e244ee16d33d
+hotlinesanzu/hotlinesanzu.port > lib/arm64-v8a/libc++_shared.so  |  1003 KB  |  program, aarch64  |  dfdbbc6d633d7d77
+hotlinesanzu/hotlinesanzu.port > lib/arm64-v8a/libyoyo.so  |  8.7 MB  |  program, aarch64  |  46c42206c42fe490
+hotlinesanzu/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+hotlinesanzu/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+hotlinesanzu/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+hotlinesanzu/saves/hosan_options_v3.yal  |  26 bytes  |  yal  |  600630886b6263a3
+hotlinesanzu/tools/patch.xdelta  |  58 KB  |  xdelta  |  f9da09b000c9c79d
+hotlinesanzu/tools/patchhe.xdelta  |  57 KB  |  xdelta  |  1394c49fd96bc77e

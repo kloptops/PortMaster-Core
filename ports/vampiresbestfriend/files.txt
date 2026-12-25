@@ -1,0 +1,11 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+vampiresbestfriend/assets/place Vampire's Best Friend.exe (or demo) here  |  0 bytes  |  exe (or demo) here  |  e3b0c44298fc1c14
+vampiresbestfriend/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+vampiresbestfriend/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+vampiresbestfriend/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+vampiresbestfriend/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+vampiresbestfriend/splash.png  |  156 KB  |  png  |  bc597015da5e5930
+vampiresbestfriend/tools/7zzs  |  1.9 MB  |  program, armhf  |  85a88142d3fc50c3
+vampiresbestfriend/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829
+vampiresbestfriend/vampirebestfriend.port  |  2.2 MB  |  archive of 1 file  |  8aaaefabafe064c8
+vampiresbestfriend/vampirebestfriend.port > lib/arm64-v8a/libyoyo.so  |  5.7 MB  |  program, aarch64  |  c271c3616a336ae1

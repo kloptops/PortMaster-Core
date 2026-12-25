@@ -1,0 +1,11 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+megandtrapper/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+megandtrapper/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+megandtrapper/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+megandtrapper/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+megandtrapper/license/bionic.LICENSE  |  11 KB  |  license  |  51c76f796b6f621d
+megandtrapper/license/gmloader-next.LICENSE  |  17 KB  |  license  |  5d05a329bdd65bc1
+megandtrapper/megandtrapper.port  |  3.5 MB  |  archive of 2 files  |  fe9e831c9b7ea661
+megandtrapper/megandtrapper.port > lib/arm64-v8a/libc++_shared.so  |  1003 KB  |  program, aarch64  |  28e7a3a306d7fc22
+megandtrapper/megandtrapper.port > lib/arm64-v8a/libyoyo.so  |  9.0 MB  |  program, aarch64  |  5b24a1cadf75df19
+megandtrapper/tools/patch.xdelta  |  9 KB  |  xdelta  |  f034019707d96bc6

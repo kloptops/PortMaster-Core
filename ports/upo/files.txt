@@ -1,0 +1,27 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+upo/game/assets/buttonhit.wav  |  42 KB  |  wav  |  e6f79c0b24fa17ae
+upo/game/assets/buttonhit2.wav  |  296 KB  |  wav  |  b78af83d390cb7b8
+upo/game/assets/buttonhover.wav  |  9 KB  |  wav  |  3402b54bb933e2b1
+upo/game/assets/failsound.wav  |  98 KB  |  wav  |  f39d373465d7834f
+upo/game/assets/hidden.png  |  27 KB  |  png  |  ca061e69012fd8fc
+upo/game/assets/icon.png  |  57 KB  |  png  |  4a5b6ff86acd3ff9
+upo/game/assets/level01.png  |  30 KB  |  png  |  cebbc6f80e79a13f
+upo/game/assets/level02.png  |  25 KB  |  png  |  e58410f2ce6e7df6
+upo/game/assets/level03.png  |  20 KB  |  png  |  7dd7f895c953fbcb
+upo/game/assets/roboto-thin.ttf  |  125 KB  |  ttf  |  db1d464343bf7953
+upo/game/assets/roboto.ttf  |  159 KB  |  ttf  |  ef2ab0e402d5cb9d
+upo/game/assets/rondalo.ttf  |  47 KB  |  ttf  |  09f85a504349435b
+upo/game/discord-rpc.dll  |  382 KB  |  Windows program  |  fc9088ee10fca61d
+upo/game/songs/Hinkik - Ena.mp3  |  3.0 MB  |  mp3  |  dd02f8b4f24b7927
+upo/game/songs/Hinkik - Explorers.mp3  |  4.0 MB  |  mp3  |  ac482396787a6962
+upo/game/songs/Hinkik - Time Leaper.mp3  |  3.7 MB  |  mp3  |  e9f2811bc49967bb
+upo/game/songs/Kurokotei - Galaxy Collapse.mp3  |  6.2 MB  |  mp3  |  485d7f179297e8a8
+upo/game/songs/Lchavasse - Lunar Abyss.mp3  |  3.5 MB  |  mp3  |  e1e2db5183759b18
+upo/game/songs/ParagonX9 - Chaoz Airflow.mp3  |  10.3 MB  |  mp3  |  cf5f74fc432a9c01
+upo/game/songs/Xtrullor - Supernova.mp3  |  4.8 MB  |  mp3  |  332d6d3c637a456d
+upo/libs/liblove-11.4.so  |  5.1 MB  |  program, aarch64  |  06807bb0c494cbee
+upo/libs/libluajit-5.1.so.2  |  475 KB  |  program, aarch64  |  256284414573afd6
+upo/libs/libmodplug.so.1  |  271 KB  |  program, aarch64  |  e4edbf9ed42132b6
+upo/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+upo/libs/libtheoradec.so.1  |  98 KB  |  program, aarch64  |  c8f699cf8c0a5175
+upo/love  |  48 KB  |  program, aarch64  |  660b03a982f39f7c

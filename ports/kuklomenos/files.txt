@@ -1,0 +1,13 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+kuklomenos/fonts/10x20.fnt  |  10 KB  |  fnt  |  cebc7ea0ac3432a3
+kuklomenos/fonts/7x13.fnt  |  3 KB  |  fnt  |  8511f83e4adab42b
+kuklomenos/kuklomenos  |  6.0 MB  |  program, aarch64  |  d2887e6f4d53de93
+kuklomenos/libs.aarch64/libSDL-1.2.so.0  |  191 KB  |  program, aarch64  |  988845fe3aae88aa
+kuklomenos/sounds/hum.ogg  |  5 KB  |  ogg  |  2017330ce99c4afc
+kuklomenos/sounds/invdie.ogg  |  6 KB  |  ogg  |  08b3531b2361a378
+kuklomenos/sounds/invhit.ogg  |  4 KB  |  ogg  |  57595200695f05b2
+kuklomenos/sounds/mutilation.ogg  |  7 KB  |  ogg  |  f2906343648a9cfb
+kuklomenos/sounds/primed.ogg  |  7 KB  |  ogg  |  ba8ce0f7c1ff91cf
+kuklomenos/sounds/shield.ogg  |  4 KB  |  ogg  |  8cfe0091c586f082
+kuklomenos/sounds/shot.ogg  |  3 KB  |  ogg  |  bc4ce0e476105879
+kuklomenos/sounds/spark.ogg  |  6 KB  |  ogg  |  a15a26321753129d

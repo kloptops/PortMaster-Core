@@ -1,0 +1,40 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+mutant_tank_knights/gfxset0.png  |  19 KB  |  png  |  5a986d9d54b07dba
+mutant_tank_knights/icon.png  |  1 KB  |  png  |  4c0c6509419be778
+mutant_tank_knights/libs/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+mutant_tank_knights/libs/libSDL-1.2.so.0  |  214 KB  |  program, aarch64  |  30c7029072cfbb3b
+mutant_tank_knights/libs/libSDL_image-1.2.so.0  |  58 KB  |  program, aarch64  |  6544d8dec161308a
+mutant_tank_knights/libs/libSDL_mixer-1.2.so.0  |  186 KB  |  program, aarch64  |  c303132c30d36582
+mutant_tank_knights/libs/libfluidsynth.so.2  |  446 KB  |  program, aarch64  |  b73e010fecf9076b
+mutant_tank_knights/libs/libinstpatch-1.0.so.2  |  755 KB  |  program, aarch64  |  4f9732032cf53c1a
+mutant_tank_knights/libs/libjack.so.0  |  292 KB  |  program, aarch64  |  d3d680f11545428b
+mutant_tank_knights/libs/libjbig.so.0  |  53 KB  |  program, aarch64  |  9afaf6ad0b46a0b5
+mutant_tank_knights/libs/liblzma.so.5  |  142 KB  |  program, aarch64  |  39295b2a71893ae0
+mutant_tank_knights/libs/libmad.so.0  |  122 KB  |  program, aarch64  |  bebe6276f539c0c0
+mutant_tank_knights/libs/libmikmod.so.3  |  243 KB  |  program, aarch64  |  f6d652f2e4bd8907
+mutant_tank_knights/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+mutant_tank_knights/libs/libreadline.so.8  |  312 KB  |  program, aarch64  |  170e852880b40c44
+mutant_tank_knights/libs/libtiff.so.5  |  486 KB  |  program, aarch64  |  c89665680537ebfe
+mutant_tank_knights/libs/libtinfo.so.6  |  183 KB  |  program, aarch64  |  0f7959c5e83412fd
+mutant_tank_knights/libs/libwebp.so.6  |  314 KB  |  program, aarch64  |  d215bc3d2d6450f0
+mutant_tank_knights/mtanks  |  274 KB  |  program, aarch64  |  31b51f9601d4681e
+mutant_tank_knights/sfx0.ogg  |  109 KB  |  ogg  |  85405e87d7edf5c4
+mutant_tank_knights/sfx1.ogg  |  103 KB  |  ogg  |  75582f958e6f7068
+mutant_tank_knights/sfx10.wav  |  81 KB  |  wav  |  bdb06f7f21ebb4f5
+mutant_tank_knights/sfx11.wav  |  85 KB  |  wav  |  0a8ddf3946d81176
+mutant_tank_knights/sfx12.ogg  |  82 KB  |  ogg  |  301bfbf0e5cca119
+mutant_tank_knights/sfx13.ogg  |  55 KB  |  ogg  |  e1382a8a29ae63df
+mutant_tank_knights/sfx14.ogg  |  40 KB  |  ogg  |  edb87b275e5f36dc
+mutant_tank_knights/sfx15.ogg  |  36 KB  |  ogg  |  478d8d74617cb7bc
+mutant_tank_knights/sfx16.ogg  |  55 KB  |  ogg  |  6a6c9b09d41aa462
+mutant_tank_knights/sfx17.ogg  |  256 KB  |  ogg  |  2d0246c0ad9b6666
+mutant_tank_knights/sfx2.ogg  |  110 KB  |  ogg  |  e830b9fffeeb2e51
+mutant_tank_knights/sfx3.ogg  |  97 KB  |  ogg  |  ec541049fd05e4c9
+mutant_tank_knights/sfx3.wav  |  979 KB  |  wav  |  00e1037435bcc5de
+mutant_tank_knights/sfx4.wav  |  9 KB  |  wav  |  4fa30f5a1a34c29d
+mutant_tank_knights/sfx5.wav  |  4 KB  |  wav  |  ce6a3be9fd3b0ea4
+mutant_tank_knights/sfx6.wav  |  4 KB  |  wav  |  30ce053dd9a6f6bc
+mutant_tank_knights/sfx7.wav  |  9 KB  |  wav  |  b991aa41107105d1
+mutant_tank_knights/sfx8.wav  |  11 KB  |  wav  |  6ef81201fd6333e7
+mutant_tank_knights/sfx9.wav  |  83 KB  |  wav  |  80a226a43c988439
+mutant_tank_knights/song.txt  |  766 bytes  |  txt  |  f2ec07e5e4df17df

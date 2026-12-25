@@ -1,0 +1,69 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+lostflame/jamepad-natives-2.30.0.0.jar  |  698 KB  |  archive of 3 files  |  1ed4c10999ad6673
+lostflame/jamepad-natives-2.30.0.0.jar > META-INF/MANIFEST.MF  |  59 bytes  |  mf  |  47d1b148bc0c05ff
+lostflame/jamepad-natives-2.30.0.0.jar > libjamepad64.so  |  1.7 MB  |  program, x86_64  |  a6f9a03751a2828b
+lostflame/jamepad-natives-2.30.0.0.jar > libjamepadarm64.so  |  1.4 MB  |  program, aarch64  |  3b5f96b28e9efc1e
+lostflame/patch/deltas/com/badlogic/gdx/controllers/desktop/support/JamepadController$1.class.xdelta  |  361 bytes  |  xdelta  |  d6ccd4143cfdda9b
+lostflame/patch/deltas/com/badlogic/gdx/controllers/desktop/support/JamepadController.class.xdelta  |  3 KB  |  xdelta  |  2233e99b5e7799e0
+lostflame/patch/deltas/com/lostflame/DesktopLauncher.class.xdelta  |  964 bytes  |  xdelta  |  0937ee105764d316
+lostflame/patch/deltas/com/lostflame/engine/input/ControllerHandler$1.class.xdelta  |  240 bytes  |  xdelta  |  88a104a27ea5dc4c
+lostflame/patch/deltas/com/lostflame/engine/input/ControllerHandler.class.xdelta  |  6 KB  |  xdelta  |  60082e58898b9b03
+lostflame/patch/deltas/com/lostflame/menu/ChangeResolutionOption.class.xdelta  |  1 KB  |  xdelta  |  0b927f0a35e94edc
+lostflame/patch/deltas/com/lostflame/menu/MenuOption.class.xdelta  |  928 bytes  |  xdelta  |  c7d20e773e2b554c
+lostflame/patch/deltas/com/lostflame/menu/MenuScreen.class.xdelta  |  2 KB  |  xdelta  |  25738991989c5f43
+lostflame/patch/deltas/com/lostflame/mobs/ai/actions/LineAction.class.xdelta  |  1 KB  |  xdelta  |  678811147983dd35
+lostflame/patch/deltas/com/lostflame/sounds/Sounds$1.class.xdelta  |  146 bytes  |  xdelta  |  123d5e5326fed8cc
+lostflame/patch/deltas/com/lostflame/sounds/Sounds$2.class.xdelta  |  271 bytes  |  xdelta  |  bed0b31aba0b522c
+lostflame/patch/deltas/com/lostflame/sounds/Sounds.class.xdelta  |  5 KB  |  xdelta  |  b6d0ee9e283c559f
+lostflame/patch/deltas/com/lostflame/utils/CircularMenu.class.xdelta  |  841 bytes  |  xdelta  |  d2449146a4e428f7
+lostflame/patch/deltas/com/lostflame/utils/GraphicUtils.class.xdelta  |  4 KB  |  xdelta  |  b6c35201133ebac0
+lostflame/patch/deltas/com/lostflame/utils/LevelUpHelper.class.xdelta  |  5 KB  |  xdelta  |  6ba753018c9ad685
+lostflame/patch/deltas/com/lostflame/utils/Utils$1.class.xdelta  |  112 bytes  |  xdelta  |  3b0c41a19dc7cdab
+lostflame/patch/deltas/com/lostflame/utils/Utils.class.xdelta  |  8 KB  |  xdelta  |  4d01203c611d0d3c
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/IngameOption.class.xdelta  |  400 bytes  |  xdelta  |  2f35a3b3e400ad9c
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/OptionSelector$1.class.xdelta  |  168 bytes  |  xdelta  |  c277eb4f16393fa5
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/OptionSelector$10.class.xdelta  |  147 bytes  |  xdelta  |  b9139f94396147bd
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/OptionSelector$11.class.xdelta  |  159 bytes  |  xdelta  |  396aafcdb9db388e
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/OptionSelector$12.class.xdelta  |  153 bytes  |  xdelta  |  0f276f3e82f2cf1f
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/OptionSelector$13.class.xdelta  |  153 bytes  |  xdelta  |  35efb6ac139a91d1
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/OptionSelector$14.class.xdelta  |  171 bytes  |  xdelta  |  a52be62b42f609aa
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/OptionSelector$15.class.xdelta  |  153 bytes  |  xdelta  |  796dc97218f32fa8
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/OptionSelector$16.class.xdelta  |  169 bytes  |  xdelta  |  fec618dcdb13f08c
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/OptionSelector$17.class.xdelta  |  169 bytes  |  xdelta  |  119070766ca92437
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/OptionSelector$18.class.xdelta  |  171 bytes  |  xdelta  |  c1db6778fc82dd78
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/OptionSelector$19.class.xdelta  |  171 bytes  |  xdelta  |  8e751c3ed1e1a232
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/OptionSelector$2.class.xdelta  |  168 bytes  |  xdelta  |  b49dec490aec1228
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/OptionSelector$20.class.xdelta  |  171 bytes  |  xdelta  |  b335dc7dc17c0ee7
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/OptionSelector$21.class.xdelta  |  171 bytes  |  xdelta  |  d35102b7f973610b
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/OptionSelector$22.class.xdelta  |  171 bytes  |  xdelta  |  982e3bf1e364c832
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/OptionSelector$23.class.xdelta  |  171 bytes  |  xdelta  |  f1694892db255a63
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/OptionSelector$24.class.xdelta  |  649 bytes  |  xdelta  |  63c6ef49250a1c04
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/OptionSelector$25.class.xdelta  |  172 bytes  |  xdelta  |  20643191a52960d8
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/OptionSelector$26.class.xdelta  |  159 bytes  |  xdelta  |  18489c691ed63ff0
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/OptionSelector$27.class.xdelta  |  175 bytes  |  xdelta  |  8df53d60032dfa2a
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/OptionSelector$28.class.xdelta  |  173 bytes  |  xdelta  |  7d955fb41cb62460
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/OptionSelector$29.class.xdelta  |  187 bytes  |  xdelta  |  b957e358f61ad310
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/OptionSelector$3.class.xdelta  |  168 bytes  |  xdelta  |  1ea299c922a55916
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/OptionSelector$30.class.xdelta  |  173 bytes  |  xdelta  |  aa4ad099eba74134
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/OptionSelector$4.class.xdelta  |  168 bytes  |  xdelta  |  e79ee3d3b7574781
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/OptionSelector$5.class.xdelta  |  168 bytes  |  xdelta  |  95bb11e9de52250c
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/OptionSelector$6.class.xdelta  |  168 bytes  |  xdelta  |  02dddf46ba96e729
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/OptionSelector$7.class.xdelta  |  168 bytes  |  xdelta  |  98194b7dd9d487b8
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/OptionSelector$8.class.xdelta  |  167 bytes  |  xdelta  |  e5155484606e874e
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/OptionSelector$9.class.xdelta  |  149 bytes  |  xdelta  |  b5039cecf8655323
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/OptionSelector.class.xdelta  |  5 KB  |  xdelta  |  ee70b8f9e97a6d6b
+lostflame/patch/deltas/com/lostflame/utils/ingameOptions/ResolutionSettings.class.xdelta  |  1 KB  |  xdelta  |  f0037da2b1bb7784
+lostflame/patch/deltas/com/lostflame/utils/inventory/NewInventorySelector.class.xdelta  |  13 KB  |  xdelta  |  d30f9e82413e4b2e
+lostflame/patch/deltas/com/lostflame/utils/inventory/NewInventorySelectorBuy.class.xdelta  |  7 KB  |  xdelta  |  bd923182158ca10b
+lostflame/patch/deltas/com/lostflame/world/WorldPart$1.class.xdelta  |  117 bytes  |  xdelta  |  3deeffd731b996fe
+lostflame/patch/deltas/com/lostflame/world/WorldPart.class.xdelta  |  8 KB  |  xdelta  |  243bfebf439485f2
+lostflame/patch/source.md5  |  33 bytes  |  md5  |  0a7ed5e12418e815
+lostflame/patch/targets.md5  |  5 KB  |  md5  |  cbf6dad309059c55
+lostflame/patch/whole/com/lostflame/engine/input/ControllerHandler$2.class  |  2 KB  |  class  |  2dd7201838934ff4
+lostflame/patch/whole/com/lostflame/sounds/Sounds$3.class  |  975 bytes  |  class  |  ec3d1b440725de91
+lostflame/place LostFlame.jar here  |  0 bytes  |  jar here  |  e3b0c44298fc1c14
+lostflame/steamstub.jar  |  1 KB  |  archive of 2 files  |  38097c0d1e01adca
+lostflame/steamstub.jar > META-INF/MANIFEST.MF  |  59 bytes  |  mf  |  47d1b148bc0c05ff
+lostflame/steamstub.jar > com/codedisaster/steamworks/SteamAPI.class  |  1 KB  |  class  |  ad7b7e8b23880f3e
+lostflame/tools/MakeSettings.class  |  2 KB  |  class  |  b78ece70276be027
+lostflame/tools/ProbePads.class  |  3 KB  |  class  |  bc4fb1617572b1df

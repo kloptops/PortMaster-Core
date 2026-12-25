@@ -1,0 +1,35 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+iortcw/COPYING.txt  |  35 KB  |  txt  |  209020a7b4809246
+iortcw/conf/.wolf/main/wolfconfig.cfg.640  |  7 KB  |  640  |  a2f778b05ed22fa5
+iortcw/conf/.wolf/main/wolfconfig.cfg.rg552  |  9 KB  |  rg552  |  ed3e947c10c7f3ed
+iortcw/conf/.wolf/main/wolfconfig.cfg.tsp  |  9 KB  |  tsp  |  34b87c6560cb6857
+iortcw/conf/.wolf/wkey  |  2 KB  |  data  |  ef0c3d1b10ca7bab
+iortcw/iowolfsp.aarch64  |  2.9 MB  |  program, aarch64  |  01c2ba670541e6dc
+iortcw/main/cgame.sp.aarch64.so  |  797 KB  |  program, aarch64  |  a67f5e3b3429da30
+iortcw/main/qagame.sp.aarch64.so  |  1.1 MB  |  program, aarch64  |  ea6ee07e0dfedd36
+iortcw/main/scripts/translation.cfg  |  161 KB  |  cfg  |  12653cad709eee7d
+iortcw/main/sp_pak_settings.pk3  |  2 KB  |  archive of 5 files  |  983e52a9e2d1d1b6
+iortcw/main/sp_pak_settings.pk3 > highVidhighCPU.cfg  |  325 bytes  |  cfg  |  20bb76813ae0d268
+iortcw/main/sp_pak_settings.pk3 > highVidlowCPU.cfg  |  365 bytes  |  cfg  |  852c0319ce5bb2e0
+iortcw/main/sp_pak_settings.pk3 > lowVidhighCPU.cfg  |  365 bytes  |  cfg  |  0a239c675d2c52e8
+iortcw/main/sp_pak_settings.pk3 > lowVidlowCPU.cfg  |  365 bytes  |  cfg  |  d25c77b086d61d5f
+iortcw/main/sp_pak_settings.pk3 > default.cfg  |  2 KB  |  cfg  |  ba83117e3ad7b40b
+iortcw/main/sp_pak_ui.pk3  |  56 KB  |  archive of 16 files  |  84af3dceae01bef9
+iortcw/main/sp_pak_ui.pk3 > ui/assets/rg351p_layout.tga  |  96 KB  |  tga  |  d7257b1cbe296dce
+iortcw/main/sp_pak_ui.pk3 > ui/handheld_controls.menu  |  8 KB  |  menu  |  b28622927292ba6f
+iortcw/main/sp_pak_ui.pk3 > ui/handheld_misc.menu  |  8 KB  |  menu  |  e9777c18873e50eb
+iortcw/main/sp_pak_ui.pk3 > ui/handheld_system.menu  |  11 KB  |  menu  |  21f98181b4e835be
+iortcw/main/sp_pak_ui.pk3 > ui/ingame.menu  |  4 KB  |  menu  |  6189d20a1786e343
+iortcw/main/sp_pak_ui.pk3 > ui/ingame_handheld_controls.menu  |  4 KB  |  menu  |  49a8421c4f0411b2
+iortcw/main/sp_pak_ui.pk3 > ui/ingame_handheld_misc.menu  |  4 KB  |  menu  |  0bf2778483fbae60
+iortcw/main/sp_pak_ui.pk3 > ui/ingame_handheld_system.menu  |  6 KB  |  menu  |  69a0e36b881b24ff
+iortcw/main/sp_pak_ui.pk3 > ui/ingame_leave.menu  |  6 KB  |  menu  |  faa99d4c82652ee0
+iortcw/main/sp_pak_ui.pk3 > ui/ingame_load.menu  |  10 KB  |  menu  |  696bed1d1e97bf21
+iortcw/main/sp_pak_ui.pk3 > ui/load.menu  |  12 KB  |  menu  |  1936b92516d37655
+iortcw/main/sp_pak_ui.pk3 > ui/main.menu  |  8 KB  |  menu  |  f46981be8c08ac91
+iortcw/main/sp_pak_ui.pk3 > ui/menus.txt  |  2 KB  |  txt  |  1bd730f4b06935d3
+iortcw/main/sp_pak_ui.pk3 > ui/play.menu  |  6 KB  |  menu  |  510138fb0e220284
+iortcw/main/sp_pak_ui.pk3 > ui/pregame.menu  |  32 KB  |  menu  |  73331d7cd102454e
+iortcw/main/sp_pak_ui.pk3 > ui/quit.menu  |  3 KB  |  menu  |  66beb59e0a231a3c
+iortcw/main/ui.sp.aarch64.so  |  367 KB  |  program, aarch64  |  a194d09fc4c09605
+iortcw/oga_controls  |  46 KB  |  program, aarch64  |  35b508fdee28dd0c

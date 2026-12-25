@@ -1,0 +1,13 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+maxpayne/launcher.love  |  321 KB  |  archive of 8 files  |  7b39b8e5c9dc9717
+maxpayne/launcher.love > audio.lua  |  3 KB  |  lua  |  f0f2221f4e94c3d1
+maxpayne/launcher.love > bg.jpg  |  285 KB  |  jpg  |  ce2f9f365531ad6b
+maxpayne/launcher.love > config.lua  |  11 KB  |  lua  |  796cfdb4ab6d0091
+maxpayne/launcher.love > input.lua  |  15 KB  |  lua  |  b72f7d4a94588979
+maxpayne/launcher.love > logo.png  |  23 KB  |  png  |  2cae63a0e4676eb1
+maxpayne/launcher.love > main.lua  |  13 KB  |  lua  |  6dde6339cd83fc6a
+maxpayne/launcher.love > msf_parser.lua  |  16 KB  |  lua  |  69ceef77b0fe003e
+maxpayne/launcher.love > ui.lua  |  20 KB  |  lua  |  00eb3ec15af17cd0
+maxpayne/maxpayne_arm64  |  390 KB  |  program, aarch64  |  aa7f28bfb09f21b1
+maxpayne/patch/data/menu/bitmaps/Menu_bg_Controls.tga  |  3.0 MB  |  tga  |  5e386f756ad95011
+maxpayne/patch/settings.bin  |  13 KB  |  bin  |  2821821f77580de7

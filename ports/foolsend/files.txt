@@ -1,0 +1,26 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+foolsend/game.port  |  17.1 MB  |  archive of 12 files  |  7bef60338f02be2b
+foolsend/game.port > lib/arm64-v8a/libc++_shared.so  |  1003 KB  |  program, aarch64  |  dfdbbc6d633d7d77
+foolsend/game.port > lib/arm64-v8a/libyoyo.so  |  8.7 MB  |  program, aarch64  |  46c42206c42fe490
+foolsend/game.port > lib/armeabi-v7a/libc++_shared.so  |  587 KB  |  program, armhf  |  7fd089d33cb1ec18
+foolsend/game.port > lib/armeabi-v7a/libyoyo.so  |  7.4 MB  |  program, armhf  |  0f0a6b0442fb9340
+foolsend/game.port > assets/audiogroup1.dat  |  6.9 MB  |  dat  |  f62ac95d6e966351
+foolsend/game.port > assets/options.ini  |  40 bytes  |  ini  |  d2b6d2ed327bcec3
+foolsend/game.port > assets/game.droid  |  3.0 MB  |  droid  |  49332fb32de44f13
+foolsend/game.port > assets/sdl2.txt  |  483 KB  |  txt  |  9faca48074c4fdc7
+foolsend/game.port > assets/licenses.txt  |  3 KB  |  txt  |  0d9952b985b84378
+foolsend/game.port > assets/controllertypes.csv  |  9 KB  |  csv  |  33af110c67723b18
+foolsend/game.port > assets/test_load_mapping.json  |  10 KB  |  json  |  7a457c458dbe25a8
+foolsend/game.port > assets/controllerblacklist.csv  |  2 KB  |  csv  |  f7856d7a20c9a5b9
+foolsend/gmloadernext.aarch64  |  940 KB  |  program, aarch64  |  11d6ed6a951fe973
+foolsend/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+foolsend/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+foolsend/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+foolsend/saves/textures/0.pvr  |  16 KB  |  pvr  |  619d494abf16005c
+foolsend/saves/textures/1.pvr  |  4 KB  |  pvr  |  630738dd3ab29196
+foolsend/saves/textures/2.pvr  |  4.0 MB  |  pvr  |  34b6395748b7c9dd
+foolsend/splash.png  |  104 KB  |  png  |  d9cb1187a4ef1610
+foolsend/tools/foolsend.xdelta  |  1.2 MB  |  xdelta  |  da3f99aa769faa8d
+foolsend/tools/fullgame.port  |  12.9 MB  |  archive of 1 file  |  70e06eb34ff484de
+foolsend/tools/fullgame.port > lib/arm64-v8a/libyoyo.so  |  12.9 MB  |  program, aarch64  |  64521dad8fe65ab6
+foolsend/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

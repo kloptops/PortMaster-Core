@@ -1,0 +1,15 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+hyperlightdrifter/game.port  |  10.4 MB  |  archive of 5 files  |  fa6c90315acba534
+hyperlightdrifter/game.port > lib/arm64-v8a/libyoyo.so  |  5.7 MB  |  program, aarch64  |  c271c3616a336ae1
+hyperlightdrifter/game.port > lib/armeabi/libyoyo.so  |  4.7 MB  |  program, armhf  |  d4c6a34c5567b1fa
+hyperlightdrifter/game.port > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  ad2c9de9def225d6
+hyperlightdrifter/game.port > lib/mips/libyoyo.so  |  6.5 MB  |  program, mips  |  35cde9c9a7e93cc6
+hyperlightdrifter/game.port > lib/x86/libyoyo.so  |  5.8 MB  |  program, x86  |  7fadfdc4c3e21cf8
+hyperlightdrifter/gmloadernext.aarch64  |  940 KB  |  program, aarch64  |  11d6ed6a951fe973
+hyperlightdrifter/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+hyperlightdrifter/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+hyperlightdrifter/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+hyperlightdrifter/splash.png  |  134 KB  |  png  |  b357738224a14c7e
+hyperlightdrifter/tools/patch/hyperlightdrifter.xdelta  |  257.7 MB  |  xdelta  |  22d95df80f8a199e
+hyperlightdrifter/tools/patch/hyperlightdrifter1gb.xdelta  |  68.4 MB  |  xdelta  |  a56904d65dfb9fa9
+hyperlightdrifter/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

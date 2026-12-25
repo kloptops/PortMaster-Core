@@ -1,0 +1,70 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+catacomb3d/libs.aarch64/libspeexdsp.so.1  |  59 KB  |  program, aarch64  |  66d09a760f709c67
+catacomb3d/libs.x86_64/libspeexdsp.so.1  |  75 KB  |  program, x86_64  |  cfac0196bff7ac9c
+catacomb3d/reflectionhle-sauce.7z  |  2.2 MB  |  archive of 591 files  |  5f22acbd44b83339
+catacomb3d/reflectionhle-sauce.7z > crossbuild_mingw-w64.sh  |  577 bytes  |  script  |  19987862bc07270d
+catacomb3d/reflectionhle-sauce.7z > old_installers_templates/mojosetup/base.i386/data/i386/libSDL2-2.0.so.0  |  1.2 MB  |  program, x86  |  1ca66714d7e30989
+catacomb3d/reflectionhle-sauce.7z > old_installers_templates/mojosetup/base.i386/data/i386/libspeexdsp.so.1  |  67 KB  |  program, x86  |  d9c2214ac56874e9
+catacomb3d/reflectionhle-sauce.7z > old_installers_templates/mojosetup/base.i386/guis/libmojosetupgui_gtkplus2.so  |  34 KB  |  program, x86  |  9d4186e4bdfafa2c
+catacomb3d/reflectionhle-sauce.7z > old_installers_templates/mojosetup/base.i386/meta/xdg-utils/xdg-desktop-menu  |  38 KB  |  script  |  003f3374a1779252
+catacomb3d/reflectionhle-sauce.7z > old_installers_templates/mojosetup/base.i386/meta/xdg-utils/xdg-open  |  3 KB  |  script  |  4b5eaf6364d03178
+catacomb3d/reflectionhle-sauce.7z > old_installers_templates/mojosetup/base.x86_64/data/x86_64/libSDL2-2.0.so.0  |  1.2 MB  |  program, x86_64  |  07bfc6149086f675
+catacomb3d/reflectionhle-sauce.7z > old_installers_templates/mojosetup/base.x86_64/data/x86_64/libspeexdsp.so.1  |  72 KB  |  program, x86_64  |  628f981913e9636e
+catacomb3d/reflectionhle-sauce.7z > old_installers_templates/mojosetup/base.x86_64/guis/libmojosetupgui_gtkplus2.so  |  37 KB  |  program, x86_64  |  c646cae641b02b17
+catacomb3d/reflectionhle-sauce.7z > old_installers_templates/mojosetup/base.x86_64/meta/xdg-utils/xdg-desktop-menu  |  38 KB  |  script  |  003f3374a1779252
+catacomb3d/reflectionhle-sauce.7z > old_installers_templates/mojosetup/base.x86_64/meta/xdg-utils/xdg-open  |  3 KB  |  script  |  4b5eaf6364d03178
+catacomb3d/reflectionhle-sauce.7z > old_installers_templates/mojosetup/mojosetup.i386  |  283 KB  |  program, x86  |  2c4bd1b81da558d2
+catacomb3d/reflectionhle-sauce.7z > old_installers_templates/mojosetup/mojosetup.x86_64  |  263 KB  |  program, x86_64  |  577d96d42df0a2c6
+catacomb3d/reflectionhle-sauce.7z > old_installers_templates/nsis/SDL2.dll  |  1.0 MB  |  Windows program  |  6510202682a42c85
+catacomb3d/reflectionhle-sauce.7z > old_installers_templates/nsis/libspeexdsp-1.dll  |  306 KB  |  Windows program  |  7942a4d922bcd148
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar  |  53 KB  |  archive of 44 files  |  2c23278a62dc9f96
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > META-INF/MANIFEST.MF  |  84 bytes  |  mf  |  c9bfcc97a627c376
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/wrapper/WrapperExecutor.class  |  5 KB  |  class  |  d2806b6c4de54785
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/wrapper/IDownload.class  |  219 bytes  |  class  |  a461aa98c350da2f
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/wrapper/PathAssembler.class  |  4 KB  |  class  |  65c2f48e9d41f72f
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/wrapper/ExclusiveFileAccessManager.class  |  3 KB  |  class  |  03d5b45b423b30ba
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/wrapper/PathAssembler$LocalDistribution.class  |  854 bytes  |  class  |  d0f6c31a5f50a1e3
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/wrapper/Download$ProxyAuthenticator.class  |  1 KB  |  class  |  7c993a6f8b8ed709
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/wrapper/SystemPropertiesHandler.class  |  2 KB  |  class  |  ad0bfddd3af5e270
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/wrapper/Install$1.class  |  4 KB  |  class  |  497136ea06ff1800
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/wrapper/BootstrapMainStarter.class  |  2 KB  |  class  |  3b0dc4c9646ab62e
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/wrapper/Download$1.class  |  213 bytes  |  class  |  5fda36f83fd04e22
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/wrapper/Logger.class  |  1 KB  |  class  |  96fe4189ddd43070
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/wrapper/Download.class  |  6 KB  |  class  |  6d3dedb330c7da40
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/wrapper/Install.class  |  10 KB  |  class  |  2a91708757911d6e
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/wrapper/GradleWrapperMain.class  |  6 KB  |  class  |  cb36cac40888a4d1
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/wrapper/GradleUserHomeLookup.class  |  1 KB  |  class  |  c1cc29db97647090
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/wrapper/WrapperConfiguration.class  |  2 KB  |  class  |  b7dd0ca018663692
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > gradle-wrapper-classpath.properties  |  28 bytes  |  properties  |  4e4e68bf24fc7a47
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/cli/CommandLineParser$OptionString.class  |  1 KB  |  class  |  bf4912d54e71b9d2
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/cli/CommandLineParser$AfterOptions.class  |  2 KB  |  class  |  585a8246799ef34c
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/cli/CommandLineOption.class  |  3 KB  |  class  |  a8e26ffebc89d7cb
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/cli/CommandLineParser$CaseInsensitiveStringComparator.class  |  1 KB  |  class  |  cbfe7c9a8ca6d8d7
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/cli/CommandLineParser$1.class  |  232 bytes  |  class  |  2416bad28107e270
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/cli/CommandLineParser$OptionParserState.class  |  934 bytes  |  class  |  942d5a316e21ce95
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/cli/ProjectPropertiesCommandLineConverter.class  |  779 bytes  |  class  |  be2dada36bb29fa3
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/cli/CommandLineConverter.class  |  615 bytes  |  class  |  d54491d356fee7f4
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/cli/AbstractPropertiesCommandLineConverter.class  |  3 KB  |  class  |  e40096b1e3447df2
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/cli/CommandLineParser$UnknownOptionParserState.class  |  2 KB  |  class  |  bb192f14624a85a4
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/cli/CommandLineParser.class  |  11 KB  |  class  |  980a8e15b498ee88
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/cli/CommandLineParser$KnownOptionParserState.class  |  5 KB  |  class  |  3cef54fb0c97d156
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/cli/SystemPropertiesCommandLineConverter.class  |  764 bytes  |  class  |  0f4f451e8ef68bae
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/cli/CommandLineParser$AfterFirstSubCommand.class  |  2 KB  |  class  |  999ce6e889c37058
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/cli/ParsedCommandLineOption.class  |  1 KB  |  class  |  a153cc4bceb8e767
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/cli/ParsedCommandLine.class  |  4 KB  |  class  |  702557c51389ea2c
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/cli/CommandLineParser$MissingOptionArgState.class  |  2 KB  |  class  |  2a5720c409daf728
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/cli/CommandLineParser$BeforeFirstSubCommand.class  |  3 KB  |  class  |  9959ec8f58148535
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/cli/CommandLineParser$ParserState.class  |  1 KB  |  class  |  9888508c33798746
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/cli/CommandLineParser$OptionStringComparator.class  |  1 KB  |  class  |  540356bfab5f117f
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/cli/CommandLineParser$OptionAwareParserState.class  |  2 KB  |  class  |  29bd7dcfb9d777de
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/cli/CommandLineArgumentException.class  |  587 bytes  |  class  |  46ee4f2fb49d6261
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/cli/CommandLineParser$OptionComparator.class  |  2 KB  |  class  |  0ed194a1e5873d6e
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > org/gradle/cli/AbstractCommandLineConverter.class  |  1 KB  |  class  |  c723e119be0294d7
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > gradle-cli-classpath.properties  |  18 bytes  |  properties  |  c1072b8e9712f73d
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradle/wrapper/gradle-wrapper.jar > build-receipt.properties  |  22 bytes  |  properties  |  08e36ce7040a6113
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradlew  |  5 KB  |  script  |  ec56c02543666d92
+catacomb3d/reflectionhle-sauce.7z > src/android-project/gradlew.bat  |  2 KB  |  script  |  c13c6e91b9a51778
+catacomb3d/reflectionhle-sauce.7z > type_swap.sh  |  2 KB  |  script  |  4b8d9217698d160c
+catacomb3d/reflectionhle-sauce.7z > type_swap_auto.sh  |  2 KB  |  script  |  42347f120292f8ff
+catacomb3d/reflectionhle.aarch64  |  8.9 MB  |  program, aarch64  |  8cd50f8ca65daebc
+catacomb3d/reflectionhle.x86_64  |  7.4 MB  |  program, x86_64  |  8a293c94fbbb1d74

@@ -1,0 +1,29 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+scavenger/data/badguy.lbm  |  38 KB  |  lbm  |  28eb48488ae43595
+scavenger/data/brownblue.lbm  |  37 KB  |  lbm  |  f352035d52aef463
+scavenger/data/death.wav  |  20 KB  |  wav  |  056dc2e467ba7923
+scavenger/data/devil.xpm  |  1 KB  |  xpm  |  dac228c787bb5d0b
+scavenger/data/dig.wav  |  9 KB  |  wav  |  64ba067d8ac1f6e7
+scavenger/data/fall.wav  |  20 KB  |  wav  |  5455313b9fb0f8ed
+scavenger/data/highstreet.lbm  |  43 KB  |  lbm  |  17844cd61d81c335
+scavenger/data/leprechaun.lbm  |  40 KB  |  lbm  |  1a2de0200d8d1751
+scavenger/data/levels.scl  |  38 KB  |  scl  |  a6b7f6d71824164a
+scavenger/data/masters.scl  |  101 KB  |  scl  |  1e2e350693b5a3b9
+scavenger/data/microman.lbm  |  31 KB  |  lbm  |  ea5ffc9e157cd43d
+scavenger/data/microman.xpm  |  957 bytes  |  xpm  |  623497bb86f94df7
+scavenger/data/pop.wav  |  7 KB  |  wav  |  d86a28bc0bcc0824
+scavenger/data/redbrick.lbm  |  37 KB  |  lbm  |  e4f5202ab9cb758a
+scavenger/data/reddevil.lbm  |  53 KB  |  lbm  |  4d6b7792ef7aeee6
+scavenger/data/regularguy.lbm  |  35 KB  |  lbm  |  5fca4fd9848ff342
+scavenger/data/scav.bmp  |  3 KB  |  bmp  |  edbc7d908b70e834
+scavenger/data/scav.png  |  274 bytes  |  png  |  805d9daa93fbfb66
+scavenger/data/scav.xpm  |  1 KB  |  xpm  |  74ff4163aafcda7c
+scavenger/data/shamrock.lbm  |  36 KB  |  lbm  |  4906b3f1c8ab300e
+scavenger/data/shamrock.xpm  |  996 bytes  |  xpm  |  e9e9a05c1e1bf761
+scavenger/data/spiral.lbm  |  32 KB  |  lbm  |  5a4da0f4a89b8050
+scavenger/data/spiralthing.lbm  |  32 KB  |  lbm  |  5a4da0f4a89b8050
+scavenger/data/victory.wav  |  11 KB  |  wav  |  45001b083e507fa0
+scavenger/libs.aarch64/libSDL-1.2.so.0  |  214 KB  |  program, aarch64  |  30c7029072cfbb3b
+scavenger/libs.x86_64/libSDL-1.2.so.0  |  166 KB  |  program, x86_64  |  b82090085ba665c8
+scavenger/sdlscav.aarch64  |  188 KB  |  program, aarch64  |  7d6ffa1a68d3c60d
+scavenger/sdlscav.x86_64  |  188 KB  |  program, x86_64  |  c345fbfeaa9dd60c

@@ -1,0 +1,17 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+berusky2/berusky2.aarch64  |  1.5 MB  |  program, aarch64  |  6bf2706f8ee2bd18
+berusky2/gamedata.tar.gz.part00  |  190.0 MB  |  archive, NOT LOOKED INTO: Error -3 while decompressing data: too many length or distance symbols  |  5103eeac752d6153
+berusky2/gamedata.tar.gz.part01  |  190.0 MB  |  part01  |  2b371e2039353fab
+berusky2/gamedata.tar.gz.part02  |  190.0 MB  |  part02  |  703d722315b72c8b
+berusky2/gamedata.tar.gz.part03  |  190.0 MB  |  part03  |  3ae6c5ffb09a611c
+berusky2/gamedata.tar.gz.part04  |  190.0 MB  |  part04  |  662d6ceddf4d6c9c
+berusky2/gamedata.tar.gz.part05  |  77.0 MB  |  part05  |  8b4aa693015cdf75
+berusky2/gl4es.aarch64/libEGL.so.1  |  74 KB  |  program, aarch64  |  1d6da0e4ac3749cd
+berusky2/gl4es.aarch64/libGL.so.1  |  5.4 MB  |  program, aarch64  |  7918673be38d48f0
+berusky2/libs.aarch64/libSDL-1.2.so.0  |  199 KB  |  program, aarch64  |  9b90481792f71d30
+berusky2/libs.aarch64/libSDL_image-1.2.so.0  |  26 KB  |  program, aarch64  |  b17d2c85328842ad
+berusky2/libs.aarch64/libalut.so.0  |  30 KB  |  program, aarch64  |  5bc879b47d93c60e
+berusky2/libs.aarch64/libogg.so.0  |  30 KB  |  program, aarch64  |  9fd67c9e20376f87
+berusky2/libs.aarch64/libomni_osk.so  |  908 KB  |  program, aarch64  |  e09b59aad4403939
+berusky2/libs.aarch64/libvorbis.so.0  |  162 KB  |  program, aarch64  |  30b2626064d1c8ad
+berusky2/libs.aarch64/libvorbisfile.so.3  |  34 KB  |  program, aarch64  |  308608cfc71dee5b

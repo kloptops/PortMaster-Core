@@ -1,0 +1,24 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+gungungun/game.port  |  5.0 MB  |  archive of 6 files  |  03fc31b25b32cd3d
+gungungun/game.port > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  d0248aaa1770b02b
+gungungun/game.port > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  2d1624d1e9f363ba
+gungungun/game.port > lib/arm64-v8a/libyoyo.so  |  6.3 MB  |  program, aarch64  |  665890812a4963e7
+gungungun/game.port > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  42f25893644c27da
+gungungun/game.port > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  a601533605075c6e
+gungungun/game.port > lib/armeabi-v7a/libyoyo.so  |  5.6 MB  |  program, armhf  |  906ce452e577bde9
+gungungun/gmloadernext.aarch64  |  875 KB  |  program, aarch64  |  70ab3acb64bdd7df
+gungungun/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+gungungun/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+gungungun/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+gungungun/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+gungungun/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+gungungun/lib/libzip.so.5  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+gungungun/splash.png  |  66 KB  |  png  |  6f34a41b5799c42b
+gungungun/tools/libs/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+gungungun/tools/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+gungungun/tools/libs/libvorbis.so.0  |  162 KB  |  program, aarch64  |  9fa2ef36b894c4fc
+gungungun/tools/libs/libvorbisenc.so.2  |  638 KB  |  program, aarch64  |  d0584b63037a885a
+gungungun/tools/oggdec  |  18 KB  |  program, aarch64  |  ede5c9be81eef6c6
+gungungun/tools/oggenc  |  72 KB  |  program, aarch64  |  77451fde8dd8f7b3
+gungungun/tools/patch/gungungun.xdelta  |  14.9 MB  |  xdelta  |  a950408af33fd599
+gungungun/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

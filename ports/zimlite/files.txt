@@ -1,0 +1,2 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+zimlite/zimlite  |  20.5 MB  |  program, aarch64  |  d913bac2b47fda1e

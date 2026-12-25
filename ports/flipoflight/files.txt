@@ -1,0 +1,13 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+flipoflight/game.port  |  3.5 MB  |  archive of 2 files  |  3bd2b1ec762c7dfb
+flipoflight/game.port > lib/arm64-v8a/libc++_shared.so  |  1003 KB  |  program, aarch64  |  dfdbbc6d633d7d77
+flipoflight/game.port > lib/arm64-v8a/libyoyo.so  |  8.7 MB  |  program, aarch64  |  46c42206c42fe490
+flipoflight/gmloadernext.aarch64  |  930 KB  |  program, aarch64  |  5ccdd662626f4fab
+flipoflight/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+flipoflight/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+flipoflight/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+flipoflight/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+flipoflight/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+flipoflight/lib/libzip.so.4  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+flipoflight/tools/flipoflightitch.xdelta  |  49 KB  |  xdelta  |  64fc19c1b7b4bc15
+flipoflight/tools/flipoflightsteam.xdelta  |  56 KB  |  xdelta  |  50d841c598e18eb9

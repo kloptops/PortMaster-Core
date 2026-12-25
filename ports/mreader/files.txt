@@ -1,0 +1,59 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+mreader/Books/the-wonderful-wizard-of-oz.epub  |  343 KB  |  archive of 37 files  |  52574188641174d2
+mreader/Books/the-wonderful-wizard-of-oz.epub > mimetype  |  20 bytes  |  data  |  e468e350d1143eb6
+mreader/Books/the-wonderful-wizard-of-oz.epub > META-INF/container.xml  |  252 bytes  |  xml  |  623bec1644397fb6
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/5338681150557621383_cover.jpg  |  226 KB  |  jpg  |  d862f07235738b1e
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/pgepub.css  |  892 bytes  |  css  |  b9ec4ee5bbb64739
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/0.css  |  1 KB  |  css  |  39fa0684a45aaca2
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/1.css  |  1 KB  |  css  |  960fe919e5ea38b3
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/3901612633289235215_55-h-0.htm.xhtml  |  5 KB  |  xhtml  |  af83b3cd2c57a1c7
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/3901612633289235215_55-h-1.htm.xhtml  |  2 KB  |  xhtml  |  5f7b40f870fbfd52
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/3901612633289235215_55-h-2.htm.xhtml  |  7 KB  |  xhtml  |  062d1b6b66a71710
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/3901612633289235215_55-h-3.htm.xhtml  |  12 KB  |  xhtml  |  efc5d4c291593175
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/3901612633289235215_55-h-4.htm.xhtml  |  11 KB  |  xhtml  |  f2bd38642d201b2c
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/3901612633289235215_55-h-5.htm.xhtml  |  9 KB  |  xhtml  |  0cf872fce95f89e4
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/3901612633289235215_55-h-6.htm.xhtml  |  11 KB  |  xhtml  |  433be83d2446bd7d
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/3901612633289235215_55-h-7.htm.xhtml  |  9 KB  |  xhtml  |  9678f34451d7f2fc
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/3901612633289235215_55-h-8.htm.xhtml  |  10 KB  |  xhtml  |  62d7f634411eb3d1
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/3901612633289235215_55-h-9.htm.xhtml  |  11 KB  |  xhtml  |  5c81e5a0b8f9a686
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/3901612633289235215_55-h-10.htm.xhtml  |  8 KB  |  xhtml  |  a7251af681e502ac
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/3901612633289235215_55-h-11.htm.xhtml  |  11 KB  |  xhtml  |  840e93f9ab7ee804
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/3901612633289235215_55-h-12.htm.xhtml  |  20 KB  |  xhtml  |  f898d8834a3048b8
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/3901612633289235215_55-h-13.htm.xhtml  |  20 KB  |  xhtml  |  2d29468b193b9ced
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/3901612633289235215_55-h-14.htm.xhtml  |  7 KB  |  xhtml  |  f0a195579d9c38c0
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/3901612633289235215_55-h-15.htm.xhtml  |  11 KB  |  xhtml  |  9c3afaffccc1fdde
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/3901612633289235215_55-h-16.htm.xhtml  |  16 KB  |  xhtml  |  2be37ae0384abefd
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/3901612633289235215_55-h-17.htm.xhtml  |  6 KB  |  xhtml  |  8b716a563a3110c4
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/3901612633289235215_55-h-18.htm.xhtml  |  7 KB  |  xhtml  |  d5f11916ffd20312
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/3901612633289235215_55-h-19.htm.xhtml  |  7 KB  |  xhtml  |  436fb69eb51fa4ee
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/3901612633289235215_55-h-20.htm.xhtml  |  6 KB  |  xhtml  |  b09d88ba3fd177af
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/3901612633289235215_55-h-21.htm.xhtml  |  9 KB  |  xhtml  |  12c17394a1a9b9bb
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/3901612633289235215_55-h-22.htm.xhtml  |  6 KB  |  xhtml  |  1658388288033526
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/3901612633289235215_55-h-23.htm.xhtml  |  6 KB  |  xhtml  |  4e00599795560615
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/3901612633289235215_55-h-24.htm.xhtml  |  8 KB  |  xhtml  |  fbdd6f45e56417b3
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/3901612633289235215_55-h-25.htm.xhtml  |  1 KB  |  xhtml  |  6b5631969c58bf28
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/3901612633289235215_55-h-26.htm.xhtml  |  20 KB  |  xhtml  |  161b764852bdac07
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/toc.xhtml  |  5 KB  |  xhtml  |  b3feb9582855e689
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/toc.ncx  |  7 KB  |  ncx  |  9baa4043b8d22f79
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/wrap0000.xhtml  |  543 bytes  |  xhtml  |  ad0c58633a08afbe
+mreader/Books/the-wonderful-wizard-of-oz.epub > OEBPS/content.opf  |  7 KB  |  opf  |  27d0560650d1fb7c
+mreader/libs/libSDL-1.2.so.0  |  278 KB  |  program, aarch64  |  12a21cb75bf46000
+mreader/libs/libSDL_image-1.2.so.0  |  58 KB  |  program, aarch64  |  6544d8dec161308a
+mreader/libs/libSDL_ttf-2.0.so.0  |  26 KB  |  program, aarch64  |  3ffc118417f42cb7
+mreader/libs/libcrypto.so.1.1  |  2.5 MB  |  program, aarch64  |  757be1f5b2f59ee2
+mreader/libs/libdeflate.so.0  |  78 KB  |  program, aarch64  |  e7077f3f5e2ea184
+mreader/libs/libjbig.so.0  |  53 KB  |  program, aarch64  |  9afaf6ad0b46a0b5
+mreader/libs/libjpeg.so.62  |  255 KB  |  program, aarch64  |  5e14f0912289555d
+mreader/libs/liblzma.so.5  |  142 KB  |  program, aarch64  |  39295b2a71893ae0
+mreader/libs/libtiff.so.5  |  486 KB  |  program, aarch64  |  d1c4ac58d996f6db
+mreader/libs/libwebp.so.6  |  318 KB  |  program, aarch64  |  700338d5189a1962
+mreader/libs/libzip.so.5  |  99 KB  |  program, aarch64  |  5f10f33e2bfb2e4c
+mreader/mreader.gif  |  468 KB  |  gif  |  9a1d854c71018705
+mreader/reader  |  790 KB  |  program, aarch64  |  c0f070f7a40ad610
+mreader/reader.bu  |  790 KB  |  program, aarch64  |  0368569b16b0f326
+mreader/resources/fonts/DejaVuSans.ttf  |  739 KB  |  ttf  |  690243adfefe0ce1
+mreader/resources/fonts/DejaVuSansMono.ttf  |  333 KB  |  ttf  |  39c29931201f08dd
+mreader/resources/fonts/DejaVuSerif.ttf  |  371 KB  |  ttf  |  3731a19f2b50d86d
+mreader/resources/fonts/Merriweather-Bold.ttf  |  139 KB  |  ttf  |  1c043c7e4e31bef1
+mreader/resources/fonts/Merriweather-Light.ttf  |  145 KB  |  ttf  |  7aaf7a3a48076702
+mreader/resources/fonts/Merriweather-Regular.ttf  |  146 KB  |  ttf  |  06a2eb39176db59b

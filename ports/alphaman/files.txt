@@ -1,0 +1,4 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+alphaman/conf/godot/app_userdata/Alphaman/logs/godot.log  |  142 bytes  |  log  |  d5b6d8f2f494d2c4
+alphaman/gamedata/put 'Alphaman.pck' here  |  0 bytes  |  pck' here  |  e3b0c44298fc1c14
+alphaman/licenses/CoolestDevEver.png  |  310 KB  |  png  |  4622274bd02f29e4

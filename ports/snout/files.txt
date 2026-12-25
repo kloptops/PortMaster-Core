@@ -1,0 +1,17 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+snout/game.port  |  25.8 MB  |  archive of 11 files  |  a7113204a04d4a54
+snout/game.port > assets/audiogroup1.dat  |  181 KB  |  dat  |  aec0114cb16104a8
+snout/game.port > assets/audiogroup2.dat  |  29.8 MB  |  dat  |  cdc6ac7c3e6068f2
+snout/game.port > assets/game.droid  |  782 KB  |  droid  |  b4352b581146fc88
+snout/game.port > assets/options.ini  |  189 bytes  |  ini  |  8f84d60d72ee9654
+snout/game.port > assets/save.ini  |  1 KB  |  ini  |  e642fb26c93ff6b8
+snout/game.port > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  3508fdf5ee5a9b1e
+snout/game.port > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  ed4b8c8f8e07a9e8
+snout/game.port > lib/arm64-v8a/libyoyo.so  |  6.4 MB  |  program, aarch64  |  371d54e3965f9a50
+snout/game.port > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  2e83be42eda730ec
+snout/game.port > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  dba37eaed921f95f
+snout/game.port > lib/armeabi-v7a/libyoyo.so  |  5.7 MB  |  program, armhf  |  1ac19979fa72beed
+snout/gmloadernext.aarch64  |  940 KB  |  program, aarch64  |  11d6ed6a951fe973
+snout/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+snout/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+snout/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de

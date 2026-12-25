@@ -1,0 +1,115 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+skifree/libs.armhf/libLerc.so.4  |  385 KB  |  program, armhf  |  9d7da18d443d4e46
+skifree/libs.armhf/libSDL2_image-2.0.so.0  |  77 KB  |  program, armhf  |  e96e0dde49724b0d
+skifree/libs.armhf/libSDL2_mixer-2.0.so.0  |  130 KB  |  program, armhf  |  c82a8858f9841f8b
+skifree/libs.armhf/libSDL2_ttf-2.0.so.0  |  65 KB  |  program, armhf  |  67bfc2c915fc428b
+skifree/libs.armhf/libX11-xcb.so.1  |  5 KB  |  program, armhf  |  e708bc5073ec1bfc
+skifree/libs.armhf/libX11.so.6  |  923 KB  |  program, armhf  |  21f6bce50b2028d4
+skifree/libs.armhf/libXau.so.6  |  9 KB  |  program, armhf  |  18f7d5355b078c12
+skifree/libs.armhf/libXdmcp.so.6  |  13 KB  |  program, armhf  |  f810c74d45b6bc4a
+skifree/libs.armhf/libasound.so.2  |  706 KB  |  program, armhf  |  3ca988276fe69cf5
+skifree/libs.armhf/libasyncns.so.0  |  65 KB  |  program, armhf  |  08e4b5c5a7cc5925
+skifree/libs.armhf/libbrotlicommon.so.1  |  129 KB  |  program, armhf  |  8b2a6c16ad2560b8
+skifree/libs.armhf/libbrotlidec.so.1  |  29 KB  |  program, armhf  |  0b5b150452aabbc8
+skifree/libs.armhf/libcap.so.2  |  26 KB  |  program, armhf  |  ee0b400290ac72e5
+skifree/libs.armhf/libdb-5.3.so  |  1.1 MB  |  program, armhf  |  d253069f9e3c8dd0
+skifree/libs.armhf/libdeflate.so.0  |  129 KB  |  program, armhf  |  00843419d45e4dba
+skifree/libs.armhf/libfluidsynth.so.3  |  334 KB  |  program, armhf  |  bc58946773bd20c5
+skifree/libs.armhf/libfreetype.so.6  |  473 KB  |  program, armhf  |  ea08aad64bf9e5a0
+skifree/libs.armhf/libgcrypt.so.20  |  785 KB  |  program, armhf  |  1cd40dee125d41d6
+skifree/libs.armhf/libglib-2.0.so.0  |  922 KB  |  program, armhf  |  bb9f988f6aaeebb7
+skifree/libs.armhf/libgobject-2.0.so.0  |  246 KB  |  program, armhf  |  bb7f5e67680479aa
+skifree/libs.armhf/libgpg-error.so.0  |  129 KB  |  program, armhf  |  6c92cf1193eff88d
+skifree/libs.armhf/libinstpatch-1.0.so.2  |  474 KB  |  program, armhf  |  02dd33e0948dc78e
+skifree/libs.armhf/libjack.so.0  |  66 KB  |  program, armhf  |  d3ffd9cdc9b2005e
+skifree/libs.armhf/libjbig.so.0  |  76 KB  |  program, armhf  |  b6b3ea3fd1b356eb
+skifree/libs.armhf/libjpeg.so.62  |  201 KB  |  program, armhf  |  dff81349a4e88137
+skifree/libs.armhf/liblz4.so.1  |  130 KB  |  program, armhf  |  b35f9428d6e8604b
+skifree/libs.armhf/liblzma.so.5  |  121 KB  |  program, armhf  |  653bad932b87109f
+skifree/libs.armhf/libmodplug.so.1  |  217 KB  |  program, armhf  |  783f995c2d9923cf
+skifree/libs.armhf/libmpg123.so.0  |  247 KB  |  program, armhf  |  c6e955b2f088c176
+skifree/libs.armhf/libogg.so.0  |  65 KB  |  program, armhf  |  0c7953b97f93225f
+skifree/libs.armhf/libopus.so.0  |  258 KB  |  program, armhf  |  2e2042354cf00f21
+skifree/libs.armhf/libpcre2-8.so.0  |  450 KB  |  program, armhf  |  89e68bd667f36719
+skifree/libs.armhf/libpng16.so.16  |  193 KB  |  program, armhf  |  57b2e78ad5a4b593
+skifree/libs.armhf/libpulse-simple.so.0  |  65 KB  |  program, armhf  |  f12668a7b8298a19
+skifree/libs.armhf/libpulse.so.0  |  258 KB  |  program, armhf  |  086e1d269de75bfa
+skifree/libs.armhf/libpulsecommon-16.1.so  |  386 KB  |  program, armhf  |  dd40fdccb18c9782
+skifree/libs.armhf/libreadline.so.8  |  207 KB  |  program, armhf  |  b2b27e3f1d17e082
+skifree/libs.armhf/libsndfile.so.1  |  387 KB  |  program, armhf  |  312bdf71018ff98c
+skifree/libs.armhf/libsystemd.so.0  |  548 KB  |  program, armhf  |  675abfa3cf2208b7
+skifree/libs.armhf/libtiff.so.6  |  401 KB  |  program, armhf  |  bfb30aac7ed745a1
+skifree/libs.armhf/libtinfo.so.6  |  126 KB  |  program, armhf  |  10fa63e377193a20
+skifree/libs.armhf/libvorbis.so.0  |  129 KB  |  program, armhf  |  58f2570bf0fe3c5b
+skifree/libs.armhf/libvorbisenc.so.2  |  517 KB  |  program, armhf  |  4d7eb69f6a6b8aae
+skifree/libs.armhf/libvorbisfile.so.3  |  25 KB  |  program, armhf  |  0c6fbcc7dd660b98
+skifree/libs.armhf/libwebp.so.7  |  246 KB  |  program, armhf  |  71d7dabfe2a45097
+skifree/libs.armhf/libxcb.so.1  |  130 KB  |  program, armhf  |  657b4ec70e085a32
+skifree/libs.armhf/libz.so.1  |  130 KB  |  program, armhf  |  3d2a253e968b09d5
+skifree/libs.armhf/libzstd.so.1  |  457 KB  |  program, armhf  |  45aa63fa9f653a34
+skifree/resources/buzz.wav  |  136 KB  |  wav  |  42684e1e10dd1f88
+skifree/resources/cursor.png  |  1 KB  |  png  |  9ec0093703d2d835
+skifree/resources/ding.wav  |  96 KB  |  wav  |  48f6b7bcb669c32d
+skifree/resources/gobble.wav  |  20 KB  |  wav  |  cc2cc34cff42dcda
+skifree/resources/grind.wav  |  75 KB  |  wav  |  5404bbef7fdc2776
+skifree/resources/jump.wav  |  138 KB  |  wav  |  75e46746135afe4a
+skifree/resources/land.wav  |  60 KB  |  wav  |  5e2ebef16f4d60e2
+skifree/resources/ooh.wav  |  135 KB  |  wav  |  75433b26acac1dd3
+skifree/resources/ouch.wav  |  6 KB  |  wav  |  12b92755318fe6f5
+skifree/resources/piddle.wav  |  17 KB  |  wav  |  0195f1df370e86b0
+skifree/resources/snowboard.wav  |  437 KB  |  wav  |  228474bc7849ff5c
+skifree/resources/step.wav  |  98 KB  |  wav  |  0284bea5fcf66f42
+skifree/resources/vgaoem.fon  |  5 KB  |  Windows program  |  011326f65e151d83
+skifree/resources/whoosh.wav  |  271 KB  |  wav  |  1f3c2a9e72adfc28
+skifree/resources/woof.wav  |  4 KB  |  wav  |  549aa0411aa5a56c
+skifree/skifree_sdl.aarch64  |  160 KB  |  program, aarch64  |  bcd8cf1e84ea5baa
+skifree/skifree_sdl.armhf  |  126 KB  |  program, armhf  |  c75c60d678b29bd9
+skifree/skifree_sdl.x86_64  |  166 KB  |  program, x86_64  |  916272fd41c673bc
+skifree/skifree_sdl_sauce.7z  |  1.0 MB  |  archive of 47 files  |  c9fd6d056bf44d50
+skifree/skifree_sdl_sauce.7z > .clang-format  |  3 KB  |  data  |  fff1501bab8068c7
+skifree/skifree_sdl_sauce.7z > .gitignore  |  139 bytes  |  data  |  fc9c9f068787dc42
+skifree/skifree_sdl_sauce.7z > CMakeLists.txt  |  3 KB  |  txt  |  e08492e17fd4eb3f
+skifree/skifree_sdl_sauce.7z > README.md  |  2 KB  |  md  |  64616407ae089a43
+skifree/skifree_sdl_sauce.7z > asm/addresses.txt  |  16 KB  |  txt  |  14ed9a0e89a955be
+skifree/skifree_sdl_sauce.7z > asm/c_funcs.inc  |  2 KB  |  inc  |  ef32bc6567fa7458
+skifree/skifree_sdl_sauce.7z > asm/converted.txt  |  2 KB  |  txt  |  d0710eca8cb7c497
+skifree/skifree_sdl_sauce.7z > asm/data.asm  |  16 KB  |  asm  |  b229f29a92f9c953
+skifree/skifree_sdl_sauce.7z > asm/data_extern.inc  |  10 KB  |  inc  |  8c3864d8ebf8cd2d
+skifree/skifree_sdl_sauce.7z > asm/rdata.asm  |  29 KB  |  asm  |  42589f417b978556
+skifree/skifree_sdl_sauce.7z > asm/semblance.asm  |  272 KB  |  asm  |  cdee5aceff780687
+skifree/skifree_sdl_sauce.7z > asm/structs.inc  |  2 KB  |  inc  |  e7821d0784a46e60
+skifree/skifree_sdl_sauce.7z > build/resources/buzz.wav  |  136 KB  |  wav  |  42684e1e10dd1f88
+skifree/skifree_sdl_sauce.7z > build/resources/ding.wav  |  96 KB  |  wav  |  48f6b7bcb669c32d
+skifree/skifree_sdl_sauce.7z > build/resources/gobble.wav  |  20 KB  |  wav  |  cc2cc34cff42dcda
+skifree/skifree_sdl_sauce.7z > build/resources/grind.wav  |  75 KB  |  wav  |  5404bbef7fdc2776
+skifree/skifree_sdl_sauce.7z > build/resources/jump.wav  |  138 KB  |  wav  |  75e46746135afe4a
+skifree/skifree_sdl_sauce.7z > build/resources/land.wav  |  60 KB  |  wav  |  5e2ebef16f4d60e2
+skifree/skifree_sdl_sauce.7z > build/resources/ooh.wav  |  135 KB  |  wav  |  75433b26acac1dd3
+skifree/skifree_sdl_sauce.7z > build/resources/ouch.wav  |  6 KB  |  wav  |  12b92755318fe6f5
+skifree/skifree_sdl_sauce.7z > build/resources/piddle.wav  |  17 KB  |  wav  |  0195f1df370e86b0
+skifree/skifree_sdl_sauce.7z > build/resources/snowboard.wav  |  437 KB  |  wav  |  228474bc7849ff5c
+skifree/skifree_sdl_sauce.7z > build/resources/step.wav  |  98 KB  |  wav  |  0284bea5fcf66f42
+skifree/skifree_sdl_sauce.7z > build/resources/whoosh.wav  |  271 KB  |  wav  |  1f3c2a9e72adfc28
+skifree/skifree_sdl_sauce.7z > build/resources/woof.wav  |  4 KB  |  wav  |  549aa0411aa5a56c
+skifree/skifree_sdl_sauce.7z > build.sh  |  207 bytes  |  script  |  73ece31fda87d5fb
+skifree/skifree_sdl_sauce.7z > cmake/EmbedResources.cmake  |  3 KB  |  cmake  |  7284c09f262eb974
+skifree/skifree_sdl_sauce.7z > cmake/FindSDL2_image.cmake  |  6 KB  |  cmake  |  12a259f987cb2583
+skifree/skifree_sdl_sauce.7z > cmake/FindSDL2_mixer.cmake  |  6 KB  |  cmake  |  f217b04a310361b0
+skifree/skifree_sdl_sauce.7z > cmake/FindSDL2_ttf.cmake  |  6 KB  |  cmake  |  5fb6b860fc3e6fee
+skifree/skifree_sdl_sauce.7z > compare_C_to_ASM/.gitignore  |  6 bytes  |  data  |  62b838dd6b1dacee
+skifree/skifree_sdl_sauce.7z > compare_C_to_ASM/asm.asm  |  958 bytes  |  asm  |  66028bd5b29aa4cc
+skifree/skifree_sdl_sauce.7z > compare_C_to_ASM/asm.inc  |  806 bytes  |  inc  |  250b23d2d5c21854
+skifree/skifree_sdl_sauce.7z > compare_C_to_ASM/c.c  |  5 KB  |  c  |  b377e931e1f87c17
+skifree/skifree_sdl_sauce.7z > compare_C_to_ASM/comp.bat  |  102 bytes  |  script  |  dcc8fd7207a40dbb
+skifree/skifree_sdl_sauce.7z > compare_C_to_ASM/diff.sh  |  459 bytes  |  script  |  f05daac7e872755a
+skifree/skifree_sdl_sauce.7z > images/skifree.png  |  5 KB  |  png  |  0ca5ab159e03914c
+skifree/skifree_sdl_sauce.7z > resources/cursor.png  |  1 KB  |  png  |  9ec0093703d2d835
+skifree/skifree_sdl_sauce.7z > resources/vgaoem.fon  |  5 KB  |  Windows program  |  011326f65e151d83
+skifree/skifree_sdl_sauce.7z > src/consts.h  |  1 KB  |  h  |  15e8680ffb39437f
+skifree/skifree_sdl_sauce.7z > src/data.h  |  13 KB  |  h  |  d392929d6cef09c1
+skifree/skifree_sdl_sauce.7z > src/resource.h  |  1 KB  |  h  |  4491d75ea5b5c933
+skifree/skifree_sdl_sauce.7z > src/skifree_decomp.c  |  128 KB  |  c  |  f71f9fa607722e34
+skifree/skifree_sdl_sauce.7z > src/skifree_decomp.h  |  4 KB  |  h  |  314ba27d79568a10
+skifree/skifree_sdl_sauce.7z > src/types.h  |  3 KB  |  h  |  5a2a007a521caf50
+skifree/skifree_sdl_sauce.7z > tools/make-osx-icns.sh  |  728 bytes  |  script  |  8defa07e7e3f6805
+skifree/skifree_sdl_sauce.7z > tools/ski32.icns  |  258 KB  |  icns  |  3bbb5261aefaaa40

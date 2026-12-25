@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+brainvore/gamedata/TheBrainvore.pck  |  45.1 MB  |  pck  |  fe6d7e193bfaffc4
+brainvore/license/LICENSE.THEBRAINVORE.png  |  79 KB  |  png  |  8c743c534f1facc0

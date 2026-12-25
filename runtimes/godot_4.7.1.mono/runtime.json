@@ -1,0 +1,8 @@
+{
+  "name": "Godot 4.7.1 Mono",
+  "default": "aarch64",
+  "arch": [
+    "aarch64",
+    "x86_64"
+  ]
+}

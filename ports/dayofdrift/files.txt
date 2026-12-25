@@ -1,0 +1,9 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+dayofdrift/dayofdrift.port  |  13.6 MB  |  archive of 1 file  |  fe23da8ea69ea578
+dayofdrift/dayofdrift.port > lib/arm64-v8a/libyoyo.so  |  13.6 MB  |  program, aarch64  |  d1ff73752aa82cbf
+dayofdrift/gmloadernext.aarch64  |  940 KB  |  program, aarch64  |  11d6ed6a951fe973
+dayofdrift/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+dayofdrift/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+dayofdrift/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+dayofdrift/tools/patch.xdelta  |  117 KB  |  xdelta  |  e150e18a138e17d6
+dayofdrift/tools/patchhe.xdelta  |  96 KB  |  xdelta  |  19a67be4c0c26836

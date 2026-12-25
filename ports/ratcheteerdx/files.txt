@@ -1,0 +1,4 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+ratcheteerdx/bin/machismo  |  340 KB  |  program, aarch64  |  4abd5afcd2cf643a
+ratcheteerdx/box64/box64  |  16.2 MB  |  program, aarch64  |  dc52f1c1784a79aa
+ratcheteerdx/libs/libsystem_shim.so  |  36 KB  |  program, aarch64  |  00bf8e114bc9c144

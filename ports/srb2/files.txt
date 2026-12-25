@@ -1,0 +1,412 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+SRB2/README.md  |  205 KB  |  md  |  af0f7afc5d2bab6c
+SRB2/conf/.srb2/gamedata.dat  |  13 KB  |  dat  |  75b73565c91e3ae1
+SRB2/doc/SSN-Todo.xls  |  14 KB  |  xls  |  21c931f444a0eb90
+SRB2/doc/faq.txt  |  11 KB  |  txt  |  8ba7b75d2d74f88f
+SRB2/doc/manual/manual.htm  |  3 KB  |  htm  |  163975abc9f69dc5
+SRB2/doc/specials.html  |  129 KB  |  html  |  78e113e58dfa968e
+SRB2/libs/libgme.so.0  |  282 KB  |  program, aarch64  |  ed4ff2ffd0af06ad
+SRB2/libs/libpng16.so.16  |  206 KB  |  program, aarch64  |  aabc860f6ef05c53
+SRB2/lsdlsrb2  |  5.5 MB  |  program, aarch64  |  765b28c5c6a2071b
+SRB2/models/BOSS/BRAK.md3  |  1.4 MB  |  md3  |  5d070510d03d0bb0
+SRB2/models/BOSS/BRAK.png  |  4 KB  |  png  |  4cabd32eb7834c48
+SRB2/models/BOSS/EGGM.md3  |  242 KB  |  md3  |  f283e6feaf706d60
+SRB2/models/BOSS/EGGM.png  |  28 KB  |  png  |  0ac53fb98a58bdd4
+SRB2/models/BOSS/EGGM_blend.png  |  2 KB  |  png  |  0cc50e1777f0a875
+SRB2/models/BOSS/EGGN.md3  |  511 KB  |  md3  |  34a8962edb56cecd
+SRB2/models/BOSS/EGGN.png  |  29 KB  |  png  |  1e56a177a116e90a
+SRB2/models/BOSS/EGGN_blend.png  |  2 KB  |  png  |  0cc50e1777f0a875
+SRB2/models/BOSS/EGGO.md3  |  650 KB  |  md3  |  6a0bd2ea28892526
+SRB2/models/BOSS/EGGO.png  |  21 KB  |  png  |  3da491f71dcdde36
+SRB2/models/BOSS/EGGO_blend.png  |  2 KB  |  png  |  0cc50e1777f0a875
+SRB2/models/BOSS/EGGP.md3  |  153 KB  |  md3  |  9463a9abfef57257
+SRB2/models/BOSS/EGGP.png  |  28 KB  |  png  |  47b822f5834bfe7a
+SRB2/models/BOSS/EGGP_blend.png  |  2 KB  |  png  |  0cc50e1777f0a875
+SRB2/models/BOSS/EGR1.md3  |  89 KB  |  md3  |  cde64d6526f558b8
+SRB2/models/BOSS/EGR1.png  |  34 KB  |  png  |  c6aaa3c0400e85b5
+SRB2/models/BOSS/EGR1_blend.png  |  6 KB  |  png  |  6442b824becf334d
+SRB2/models/BOSS/METL.md3  |  442 KB  |  md3  |  ed13d636e140786a
+SRB2/models/BOSS/METL.png  |  27 KB  |  png  |  ee4a075d1275f7aa
+SRB2/models/BOSS/METL_blend.png  |  4 KB  |  png  |  0d406b6349712e55
+SRB2/models/BOSS/SEBH.md3  |  22 KB  |  md3  |  52f62370fcddacc7
+SRB2/models/BOSS/SEBH.png  |  21 KB  |  png  |  28b0434d627020a5
+SRB2/models/BOSS/TANK.md3  |  511 KB  |  md3  |  5c4df05496562e7e
+SRB2/models/BOSS/TANK.png  |  29 KB  |  png  |  1e56a177a116e90a
+SRB2/models/ENMY/ARCH.md3  |  21 KB  |  md3  |  6c4c187cbaf0f732
+SRB2/models/ENMY/ARCH.png  |  4 KB  |  png  |  af036f0273e32327
+SRB2/models/ENMY/ARCH_blend.png  |  2 KB  |  png  |  cffce6410ba85975
+SRB2/models/ENMY/BMNE.md3  |  19 KB  |  md3  |  0bb188dd0998f40d
+SRB2/models/ENMY/BMNE.png  |  7 KB  |  png  |  16e0605268f5ca36
+SRB2/models/ENMY/BRKN.md3  |  111 KB  |  md3  |  12dbd2ef0ae32836
+SRB2/models/ENMY/BRKN.png  |  8 KB  |  png  |  be5f6ef146ba5bb8
+SRB2/models/ENMY/BUMB.md3  |  45 KB  |  md3  |  6b75a7d4765e6bb1
+SRB2/models/ENMY/BUMB.png  |  11 KB  |  png  |  a2ba99a25e2ee239
+SRB2/models/ENMY/BUMB_blend.png  |  2 KB  |  png  |  8402d975de0bbacc
+SRB2/models/ENMY/BUZZ.md3  |  14 KB  |  md3  |  8797484ceab55e24
+SRB2/models/ENMY/BUZZ.png  |  4 KB  |  png  |  f03b04aeba3544ac
+SRB2/models/ENMY/BUZZ_blend.png  |  766 bytes  |  png  |  18b6a8f18b3bb8c8
+SRB2/models/ENMY/CACO.md3  |  106 KB  |  md3  |  ec324b5ee4527b64
+SRB2/models/ENMY/CACO.png  |  5 KB  |  png  |  40d359ce067af053
+SRB2/models/ENMY/CANA.md3  |  33 KB  |  md3  |  039761ac6e39518f
+SRB2/models/ENMY/CANA.png  |  4 KB  |  png  |  2605324fa9469fe6
+SRB2/models/ENMY/CANA_blend.png  |  571 bytes  |  png  |  a76c77aca4a03fbd
+SRB2/models/ENMY/CBBS.md3  |  69 KB  |  md3  |  24951e245282ca9e
+SRB2/models/ENMY/CBBS.png  |  26 KB  |  png  |  bc50d8be98e0ae81
+SRB2/models/ENMY/CBFS.md3  |  69 KB  |  md3  |  47bae2bc020f0301
+SRB2/models/ENMY/CBFS.png  |  5 KB  |  png  |  48887b6a423bbb23
+SRB2/models/ENMY/CBFS_blend.png  |  2 KB  |  png  |  74c64d09fc1c0cb7
+SRB2/models/ENMY/CCOM.md3  |  74 KB  |  md3  |  ad8688f1ff120038
+SRB2/models/ENMY/CCOM.png  |  4 KB  |  png  |  32a80dcbe541ff77
+SRB2/models/ENMY/CCOM_blend.png  |  2 KB  |  png  |  5d2ce6c3679aac3d
+SRB2/models/ENMY/CR2B.md3  |  30 KB  |  md3  |  1094fdc7b8bab937
+SRB2/models/ENMY/CR2B.png  |  3 KB  |  png  |  877c245f5c9aecf6
+SRB2/models/ENMY/CR2B_blend.png  |  883 bytes  |  png  |  1d996c587744a8cf
+SRB2/models/ENMY/CRAB.md3  |  44 KB  |  md3  |  6f01d9b21539d37f
+SRB2/models/ENMY/CRAB.png  |  4 KB  |  png  |  a0afb5b9d77ef655
+SRB2/models/ENMY/CRAB_blend.png  |  759 bytes  |  png  |  db6b6071ad06efd9
+SRB2/models/ENMY/CSTA.md3  |  48 KB  |  md3  |  5146d8e446228a05
+SRB2/models/ENMY/CSTA.png  |  26 KB  |  png  |  71cc317f3c22a2e7
+SRB2/models/ENMY/DETN.md3  |  49 KB  |  md3  |  6d5f6a934c057bff
+SRB2/models/ENMY/DETN.png  |  5 KB  |  png  |  6188149479e9e3d8
+SRB2/models/ENMY/DETN_blend.png  |  653 bytes  |  png  |  2e42b2fcb2f658ef
+SRB2/models/ENMY/DRAB.md3  |  99 KB  |  md3  |  8fd1be6635fc064d
+SRB2/models/ENMY/DRAB.png  |  5 KB  |  png  |  5d2a6c8c52883f5f
+SRB2/models/ENMY/DRAB_blend.png  |  587 bytes  |  png  |  08039121990b1932
+SRB2/models/ENMY/ESHI.md3  |  1 KB  |  md3  |  917ecaad61386524
+SRB2/models/ENMY/ESHI.png  |  29 KB  |  png  |  15f25219ecce54e5
+SRB2/models/ENMY/ESHI_blend.png  |  3 KB  |  png  |  62f75bf73b431e80
+SRB2/models/ENMY/FAKE.md3  |  29 KB  |  md3  |  7eb7d2f105007f91
+SRB2/models/ENMY/FAKE.png  |  18 KB  |  png  |  0d0c191f71332736
+SRB2/models/ENMY/FISH.md3  |  4 KB  |  md3  |  b09f3f04bd78fc64
+SRB2/models/ENMY/FISH.png  |  4 KB  |  png  |  4ad8a10b4323f904
+SRB2/models/ENMY/FISH_blend.png  |  1 KB  |  png  |  0df3f26ee81764f5
+SRB2/models/ENMY/GSNH.md3  |  3 KB  |  md3  |  70af2efe180405f7
+SRB2/models/ENMY/GSNH.png  |  6 KB  |  png  |  a0eb34afd889c53b
+SRB2/models/ENMY/GSNL.md3  |  4 KB  |  md3  |  322ceb8228deefea
+SRB2/models/ENMY/GSNL.png  |  6 KB  |  png  |  a0eb34afd889c53b
+SRB2/models/ENMY/GSNP.md3  |  7 KB  |  md3  |  75a88f6c067d0bd1
+SRB2/models/ENMY/GSNP.png  |  6 KB  |  png  |  a0eb34afd889c53b
+SRB2/models/ENMY/GSNP_blend.png  |  653 bytes  |  png  |  d5362dcd56ccc1f0
+SRB2/models/ENMY/HBAT.md3  |  17 KB  |  md3  |  acf50a005215bbba
+SRB2/models/ENMY/HBAT.png  |  3 KB  |  png  |  b030810bc7eae085
+SRB2/models/ENMY/HBAT_blend.png  |  926 bytes  |  png  |  b3da8f0c2f37dd72
+SRB2/models/ENMY/HIVE.md3  |  20 KB  |  md3  |  d0f145443dd6a762
+SRB2/models/ENMY/HIVE.png  |  5 KB  |  png  |  141114cb45079cbd
+SRB2/models/ENMY/HIVE_blend.png  |  549 bytes  |  png  |  00e4cb6f5e822ba6
+SRB2/models/ENMY/JETB.md3  |  16 KB  |  md3  |  0ea6b44f78266789
+SRB2/models/ENMY/JETB.png  |  5 KB  |  png  |  8bd0d7fe1a8fa834
+SRB2/models/ENMY/JETB_blend.png  |  2 KB  |  png  |  d3cc5d9fef08b480
+SRB2/models/ENMY/JETG.md3  |  23 KB  |  md3  |  1a8e45c7fde967d2
+SRB2/models/ENMY/JETG.png  |  5 KB  |  png  |  38cb74530fc6592c
+SRB2/models/ENMY/JETG_blend.png  |  2 KB  |  png  |  d57a883db0d39c2c
+SRB2/models/ENMY/JJAW.md3  |  13 KB  |  md3  |  3d02a8b16ca8958b
+SRB2/models/ENMY/JJAW.png  |  4 KB  |  png  |  3f3523b375783aaa
+SRB2/models/ENMY/JJAW_blend.png  |  935 bytes  |  png  |  e94e6d4381b0b283
+SRB2/models/ENMY/MNUS.md3  |  39 KB  |  md3  |  087e23d56aaa260f
+SRB2/models/ENMY/MNUS.png  |  9 KB  |  png  |  52b71feaa7b2c588
+SRB2/models/ENMY/MNUS_blend.png  |  1 KB  |  png  |  8b62eddbbe2c7e2d
+SRB2/models/ENMY/PENG.md3  |  14 KB  |  md3  |  7ce675451050408e
+SRB2/models/ENMY/PENG.png  |  6 KB  |  png  |  abbaa3b1aec23559
+SRB2/models/ENMY/PENG_blend.png  |  2 KB  |  png  |  59e99cbcbb221813
+SRB2/models/ENMY/PNTY.md3  |  6 KB  |  md3  |  f56a620fbd157397
+SRB2/models/ENMY/PNTY.png  |  6 KB  |  png  |  d6d81b2317fbe122
+SRB2/models/ENMY/PNTY_blend.png  |  2 KB  |  png  |  6aded9e86ad08277
+SRB2/models/ENMY/POPH.md3  |  32 KB  |  md3  |  ae9f1cd2042b5364
+SRB2/models/ENMY/POPH.png  |  4 KB  |  png  |  cc156afede1866bc
+SRB2/models/ENMY/POPH_blend.png  |  586 bytes  |  png  |  124b64efb8aad130
+SRB2/models/ENMY/POSS.md3  |  48 KB  |  md3  |  5146d8e446228a05
+SRB2/models/ENMY/POSS.png  |  4 KB  |  png  |  1f5ee412182b3ef3
+SRB2/models/ENMY/POSS_blend.png  |  2 KB  |  png  |  5041a5e532042200
+SRB2/models/ENMY/PTER.md3  |  35 KB  |  md3  |  89144fa38e6c3250
+SRB2/models/ENMY/PTER.png  |  4 KB  |  png  |  1acb5db27d90cfee
+SRB2/models/ENMY/PTER_blend.png  |  2 KB  |  png  |  fb16323c5909bfeb
+SRB2/models/ENMY/PYRE.md3  |  225 KB  |  md3  |  d6d15cd8d1252dfe
+SRB2/models/ENMY/PYRE.png  |  8 KB  |  png  |  01bdee87d7501cc9
+SRB2/models/ENMY/PYRE_blend.png  |  431 bytes  |  png  |  247a9dd4e0d94b14
+SRB2/models/ENMY/RARC.md3  |  21 KB  |  md3  |  c143ca68a2b3898e
+SRB2/models/ENMY/RBUZ.md3  |  14 KB  |  md3  |  cdc8bae0ac8b1df5
+SRB2/models/ENMY/RBUZ.png  |  4 KB  |  png  |  08a3d72bbe7895f6
+SRB2/models/ENMY/RBUZ_blend.png  |  766 bytes  |  png  |  18b6a8f18b3bb8c8
+SRB2/models/ENMY/SBOB.md3  |  7 KB  |  md3  |  abd780ce7560af9d
+SRB2/models/ENMY/SBOB.png  |  3 KB  |  png  |  41ec28621661970e
+SRB2/models/ENMY/SBOB_blend.png  |  1 KB  |  png  |  37533fea7bffb42a
+SRB2/models/ENMY/SHRP.md3  |  85 KB  |  md3  |  c5c59e44630781d8
+SRB2/models/ENMY/SHRP.png  |  5 KB  |  png  |  87590c9ddd400610
+SRB2/models/ENMY/SHRP_blend.png  |  818 bytes  |  png  |  af6d522815aebd9a
+SRB2/models/ENMY/SKIM.md3  |  10 KB  |  md3  |  5d752acfdfa9a015
+SRB2/models/ENMY/SKIM.png  |  4 KB  |  png  |  0242bbeb51a290ae
+SRB2/models/ENMY/SKIM_blend.png  |  1 KB  |  png  |  ee490688d6dd3e27
+SRB2/models/ENMY/SNLR.md3  |  6 KB  |  md3  |  700122ce03714edc
+SRB2/models/ENMY/SNLR.png  |  6 KB  |  png  |  f802210a94a0a909
+SRB2/models/ENMY/SNLR_blend.png  |  2 KB  |  png  |  f8265fd05f3e194e
+SRB2/models/ENMY/SPOS.md3  |  48 KB  |  md3  |  c4b2619e5700240b
+SRB2/models/ENMY/SPOS.png  |  4 KB  |  png  |  5594ec949211d85f
+SRB2/models/ENMY/SPOS_blend.png  |  2 KB  |  png  |  5041a5e532042200
+SRB2/models/ENMY/SPSH.md3  |  109 KB  |  md3  |  6d9abf6d836922c8
+SRB2/models/ENMY/SPSH.png  |  2 KB  |  png  |  4b09712147f5751f
+SRB2/models/ENMY/SPSH_blend.png  |  1 KB  |  png  |  4bee38cbe46572e6
+SRB2/models/ENMY/SSHL.md3  |  106 KB  |  md3  |  295540fe63677992
+SRB2/models/ENMY/SSHL.png  |  14 KB  |  png  |  637219e91f0294d0
+SRB2/models/ENMY/SSHL_blend.png  |  2 KB  |  png  |  6f60471490dfc4ac
+SRB2/models/ENMY/TRET.md3  |  22 KB  |  md3  |  943e9bdbceb7a39c
+SRB2/models/ENMY/TRET.png  |  4 KB  |  png  |  6735e4adf194ad9c
+SRB2/models/ENMY/TURR.md3  |  8 KB  |  md3  |  6d2c6b6b23996a35
+SRB2/models/ENMY/TURR.png  |  3 KB  |  png  |  a70fac05f9273de2
+SRB2/models/ENMY/TURR_blend.png  |  506 bytes  |  png  |  247565cbfa9cf024
+SRB2/models/ENMY/UNID.md3  |  13 KB  |  md3  |  69aa255994cc2ce1
+SRB2/models/ENMY/UNID.png  |  5 KB  |  png  |  11b793e4e0a15c93
+SRB2/models/ENMY/UNID_blend.png  |  2 KB  |  png  |  82d5440dfc528c16
+SRB2/models/ENMY/VLTR.md3  |  34 KB  |  md3  |  b8a5bcbb2ce6cca2
+SRB2/models/ENMY/VLTR.png  |  6 KB  |  png  |  892278a582139c26
+SRB2/models/ENMY/VLTR_blend.png  |  760 bytes  |  png  |  fbfefe07436a6d16
+SRB2/models/OBJE/ARMB.md3  |  22 KB  |  md3  |  d48ac5434c2693ae
+SRB2/models/OBJE/ARMB.png  |  2 KB  |  png  |  b54416b28cfc6b16
+SRB2/models/OBJE/ARMF.md3  |  22 KB  |  md3  |  1cd194703a7c83dc
+SRB2/models/OBJE/ARMF.png  |  2 KB  |  png  |  b54416b28cfc6b16
+SRB2/models/OBJE/BAR2.md3  |  4 KB  |  md3  |  1a3f560c5972b3e7
+SRB2/models/OBJE/BAR2.png  |  2 KB  |  png  |  3b00388d8b103052
+SRB2/models/OBJE/BARR.md3  |  4 KB  |  md3  |  c9c193c68456958a
+SRB2/models/OBJE/BARR.png  |  2 KB  |  png  |  1bde0babc537ed91
+SRB2/models/OBJE/BGAR.md3  |  35 KB  |  md3  |  f9ed375cada9ca9b
+SRB2/models/OBJE/BGAR.png  |  12 KB  |  png  |  6ad8adf997555e8c
+SRB2/models/OBJE/BHSP.md3  |  3 KB  |  md3  |  a074b1d9a7bf556f
+SRB2/models/OBJE/BHSP.png  |  1 KB  |  png  |  b792b67ec3b61f0b
+SRB2/models/OBJE/BLNK.md3  |  724 bytes  |  md3  |  9e3e98d62abd7c7d
+SRB2/models/OBJE/BLON.md3  |  9 KB  |  md3  |  f89f05cc888ee784
+SRB2/models/OBJE/BLON.png  |  1 KB  |  png  |  7b612cebd8b85f83
+SRB2/models/OBJE/BLON_blend.png  |  758 bytes  |  png  |  9e9beff2ec7712fe
+SRB2/models/OBJE/BMCE.md3  |  48 KB  |  md3  |  4285614ef0f5e3e3
+SRB2/models/OBJE/BMCE.png  |  4 KB  |  png  |  2d6708382d836998
+SRB2/models/OBJE/BMSL.md3  |  22 KB  |  md3  |  bd1fb2c4d06f2e1d
+SRB2/models/OBJE/BMSL.png  |  6 KB  |  png  |  755ea6e8b34f14d6
+SRB2/models/OBJE/BOMB.md3  |  4 KB  |  md3  |  964d42bc26b673f3
+SRB2/models/OBJE/BOMB.png  |  1 KB  |  png  |  3ef3f57827e704f8
+SRB2/models/OBJE/BSPR.md3  |  9 KB  |  md3  |  3d7c00e16b9e597d
+SRB2/models/OBJE/BSPR.png  |  1 KB  |  png  |  b792b67ec3b61f0b
+SRB2/models/OBJE/BUBS.md3  |  382 KB  |  md3  |  796e91d2c8514198
+SRB2/models/OBJE/BUBS.png  |  4 KB  |  png  |  baac74e209e09dfe
+SRB2/models/OBJE/CEMG.md3  |  63 KB  |  md3  |  4423e8d83a37883b
+SRB2/models/OBJE/CEMG.png  |  9 KB  |  png  |  6a96d3b8260cdfc7
+SRB2/models/OBJE/CSPR.md3  |  9 KB  |  md3  |  99e58077a38f1d00
+SRB2/models/OBJE/CSPR.png  |  1 KB  |  png  |  529bae13edc6d327
+SRB2/models/OBJE/EMBM.md3  |  6 KB  |  md3  |  9a6b7e0bca3719cb
+SRB2/models/OBJE/ESTA.md3  |  12 KB  |  md3  |  1310ff28f87b67d9
+SRB2/models/OBJE/ESTA.png  |  83 KB  |  png  |  3aeaacf741135164
+SRB2/models/OBJE/FLMS.md3  |  852 KB  |  md3  |  d1f9a7d860cf2b61
+SRB2/models/OBJE/FLMS.png  |  5 KB  |  png  |  c48a28666f4226f6
+SRB2/models/OBJE/FMCE.md3  |  16 KB  |  md3  |  1c937ec88b72f9ad
+SRB2/models/OBJE/FMCE.png  |  4 KB  |  png  |  76a3cca54a7ac832
+SRB2/models/OBJE/GARG.md3  |  14 KB  |  md3  |  3c508614a66c6517
+SRB2/models/OBJE/GARG.png  |  23 KB  |  png  |  9d99447feec1123e
+SRB2/models/OBJE/GMTV.md3  |  11 KB  |  md3  |  1b55194776dbd058
+SRB2/models/OBJE/GMTV.png  |  3 KB  |  png  |  edf0c641f9fb64a8
+SRB2/models/OBJE/GSHL.md3  |  4 KB  |  md3  |  13e27dd567cbf575
+SRB2/models/OBJE/GSHL.png  |  1 KB  |  png  |  338604368315f5b0
+SRB2/models/OBJE/HMCE.md3  |  32 KB  |  md3  |  dd478e0037ca631e
+SRB2/models/OBJE/HMCE.png  |  4 KB  |  png  |  95676ac4db64bd8d
+SRB2/models/OBJE/IDYA.md3  |  2 KB  |  md3  |  96b2933b3bd8e7c0
+SRB2/models/OBJE/LVLA.md3  |  10 KB  |  md3  |  1a3cf0ac75688c31
+SRB2/models/OBJE/MAGN.md3  |  2 KB  |  md3  |  5e45ff453c62f1e7
+SRB2/models/OBJE/MSTV.md3  |  5 KB  |  md3  |  ab6d55a17ec311c5
+SRB2/models/OBJE/MSTV.png  |  4 KB  |  png  |  09214406393a4d69
+SRB2/models/OBJE/NBMP.md3  |  13 KB  |  md3  |  0cd1ef0351038846
+SRB2/models/OBJE/NBMP.png  |  9 KB  |  png  |  83310680b25f80a8
+SRB2/models/OBJE/NDRN.md3  |  12 KB  |  md3  |  84f67f790e92f1cf
+SRB2/models/OBJE/OSPR.md3  |  7 KB  |  md3  |  8f18ea69d3f44394
+SRB2/models/OBJE/OSPR.png  |  1 KB  |  png  |  303f9bcf5ac9a03c
+SRB2/models/OBJE/PBOM.md3  |  10 KB  |  md3  |  4f57ad7a45dcc29f
+SRB2/models/OBJE/PITY.md3  |  43 KB  |  md3  |  a863f9142fae44ba
+SRB2/models/OBJE/PITY.png  |  1 KB  |  png  |  cf61658fae9dfcd7
+SRB2/models/OBJE/PITY_blend.png  |  992 bytes  |  png  |  7c66858182a6ac77
+SRB2/models/OBJE/PUMI.md3  |  11 KB  |  md3  |  9e6256fb15b14a58
+SRB2/models/OBJE/PUMI.png  |  24 KB  |  png  |  cc74d94a1982ca3e
+SRB2/models/OBJE/RHSP.md3  |  3 KB  |  md3  |  f84eb473e4bb836f
+SRB2/models/OBJE/RHSP.png  |  1 KB  |  png  |  2789fd870a77ab1d
+SRB2/models/OBJE/RING.md3  |  16 KB  |  md3  |  5fd33fd1904e37f1
+SRB2/models/OBJE/RING.png  |  2 KB  |  png  |  a59f0bf14c79329c
+SRB2/models/OBJE/RING_blend.png  |  884 bytes  |  png  |  f9be801b66e1ba86
+SRB2/models/OBJE/RSPB.md3  |  11 KB  |  md3  |  76834a7d5daacd5a
+SRB2/models/OBJE/RSPB.png  |  1 KB  |  png  |  2789fd870a77ab1d
+SRB2/models/OBJE/RSPR.md3  |  9 KB  |  md3  |  95de823d28bab158
+SRB2/models/OBJE/RSPR.png  |  1 KB  |  png  |  2789fd870a77ab1d
+SRB2/models/OBJE/SHED.md3  |  25 KB  |  md3  |  a1d16aad77119843
+SRB2/models/OBJE/SHRD.md3  |  3 KB  |  md3  |  591a86717b31a7af
+SRB2/models/OBJE/SHRD.png  |  4 KB  |  png  |  f098bdc6c7abc22d
+SRB2/models/OBJE/SMCE.md3  |  10 KB  |  md3  |  094894516ecc0534
+SRB2/models/OBJE/SMCE.png  |  4 KB  |  png  |  7857d5998ad24b76
+SRB2/models/OBJE/SOBB.md3  |  25 KB  |  md3  |  c876fbe26ff02cd4
+SRB2/models/OBJE/SORB.md3  |  46 KB  |  md3  |  63484424a290c577
+SRB2/models/OBJE/SPHR.md3  |  22 KB  |  md3  |  5da77c3c4bfcbfe7
+SRB2/models/OBJE/SPHR.png  |  3 KB  |  png  |  e11ddf986802ea5c
+SRB2/models/OBJE/SPRB.md3  |  7 KB  |  md3  |  b24904276fdcf527
+SRB2/models/OBJE/SPRB.png  |  1 KB  |  png  |  b792b67ec3b61f0b
+SRB2/models/OBJE/SPRG.md3  |  7 KB  |  md3  |  699c03707a314b12
+SRB2/models/OBJE/SPRG.png  |  1 KB  |  png  |  6cc5896a1e43f861
+SRB2/models/OBJE/SPRR.md3  |  7 KB  |  md3  |  67d459c3b7f011b7
+SRB2/models/OBJE/SPRR.png  |  1 KB  |  png  |  2789fd870a77ab1d
+SRB2/models/OBJE/SPRY.md3  |  7 KB  |  md3  |  5e19931163f1d752
+SRB2/models/OBJE/SPRY.png  |  1 KB  |  png  |  a5f48542cc9cb837
+SRB2/models/OBJE/STPT.md3  |  116 KB  |  md3  |  4b45dd4c0ef5a77e
+SRB2/models/OBJE/STPT.png  |  14 KB  |  png  |  905070485577d1af
+SRB2/models/OBJE/TBRI.md3  |  5 KB  |  md3  |  848cc303acb62180
+SRB2/models/OBJE/TBRI.png  |  3 KB  |  png  |  4e3ae7c9329acd12
+SRB2/models/OBJE/THNS.md3  |  556 KB  |  md3  |  05fd7cbf97e1f74a
+SRB2/models/OBJE/THNS.png  |  4 KB  |  png  |  bcda0099bcf86d3e
+SRB2/models/OBJE/THOK.md3  |  2 KB  |  md3  |  0246d134a15a8da5
+SRB2/models/OBJE/TOKE.md3  |  33 KB  |  md3  |  6ef8d72590a08e70
+SRB2/models/OBJE/TOKE.png  |  11 KB  |  png  |  f556915d7a860c88
+SRB2/models/OBJE/TRRI.md3  |  5 KB  |  md3  |  7ed6f2dbd70b86d8
+SRB2/models/OBJE/TRRI.png  |  3 KB  |  png  |  d8a61c1b3b756df0
+SRB2/models/OBJE/TV1K.md3  |  11 KB  |  md3  |  814cf7e99d59fcad
+SRB2/models/OBJE/TV1K.png  |  4 KB  |  png  |  fb3040cf16c464ff
+SRB2/models/OBJE/TV1P.md3  |  11 KB  |  md3  |  814cf7e99d59fcad
+SRB2/models/OBJE/TV1P.png  |  4 KB  |  png  |  0d0ce9def72ebee5
+SRB2/models/OBJE/TV1U.md3  |  11 KB  |  md3  |  814cf7e99d59fcad
+SRB2/models/OBJE/TV1U.png  |  4 KB  |  png  |  cfa12c8e9fb17849
+SRB2/models/OBJE/TVAR.md3  |  11 KB  |  md3  |  f1f79626a7ece944
+SRB2/models/OBJE/TVAR.png  |  4 KB  |  png  |  6f802d48876abefb
+SRB2/models/OBJE/TVAT.md3  |  11 KB  |  md3  |  017d9781c9251291
+SRB2/models/OBJE/TVAT.png  |  4 KB  |  png  |  3daf0fdda8415f0d
+SRB2/models/OBJE/TVBB.md3  |  11 KB  |  md3  |  834267d70d6a9642
+SRB2/models/OBJE/TVBB.png  |  4 KB  |  png  |  f470f4a4c4ef5487
+SRB2/models/OBJE/TVEG.md3  |  11 KB  |  md3  |  d080f56bebf391ed
+SRB2/models/OBJE/TVEG.png  |  4 KB  |  png  |  cc296734288150c6
+SRB2/models/OBJE/TVEL.md3  |  11 KB  |  md3  |  fc7451df7e4ed168
+SRB2/models/OBJE/TVEL.png  |  4 KB  |  png  |  3ecce057db694919
+SRB2/models/OBJE/TVFL.md3  |  11 KB  |  md3  |  982ef47472550845
+SRB2/models/OBJE/TVFL.png  |  4 KB  |  png  |  760f972b6f20727a
+SRB2/models/OBJE/TVFO.md3  |  11 KB  |  md3  |  9f8daab40599e675
+SRB2/models/OBJE/TVFO.png  |  4 KB  |  png  |  8719d0693eff48d1
+SRB2/models/OBJE/TVGV.md3  |  11 KB  |  md3  |  66b1a711c0253ee3
+SRB2/models/OBJE/TVGV.png  |  4 KB  |  png  |  b3eb97e35d75d6e3
+SRB2/models/OBJE/TVIV.md3  |  11 KB  |  md3  |  c137d14946baa515
+SRB2/models/OBJE/TVIV.png  |  4 KB  |  png  |  53e820f309b89e8b
+SRB2/models/OBJE/TVMX.md3  |  11 KB  |  md3  |  36b93e78108b722d
+SRB2/models/OBJE/TVMX.png  |  4 KB  |  png  |  b25c961f5ba37c5f
+SRB2/models/OBJE/TVMY.md3  |  11 KB  |  md3  |  a562cfbb896ebc86
+SRB2/models/OBJE/TVMY.png  |  4 KB  |  png  |  e0988eba8804c873
+SRB2/models/OBJE/TVPI.md3  |  11 KB  |  md3  |  764700800ad08f31
+SRB2/models/OBJE/TVPI.png  |  4 KB  |  png  |  911a5c620b63bf1f
+SRB2/models/OBJE/TVRC.md3  |  11 KB  |  md3  |  bed04bc3082fe215
+SRB2/models/OBJE/TVRC.png  |  4 KB  |  png  |  bf4eaf5df6be4e3f
+SRB2/models/OBJE/TVRI.md3  |  11 KB  |  md3  |  5e38f5475ff0284f
+SRB2/models/OBJE/TVRI.png  |  4 KB  |  png  |  5cd3b888fe932bec
+SRB2/models/OBJE/TVSS.md3  |  11 KB  |  md3  |  47f0e988b0d365e8
+SRB2/models/OBJE/TVSS.png  |  4 KB  |  png  |  c0adcdd93b688aca
+SRB2/models/OBJE/TVTK.md3  |  11 KB  |  md3  |  814cf7e99d59fcad
+SRB2/models/OBJE/TVTK.png  |  4 KB  |  png  |  6e74ccfb65792c9f
+SRB2/models/OBJE/TVTU.md3  |  11 KB  |  md3  |  10726d6f6e440cac
+SRB2/models/OBJE/TVTU.png  |  4 KB  |  png  |  0c36fbafd7dc6446
+SRB2/models/OBJE/TVWW.md3  |  11 KB  |  md3  |  68e8fcaed83edb5c
+SRB2/models/OBJE/TVWW.png  |  4 KB  |  png  |  7637c14edba7907b
+SRB2/models/OBJE/TVZP.md3  |  11 KB  |  md3  |  aca16c8a7735e30b
+SRB2/models/OBJE/TVZP.png  |  4 KB  |  png  |  e62e9ca9ee0f40ed
+SRB2/models/OBJE/XLTV.md3  |  9 KB  |  md3  |  af51dd48eb441a56
+SRB2/models/OBJE/XLTV.png  |  4 KB  |  png  |  b27d9b55d37197cb
+SRB2/models/OBJE/YHSP.md3  |  3 KB  |  md3  |  28b53df76b3ce087
+SRB2/models/OBJE/YHSP.png  |  1 KB  |  png  |  a5f48542cc9cb837
+SRB2/models/OBJE/YSPB.md3  |  11 KB  |  md3  |  d048dbd2fdfe7841
+SRB2/models/OBJE/YSPB.png  |  1 KB  |  png  |  0333b974bf4f6718
+SRB2/models/OBJE/YSPR.md3  |  9 KB  |  md3  |  af00611a341a4a42
+SRB2/models/OBJE/YSPR.png  |  1 KB  |  png  |  a5f48542cc9cb837
+SRB2/models/PLAY/AMY.md3  |  1.7 MB  |  md3  |  47e96429abc21ed7
+SRB2/models/PLAY/AMY.png  |  16 KB  |  png  |  0fc6948008ab1dc0
+SRB2/models/PLAY/AMY_blend.png  |  4 KB  |  png  |  7e7a7a3890de2f78
+SRB2/models/PLAY/FANG.md3  |  1.0 MB  |  md3  |  bee8bb47d377ed5e
+SRB2/models/PLAY/FANG.png  |  22 KB  |  png  |  2ffd78b715d77fd7
+SRB2/models/PLAY/FANG_blend.png  |  4 KB  |  png  |  f5e5264f7c7ca6d2
+SRB2/models/PLAY/KNUCKLES.md3  |  618 KB  |  md3  |  280a78fcba61596c
+SRB2/models/PLAY/KNUCKLES.png  |  17 KB  |  png  |  d471b1916c62f9f2
+SRB2/models/PLAY/KNUCKLES_blend.png  |  5 KB  |  png  |  a21c0d2f4649d61c
+SRB2/models/PLAY/METAL_SONIC.md3  |  406 KB  |  md3  |  5f30b28b61a91e78
+SRB2/models/PLAY/METAL_SONIC.png  |  27 KB  |  png  |  ee4a075d1275f7aa
+SRB2/models/PLAY/METAL_SONIC_blend.png  |  3 KB  |  png  |  fbcf9f56cccb035b
+SRB2/models/PLAY/SONIC.md3  |  822 KB  |  md3  |  9fd488219d9e7cdc
+SRB2/models/PLAY/SONIC.png  |  14 KB  |  png  |  57da496aee3fe1e4
+SRB2/models/PLAY/SONIC_blend.png  |  4 KB  |  png  |  ef4320ede156937e
+SRB2/models/PLAY/TAILS.md3  |  1.4 MB  |  md3  |  d560b8f286495e1d
+SRB2/models/PLAY/TAILS.png  |  18 KB  |  png  |  733d4772855fcfe9
+SRB2/models/PLAY/TAILS_blend.png  |  9 KB  |  png  |  13041abd9a0b0f0b
+SRB2/music.dta  |  199.0 MB  |  dta  |  8b2dab0b3a9880f6
+SRB2/patch.pk3  |  2.8 MB  |  archive of 777 files  |  5f78ab33c3df9f00
+SRB2/patch_music.pk3  |  19.9 MB  |  archive of 77 files  |  b03bc37383ed1e38
+SRB2/patch_music.pk3 > D__1UP.mid  |  1 KB  |  mid  |  fa810ab8e0ec42b4
+SRB2/patch_music.pk3 > D__CHSEL.mid  |  16 KB  |  mid  |  0341e2b58d8003d8
+SRB2/patch_music.pk3 > D__CLEAR.mid  |  2 KB  |  mid  |  67f90cc746830ddf
+SRB2/patch_music.pk3 > D__CONTI.mid  |  6 KB  |  mid  |  78453578efa9ccef
+SRB2/patch_music.pk3 > D__CREDS.mid  |  144 KB  |  mid  |  94ae615a635ff452
+SRB2/patch_music.pk3 > D__ENDB.mid  |  8 KB  |  mid  |  a14ce003e132f71f
+SRB2/patch_music.pk3 > D__ENDG.mid  |  8 KB  |  mid  |  a14ce003e132f71f
+SRB2/patch_music.pk3 > D__GOVER.mid  |  5 KB  |  mid  |  a9d75c4a6fd41e77
+SRB2/patch_music.pk3 > D__INTER.mid  |  93 KB  |  mid  |  1ae7a8063707a82f
+SRB2/patch_music.pk3 > D__MINV.mid  |  11 KB  |  mid  |  e596cabc0b95ff7f
+SRB2/patch_music.pk3 > D__NITAT.mid  |  80 KB  |  mid  |  bc77a207fcb338ff
+SRB2/patch_music.pk3 > D__RECAT.mid  |  68 KB  |  mid  |  39b176dbc52e9d62
+SRB2/patch_music.pk3 > D__SHOES.mid  |  8 KB  |  mid  |  91e09caadbe58b3a
+SRB2/patch_music.pk3 > D__SUPER.mid  |  141 KB  |  mid  |  1f415c81ae6f261f
+SRB2/patch_music.pk3 > D__TITLE.mid  |  15 KB  |  mid  |  75fefff99986eb66
+SRB2/patch_music.pk3 > D_ACZ1.mid  |  147 KB  |  mid  |  7569364f21e95634
+SRB2/patch_music.pk3 > D_ACZ2.mid  |  132 KB  |  mid  |  1d9cd17f34e3ac07
+SRB2/patch_music.pk3 > D_AGZ.mid  |  203 KB  |  mid  |  223314cc4f1f4d5f
+SRB2/patch_music.pk3 > D_AGZALT.mid  |  70 KB  |  mid  |  b60b31ad0f16e1c9
+SRB2/patch_music.pk3 > D_BCZ1.mid  |  95 KB  |  mid  |  e656d4474ef70d9c
+SRB2/patch_music.pk3 > D_BCZ2.mid  |  44 KB  |  mid  |  af9c75faa3f8603e
+SRB2/patch_music.pk3 > D_BHZ.mid  |  29 KB  |  mid  |  25bf67e1795e70a4
+SRB2/patch_music.pk3 > D_CEZ1.mid  |  105 KB  |  mid  |  ff76e09ae2825d3b
+SRB2/patch_music.pk3 > D_CEZ2.mid  |  137 KB  |  mid  |  08e7f31e57684905
+SRB2/patch_music.pk3 > D_CEZR.mid  |  49 KB  |  mid  |  03c8ee526dc12495
+SRB2/patch_music.pk3 > D_DISCO.mid  |  78 KB  |  mid  |  421366e13ee35816
+SRB2/patch_music.pk3 > D_DSZ1.mid  |  50 KB  |  mid  |  c50cf83db410c966
+SRB2/patch_music.pk3 > D_DSZ2.mid  |  87 KB  |  mid  |  adaa52e62dd4a34c
+SRB2/patch_music.pk3 > D_ERZ1.mid  |  124 KB  |  mid  |  36459b28816f9510
+SRB2/patch_music.pk3 > D_ERZ2.mid  |  100 KB  |  mid  |  de7555675cae1cb4
+SRB2/patch_music.pk3 > D_FHZ.mid  |  152 KB  |  mid  |  931f64c8ff58dd18
+SRB2/patch_music.pk3 > D_GFZ1.mid  |  137 KB  |  mid  |  ee83b804582128dc
+SRB2/patch_music.pk3 > D_GFZ2.mid  |  143 KB  |  mid  |  42da54e3a4dbf5b8
+SRB2/patch_music.pk3 > D_MARIO1.mid  |  98 KB  |  mid  |  cf468680ebcaa6c1
+SRB2/patch_music.pk3 > D_MARIO2.mid  |  91 KB  |  mid  |  8f79749f347b0d51
+SRB2/patch_music.pk3 > D_MP_COA.mid  |  270 KB  |  mid  |  de948e3ae91d67da
+SRB2/patch_music.pk3 > D_MP_DOM.mid  |  58 KB  |  mid  |  495b7fb932813aca
+SRB2/patch_music.pk3 > D_MP_FIR.mid  |  121 KB  |  mid  |  795563d3d13afb3e
+SRB2/patch_music.pk3 > D_MP_FOR.mid  |  121 KB  |  mid  |  77f3dc51e9fc6099
+SRB2/patch_music.pk3 > D_MP_ICE.mid  |  128 KB  |  mid  |  4f3fd4c3f017f47c
+SRB2/patch_music.pk3 > D_MP_MIN.mid  |  104 KB  |  mid  |  c5042a3c1b312130
+SRB2/patch_music.pk3 > D_MP_MRZ.mid  |  140 KB  |  mid  |  9e00a775f3c83da8
+SRB2/patch_music.pk3 > D_MP_RAI.mid  |  138 KB  |  mid  |  7aeead94033808e5
+SRB2/patch_music.pk3 > D_MP_WT2.mid  |  118 KB  |  mid  |  d3246369ed717bcb
+SRB2/patch_music.pk3 > D_RVZ1.mid  |  165 KB  |  mid  |  3de0fd0339c6dfd1
+SRB2/patch_music.pk3 > D_RVZ2.mid  |  150 KB  |  mid  |  40a169d5838b74a8
+SRB2/patch_music.pk3 > D_SPEC1.mid  |  171 KB  |  mid  |  ab7a62e90931dda5
+SRB2/patch_music.pk3 > D_SPEC2.mid  |  148 KB  |  mid  |  8dc293f5c81a6d26
+SRB2/patch_music.pk3 > D_SPEC3.mid  |  108 KB  |  mid  |  4b3e7e83036e2a1f
+SRB2/patch_music.pk3 > D_SPEC4.mid  |  105 KB  |  mid  |  c8ec69801269eeb6
+SRB2/patch_music.pk3 > D_SPEC5.mid  |  177 KB  |  mid  |  8cb7ab27555b926d
+SRB2/patch_music.pk3 > D_SPEC6.mid  |  181 KB  |  mid  |  d97bcc622b843874
+SRB2/patch_music.pk3 > D_SPEC7.mid  |  66 KB  |  mid  |  f2c74364f8272960
+SRB2/patch_music.pk3 > D_SPEC8.mid  |  97 KB  |  mid  |  ba1d6e7557821947
+SRB2/patch_music.pk3 > D_TUTORL.mid  |  58 KB  |  mid  |  70549bf13df2a051
+SRB2/patch_music.pk3 > D_VSAGZ.mid  |  70 KB  |  mid  |  fe786a046fddf5a2
+SRB2/patch_music.pk3 > D_VSALT.mid  |  78 KB  |  mid  |  c0defa8ff5475492
+SRB2/patch_music.pk3 > D_VSBOSS.mid  |  109 KB  |  mid  |  2bf839351604fdb3
+SRB2/patch_music.pk3 > D_VSBRAK.mid  |  230 KB  |  mid  |  246daf8e3c575356
+SRB2/patch_music.pk3 > D_VSFANG.mid  |  151 KB  |  mid  |  7bff2c7c4711ec91
+SRB2/patch_music.pk3 > D_VSMETL.mid  |  177 KB  |  mid  |  cace6c44555a02b2
+SRB2/patch_music.pk3 > D__STJR.mid  |  340 bytes  |  mid  |  dbb8224d758bd88f
+SRB2/patch_music.pk3 > MUSICDEF  |  8 KB  |  data  |  3c1333d5707a7191
+SRB2/patch_music.pk3 > O_AGZALT.ogg  |  1.1 MB  |  ogg  |  86f24a8f71d7916f
+SRB2/patch_music.pk3 > O_APZ1.ogg  |  2.0 MB  |  ogg  |  b6e9cccb007be165
+SRB2/patch_music.pk3 > O_APZ2.ogg  |  3.8 MB  |  ogg  |  3f455f0c2339558f
+SRB2/patch_music.pk3 > O_DHZ.ogg  |  3.9 MB  |  ogg  |  f1324a1137496d79
+SRB2/patch_music.pk3 > O_MP_COA.ogg  |  1.0 MB  |  ogg  |  59389ab78a64635a
+SRB2/patch_music.pk3 > O_MP_FIR.ogg  |  902 KB  |  ogg  |  5ea1abf0b5e8942f
+SRB2/patch_music.pk3 > O_MP_FOR.ogg  |  852 KB  |  ogg  |  582a905fcee8e98f
+SRB2/patch_music.pk3 > O_MP_ICE.ogg  |  1.1 MB  |  ogg  |  4c81f34ead53f9af
+SRB2/patch_music.pk3 > O_MP_MRZ.ogg  |  1.4 MB  |  ogg  |  5c9c82fb7966178a
+SRB2/patch_music.pk3 > O_MP_RAI.ogg  |  768 KB  |  ogg  |  d7e86af76e8b60bb
+SRB2/patch_music.pk3 > O_MP_WT2.ogg  |  1.1 MB  |  ogg  |  66afaa200e904b14
+SRB2/patch_music.pk3 > O_VSAGZ.ogg  |  864 KB  |  ogg  |  e72370e768de5ff4
+SRB2/patch_music.pk3 > O_VSALT.ogg  |  692 KB  |  ogg  |  373788cdf6ebe64d
+SRB2/patch_music.pk3 > O__STJR.ogg  |  38 KB  |  ogg  |  06d4a721bde11f61
+SRB2/player.dta  |  3.4 MB  |  dta  |  f2de1fc61b99ae34
+SRB2/srb2.pk3  |  43.0 MB  |  archive of 11783 files  |  a16b1f6616cab02e
+SRB2/zones.pk3  |  15.3 MB  |  archive of 136 files  |  d5512fbb90f0e919

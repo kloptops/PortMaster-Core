@@ -1,0 +1,13 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+moviemaster/gamedata/assets/alfa.ttf  |  46 KB  |  ttf  |  fdb6d68f563a6b1b
+moviemaster/gamedata/assets/garbage.png  |  6 KB  |  png  |  8f5d8d10ee7ade86
+moviemaster/gamedata/assets/jost400.ttf  |  25 KB  |  ttf  |  d34b26dcb6adae66
+moviemaster/gamedata/assets/jost700.ttf  |  25 KB  |  ttf  |  a931da39a1faa82d
+moviemaster/gamedata/assets/jost800.ttf  |  25 KB  |  ttf  |  eedaf117f855cc4b
+moviemaster/gamedata/assets/magnet.png  |  2 KB  |  png  |  0d53b8423bb0591e
+moviemaster/gamedata/assets/player.png  |  92 KB  |  png  |  c4eb2b355d255257
+moviemaster/gamedata/assets/popcorn.png  |  7 KB  |  png  |  c342249fb8af3d4b
+moviemaster/gamedata/assets/shield.png  |  5 KB  |  png  |  405148406dafde68
+moviemaster/gamedata/assets/speed.png  |  3 KB  |  png  |  20ba944c0ba2d9e0
+moviemaster/gamedata/assets/stars.ttf  |  4 KB  |  ttf  |  a516738c8fa30997
+moviemaster/gamedata/main.lua  |  116 KB  |  lua  |  ae535e9e0c2e2c27

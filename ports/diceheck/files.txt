@@ -1,0 +1,21 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+diceheck/game.port  |  3.4 MB  |  archive of 2 files  |  efe78d7cfd1b8fef
+diceheck/game.port > lib/arm64-v8a/libc++_shared.so  |  969 KB  |  program, aarch64  |  ef50b47c713cf777
+diceheck/game.port > lib/arm64-v8a/libyoyo.so  |  8.5 MB  |  program, aarch64  |  766bbe50308fc621
+diceheck/gmloadernext.aarch64  |  875 KB  |  program, aarch64  |  70ab3acb64bdd7df
+diceheck/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+diceheck/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+diceheck/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+diceheck/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+diceheck/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+diceheck/lib/libzip.so.5  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+diceheck/splash.png  |  1 KB  |  png  |  073af69bb2af857b
+diceheck/tools/Klib/__pycache__/GMblob.cpython-311.pyc  |  39 KB  |  pyc  |  d2e66a912e78ee80
+diceheck/tools/libs/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+diceheck/tools/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+diceheck/tools/libs/libvorbis.so.0  |  162 KB  |  program, aarch64  |  9fa2ef36b894c4fc
+diceheck/tools/libs/libvorbisenc.so.2  |  638 KB  |  program, aarch64  |  d0584b63037a885a
+diceheck/tools/oggdec  |  18 KB  |  program, aarch64  |  ede5c9be81eef6c6
+diceheck/tools/oggenc  |  72 KB  |  program, aarch64  |  77451fde8dd8f7b3
+diceheck/tools/patch/patch.xdelta  |  43 KB  |  xdelta  |  249a036679e1804a
+diceheck/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

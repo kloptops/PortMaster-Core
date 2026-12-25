@@ -1,0 +1,24 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+osmos/box64  |  23.8 MB  |  program, aarch64  |  eae688bb0707b54f
+osmos/box86  |  24.7 MB  |  program, armhf  |  5a158877f0a45d8e
+osmos/libs.aarch64/libbfd-2.34-system.so  |  1.1 MB  |  program, aarch64  |  d11b90c1e1b73554
+osmos/libs.x64/libgcc_s.so.1  |  103 KB  |  program, x86_64  |  489803ded8a4d803
+osmos/libs.x64/libstdc++.so.6  |  1.9 MB  |  program, x86_64  |  26916e7389a56153
+osmos/libs.x86/libgcc_s.so.1  |  118 KB  |  program, x86  |  a64d1164edbda47e
+osmos/libs.x86/libogg.so.0  |  41 KB  |  program, x86  |  195f5f6ff77c18f3
+osmos/libs.x86/libstdc++.so.6  |  1.8 MB  |  program, x86  |  0df4c525509dbef3
+osmos/libs.x86/libvorbis.so.0  |  173 KB  |  program, x86  |  97caa6ea10bf0978
+osmos/libs.x86/libvorbisfile.so.3  |  41 KB  |  program, x86  |  0333e8e109ac54f8
+osmos/libs.x86/steamstub/libsteam_api.so  |  15 KB  |  program, x86  |  145a33e5b9f908ae
+osmos/licenses/ar.LICENSE  |  18 KB  |  license  |  7762ad7509bca784
+osmos/licenses/box64.LICENSE  |  1 KB  |  license  |  18731c3637a3dfc5
+osmos/licenses/box86.LICENSE  |  1 KB  |  license  |  56215a2e982c1fde
+osmos/licenses/libbfd.LICENSE  |  11 KB  |  license  |  cb5e8e7e5f4a3988
+osmos/licenses/libgcc_s.LICENSE  |  34 KB  |  license  |  097082977cbdd324
+osmos/licenses/libogg.LICENSE  |  1 KB  |  license  |  d2ab5758336489da
+osmos/licenses/libstdc++.LICENSE  |  34 KB  |  license  |  097082977cbdd324
+osmos/licenses/libvorbis.LICENSE  |  1 KB  |  license  |  ec1815db59fcd302
+osmos/licenses/libvorbisfile.LICENSE  |  1 KB  |  license  |  ec1815db59fcd302
+osmos/licenses/patch.py.LICENSE  |  1 KB  |  license  |  2500199be1038b3c
+osmos/licenses/steamstub.LICENSE  |  1 KB  |  license  |  2500199be1038b3c
+osmos/tools/ar  |  58 KB  |  program, aarch64  |  042caefe108f472d

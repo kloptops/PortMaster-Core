@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+retrohighway/game.port  |  13.4 MB  |  archive of 1 file  |  f381c3f329287a10
+retrohighway/game.port > lib/arm64-v8a/libyoyo.so  |  13.4 MB  |  program, aarch64  |  2ce20249a300baa6
+retrohighway/gmloadernext.aarch64  |  940 KB  |  program, aarch64  |  11d6ed6a951fe973
+retrohighway/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+retrohighway/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+retrohighway/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+retrohighway/splash.png  |  92 KB  |  png  |  3e67a1f62549c72b
+retrohighway/tools/retrohighway.xdelta  |  1.9 MB  |  xdelta  |  4f6a42e252c8e4e5
+retrohighway/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

@@ -1,0 +1,14 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+destructivator2/assets/splash.png  |  131 KB  |  png  |  766a20dfb3074cb6
+destructivator2/game.port  |  4.6 MB  |  archive of 4 files  |  c8a193687742c0cd
+destructivator2/game.port > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  1d3551513b78695a
+destructivator2/game.port > lib/arm64-v8a/libyoyo.so  |  5.9 MB  |  program, aarch64  |  8aa7a48cf3e2ac2a
+destructivator2/game.port > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  27e29db36ef5010c
+destructivator2/game.port > lib/armeabi-v7a/libyoyo.so  |  5.3 MB  |  program, armhf  |  bfc1d8f11580e6ae
+destructivator2/gmloadernext.aarch64  |  1.1 MB  |  program, aarch64  |  419b9c51bb75c6e1
+destructivator2/lib/arm64-v8a/libc++_shared.so  |  969 KB  |  Android program, aarch64  |  bf739ae1887a36fe
+destructivator2/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  15061410fde09bd4
+destructivator2/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4d2025dfc1297c89
+destructivator2/lib/arm64-v8a/libstdc++.so  |  5 KB  |  Android program, aarch64  |  b734556400c11b18
+destructivator2/lib/libgmlvideo-ffmpeg.so  |  4.0 MB  |  program, aarch64  |  1c1d205d8a9ce35c
+destructivator2/tools/gmtoolkit.aarch64  |  3.1 MB  |  program, aarch64  |  1cf5e9d33cee04fc

@@ -1,0 +1,8 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+hyperoverlap2/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+hyperoverlap2/hyperoverlap2.port  |  13.6 MB  |  archive of 1 file  |  fe23da8ea69ea578
+hyperoverlap2/hyperoverlap2.port > lib/arm64-v8a/libyoyo.so  |  13.6 MB  |  program, aarch64  |  d1ff73752aa82cbf
+hyperoverlap2/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+hyperoverlap2/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+hyperoverlap2/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+hyperoverlap2/tools/patch.xdelta  |  2 KB  |  xdelta  |  38e8cd647e6d001c

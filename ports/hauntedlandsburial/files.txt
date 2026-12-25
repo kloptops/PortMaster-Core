@@ -1,0 +1,11 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+hauntedlandsburial/gamedata/splash.png  |  279 KB  |  png  |  94b4cf01122d35b0
+hauntedlandsburial/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+hauntedlandsburial/hauntedlandsburial.apk  |  4.0 MB  |  archive of 3 files  |  1536a0040d65cadb
+hauntedlandsburial/hauntedlandsburial.apk > lib/armeabi-v7a/libyoyo.so  |  4.6 MB  |  program, armhf  |  ad2c9de9def225d6
+hauntedlandsburial/hauntedlandsburial.apk > lib/armeabi/libyoyo.so  |  4.7 MB  |  program, armhf  |  d4c6a34c5567b1fa
+hauntedlandsburial/hauntedlandsburial.apk > lib/armeabi-v7a/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+hauntedlandsburial/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+hauntedlandsburial/libs/7zzs  |  1.9 MB  |  program, armhf  |  85a88142d3fc50c3
+hauntedlandsburial/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+hauntedlandsburial/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f

@@ -1,0 +1,105 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+sstse/Bin/libEntitiesMP.so  |  3.2 MB  |  program, armhf  |  def160e53ed6be91
+sstse/Bin/libGameMP.so  |  274 KB  |  program, armhf  |  8926cb937f49c0d3
+sstse/Bin/libShaders.so  |  40 KB  |  program, armhf  |  0871791470e116fc
+sstse/Bin/libamp11lib.so  |  99 KB  |  program, armhf  |  bea38eba3fe055d7
+sstse/Bin/libs/libFLAC.so  |  133 KB  |  program, armhf  |  9d7b57d0ad233b7c
+sstse/Bin/libs/libFLAC.so.8  |  133 KB  |  program, armhf  |  9d7b57d0ad233b7c
+sstse/Bin/libs/libFLAC.so.8.3.0  |  133 KB  |  program, armhf  |  9d7b57d0ad233b7c
+sstse/Bin/libs/libogg.so  |  25 KB  |  program, armhf  |  3dd2a3a7de8ef3fe
+sstse/Bin/libs/libogg.so.0  |  25 KB  |  program, armhf  |  3dd2a3a7de8ef3fe
+sstse/Bin/libs/libogg.so.0.8.4  |  25 KB  |  program, armhf  |  3dd2a3a7de8ef3fe
+sstse/Bin/libs/libvorbis.so  |  129 KB  |  program, armhf  |  e98d98a10d3e6d40
+sstse/Bin/libs/libvorbis.so.0  |  129 KB  |  program, armhf  |  e98d98a10d3e6d40
+sstse/Bin/libs/libvorbis.so.0.4.8  |  129 KB  |  program, armhf  |  e98d98a10d3e6d40
+sstse/Bin/libs/libvorbisenc.so  |  517 KB  |  program, armhf  |  0b4f2b772ba6b7f0
+sstse/Bin/libs/libvorbisenc.so.2  |  517 KB  |  program, armhf  |  0b4f2b772ba6b7f0
+sstse/Bin/libs/libvorbisenc.so.2.0.11  |  517 KB  |  program, armhf  |  0b4f2b772ba6b7f0
+sstse/Bin/libs/libvorbisfile.so  |  25 KB  |  program, armhf  |  7a12021ffdc1b340
+sstse/Bin/libs/libvorbisfile.so.3  |  25 KB  |  program, armhf  |  7a12021ffdc1b340
+sstse/Bin/libs/libvorbisfile.so.3.3.7  |  25 KB  |  program, armhf  |  7a12021ffdc1b340
+sstse/Bin/libs/libvorbisidec.so  |  18 bytes  |  so  |  6d4e0690df9f3f0e
+sstse/Bin/libs/libvorbisidec.so.1  |  108 KB  |  program, armhf  |  4221e8896033e6cc
+sstse/Bin/libs/libz.so.1  |  105 KB  |  program, armhf  |  95634faf17b8cdaf
+sstse/Bin/ssam-tse  |  2.8 MB  |  program, armhf  |  d514919798e113ec
+sstse/Controls/00-Default.ctl  |  5 KB  |  ctl  |  e7c4923618f0e866
+sstse/Controls/00-Default.des  |  63 bytes  |  des  |  6ad5bf2dda4e8561
+sstse/Controls/01-Keyboard.ctl  |  5 KB  |  ctl  |  83875adb977a8c08
+sstse/Controls/02-PantherXL.ctl  |  5 KB  |  ctl  |  635d89ab25c2110b
+sstse/Controls/03-Wingman Extreme.ctl  |  5 KB  |  ctl  |  759a04eaf5520ebc
+sstse/Controls/04-Wingman GamePad.ctl  |  5 KB  |  ctl  |  3807e950c0e54229
+sstse/Controls/05-2nd Mouse.ctl  |  5 KB  |  ctl  |  8a90e16135e21a73
+sstse/Controls/10-DEN.ctl  |  5 KB  |  ctl  |  4dbb32707c956cb9
+sstse/Controls/Controls0.ctl  |  5 KB  |  ctl  |  a4bded0a94318bb7
+sstse/Controls/Controls1.ctl  |  5 KB  |  ctl  |  5d525c46993be88d
+sstse/Controls/Controls2.ctl  |  5 KB  |  ctl  |  5d525c46993be88d
+sstse/Controls/Controls3.ctl  |  5 KB  |  ctl  |  5d525c46993be88d
+sstse/Controls/Controls4.ctl  |  5 KB  |  ctl  |  5d525c46993be88d
+sstse/Controls/Controls5.ctl  |  5 KB  |  ctl  |  5d525c46993be88d
+sstse/Controls/Controls6.ctl  |  5 KB  |  ctl  |  5d525c46993be88d
+sstse/Controls/Controls7.ctl  |  5 KB  |  ctl  |  5d525c46993be88d
+sstse/Controls/System/Common.ctl  |  3 KB  |  ctl  |  e99388267fcb4a23
+sstse/Data/Default.ifr  |  92 KB  |  ifr  |  71a1ab736d47750b
+sstse/Data/Defaults/WorldEditor.reg  |  6 KB  |  reg  |  d41bc9e7213747e9
+sstse/Data/Logitech.ifr  |  86 KB  |  ifr  |  af9c8936ca57cdec
+sstse/Data/NoCRC.lst  |  70 bytes  |  lst  |  11c64036395dc9cf
+sstse/Data/Var/DefaultPlayer.var  |  11 bytes  |  var  |  b7a616f40a6b9aad
+sstse/Data/Var/Sam_Version.var  |  6 bytes  |  var  |  4d96de4d273d88b3
+sstse/Demos/auto-demo0001.dem  |  2.8 MB  |  dem  |  84a588ed0985244b
+sstse/Demos/auto-demo0001Tbn.tex  |  48 KB  |  tex  |  9ffa4759defac847
+sstse/Demos/auto-demo0002.dem  |  2.5 MB  |  dem  |  f619a3e2c64d52b5
+sstse/Demos/auto-demo0002Tbn.tex  |  48 KB  |  tex  |  a40a91bcee0a79f1
+sstse/Demos/auto-demo0003.dem  |  4.6 MB  |  dem  |  4fced84ac62328fa
+sstse/Demos/auto-demo0003Tbn.tex  |  48 KB  |  tex  |  d6d1e636a720adb3
+sstse/Demos/auto-demoMP0001.dem  |  2.3 MB  |  dem  |  5ff1a12ab9bb3a88
+sstse/Demos/auto-demoMP0001Tbn.tex  |  192 KB  |  tex  |  11d21526ad4ac606
+sstse/Demos/auto-demoMP0002.dem  |  326 KB  |  dem  |  eaeedbadabfcf71a
+sstse/Demos/auto-demoMP0002Tbn.tex  |  192 KB  |  tex  |  172236a54cb77d4a
+sstse/Help/seriouseditorcontext.hlk  |  40 bytes  |  hlk  |  cc06359d4d930958
+sstse/Mods/SecondEncounter.des  |  34 bytes  |  des  |  20d9096291bdf115
+sstse/Mods/SecondEncounter/BaseBrowseInclude.lst  |  3 bytes  |  lst  |  45549a9ffd9963f8
+sstse/Mods/SecondEncounter/BaseWriteInclude.lst  |  3 bytes  |  lst  |  45549a9ffd9963f8
+sstse/Mods/SecondEncounterTbn.tex  |  192 KB  |  tex  |  3b0d83317e707bc2
+sstse/Mods/XPLUS.des  |  22 bytes  |  des  |  f98870bdc30dfb10
+sstse/Mods/XPLUSTbn.tex  |  1.0 MB  |  tex  |  2fe021d493774df8
+sstse/SE1_10b.gro  |  2.7 MB  |  archive of 105 files  |  4760cda33dc6d927
+sstse/SE1_minimum.gro  |  3.9 MB  |  archive of 133 files  |  4b68cef6c2d5044c
+sstse/Scripts/CustomOptions/GFX-AdvancedRendering.des  |  70 bytes  |  des  |  aaedfdd90b6f50a4
+sstse/Scripts/CustomOptions/HUD-Options.des  |  58 bytes  |  des  |  cddb0520df4e097b
+sstse/Scripts/CustomOptions/NET-PredictionOptions.des  |  76 bytes  |  des  |  03e8dc101e1d4dce
+sstse/Scripts/GLSettings/GLSettings.lst  |  5 KB  |  lst  |  1b83d58e44fa8aa2
+sstse/Scripts/NetSettings/128k-DSL.des  |  42 bytes  |  des  |  5bc97319cb6b9ce4
+sstse/Scripts/NetSettings/1mb-Cable.des  |  49 bytes  |  des  |  0c90d2b8398eb7c4
+sstse/Scripts/NetSettings/256k-DSL.des  |  43 bytes  |  des  |  06ccfcff650b78b4
+sstse/Scripts/NetSettings/2mb-Cable.des  |  52 bytes  |  des  |  e0df2c363042b891
+sstse/Scripts/NetSettings/33.6k-Dialup.des  |  70 bytes  |  des  |  dc1e5a26598c5f70
+sstse/Scripts/NetSettings/3mb-Cable.des  |  56 bytes  |  des  |  4e723ea32dfb6bcc
+sstse/Scripts/NetSettings/512k-DSL.des  |  46 bytes  |  des  |  9bdda18417126581
+sstse/Scripts/NetSettings/56-normal.des  |  83 bytes  |  des  |  e2139075719d6f7e
+sstse/Scripts/NetSettings/56k-Dialup.des  |  34 bytes  |  des  |  e4d907514ef1d620
+sstse/Scripts/NetSettings/56k-quality.des  |  94 bytes  |  des  |  6fbcef1ef43b5483
+sstse/Scripts/NetSettings/5mb-Fiber.des  |  59 bytes  |  des  |  30f1e762cfbee46f
+sstse/Scripts/NetSettings/64k-ISDN.des  |  36 bytes  |  des  |  8ac7d2519a3416b1
+sstse/Scripts/NetSettings/768k-DSL.des  |  49 bytes  |  des  |  fa828e703f2747ac
+sstse/Scripts/NetSettings/DSLCable.des  |  63 bytes  |  des  |  65c0ec944d42dae2
+sstse/Scripts/NetSettings/ISDN.des  |  30 bytes  |  des  |  0b86af5027bdcc6a
+sstse/Scripts/NetSettings/LAN.des  |  40 bytes  |  des  |  fae3c5c310cf5f7f
+sstse/Scripts/NetSettings/OldModem.des  |  62 bytes  |  des  |  89dcca2da0e51cf1
+sstse/VirtualTrees/BasicVirtualTree.vrt  |  5 KB  |  vrt  |  3643d29be8e37b5b
+sstse/Worlds/TemplatesSE/MiscBabylon.tbn  |  48 KB  |  tbn  |  48813a8d5a4d5e56
+sstse/Worlds/TemplatesSE/MiscBabylon.wld  |  36 KB  |  wld  |  dd44995f11a9cf93
+sstse/Worlds/TemplatesSE/MiscGothic.tbn  |  48 KB  |  tbn  |  2d9bac0d8f37fb25
+sstse/Worlds/TemplatesSE/MiscGothic.wld  |  36 KB  |  wld  |  08ea7b719c1c7bc6
+sstse/Worlds/TemplatesSE/MiscSouthAmerica.tbn  |  48 KB  |  tbn  |  f8dd12908c8c906d
+sstse/Worlds/TemplatesSE/MiscSouthAmerica.wld  |  47 KB  |  wld  |  2fa7691c569b20aa
+sstse/Worlds/TemplatesSE/Statues.tbn  |  48 KB  |  tbn  |  60bfbbba59791b92
+sstse/Worlds/TemplatesSE/Statues.wld  |  27 KB  |  wld  |  96a1782d806284f5
+sstse/Worlds/TemplatesSE/StatuesBabylon.tbn  |  48 KB  |  tbn  |  fcaaecf23e49ada3
+sstse/Worlds/TemplatesSE/StatuesBabylon.wld  |  43 KB  |  wld  |  e4e7691a7a1777db
+sstse/Worlds/TemplatesSE/StatuesGothic.tbn  |  48 KB  |  tbn  |  0855bb2e2cc535de
+sstse/Worlds/TemplatesSE/StatuesGothic.wld  |  38 KB  |  wld  |  080faa019577879b
+sstse/Worlds/TemplatesSE/StatuesSouthAmerica.tbn  |  48 KB  |  tbn  |  b90dd9099c4a7458
+sstse/Worlds/TemplatesSE/StatuesSouthAmerica.wld  |  35 KB  |  wld  |  83dbcf6bc27e566d
+sstse/gl4es/libEGL.so.1  |  18 KB  |  program, armhf  |  376a9d9c6ef2ceb5
+sstse/gl4es/libGL.so.1  |  1.4 MB  |  program, armhf  |  086d0a598051488a
+sstse/serioussamse.png  |  16 KB  |  png  |  e12fdccc0ffbbd64

@@ -1,0 +1,8 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+dinolove2d/Dino-Love2D.love  |  39 KB  |  archive of 6 files  |  7d539ed71802755d
+dinolove2d/Dino-Love2D.love > main.lua  |  56 KB  |  lua  |  fe9286098082a406
+dinolove2d/Dino-Love2D.love > conf.lua  |  702 bytes  |  lua  |  ad49ea26327de342
+dinolove2d/Dino-Love2D.love > sprite.png  |  3 KB  |  png  |  4064c6efd8387a57
+dinolove2d/Dino-Love2D.love > jump.ogg  |  5 KB  |  ogg  |  c29ea1bb6353a9bd
+dinolove2d/Dino-Love2D.love > hit.ogg  |  7 KB  |  ogg  |  4a618da307a0e580
+dinolove2d/Dino-Love2D.love > reached.ogg  |  9 KB  |  ogg  |  aefde54f74f06c77

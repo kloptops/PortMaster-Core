@@ -1,0 +1,7 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+blazeofstorm/blazeofstorm.port  |  13.6 MB  |  archive of 1 file  |  39f81cc581bb0e46
+blazeofstorm/blazeofstorm.port > lib/arm64-v8a/libyoyo.so  |  13.6 MB  |  program, aarch64  |  b9f7da9010e94084
+blazeofstorm/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+blazeofstorm/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+blazeofstorm/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+blazeofstorm/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de

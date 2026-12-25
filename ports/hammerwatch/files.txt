@@ -1,0 +1,5 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+hammerwatch/licenses/MonoKickstart.LICENSE  |  1 KB  |  license  |  e13ca171953988df
+hammerwatch/licenses/SDL2.LICENSE  |  883 bytes  |  license  |  b2615567b54a2fd9
+hammerwatch/patch/Hammerwatch.bin.aarch64  |  5.4 MB  |  program, aarch64  |  25f8769e4d4ef97e
+hammerwatch/patch/libSDL2-2.0.so.0  |  10.0 MB  |  program, aarch64  |  6aeb6036d81c2618

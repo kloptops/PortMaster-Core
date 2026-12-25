@@ -1,0 +1,31 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+redhandsomehood/game.port  |  19.4 MB  |  archive of 25 files  |  c088cb7e8c652fe7
+redhandsomehood/game.port > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  3508fdf5ee5a9b1e
+redhandsomehood/game.port > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  ed4b8c8f8e07a9e8
+redhandsomehood/game.port > lib/arm64-v8a/libyoyo.so  |  6.4 MB  |  program, aarch64  |  371d54e3965f9a50
+redhandsomehood/game.port > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  2e83be42eda730ec
+redhandsomehood/game.port > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  dba37eaed921f95f
+redhandsomehood/game.port > lib/armeabi-v7a/libyoyo.so  |  5.7 MB  |  program, armhf  |  1ac19979fa72beed
+redhandsomehood/game.port > assets/mTownBoss.ogg  |  655 KB  |  ogg  |  fac76deaeba76cb0
+redhandsomehood/game.port > assets/mTown.ogg  |  570 KB  |  ogg  |  e9f41ea24f2b72ab
+redhandsomehood/game.port > assets/mTitle.ogg  |  186 KB  |  ogg  |  20dcc61b6fa08196
+redhandsomehood/game.port > assets/mRiverBoss.ogg  |  611 KB  |  ogg  |  522e5a904791e668
+redhandsomehood/game.port > assets/mRiver.ogg  |  562 KB  |  ogg  |  56e05258fe90d0bb
+redhandsomehood/game.port > assets/mMirkwoodBoss.ogg  |  616 KB  |  ogg  |  97742cdd9923fcd9
+redhandsomehood/game.port > assets/mMirkwood.ogg  |  748 KB  |  ogg  |  845805e4f3620de6
+redhandsomehood/game.port > assets/mMainMenu.ogg  |  269 KB  |  ogg  |  1817510515938ec6
+redhandsomehood/game.port > assets/mLevelComplete.ogg  |  284 KB  |  ogg  |  7cdc6643eceeb40c
+redhandsomehood/game.port > assets/mGameover.ogg  |  490 KB  |  ogg  |  25005ed67f7659f6
+redhandsomehood/game.port > assets/mForestBoss.ogg  |  419 KB  |  ogg  |  7e1add9342c6c4b7
+redhandsomehood/game.port > assets/mForest.ogg  |  986 KB  |  ogg  |  90c5cfe90b87af25
+redhandsomehood/game.port > assets/mCredits.ogg  |  1002 KB  |  ogg  |  6e63bbcea3aa25fc
+redhandsomehood/game.port > assets/mCastleBoss2.ogg  |  649 KB  |  ogg  |  72ddaf88fff57e19
+redhandsomehood/game.port > assets/mCastleBoss.ogg  |  612 KB  |  ogg  |  316756aa183eb61e
+redhandsomehood/game.port > assets/mCastle.ogg  |  513 KB  |  ogg  |  7e453ab521170236
+redhandsomehood/game.port > assets/game.droid  |  5.4 MB  |  droid  |  623e9d20695016ae
+redhandsomehood/game.port > assets/NOTES.txt  |  3 KB  |  txt  |  213014d461401714
+redhandsomehood/game.port > assets/options.ini  |  141 bytes  |  ini  |  6b15b02d85f5f209
+redhandsomehood/gmloadernext.aarch64  |  940 KB  |  program, aarch64  |  11d6ed6a951fe973
+redhandsomehood/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+redhandsomehood/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+redhandsomehood/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de

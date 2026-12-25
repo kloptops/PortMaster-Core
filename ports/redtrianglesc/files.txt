@@ -1,0 +1,22 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+redtrianglesc/BlockBonanza.rpg  |  29.0 MB  |  rpg  |  06a7f8227081beb3
+redtrianglesc/Fox.rpg  |  4.7 MB  |  rpg  |  2bbebfc7b26974e0
+redtrianglesc/Graffiti Goose.rpg  |  24.5 MB  |  rpg  |  da73041342e537c1
+redtrianglesc/KnightSlights.rpg  |  6.5 MB  |  rpg  |  39b36a650f276cc3
+redtrianglesc/Monster.rpg  |  1.8 MB  |  rpg  |  b0d9d296f26be11b
+redtrianglesc/Paradox.rpg  |  88.8 MB  |  rpg  |  7c489e5f08ea3ee5
+redtrianglesc/Paradox_patch.xdelta3  |  4.7 MB  |  xdelta3  |  bec841c23a481ff5
+redtrianglesc/RTSuperCollection.rpg  |  2.0 MB  |  rpg  |  18dd5e5e212a39c9
+redtrianglesc/Scare Spree.RPG  |  15.0 MB  |  rpg  |  9eb104f36467d8d8
+redtrianglesc/libs.aarch64/libX11.so.6  |  1.2 MB  |  program, aarch64  |  4e3e2e37c1fedf2a
+redtrianglesc/libs.aarch64/libXau.so.6  |  10 KB  |  program, aarch64  |  433de0cc7381b16e
+redtrianglesc/libs.aarch64/libXdmcp.so.6  |  22 KB  |  program, aarch64  |  cff589ca553d3391
+redtrianglesc/libs.aarch64/libXext.so.6  |  63 KB  |  program, aarch64  |  f205981e2e44ea47
+redtrianglesc/libs.aarch64/libXinerama.so.1  |  10 KB  |  program, aarch64  |  6d2b7f2871e33e12
+redtrianglesc/libs.aarch64/libbsd.so.0  |  82 KB  |  program, aarch64  |  f7c36bb33b724fe2
+redtrianglesc/libs.aarch64/libtinfo.so.6  |  183 KB  |  program, aarch64  |  253a7d8dc1892920
+redtrianglesc/libs.aarch64/libxcb.so.1  |  155 KB  |  program, aarch64  |  2211a1981a5ba0fb
+redtrianglesc/missingyou.rpg  |  11.3 MB  |  rpg  |  ebff2c3aa7738836
+redtrianglesc/ohrrpgce-game  |  3.6 MB  |  program, aarch64  |  126527d166472766
+redtrianglesc/rbf.rpg  |  3.8 MB  |  rpg  |  d435d0b397f5acb4
+redtrianglesc/vgg.rpg  |  53.8 MB  |  rpg  |  c9ab76e94b43e0a4

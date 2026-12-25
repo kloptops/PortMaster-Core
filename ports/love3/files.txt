@@ -1,0 +1,13 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+love3/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+love3/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+love3/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+love3/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+love3/love3.apk  |  6.6 MB  |  archive of 7 files  |  2677ef439afd4694
+love3/love3.apk > assets/splash.png  |  169 KB  |  png  |  ff9e1322f2f3e1bc
+love3/love3.apk > lib/arm64-v8a/libc++_shared.so  |  969 KB  |  program, aarch64  |  01011d4bc0de289a
+love3/love3.apk > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  ed4b8c8f8e07a9e8
+love3/love3.apk > lib/arm64-v8a/libyoyo.so  |  8.1 MB  |  program, aarch64  |  d98069b9b47cc5a1
+love3/love3.apk > lib/armeabi-v7a/libc++_shared.so  |  587 KB  |  program, armhf  |  7fd089d33cb1ec18
+love3/love3.apk > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  7afb01694250e59a
+love3/love3.apk > lib/armeabi-v7a/libyoyo.so  |  7.0 MB  |  program, armhf  |  74faac0cf6cf59b1

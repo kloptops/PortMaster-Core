@@ -1,0 +1,9 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+impostorfactory/gamedata/mkxp-freebird.aarch64  |  1.7 MB  |  program, aarch64  |  c16f427741fff1b5
+impostorfactory/libs.aarch64/libSDL_sound-1.0.so.1  |  1002 KB  |  program, aarch64  |  22b3fd12a92f71f5
+impostorfactory/libs.aarch64/libboost_program_options.so.1.74.0  |  242 KB  |  program, aarch64  |  5ec18b0f41c08d85
+impostorfactory/libs.aarch64/libcrypt.so.1  |  182 KB  |  program, aarch64  |  1b789587cd2e60b5
+impostorfactory/libs.aarch64/libphysfs.so.1  |  154 KB  |  program, aarch64  |  25d173acd3a63ef2
+impostorfactory/libs.aarch64/libruby.so.2.1  |  10.8 MB  |  program, aarch64  |  8d793f506ab58222
+impostorfactory/libs.aarch64/libsigc-2.0.so.0  |  26 KB  |  program, aarch64  |  c767c33d77cbf8a4
+impostorfactory/patches/ums_name_fix.rb  |  1 KB  |  script  |  482fbc09da965736

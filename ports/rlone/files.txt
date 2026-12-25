@@ -1,0 +1,9 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+rlone/res/aud/bgm.wav  |  9.7 MB  |  wav  |  fb5767869767047e
+rlone/res/aud/death.wav  |  413 KB  |  wav  |  3f9f9b65d5f14796
+rlone/res/aud/menu.wav  |  3.2 MB  |  wav  |  60a4e40995b6d000
+rlone/res/tex/font.tga  |  39 KB  |  tga  |  02101b0f34918875
+rlone/res/tex/icon.tga  |  844 bytes  |  tga  |  b420bf9868c4d481
+rlone/res/tex/title_bg.tga  |  3.2 MB  |  tga  |  021927e15d03af7c
+rlone/rlone.aarch64  |  529 KB  |  program, aarch64  |  800e1d24216d36f1
+rlone/rlone.x86_64  |  75 KB  |  program, x86_64  |  1a924f7307e3ff9f

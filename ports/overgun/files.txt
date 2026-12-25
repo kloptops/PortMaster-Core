@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+overgun/gamedata/data.win  |  7.1 MB  |  win  |  d2fa2114ad029c42
+overgun/gamedata/splash.png  |  53 KB  |  png  |  718abc61bb072881
+overgun/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+overgun/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+overgun/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+overgun/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+overgun/overgun.apk  |  3.7 MB  |  archive of 482 files  |  8794428c3c8bd7e9
+overgun/overgun.apk > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  27e29db36ef5010c
+overgun/overgun.apk > lib/armeabi-v7a/libyoyo.so  |  5.3 MB  |  program, armhf  |  36d62a0e8e09029a

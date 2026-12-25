@@ -1,0 +1,19 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+whichsausagemate/gamedata/assets/bin/Data/Managed/Metadata/global-metadata.dat  |  11.2 MB  |  dat  |  d8658164c884514b
+whichsausagemate/gamedata/assets/bin/Data/Managed/Resources/mscorlib.dll-resources.dat  |  330 KB  |  dat  |  c5baa176a5b72cd5
+whichsausagemate/gamedata/assets/bin/Data/Resources/unity default resources  |  3.6 MB  |  data  |  c17ee679a2c4c51b
+whichsausagemate/gamedata/assets/bin/Data/boot.config  |  243 bytes  |  config  |  5dc5d4db5261c4fd
+whichsausagemate/gamedata/assets/bin/Data/data.unity3d  |  32.1 MB  |  unity3d  |  9879e946f835e3d2
+whichsausagemate/gamedata/assets/bin/Data/resources.resource  |  52.2 MB  |  resource  |  e13dbcc7f50177b6
+whichsausagemate/gamedata/lib/arm64-v8a/lib_burst_generated.so  |  373 KB  |  Android program, aarch64  |  6c9f54308948e691
+whichsausagemate/gamedata/lib/arm64-v8a/libc++_shared.so  |  1.2 MB  |  Android program, aarch64  |  4397241b4bd20a8e
+whichsausagemate/gamedata/lib/arm64-v8a/libgame.so  |  141 KB  |  Android program, aarch64  |  ad326e429e72ceb4
+whichsausagemate/gamedata/lib/arm64-v8a/libil2cpp.so  |  85.4 MB  |  Android program, aarch64  |  d5a327b9b9ff4d6f
+whichsausagemate/gamedata/lib/arm64-v8a/libmain.so  |  7 KB  |  Android program, aarch64  |  208496b012801dd5
+whichsausagemate/gamedata/lib/arm64-v8a/libunity.so  |  18.3 MB  |  Android program, aarch64  |  c38b105bc769d572
+whichsausagemate/licenses/LICENSE.bogodroid  |  34 KB  |  bogodroid  |  585e25ef8f5946a5
+whichsausagemate/licenses/LICENSE.libbsd  |  25 KB  |  libbsd  |  f4e393b325705c26
+whichsausagemate/licenses/LICENSE.libjnivm  |  1 KB  |  libjnivm  |  0eef844b9b43231b
+whichsausagemate/licenses/LICENSE.tomlplusplus  |  1 KB  |  tomlplusplus  |  529bc3900a9571e4
+whichsausagemate/licenses/LICENSE.zlib  |  3 KB  |  zlib  |  d77204eee8828072
+whichsausagemate/unityloader  |  4.3 MB  |  program, aarch64  |  f01cc728bb8e33b0

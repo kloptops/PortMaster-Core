@@ -1,0 +1,18 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+deathroids/deathroids.port  |  5.0 MB  |  archive of 6 files  |  03fc31b25b32cd3d
+deathroids/deathroids.port > lib/arm64-v8a/libc++_shared.so  |  1.0 MB  |  program, aarch64  |  d0248aaa1770b02b
+deathroids/deathroids.port > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  2d1624d1e9f363ba
+deathroids/deathroids.port > lib/arm64-v8a/libyoyo.so  |  6.3 MB  |  program, aarch64  |  665890812a4963e7
+deathroids/deathroids.port > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  42f25893644c27da
+deathroids/deathroids.port > lib/armeabi-v7a/liboboe.so  |  178 KB  |  program, armhf  |  a601533605075c6e
+deathroids/deathroids.port > lib/armeabi-v7a/libyoyo.so  |  5.6 MB  |  program, armhf  |  906ce452e577bde9
+deathroids/gamedata/place Deathroids.app here  |  0 bytes  |  app here  |  e3b0c44298fc1c14
+deathroids/gmloadernext.aarch64  |  875 KB  |  program, aarch64  |  70ab3acb64bdd7df
+deathroids/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+deathroids/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+deathroids/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+deathroids/libs.aarch64/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+deathroids/libs.aarch64/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+deathroids/libs.aarch64/libzip.so.5  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+deathroids/splash.png  |  3 KB  |  png  |  000512475dbf06ee
+deathroids/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

@@ -1,0 +1,21 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+taisei/data-part1.tar.gz  |  72.2 MB  |  archive of 178 files  |  642e63e9cc4836d4
+taisei/data-part1.tar.gz > data/10-l10n.zip  |  241 KB  |  archive, NOT LOOKED INTO: That compression method is not supported  |  846873aa62f71a62
+taisei/data-part1.tar.gz > data/gfx/common.tsatlas.zst  |  2.7 MB  |  archive of 1 file  |  a61c49d81fbe6a49
+taisei/data-part1.tar.gz > data/gfx/common.tsatlas.zst > tmp3dstmftz-common.tsatlas  |  23.9 MB  |  tsatlas  |  700fb4ef6e80d40d
+taisei/data-part2.tar.gz  |  79.4 MB  |  archive of 473 files  |  11bb9367d2c720aa
+taisei/data-part2.tar.gz > data/gfx/common_ui.tsatlas.zst  |  179 KB  |  archive of 1 file  |  b9c594752bf4f272
+taisei/data-part2.tar.gz > data/gfx/common_ui.tsatlas.zst > tmpau7zy6tt-common_ui.tsatlas  |  1.4 MB  |  tsatlas  |  be8922317ecbef69
+taisei/data-part2.tar.gz > data/gfx/hud.basis.zst  |  824 KB  |  archive of 1 file  |  39c51e94cafc0ab1
+taisei/data-part2.tar.gz > data/gfx/hud.basis.zst > tmp86883lcc-hud.basis  |  2.4 MB  |  basis  |  d36ec587b6ce85ac
+taisei/data-part2.tar.gz > data/gfx/huge.tsatlas.zst  |  344 KB  |  archive of 1 file  |  cc6c22c3fac31a99
+taisei/data-part2.tar.gz > data/gfx/huge.tsatlas.zst > tmpiudrgoaa-huge.tsatlas  |  5.0 MB  |  tsatlas  |  ca6b50cc65cecdd9
+taisei/data-part2.tar.gz > data/gfx/portraits.tsatlas.zst  |  3.8 MB  |  archive of 1 file  |  ffc0522f1b7e1226
+taisei/data-part2.tar.gz > data/gfx/portraits.tsatlas.zst > tmpdkiloz2p-portraits.tsatlas  |  54.7 MB  |  tsatlas  |  90099fa8d1cc45c3
+taisei/data-part2.tar.gz > data/gfx/stage4/mansion_ambient.basis.zst  |  1.7 MB  |  archive of 1 file  |  3cf370acb350fc0c
+taisei/data-part2.tar.gz > data/gfx/stage4/mansion_ambient.basis.zst > tmp3lpj99j6-mansion_ambient.basis  |  5.3 MB  |  basis  |  a99bb4d6440ba22a
+taisei/data-part3.tar.gz  |  45.0 MB  |  archive of 393 files  |  f38e17b4b5d26b2e
+taisei/data-part3.tar.gz > data/gfx/stage6/sky.basis.zst  |  2.3 MB  |  archive of 1 file  |  7fa6983e56874b17
+taisei/data-part3.tar.gz > data/gfx/stage6/sky.basis.zst > tmpdf2tcay1-sky.basis  |  8.0 MB  |  basis  |  190bb103c5388ce1
+taisei/libs.aarch64/libSDL3.so.0  |  3.4 MB  |  program, aarch64  |  fd9c2510c1002e4c
+taisei/taisei.aarch64  |  10.6 MB  |  program, aarch64  |  cd896e2a8175f1bb

@@ -1,0 +1,9 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+rotationalshift/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+rotationalshift/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+rotationalshift/libs/libcrypto.so.1.1  |  1.7 MB  |  program, armhf  |  beb539437ad90e6c
+rotationalshift/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+rotationalshift/rotationalshift.apk  |  20.6 MB  |  archive of 504 files  |  6313774356db998e
+rotationalshift/rotationalshift.apk > lib/armeabi-v7a/libc++_shared.so  |  642 KB  |  program, armhf  |  27e29db36ef5010c
+rotationalshift/rotationalshift.apk > lib/armeabi-v7a/libyoyo.so  |  5.3 MB  |  program, armhf  |  36d62a0e8e09029a
+rotationalshift/rotationalshift.screenshot.png  |  8 KB  |  png  |  12e1f02fb2e6ff76

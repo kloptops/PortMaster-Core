@@ -1,0 +1,13 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+riddledcorpses/gmloader  |  294 KB  |  program, armhf  |  044edf0c881e3132
+riddledcorpses/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+riddledcorpses/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+riddledcorpses/libs/libssl.so.1.1  |  336 KB  |  program, armhf  |  5bea7a23c514704d
+riddledcorpses/libs/libzip.so.4  |  62 KB  |  program, armhf  |  a4a8e57589e9dcab
+riddledcorpses/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f
+riddledcorpses/riddledcorpses.port  |  4.4 MB  |  archive of 5 files  |  dcd2fe1ef0e05f76
+riddledcorpses/riddledcorpses.port > lib/armeabi/libopenal.so  |  298 KB  |  program, armhf  |  65fff7d7df06b8de
+riddledcorpses/riddledcorpses.port > lib/armeabi/libyoyo.so  |  4.0 MB  |  program, armhf  |  84f2a19be1e640d4
+riddledcorpses/riddledcorpses.port > lib/armeabi-v7a/libopenal.so  |  274 KB  |  program, armhf  |  cf46ea7ac4f79371
+riddledcorpses/riddledcorpses.port > lib/armeabi-v7a/libyoyo.so  |  3.8 MB  |  program, armhf  |  3f7979df2ff74806
+riddledcorpses/riddledcorpses.port > assets/splash.png  |  999 KB  |  png  |  ab601043a0789d34

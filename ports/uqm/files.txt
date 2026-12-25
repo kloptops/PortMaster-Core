@@ -1,0 +1,108 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+UQM/config/melee.cfg  |  140 bytes  |  cfg  |  9a076203bb6eff66
+UQM/config/uqm.cfg.480  |  722 bytes  |  480  |  ea142b699ddbea32
+UQM/config/uqm.cfg.640  |  723 bytes  |  640  |  65bd765060fb708b
+UQM/content/addons/uqm-0.8.0-3domusic.uqm  |  18.1 MB  |  archive of 15 files  |  44cd3cec7e9569b4
+UQM/content/addons/uqm-0.8.0-3domusic.uqm > 3domusic/quasispace.ogg  |  1.6 MB  |  ogg  |  9f708f2e0cbd50df
+UQM/content/addons/uqm-0.8.0-3domusic.uqm > 3domusic/orbit1.ogg  |  1.2 MB  |  ogg  |  b129a9b74ccc9376
+UQM/content/addons/uqm-0.8.0-3domusic.uqm > 3domusic/orbit5.ogg  |  1.2 MB  |  ogg  |  5725ca7297c8d578
+UQM/content/addons/uqm-0.8.0-3domusic.uqm > 3domusic/credits.ogg  |  1.7 MB  |  ogg  |  b92f768e9aed82de
+UQM/content/addons/uqm-0.8.0-3domusic.uqm > 3domusic/starbase.ogg  |  496 KB  |  ogg  |  b9bc7dcc7a2763f1
+UQM/content/addons/uqm-0.8.0-3domusic.uqm > 3domusic/uqmpack.nfo  |  151 bytes  |  nfo  |  eba404e93af26642
+UQM/content/addons/uqm-0.8.0-3domusic.uqm > 3domusic/shipyard.ogg  |  817 KB  |  ogg  |  c59ff9aec80572c5
+UQM/content/addons/uqm-0.8.0-3domusic.uqm > 3domusic/orbit4.ogg  |  1.3 MB  |  ogg  |  add0895e5a5fa43a
+UQM/content/addons/uqm-0.8.0-3domusic.uqm > 3domusic/battle.ogg  |  1.4 MB  |  ogg  |  c6a96dddca85fdd3
+UQM/content/addons/uqm-0.8.0-3domusic.uqm > 3domusic/space.ogg  |  2.2 MB  |  ogg  |  a08c629f77d663be
+UQM/content/addons/uqm-0.8.0-3domusic.uqm > 3domusic/3domusic.rmp  |  682 bytes  |  rmp  |  2b5bb7607560def4
+UQM/content/addons/uqm-0.8.0-3domusic.uqm > 3domusic/orbit2.ogg  |  1.1 MB  |  ogg  |  88ab6bbf8dae28fc
+UQM/content/addons/uqm-0.8.0-3domusic.uqm > 3domusic/hyper.ogg  |  2.5 MB  |  ogg  |  e86cf412803aff4e
+UQM/content/addons/uqm-0.8.0-3domusic.uqm > 3domusic/outfit.ogg  |  1.3 MB  |  ogg  |  75a1a54e768f9b2e
+UQM/content/addons/uqm-0.8.0-3domusic.uqm > 3domusic/orbit3.ogg  |  1.3 MB  |  ogg  |  f713576fd47c5108
+UQM/content/addons/uqm-0.8.0-voice.uqm  |  219.7 MB  |  archive of 2253 files  |  8a439cb09892eac6
+UQM/content/addons/uqm-remix-disc1.uqm  |  47.9 MB  |  archive of 36 files  |  b697694745d93931
+UQM/content/addons/uqm-remix-disc1.uqm > remix/remix1.rmp  |  2 KB  |  rmp  |  6dd80f61f7c215a7
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/03_-_Orbit_I_-_To_Mine_the_Heavens.ogg  |  2.2 MB  |  ogg  |  ea7d263528c39208
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/ditties/vux.ogg  |  98 KB  |  ogg  |  38188b6548ba3e49
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/ditties/mycon.ogg  |  165 KB  |  ogg  |  7a0eea9a428805dc
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/ditties/yehat.ogg  |  41 KB  |  ogg  |  856a94d4e5fd0a60
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/ditties/pkunk.ogg  |  101 KB  |  ogg  |  1694e4cb5ec5a980
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/ditties/spathi.ogg  |  137 KB  |  ogg  |  be450c1a831b3d4e
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/ditties/utwig.ogg  |  118 KB  |  ogg  |  0ecb28a3ff953760
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/ditties/slylandro.ogg  |  112 KB  |  ogg  |  8ace06bf382270ec
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/ditties/thraddash.ogg  |  79 KB  |  ogg  |  4b6bdc833d224712
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/ditties/chmmr.ogg  |  115 KB  |  ogg  |  ab715a3e36994c01
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/ditties/mmrnmhrm.ogg  |  103 KB  |  ogg  |  6729f34036f5146a
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/ditties/chenjesu.ogg  |  94 KB  |  ogg  |  f318aeb64b660df3
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/ditties/ilwrath.ogg  |  118 KB  |  ogg  |  019eb873029f4b43
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/ditties/flagship.ogg  |  110 KB  |  ogg  |  098640fa19f9af76
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/ditties/shofixti.ogg  |  114 KB  |  ogg  |  76bde16ceabc22d7
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/ditties/melnorme.ogg  |  89 KB  |  ogg  |  3e32f2c9220ff06d
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/ditties/urquan.ogg  |  143 KB  |  ogg  |  bf99a7d7ae5c7acc
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/ditties/druuge.ogg  |  101 KB  |  ogg  |  af3a66ff20d67789
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/ditties/earthling.ogg  |  113 KB  |  ogg  |  81120cbfe94d62fc
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/ditties/arilou.ogg  |  85 KB  |  ogg  |  171df6b0c9f7ecde
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/ditties/supox.ogg  |  91 KB  |  ogg  |  6365f0cf220a60dc
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/ditties/zoqfotpik.ogg  |  132 KB  |  ogg  |  d59cf4e63f47f3ee
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/ditties/kohrah.ogg  |  145 KB  |  ogg  |  c450eb621e8292b9
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/ditties/orz.ogg  |  106 KB  |  ogg  |  ed7e48379e220bcb
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/ditties/umgah.ogg  |  82 KB  |  ogg  |  a59457eb637ad442
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/ditties/androsynth.ogg  |  127 KB  |  ogg  |  c1ff5c699854f3c0
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/ditties/syreen.ogg  |  131 KB  |  ogg  |  b092ed3be3ada10a
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/02_-_Starbase_Commander_-_Corridor_Nine.ogg  |  8.9 MB  |  ogg  |  35065dabafa752c9
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/07_-_Shipyard_-_Rough_Repair.ogg  |  4.9 MB  |  ogg  |  8416752630b3bf09
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/01_-_Starbase_-_Under_a_Red_Sky.ogg  |  7.8 MB  |  ogg  |  91c109f53f6bcf25
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/06_-_Outfit_-_Outfit_the_Vindicator.ogg  |  3.7 MB  |  ogg  |  701250d0dc97072d
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/04_-_Red_Alert_-_Encounter_in_Space.ogg  |  121 KB  |  ogg  |  f684a53abb2b53d8
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/05_-_Melee_-_The_Battle_of_the_Sa-Matra.ogg  |  4.7 MB  |  ogg  |  a8abd7885956facb
+UQM/content/addons/uqm-remix-disc1.uqm > remix/1/08_-_Solar_System_-_Exploration.ogg  |  12.8 MB  |  ogg  |  c7462e95c4095854
+UQM/content/addons/uqm-remix-disc1.uqm > remix/uqmpack.nfo  |  125 bytes  |  nfo  |  b2b1779f0a85df6b
+UQM/content/addons/uqm-remix-disc2.uqm  |  57.5 MB  |  archive of 13 files  |  7fbb4744102e3127
+UQM/content/addons/uqm-remix-disc2.uqm > remix/remix2.rmp  |  965 bytes  |  rmp  |  ffb70a99bad08398
+UQM/content/addons/uqm-remix-disc2.uqm > remix/2/09_-_Orbit_III_-_Planet_Red_Alert.ogg  |  7.6 MB  |  ogg  |  8a1813602863aa94
+UQM/content/addons/uqm-remix-disc2.uqm > remix/2/11_-_Talking_Pet_-_Didnt_You_Mean_To_Ask_About_Flowers.ogg  |  6.0 MB  |  ogg  |  fd1c72acb5d9912c
+UQM/content/addons/uqm-remix-disc2.uqm > remix/2/05_-_Hyperspace_-_Across_the_Galaxy.ogg  |  5.6 MB  |  ogg  |  fca5da9cec888a1a
+UQM/content/addons/uqm-remix-disc2.uqm > remix/2/01_-_Quasispace_-_Through_the_Angles_of_Space.ogg  |  5.8 MB  |  ogg  |  92087f65fd1dae53
+UQM/content/addons/uqm-remix-disc2.uqm > remix/2/02_-_Arilou_-_Welcome_to_Falayalaralfali.ogg  |  4.7 MB  |  ogg  |  2d820aee717eefa0
+UQM/content/addons/uqm-remix-disc2.uqm > remix/2/10_-_Melnorme_-_Turning_Purple.ogg  |  4.2 MB  |  ogg  |  1e9d4a36260adb60
+UQM/content/addons/uqm-remix-disc2.uqm > remix/2/06_-_Orbit_II_-_Around_the_Rainbow_Worlds.ogg  |  3.1 MB  |  ogg  |  2d7f0e568af9fd40
+UQM/content/addons/uqm-remix-disc2.uqm > remix/2/04_-_Slylandro_Home_-_Floating_Gas_Bags.ogg  |  3.4 MB  |  ogg  |  ed5fb9e50922a1ea
+UQM/content/addons/uqm-remix-disc2.uqm > remix/2/03_-_Slylandro_Probes_-_We_Come_In_Peace.ogg  |  3.8 MB  |  ogg  |  9ea8647daaa512fa
+UQM/content/addons/uqm-remix-disc2.uqm > remix/2/08_-_Spathi_-_Safe_Haven.ogg  |  6.3 MB  |  ogg  |  3a8880bb5dad89e3
+UQM/content/addons/uqm-remix-disc2.uqm > remix/2/07_-_Druuge_-_Property_of_the_Crimson_Corporation.ogg  |  7.1 MB  |  ogg  |  d5730e4c14f38e67
+UQM/content/addons/uqm-remix-disc2.uqm > remix/uqmpack.nfo  |  125 bytes  |  nfo  |  b2b1779f0a85df6b
+UQM/content/addons/uqm-remix-disc3.uqm  |  38.1 MB  |  archive of 11 files  |  e6d89f8f66cf1df1
+UQM/content/addons/uqm-remix-disc3.uqm > remix/remix3.rmp  |  689 bytes  |  rmp  |  55ea6a60114a73c3
+UQM/content/addons/uqm-remix-disc3.uqm > remix/3/08_-_Orbit_IV_-_Cold_Tectonics.ogg  |  5.4 MB  |  ogg  |  90e6f233d429e2b7
+UQM/content/addons/uqm-remix-disc3.uqm > remix/3/01_-_Ur-Quan_-_Now_and_Forever.ogg  |  4.3 MB  |  ogg  |  547258da8bc8f2cb
+UQM/content/addons/uqm-remix-disc3.uqm > remix/3/07_-_Kohr-Ah_-_Cleansing_Required.ogg  |  3.7 MB  |  ogg  |  d6e535cb26f26712
+UQM/content/addons/uqm-remix-disc3.uqm > remix/3/06_-_Thraddash_-_Culture_19.ogg  |  2.8 MB  |  ogg  |  33fca26817a1a498
+UQM/content/addons/uqm-remix-disc3.uqm > remix/3/05_-_Mycon_-_Rebirth.ogg  |  5.1 MB  |  ogg  |  bfa7e7491e6fae09
+UQM/content/addons/uqm-remix-disc3.uqm > remix/3/02_-_Ilwrath_-_All_Evil.ogg  |  3.0 MB  |  ogg  |  fc7cc5d6ea7da2d5
+UQM/content/addons/uqm-remix-disc3.uqm > remix/3/04_-_Umgah_-_Genetic_Modification.ogg  |  5.8 MB  |  ogg  |  1ef4be764096d222
+UQM/content/addons/uqm-remix-disc3.uqm > remix/3/09_-_Orbit_V_-_Extraterrestrial_Lifeforms.ogg  |  5.0 MB  |  ogg  |  8994d5a4483ac823
+UQM/content/addons/uqm-remix-disc3.uqm > remix/3/03_-_VUX_-_Ultra-gross.ogg  |  2.9 MB  |  ogg  |  56b77358e7c9a7b5
+UQM/content/addons/uqm-remix-disc3.uqm > remix/uqmpack.nfo  |  125 bytes  |  nfo  |  b2b1779f0a85df6b
+UQM/content/addons/uqm-remix-disc4-1.uqm  |  83.9 MB  |  archive of 20 files  |  ec2fa22a1fdd8640
+UQM/content/addons/uqm-remix-disc4-1.uqm > remix/4/04_-_Shofixti_-_Bonsai!.ogg  |  3.8 MB  |  ogg  |  a6ce1bcc13d1948e
+UQM/content/addons/uqm-remix-disc4-1.uqm > remix/4/09_-_Zoq-Fot-Pik_-_Frungy_Party.ogg  |  5.9 MB  |  ogg  |  e150431cd9921ad7
+UQM/content/addons/uqm-remix-disc4-1.uqm > remix/4/11_-_Utwig_-_The_Ultron.ogg  |  3.8 MB  |  ogg  |  c4f022b1aacfe8e3
+UQM/content/addons/uqm-remix-disc4-1.uqm > remix/4/02_-_Intro_-_Into_the_Void.ogg  |  5.6 MB  |  ogg  |  96575e23d905b985
+UQM/content/addons/uqm-remix-disc4-1.uqm > remix/4/12_-_Supox_-_Shake_Yer_Rootz.ogg  |  7.2 MB  |  ogg  |  710eef4c7d4e3138
+UQM/content/addons/uqm-remix-disc4-1.uqm > remix/4/17_-_Credits_-_So_Long_and_Thanks_for_All_the_Orz.ogg  |  5.7 MB  |  ogg  |  91584a886035f05a
+UQM/content/addons/uqm-remix-disc4-1.uqm > remix/4/cutscene/ending/ending.txt  |  41 KB  |  txt  |  c80e82b8fcf409df
+UQM/content/addons/uqm-remix-disc4-1.uqm > remix/4/cutscene/intro/intro.txt  |  8 KB  |  txt  |  f14511cd25ed9325
+UQM/content/addons/uqm-remix-disc4-1.uqm > remix/4/13_-_Spathi_-_Fwiffos_Starrunner.ogg  |  5.8 MB  |  ogg  |  9263ee13057a2c36
+UQM/content/addons/uqm-remix-disc4-1.uqm > remix/4/06_-_Yehat_-_Years_Late_Mix.ogg  |  7.3 MB  |  ogg  |  5d1d01dd6ecc637f
+UQM/content/addons/uqm-remix-disc4-1.uqm > remix/4/14_-_Super_Melee_Menu_-_Fight!.ogg  |  1.3 MB  |  ogg  |  abee7b25eeac9e31
+UQM/content/addons/uqm-remix-disc4-1.uqm > remix/4/10_-_Orz_-_Squeezing_the_Juice.ogg  |  6.8 MB  |  ogg  |  3803908cad0d7428
+UQM/content/addons/uqm-remix-disc4-1.uqm > remix/4/16_-_Outro_-_Awaking_Dreams.ogg  |  5.5 MB  |  ogg  |  5a541f26a7f2ed21
+UQM/content/addons/uqm-remix-disc4-1.uqm > remix/4/01_-_Main_Menu_-_Control_the_Stars.ogg  |  3.6 MB  |  ogg  |  9b5ce77b30f810fc
+UQM/content/addons/uqm-remix-disc4-1.uqm > remix/4/03_-_Chmmr_-_Photosynthesis.ogg  |  3.8 MB  |  ogg  |  e84fb33589e92b7c
+UQM/content/addons/uqm-remix-disc4-1.uqm > remix/4/07_-_Pkunk_-_Pkunks_Not_Dead.ogg  |  3.6 MB  |  ogg  |  6d702ae328cf3033
+UQM/content/addons/uqm-remix-disc4-1.uqm > remix/4/05_-_Syreen_-_Close_Encounters_of_the_Seventh_Kind.ogg  |  8.8 MB  |  ogg  |  ab8434c02f78e077
+UQM/content/addons/uqm-remix-disc4-1.uqm > remix/4/08_-_Utwig_-_Mask_of_Ultimate_Embarrassment_and_Shame.ogg  |  5.4 MB  |  ogg  |  e4d54c42d5aa1bf5
+UQM/content/addons/uqm-remix-disc4-1.uqm > remix/remix4.rmp  |  1 KB  |  rmp  |  cb7c035c67681103
+UQM/content/addons/uqm-remix-disc4-1.uqm > remix/uqmpack.nfo  |  125 bytes  |  nfo  |  b2b1779f0a85df6b
+UQM/content/packages/add content package uqm-0.8.0-content.uqm here  |  173 bytes  |  uqm here  |  50c614b4d894d382
+UQM/content/packages/uqm-0.8.0-content.uqm  |  11.3 MB  |  archive of 10650 files  |  7f8ffb8f92e2442e
+UQM/uqm  |  1.5 MB  |  program, aarch64  |  00a523e33cb653c5

@@ -1,0 +1,27 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+colorlines/ColorLinesData/about.bmp  |  76 KB  |  bmp  |  6905503f7c8562b9
+colorlines/ColorLinesData/bouncing.wav  |  9 KB  |  wav  |  062b23c1927946c9
+colorlines/ColorLinesData/font.bmp  |  32 KB  |  bmp  |  38371839e1030494
+colorlines/ColorLinesData/intro.ogg  |  482 KB  |  ogg  |  90a7aef0841e5ca2
+colorlines/ColorLinesData/music.ogg  |  1.2 MB  |  ogg  |  297df022fdb90f4d
+colorlines/ColorLinesData/sprites.bmp  |  176 KB  |  bmp  |  882f1aebd1456efb
+colorlines/ColorLinesData/title.bmp  |  76 KB  |  bmp  |  ec856869b66911ef
+colorlines/ColorLinesData/win.wav  |  554 KB  |  wav  |  fd8157cebefd70b4
+colorlines/colorlines  |  35 KB  |  program, aarch64  |  e99ef9b4f5f607c0
+colorlines/libs/libFLAC.so.8  |  310 KB  |  program, aarch64  |  37f0fabec02bf23c
+colorlines/libs/libSDL-1.2.so.0  |  210 KB  |  program, aarch64  |  189b30cfbb9d33b8
+colorlines/libs/libSDL_image-1.2.so.0  |  58 KB  |  program, aarch64  |  4d1b85df8e423657
+colorlines/libs/libSDL_mixer-1.2.so.0  |  190 KB  |  program, aarch64  |  2a1108dd714c7ca0
+colorlines/libs/libfluidsynth.so.1  |  378 KB  |  program, aarch64  |  3c9ce0a3a8a740ca
+colorlines/libs/libjack.so.0  |  292 KB  |  program, aarch64  |  66bd63a54c1c07e4
+colorlines/libs/libjbig.so.0  |  53 KB  |  program, aarch64  |  53918b1db0ed7002
+colorlines/libs/libjpeg.so.62  |  254 KB  |  program, aarch64  |  8025515784b5ceee
+colorlines/libs/liblzma.so.5  |  147 KB  |  program, aarch64  |  c6a7b9d7bd43f4ec
+colorlines/libs/libmad.so.0  |  122 KB  |  program, aarch64  |  49b3eaa47de1c555
+colorlines/libs/libmikmod.so.3  |  239 KB  |  program, aarch64  |  e896df38571bbd16
+colorlines/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+colorlines/libs/libopus.so.0  |  310 KB  |  program, aarch64  |  4c4e877b2b39f975
+colorlines/libs/libreadline.so.7  |  290 KB  |  program, aarch64  |  13b39df52c87fb9e
+colorlines/libs/libtiff.so.5  |  490 KB  |  program, aarch64  |  6739d4ac0119ba4c
+colorlines/libs/libtinfo.so.6  |  183 KB  |  program, aarch64  |  b509b40b7de377c9
+colorlines/libs/libwebp.so.6  |  319 KB  |  program, aarch64  |  98b4b128ca21e92b

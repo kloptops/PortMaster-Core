@@ -1,0 +1,5 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+randungeon/conf/pulse/cookie  |  256 bytes  |  data  |  edb62c29955650aa
+randungeon/libs/7zzs  |  1.9 MB  |  program, armhf  |  85a88142d3fc50c3
+randungeon/libs/libcrypto.so.1.1  |  1.7 MB  |  program, armhf  |  beb539437ad90e6c
+randungeon/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f

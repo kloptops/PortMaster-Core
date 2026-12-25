@@ -1,0 +1,56 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+battalion/battalion.apk  |  6.4 MB  |  archive of 48 files  |  0fb7c1c6286c2f19
+battalion/battalion.apk > AndroidManifest.xml  |  7 KB  |  xml  |  ea13c0b2c2147ec9
+battalion/battalion.apk > androidsupportmultidexversion.txt  |  53 bytes  |  txt  |  a1c3b0007bcaecc2
+battalion/battalion.apk > lib/arm64-v8a/libc++_shared.so  |  969 KB  |  program, aarch64  |  01011d4bc0de289a
+battalion/battalion.apk > lib/arm64-v8a/libyoyo.so  |  8.1 MB  |  program, aarch64  |  d98069b9b47cc5a1
+battalion/battalion.apk > lib/armeabi-v7a/libc++_shared.so  |  587 KB  |  program, armhf  |  7fd089d33cb1ec18
+battalion/battalion.apk > lib/armeabi-v7a/libyoyo.so  |  7.0 MB  |  program, armhf  |  74faac0cf6cf59b1
+battalion/battalion.apk > META-INF/androidx.activity_activity.version  |  6 bytes  |  version  |  563a0b4eec3c77bb
+battalion/battalion.apk > META-INF/androidx.annotation_annotation-experimental.version  |  6 bytes  |  version  |  1575e1af4a95f12f
+battalion/battalion.apk > META-INF/androidx.appcompat_appcompat-resources.version  |  6 bytes  |  version  |  78b591400c56b7b6
+battalion/battalion.apk > META-INF/androidx.appcompat_appcompat.version  |  6 bytes  |  version  |  78b591400c56b7b6
+battalion/battalion.apk > META-INF/androidx.arch.core_core-runtime.version  |  6 bytes  |  version  |  c89b87c262e9d5ff
+battalion/battalion.apk > META-INF/androidx.asynclayoutinflater_asynclayoutinflater.version  |  6 bytes  |  version  |  59854984853104df
+battalion/battalion.apk > META-INF/androidx.coordinatorlayout_coordinatorlayout.version  |  6 bytes  |  version  |  59854984853104df
+battalion/battalion.apk > META-INF/androidx.core_core.version  |  6 bytes  |  version  |  bb7320d831e7a151
+battalion/battalion.apk > META-INF/androidx.cursoradapter_cursoradapter.version  |  6 bytes  |  version  |  59854984853104df
+battalion/battalion.apk > META-INF/androidx.customview_customview.version  |  6 bytes  |  version  |  59854984853104df
+battalion/battalion.apk > META-INF/androidx.documentfile_documentfile.version  |  6 bytes  |  version  |  59854984853104df
+battalion/battalion.apk > META-INF/androidx.drawerlayout_drawerlayout.version  |  6 bytes  |  version  |  59854984853104df
+battalion/battalion.apk > META-INF/androidx.emoji2_emoji2-views-helper.version  |  6 bytes  |  version  |  59854984853104df
+battalion/battalion.apk > META-INF/androidx.emoji2_emoji2.version  |  6 bytes  |  version  |  59854984853104df
+battalion/battalion.apk > META-INF/androidx.fragment_fragment.version  |  6 bytes  |  version  |  f4eaae07c72dd003
+battalion/battalion.apk > META-INF/androidx.interpolator_interpolator.version  |  6 bytes  |  version  |  59854984853104df
+battalion/battalion.apk > META-INF/androidx.legacy_legacy-support-core-ui.version  |  6 bytes  |  version  |  59854984853104df
+battalion/battalion.apk > META-INF/androidx.legacy_legacy-support-core-utils.version  |  6 bytes  |  version  |  59854984853104df
+battalion/battalion.apk > META-INF/androidx.legacy_legacy-support-v4.version  |  6 bytes  |  version  |  59854984853104df
+battalion/battalion.apk > META-INF/androidx.lifecycle_lifecycle-livedata-core.version  |  6 bytes  |  version  |  ad8650bc9057d9df
+battalion/battalion.apk > META-INF/androidx.lifecycle_lifecycle-livedata.version  |  6 bytes  |  version  |  c28fcca53637bc88
+battalion/battalion.apk > META-INF/androidx.lifecycle_lifecycle-process.version  |  6 bytes  |  version  |  2ad7b0c3f0ede58c
+battalion/battalion.apk > META-INF/androidx.lifecycle_lifecycle-runtime.version  |  6 bytes  |  version  |  2ad7b0c3f0ede58c
+battalion/battalion.apk > META-INF/androidx.lifecycle_lifecycle-viewmodel-savedstate.version  |  6 bytes  |  version  |  ad8650bc9057d9df
+battalion/battalion.apk > META-INF/androidx.lifecycle_lifecycle-viewmodel.version  |  6 bytes  |  version  |  ad8650bc9057d9df
+battalion/battalion.apk > META-INF/androidx.loader_loader.version  |  6 bytes  |  version  |  59854984853104df
+battalion/battalion.apk > META-INF/androidx.localbroadcastmanager_localbroadcastmanager.version  |  6 bytes  |  version  |  59854984853104df
+battalion/battalion.apk > META-INF/androidx.media_media.version  |  6 bytes  |  version  |  59854984853104df
+battalion/battalion.apk > META-INF/androidx.print_print.version  |  6 bytes  |  version  |  59854984853104df
+battalion/battalion.apk > META-INF/androidx.savedstate_savedstate.version  |  6 bytes  |  version  |  1575e1af4a95f12f
+battalion/battalion.apk > META-INF/androidx.slidingpanelayout_slidingpanelayout.version  |  6 bytes  |  version  |  59854984853104df
+battalion/battalion.apk > META-INF/androidx.startup_startup-runtime.version  |  6 bytes  |  version  |  59854984853104df
+battalion/battalion.apk > META-INF/androidx.swiperefreshlayout_swiperefreshlayout.version  |  6 bytes  |  version  |  59854984853104df
+battalion/battalion.apk > META-INF/androidx.tracing_tracing.version  |  6 bytes  |  version  |  59854984853104df
+battalion/battalion.apk > META-INF/androidx.vectordrawable_vectordrawable-animated.version  |  6 bytes  |  version  |  1575e1af4a95f12f
+battalion/battalion.apk > META-INF/androidx.vectordrawable_vectordrawable.version  |  6 bytes  |  version  |  1575e1af4a95f12f
+battalion/battalion.apk > META-INF/androidx.versionedparcelable_versionedparcelable.version  |  6 bytes  |  version  |  cc52f678848b8143
+battalion/battalion.apk > META-INF/androidx.viewpager_viewpager.version  |  6 bytes  |  version  |  59854984853104df
+battalion/battalion.apk > META-INF/CERT.RSA  |  1 KB  |  rsa  |  09eb425aafb88837
+battalion/battalion.apk > META-INF/CERT.SF  |  32 KB  |  sf  |  004e2a6f4eb25161
+battalion/battalion.apk > META-INF/com/android/build/gradle/app-metadata.properties  |  55 bytes  |  properties  |  cceca07629329127
+battalion/battalion.apk > META-INF/MANIFEST.MF  |  32 KB  |  mf  |  d803e632c8076157
+battalion/gamedata/data.win  |  3.4 MB  |  win  |  d343f0ff9d6a4eca
+battalion/gamedata/splash.png  |  22 KB  |  png  |  8c754631e29f114c
+battalion/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+battalion/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+battalion/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+battalion/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f

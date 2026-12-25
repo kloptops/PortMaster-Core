@@ -1,0 +1,8 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+openhexagon/SSVOpenHexagon  |  6.3 MB  |  program, aarch64  |  aaf89e3e460da98b
+openhexagon/SSVOpenHexagon_GL  |  6.4 MB  |  program, aarch64  |  8242fb8bb15df9e4
+openhexagon/libs.aarch64/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+openhexagon/libs.aarch64/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+openhexagon/licenses/SSVOpenHexagon.LICENSE  |  10 KB  |  license  |  1bcfdf08cead6c6a
+openhexagon/licenses/libFLAC.LICENSE  |  2 KB  |  license  |  d21cd57ce2248a97
+openhexagon/licenses/libogg.LICENSE  |  1 KB  |  license  |  9c209b38bbf44ebe

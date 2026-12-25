@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+curseball/curseball.apk  |  3.4 MB  |  archive of 3 files  |  e5429fc8286d7cf7
+curseball/curseball.apk > assets/splash.png  |  19 KB  |  png  |  27246372c20fdb66
+curseball/curseball.apk > lib/armeabi-v7a/libc++_shared.so  |  596 KB  |  program, armhf  |  4d48066957347b44
+curseball/curseball.apk > lib/armeabi-v7a/libyoyo.so  |  7.6 MB  |  program, armhf  |  ec08a533a3ba13cc
+curseball/gamedata/data.win  |  12.3 MB  |  win  |  b02614c49c17e43f
+curseball/gmloader  |  253 KB  |  program, armhf  |  311ac2cb1b39d730
+curseball/libc++_shared.so  |  546 KB  |  program, armhf  |  014f67c5f220ad0e
+curseball/libs/libcrypto.so.1.1  |  1.6 MB  |  program, armhf  |  731cd756a15effb3
+curseball/libs/libzip.so.5  |  62 KB  |  program, armhf  |  8d9923e1dd4dc67f

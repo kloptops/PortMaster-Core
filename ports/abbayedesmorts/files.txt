@@ -1,0 +1,87 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+abbayedesmorts/abbaye.png  |  366 bytes  |  png  |  733f2579eb466d28
+abbayedesmorts/abbayedesmorts-src.7z  |  18 KB  |  archive of 25 files  |  3794036f662ca274
+abbayedesmorts/abbayedesmorts-src.7z > Makefile  |  3 KB  |  data  |  550dd95d57b781ce
+abbayedesmorts/abbayedesmorts-src.7z > Makefile.switch  |  6 KB  |  switch  |  fb925febcd679667
+abbayedesmorts/abbayedesmorts-src.7z > src/base.h  |  696 bytes  |  h  |  8f9fc5cc5f26e362
+abbayedesmorts/abbayedesmorts-src.7z > src/drawing.c  |  7 KB  |  c  |  eccbfa0195f3360e
+abbayedesmorts/abbayedesmorts-src.7z > src/drawing.h  |  754 bytes  |  h  |  4b845f5adf2e7f68
+abbayedesmorts/abbayedesmorts-src.7z > src/ending.c  |  1 KB  |  c  |  3db5a7c5e3e690dd
+abbayedesmorts/abbayedesmorts-src.7z > src/ending.h  |  98 bytes  |  h  |  a717879cd280a233
+abbayedesmorts/abbayedesmorts-src.7z > src/enemies.c  |  22 KB  |  c  |  bf64a5b971f0d150
+abbayedesmorts/abbayedesmorts-src.7z > src/enemies.h  |  1 KB  |  h  |  db7147a8e65ecf85
+abbayedesmorts/abbayedesmorts-src.7z > src/game.c  |  19 KB  |  c  |  f6e8eb4642f0a80d
+abbayedesmorts/abbayedesmorts-src.7z > src/game.h  |  609 bytes  |  h  |  fb6a736b7a9dc03e
+abbayedesmorts/abbayedesmorts-src.7z > src/gameover.c  |  495 bytes  |  c  |  250e623950364790
+abbayedesmorts/abbayedesmorts-src.7z > src/gameover.h  |  101 bytes  |  h  |  6e93628e09586d5c
+abbayedesmorts/abbayedesmorts-src.7z > src/history.c  |  3 KB  |  c  |  06a6cdfa51f70334
+abbayedesmorts/abbayedesmorts-src.7z > src/history.h  |  136 bytes  |  h  |  b3df0802b1093c64
+abbayedesmorts/abbayedesmorts-src.7z > src/jean.c  |  18 KB  |  c  |  fca0f3f56e7b85a9
+abbayedesmorts/abbayedesmorts-src.7z > src/jean.h  |  566 bytes  |  h  |  28dde095c4fb716c
+abbayedesmorts/abbayedesmorts-src.7z > src/loading.c  |  3 KB  |  c  |  9a20419508889a02
+abbayedesmorts/abbayedesmorts-src.7z > src/loading.h  |  311 bytes  |  h  |  c7cd62569e2670b5
+abbayedesmorts/abbayedesmorts-src.7z > src/main.c  |  4 KB  |  c  |  2998da2b6827c4d0
+abbayedesmorts/abbayedesmorts-src.7z > src/main.h  |  213 bytes  |  h  |  5c832ae00c474e05
+abbayedesmorts/abbayedesmorts-src.7z > src/rooms.h  |  974 bytes  |  h  |  c1b768484b30faa8
+abbayedesmorts/abbayedesmorts-src.7z > src/startscreen.c  |  3 KB  |  c  |  4733cc0e9bfff4d6
+abbayedesmorts/abbayedesmorts-src.7z > src/startscreen.h  |  144 bytes  |  h  |  5b67a7d814df727f
+abbayedesmorts/abbayedesmorts-src.7z > src/structs.h  |  743 bytes  |  h  |  14679c9bcb87af8c
+abbayedesmorts/abbayev2.aarch64  |  58 KB  |  program, aarch64  |  9c8e31edadea7f85
+abbayedesmorts/abbayev2.x86_64  |  56 KB  |  program, x86_64  |  80367c3154677ee0
+abbayedesmorts/graphics/blueparch.png  |  2 KB  |  png  |  091060f6a76d19f0
+abbayedesmorts/graphics/ending.png  |  2 KB  |  png  |  61db3821162ce0fc
+abbayedesmorts/graphics/fonts.png  |  6 KB  |  png  |  f5eac4a52ae01e48
+abbayedesmorts/graphics/gameover.png  |  2 KB  |  png  |  9c053d31dad3d1f7
+abbayedesmorts/graphics/history.png  |  3 KB  |  png  |  5501e4cd6bc4963e
+abbayedesmorts/graphics/intro.png  |  8 KB  |  png  |  ca50f01c2411c63b
+abbayedesmorts/graphics/intromd.png  |  15 KB  |  png  |  372d56d15673f3a1
+abbayedesmorts/graphics/parchment.png  |  323 bytes  |  png  |  f92e103422317196
+abbayedesmorts/graphics/parchment1.png  |  624 bytes  |  png  |  87cc31363b329126
+abbayedesmorts/graphics/parchment2.png  |  626 bytes  |  png  |  240e46b6c1b819f2
+abbayedesmorts/graphics/parchment3.png  |  657 bytes  |  png  |  96de8977538c9aa6
+abbayedesmorts/graphics/parchment4.png  |  684 bytes  |  png  |  7979ae5a0bd69cf6
+abbayedesmorts/graphics/parchment5.png  |  672 bytes  |  png  |  09efac1b415137ec
+abbayedesmorts/graphics/parchment6.png  |  619 bytes  |  png  |  972eec758fea1ae7
+abbayedesmorts/graphics/redparch.png  |  3 KB  |  png  |  dfcecee0673d7249
+abbayedesmorts/graphics/tiles.png  |  53 KB  |  png  |  9d2581d9213098dd
+abbayedesmorts/libs.aarch64/libFLAC.so.8  |  202 KB  |  program, aarch64  |  fb84a504580e16a6
+abbayedesmorts/libs.aarch64/libSDL2_image-2.0.so.0  |  123 KB  |  program, aarch64  |  85d1a6d47f6dfd12
+abbayedesmorts/libs.aarch64/libSDL2_mixer-2.0.so.0  |  136 KB  |  program, aarch64  |  a7eec63ef344cb3f
+abbayedesmorts/libs.aarch64/libfluidsynth.so.1  |  354 KB  |  program, aarch64  |  6c7859578b1638a2
+abbayedesmorts/libs.aarch64/libjack.so.0  |  292 KB  |  program, aarch64  |  0aeaa48901523687
+abbayedesmorts/libs.aarch64/libjbig.so.0  |  53 KB  |  program, aarch64  |  1ac901d3a8dc3d15
+abbayedesmorts/libs.aarch64/libjpeg.so.8  |  255 KB  |  program, aarch64  |  34e0c65077d9ffc3
+abbayedesmorts/libs.aarch64/liblz4.so.1  |  110 KB  |  program, aarch64  |  3b15cb091af2e24f
+abbayedesmorts/libs.aarch64/liblzma.so.5  |  142 KB  |  program, aarch64  |  310e963b9e7a0d66
+abbayedesmorts/libs.aarch64/libmodplug.so.1  |  250 KB  |  program, aarch64  |  026b2287c9d68f92
+abbayedesmorts/libs.aarch64/libmpg123.so.0  |  256 KB  |  program, aarch64  |  db45adc545a50560
+abbayedesmorts/libs.aarch64/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+abbayedesmorts/libs.aarch64/libopus.so.0  |  322 KB  |  program, aarch64  |  29b7d02c15b66536
+abbayedesmorts/libs.aarch64/libopusfile.so.0  |  38 KB  |  program, aarch64  |  69c20baba9cd9eba
+abbayedesmorts/libs.aarch64/libpng16.so.16  |  206 KB  |  program, aarch64  |  aabc860f6ef05c53
+abbayedesmorts/libs.aarch64/libreadline.so.8  |  312 KB  |  program, aarch64  |  b033d0310cc8297d
+abbayedesmorts/libs.aarch64/libsndfile.so.1  |  464 KB  |  program, aarch64  |  f55589b37f9bec25
+abbayedesmorts/libs.aarch64/libtiff.so.5  |  482 KB  |  program, aarch64  |  841b43db56fe76af
+abbayedesmorts/libs.aarch64/libtinfo.so.6  |  183 KB  |  program, aarch64  |  c1ed32420c8c7c72
+abbayedesmorts/libs.aarch64/libwebp.so.6  |  282 KB  |  program, aarch64  |  982a296f5f7a4557
+abbayedesmorts/libs.aarch64/libz.so.1  |  102 KB  |  program, aarch64  |  981be324472bdf35
+abbayedesmorts/libs.aarch64/libzstd.so.1  |  570 KB  |  program, aarch64  |  8142b76b35c3ef94
+abbayedesmorts/libs.x86_64/libz.so.1  |  114 KB  |  program, x86_64  |  7d49957222b354be
+abbayedesmorts/sounds/AreaIChurchN.ogg  |  202 KB  |  ogg  |  a0581f0ec4b375b9
+abbayedesmorts/sounds/AreaIICavesV2N.ogg  |  371 KB  |  ogg  |  07463524ffc8f204
+abbayedesmorts/sounds/AreaIIIHellN.ogg  |  428 KB  |  ogg  |  dfb3e21448aa78e7
+abbayedesmorts/sounds/EvilFightN.ogg  |  281 KB  |  ogg  |  92e3f049a43790fd
+abbayedesmorts/sounds/GameOverV2N.ogg  |  101 KB  |  ogg  |  bfc36e307e7780dc
+abbayedesmorts/sounds/HangmansTree.ogg  |  28 KB  |  ogg  |  8b10bac3e4969380
+abbayedesmorts/sounds/Item.ogg  |  10 KB  |  ogg  |  ed08b4368d174a17
+abbayedesmorts/sounds/MainTitleN.ogg  |  87 KB  |  ogg  |  5573f99a73ba4ecf
+abbayedesmorts/sounds/ManhuntN.ogg  |  90 KB  |  ogg  |  8da1b150c6644660
+abbayedesmorts/sounds/ManhuntwoodN.ogg  |  35 KB  |  ogg  |  5b6823b2e2f0c1b3
+abbayedesmorts/sounds/PrayerofHopeN.ogg  |  92 KB  |  ogg  |  f8e68648fbffe4c7
+abbayedesmorts/sounds/doorfx.ogg  |  11 KB  |  ogg  |  c8c7a255e826e330
+abbayedesmorts/sounds/jump.ogg  |  6 KB  |  ogg  |  7f1050242645d19c
+abbayedesmorts/sounds/mechanismn.ogg  |  16 KB  |  ogg  |  8beb3c7b3bf721da
+abbayedesmorts/sounds/onedeathn.ogg  |  30 KB  |  ogg  |  551bf8f814abc309
+abbayedesmorts/sounds/shoot.ogg  |  6 KB  |  ogg  |  356410735d40cce7
+abbayedesmorts/sounds/slash.ogg  |  5 KB  |  ogg  |  61e43505c4b6400f
+abbayedesmorts/xcf/tiles.xcf  |  168 KB  |  xcf  |  c20311339ebae5e0

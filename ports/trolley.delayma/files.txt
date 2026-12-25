@@ -1,0 +1,2 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+trolleydelayma/gamedata/trolley_delayma.run.pck GOES HERE  |  16.0 MB  |  pck goes here  |  22f84040c75afb18

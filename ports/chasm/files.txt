@@ -1,0 +1,23 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+chasm/dlls/0Harmony.dll  |  890 KB  |  Windows program  |  6928f117d52c0683
+chasm/dlls/ChasmPatches.dll  |  7 KB  |  Windows program  |  d28c70bc9a024a2a
+chasm/dlls/FNA.dll  |  802 KB  |  Windows program  |  c3259026c03480a2
+chasm/dlls/FNA.dll.config  |  637 bytes  |  config  |  f9c22a8fa140d5ea
+chasm/dlls/FNA.dll.so  |  2.0 MB  |  program, aarch64  |  f905bc4a236be5d2
+chasm/dlls/OpenAL-CS.dll  |  19 KB  |  Windows program  |  e40a040556a01982
+chasm/dlls/OpenAL-CS.dll.config  |  268 bytes  |  config  |  3ecbe28b6f770ff8
+chasm/dlls/SDL2-CS.dll  |  138 KB  |  Windows program  |  9f331921d3768501
+chasm/dlls/SDL2-CS.dll.config  |  1 KB  |  config  |  bf214a501150b341
+chasm/dlls/SDL2-CS.dll.so  |  148 KB  |  program, aarch64  |  266331797a8e9002
+chasm/libs/libFAudio.so.0  |  267 KB  |  program, aarch64  |  c4508fda576bb055
+chasm/libs/libFNA3D.so.0  |  605 KB  |  program, aarch64  |  166669bc5977e89d
+chasm/libs/libtheorafile.so  |  323 KB  |  program, aarch64  |  7d1b66b0bad39f75
+chasm/licenses/fna.LICENSE  |  3 KB  |  license  |  956883a4e1fb2402
+chasm/licenses/fnapatches.LICENSE  |  1 KB  |  license  |  47475efa7b4058ad
+chasm/licenses/libogg.LICENSE  |  1 KB  |  license  |  89ce280bcfcec3f2
+chasm/licenses/libtheora.LICENSE  |  1 KB  |  license  |  dd80d2d8e7a8dc71
+chasm/licenses/libvorbis.LICENSE  |  1 KB  |  license  |  6011a60d81d2c185
+chasm/licenses/lzxdecoder.LICENSE  |  1 KB  |  license  |  7a53e82fccc27ee1
+chasm/licenses/mono.LICENSE  |  72 KB  |  license  |  844242559dbdb96c
+chasm/licenses/monoxna.LICENSE  |  1 KB  |  license  |  96fd21a0b6a9c3cd
+chasm/licenses/theorafile.LICENSE  |  1 KB  |  license  |  93ff5e4252976322

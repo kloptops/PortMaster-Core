@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+brittleblade/LICENCE.BRITTLEBLADE.png  |  405 KB  |  png  |  c56dfe5ff4f9b2e3
+brittleblade/gamedata/Brittle Blade.pck  |  20.2 MB  |  pck  |  e6fa3ded8da929c2

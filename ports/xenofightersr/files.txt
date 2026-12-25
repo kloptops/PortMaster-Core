@@ -1,0 +1,9 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+xenofightersr/gmloadernext.aarch64  |  946 KB  |  program, aarch64  |  7202c9b32d04b6ff
+xenofightersr/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+xenofightersr/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+xenofightersr/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+xenofightersr/licences/LICENSE.XENOFIGHTERSR.png  |  46 KB  |  png  |  a3828dd0b304c5a3
+xenofightersr/save/textures/textures.zip  |  59.2 MB  |  archive of 965 files  |  7b1b240e0e9a752e
+xenofightersr/xenofightersr.port  |  259.5 MB  |  archive of 496 files  |  475d5241bcf5ce74
+xenofightersr/xenofightersr.port > lib/arm64-v8a/libyoyo.so  |  13.6 MB  |  program, aarch64  |  d1ff73752aa82cbf

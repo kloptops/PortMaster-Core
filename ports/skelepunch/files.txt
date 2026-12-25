@@ -1,0 +1,23 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+skelepunch/gmloadernext.aarch64  |  930 KB  |  program, aarch64  |  5ccdd662626f4fab
+skelepunch/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+skelepunch/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+skelepunch/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+skelepunch/lib/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+skelepunch/lib/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+skelepunch/lib/libzip.so.4  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+skelepunch/skelepunch.port  |  10.6 MB  |  archive of 6 files  |  acbefad6b3eb2d0f
+skelepunch/skelepunch.port > lib/arm64-v8a/libc++_shared.so  |  1003 KB  |  program, aarch64  |  28e7a3a306d7fc22
+skelepunch/skelepunch.port > lib/arm64-v8a/libyoyo.so  |  9.0 MB  |  program, aarch64  |  5b24a1cadf75df19
+skelepunch/skelepunch.port > lib/armeabi-v7a/libc++_shared.so  |  596 KB  |  program, armhf  |  b216ebebe5303bbd
+skelepunch/skelepunch.port > lib/armeabi-v7a/libyoyo.so  |  7.8 MB  |  program, armhf  |  7555f451ffb6f186
+skelepunch/skelepunch.port > lib/x86_64/libc++_shared.so  |  1021 KB  |  program, x86_64  |  5db2cfb8e41bb0f7
+skelepunch/skelepunch.port > lib/x86_64/libyoyo.so  |  9.6 MB  |  program, x86_64  |  0f10ecb1e5a9c08e
+skelepunch/splash.png  |  262 KB  |  png  |  c409d4a14747d32d
+skelepunch/tools/libs/libFLAC.so.8  |  198 KB  |  program, aarch64  |  a578d2ce1077aa02
+skelepunch/tools/libs/libogg.so.0  |  38 KB  |  program, aarch64  |  66015f344b53895a
+skelepunch/tools/libs/libvorbis.so.0  |  162 KB  |  program, aarch64  |  9fa2ef36b894c4fc
+skelepunch/tools/libs/libvorbisenc.so.2  |  638 KB  |  program, aarch64  |  d0584b63037a885a
+skelepunch/tools/oggdec  |  18 KB  |  program, aarch64  |  ede5c9be81eef6c6
+skelepunch/tools/oggenc  |  72 KB  |  program, aarch64  |  77451fde8dd8f7b3
+skelepunch/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

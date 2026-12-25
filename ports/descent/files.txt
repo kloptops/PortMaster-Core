@@ -1,0 +1,41 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+descent/config/player.plr  |  2 KB  |  plr  |  794993fbbccb28a8
+descent/config/player.plx  |  1 KB  |  plx  |  70fd450fee430f4c
+descent/d1x-rebirth.aarch64  |  1.1 MB  |  program, aarch64  |  9d3891004c5b4879
+descent/d1x-rebirth.compat  |  1.1 MB  |  program, aarch64  |  ee3edd86924242a1
+descent/data/d1xr-hires.dxa  |  1.4 MB  |  archive of 28 files  |  b30a164fa9c6dff0
+descent/data/d1xr-hires.dxa > aster01h.pcx  |  74 KB  |  pcx  |  cdf032ad49b3f653
+descent/data/d1xr-hires.dxa > brief01h.pcx  |  68 KB  |  pcx  |  34e9fd159e745e33
+descent/data/d1xr-hires.dxa > brief02h.pcx  |  70 KB  |  pcx  |  9d8b2cba79f7686c
+descent/data/d1xr-hires.dxa > brief03h.pcx  |  68 KB  |  pcx  |  1d2ecd20ec255351
+descent/data/d1xr-hires.dxa > descenth.pcx  |  258 KB  |  pcx  |  c53b3fa0d9509274
+descent/data/d1xr-hires.dxa > end01h.pcx  |  68 KB  |  pcx  |  0df129ffeb7cea72
+descent/data/d1xr-hires.dxa > end02h.pcx  |  119 KB  |  pcx  |  8b41dd987aa85f66
+descent/data/d1xr-hires.dxa > end03h.pcx  |  126 KB  |  pcx  |  a846c287df7d1202
+descent/data/d1xr-hires.dxa > font1-1h.fnt  |  109 KB  |  fnt  |  f02000f6039447df
+descent/data/d1xr-hires.dxa > font2-1h.fnt  |  39 KB  |  fnt  |  bf0330732a8be570
+descent/data/d1xr-hires.dxa > font2-2h.fnt  |  39 KB  |  fnt  |  7362d07ca68b948b
+descent/data/d1xr-hires.dxa > font2-3h.fnt  |  39 KB  |  fnt  |  f352b717e6a856c6
+descent/data/d1xr-hires.dxa > font3-1h.fnt  |  2 KB  |  fnt  |  7a1e782ac837fcfb
+descent/data/d1xr-hires.dxa > jup01h.pcx  |  95 KB  |  pcx  |  17eb5e0bb09d4a68
+descent/data/d1xr-hires.dxa > logoh.pcx  |  412 KB  |  pcx  |  b470b46958777747
+descent/data/d1xr-hires.dxa > maph.pcx  |  82 KB  |  pcx  |  c2bbcb407312fd73
+descent/data/d1xr-hires.dxa > mars01h.pcx  |  79 KB  |  pcx  |  06855b76c0c69af7
+descent/data/d1xr-hires.dxa > menuh.pcx  |  262 KB  |  pcx  |  aa48813bf3bdb7f6
+descent/data/d1xr-hires.dxa > merc01h.pcx  |  226 KB  |  pcx  |  cf18993996e49a64
+descent/data/d1xr-hires.dxa > moon01h.pcx  |  41 KB  |  pcx  |  0f32130c5668c988
+descent/data/d1xr-hires.dxa > neptun01h.pcx  |  61 KB  |  pcx  |  b43cf916df99fc16
+descent/data/d1xr-hires.dxa > pluto01h.pcx  |  70 KB  |  pcx  |  477aedb2f6325f6d
+descent/data/d1xr-hires.dxa > README.TXT  |  603 bytes  |  txt  |  4dc43a8f6e22fb41
+descent/data/d1xr-hires.dxa > saturn01h.pcx  |  99 KB  |  pcx  |  83948148f53d5672
+descent/data/d1xr-hires.dxa > scoresb.pcx  |  172 KB  |  pcx  |  3573172ba07e55bf
+descent/data/d1xr-hires.dxa > starsb.pcx  |  18 KB  |  pcx  |  4e154aae9ed7854d
+descent/data/d1xr-hires.dxa > uranus01h.pcx  |  41 KB  |  pcx  |  5086923c9c0fc336
+descent/data/d1xr-hires.dxa > venus01h.pcx  |  166 KB  |  pcx  |  7a63e827a3249c43
+descent/data/descent.hog  |  2.2 MB  |  hog  |  26d1e31e7709dfe6
+descent/data/descent.pig  |  2.4 MB  |  pig  |  710f1c1bafc4c2fc
+descent/libs/libX11.so.6  |  70 KB  |  program, aarch64  |  336de5d565d71ff3
+descent/libs/libfluidsynth.a  |  454 KB  |  program, aarch64  |  bc16cf02ee2a7a1c
+descent/libs/libmodplug.so.1.0.0  |  573 KB  |  program, aarch64  |  ba5df84e1694d57f
+descent/libs/libphysfs.so.1  |  154 KB  |  program, aarch64  |  0435494a1742a293
+descent/soundfont.sf2  |  9.9 MB  |  sf2  |  36ef83bf87a1e3ce

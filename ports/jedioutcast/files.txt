@@ -1,0 +1,16 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+JediOutcast/OpenJK/jospgameaarch64.so  |  3.6 MB  |  program, aarch64  |  54b9889e98d9cc8b
+JediOutcast/conf/openjo/base/openjo_sp.cfg.rg552  |  3 KB  |  rg552  |  083ffd7fc99feede
+JediOutcast/default_controls_jo.png  |  190 KB  |  png  |  4fc8823b418ac2d6
+JediOutcast/gl4es.aarch64/libEGL.so.1  |  37 KB  |  program, aarch64  |  73cefe4d472c3aea
+JediOutcast/gl4es.aarch64/libGL.so.1  |  2.2 MB  |  program, aarch64  |  b2b24ebe56b894e4
+JediOutcast/libs/libGLU.so.1  |  399 KB  |  program, aarch64  |  615ba7311fdfc49a
+JediOutcast/libs/libSDL2-2.0.so.0.16.0  |  1.0 MB  |  program, aarch64  |  738a72c491f6f6ef
+JediOutcast/libs/libX11.so.6  |  1.2 MB  |  program, aarch64  |  0cbc8e04803170cd
+JediOutcast/libs/libXau.so.6  |  14 KB  |  program, aarch64  |  bf8211be5b10c213
+JediOutcast/libs/libXdmcp.so.6  |  22 KB  |  program, aarch64  |  ef49542b9e5fa092
+JediOutcast/libs/libjpeg.so.62  |  264 KB  |  program, aarch64  |  55baac1c1f5a6ad9
+JediOutcast/libs/libogg.so.0  |  68 KB  |  program, aarch64  |  383271736be1a469
+JediOutcast/libs/libxcb.so.1  |  163 KB  |  program, aarch64  |  29525dd10f138430
+JediOutcast/openjo_sp.aarch64  |  1.7 MB  |  program, aarch64  |  de9f8be0e38e925f
+JediOutcast/rdjosp-vanilla_aarch64.so  |  1.2 MB  |  program, aarch64  |  182b79621ba74822

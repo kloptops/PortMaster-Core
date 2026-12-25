@@ -1,0 +1,26 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+somnokid/game.apk  |  15.6 MB  |  archive of 11 files  |  55acb53b08eee991
+somnokid/game.apk > lib/arm64-v8a/libc++_shared.so  |  969 KB  |  program, aarch64  |  01011d4bc0de289a
+somnokid/game.apk > lib/arm64-v8a/liboboe.so  |  242 KB  |  program, aarch64  |  ed4b8c8f8e07a9e8
+somnokid/game.apk > lib/arm64-v8a/libyoyo.so  |  8.2 MB  |  program, aarch64  |  3986a31066b51538
+somnokid/game.apk > assets/sndTeamBugulon.ogg  |  21 KB  |  ogg  |  aed993fff5fc04f1
+somnokid/game.apk > assets/musTitleScreen.ogg  |  521 KB  |  ogg  |  f669ea0f62593440
+somnokid/game.apk > assets/musArea3Light.ogg  |  1.5 MB  |  ogg  |  2ff430c5629a7838
+somnokid/game.apk > assets/musArea3Dark.ogg  |  1.4 MB  |  ogg  |  45f8096c575caef6
+somnokid/game.apk > assets/musArea2Light.ogg  |  726 KB  |  ogg  |  8eb5f28624d6c45d
+somnokid/game.apk > assets/musArea2Dark.ogg  |  726 KB  |  ogg  |  b6e066af47875bd6
+somnokid/game.apk > assets/musArea1Light.ogg  |  718 KB  |  ogg  |  8f91a89ceabf853c
+somnokid/game.apk > assets/musArea1Dark.ogg  |  718 KB  |  ogg  |  e654c1a897f3fffb
+somnokid/game.droid  |  2.0 MB  |  droid  |  de1c43e7a2575525
+somnokid/gmloadernext  |  717 KB  |  program, aarch64  |  440b6f200e98fc75
+somnokid/lib/arm64-v8a/libc++_shared.so  |  7.5 MB  |  Android program, aarch64  |  c0e171711d7efd3e
+somnokid/lib/arm64-v8a/libcompiler_rt.so  |  110 KB  |  Android program, aarch64  |  d9a4cc6e5e835e61
+somnokid/lib/arm64-v8a/libm.so  |  224 KB  |  Android program, aarch64  |  4c74a629dd3393de
+somnokid/libs.aarch64/libcrypto.so.1.1  |  2.6 MB  |  program, aarch64  |  040a2e7081acd729
+somnokid/libs.aarch64/libopenal.so.1  |  1.1 MB  |  program, aarch64  |  fea7bb795c6586d9
+somnokid/libs.aarch64/libzip.so.5  |  119 KB  |  program, aarch64  |  5387c6e7c1a3bc51
+somnokid/licenses/TeamBugulon.license.png  |  66 KB  |  png  |  2092023384025209
+somnokid/splash.png  |  96 KB  |  png  |  885881248219d6a8
+somnokid/stage/_tiled/objects.png  |  2 KB  |  png  |  5a748ab45ee95f02
+somnokid/stage/_tiled/objects.tsx  |  1 KB  |  tsx  |  ba09de663d320c4d
+somnokid/tools/splash  |  14 KB  |  program, aarch64  |  9998c15248166829

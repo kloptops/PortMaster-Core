@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+crazycook/Crazy Cook - patched.pck  |  20.9 MB  |  pck  |  1b69b1b3085455b0
+crazycook/patch.xdelta3  |  8 KB  |  xdelta3  |  ff65e7454c26512c

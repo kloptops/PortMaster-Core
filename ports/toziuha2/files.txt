@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+toziuha2/gamedata/place tn_oota.pck here  |  0 bytes  |  pck here  |  e3b0c44298fc1c14
+toziuha2/hacksdl/hacksdl.aarch64.so  |  75 KB  |  program, aarch64  |  2b0303c521ae9e43

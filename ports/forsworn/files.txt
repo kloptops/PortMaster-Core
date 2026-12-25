@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+forsworn/gamedata/Forsworn.pck  |  73.4 MB  |  pck  |  ba2702c6c85a5982
+forsworn/license/LICENSE.FORSWORN.png  |  84 KB  |  png  |  9aa2e4657adb1f6e

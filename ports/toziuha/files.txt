@@ -1,0 +1,2 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+toziuha/patch/toziuhapatch.xdelta  |  124 KB  |  xdelta  |  83d81e40a86f9a4f

@@ -1,0 +1,10 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+mpd/libs/libdrm.so.2  |  75 KB  |  program, aarch64  |  f64b33bd5db2f02e
+mpd/libs/libfmt.so  |  902 KB  |  program, aarch64  |  5f005b61af33cb3b
+mpd/libs/libicudata.so.67  |  27.1 MB  |  program, aarch64  |  b03777a3f948c603
+mpd/libs/libicui18n.so.67  |  3.0 MB  |  program, aarch64  |  b7bd63ad62c08fb7
+mpd/libs/libicuuc.so.67  |  1.9 MB  |  program, aarch64  |  46307ab80ca35e65
+mpd/libs/libpcre2-8.so.0  |  519 KB  |  program, aarch64  |  e190e94317533406
+mpd/mpd  |  37.4 MB  |  program, aarch64  |  1ab674f26e656659
+mpd/mpdUI/assets/font/Monocraft.ttf  |  194 KB  |  ttf  |  cb89758cbbd57788
+mpd/nonpipewire.libs/libpipewire-0.3.so.0  |  5.9 MB  |  program, aarch64  |  1b1f417df3b12681

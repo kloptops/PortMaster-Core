@@ -1,0 +1,15 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+opensurge/gamedata.tar.gz  |  34.7 MB  |  archive of 687 files  |  c55158d05894a680
+opensurge/gamepad-picker.aarch64  |  15 KB  |  program, aarch64  |  d5758065f8ae0c7c
+opensurge/libs.aarch64/liballegro.so.5.2  |  869 KB  |  program, aarch64  |  85fb71994799a669
+opensurge/libs.aarch64/liballegro_acodec.so.5.2  |  30 KB  |  program, aarch64  |  81a52f7f1b853f70
+opensurge/libs.aarch64/liballegro_audio.so.5.2  |  91 KB  |  program, aarch64  |  551dd657efd4c007
+opensurge/libs.aarch64/liballegro_font.so.5.2  |  43 KB  |  program, aarch64  |  d9589c7a2b335e09
+opensurge/libs.aarch64/liballegro_image.so.5.2  |  59 KB  |  program, aarch64  |  78d7c728cce555a8
+opensurge/libs.aarch64/liballegro_memfile.so.5.2  |  10 KB  |  program, aarch64  |  f78326c862ebc2b9
+opensurge/libs.aarch64/liballegro_physfs.so.5.2  |  19 KB  |  program, aarch64  |  068ab9e82188238b
+opensurge/libs.aarch64/liballegro_primitives.so.5.2  |  46 KB  |  program, aarch64  |  7ef3a3abf0f9af1b
+opensurge/libs.aarch64/liballegro_ttf.so.5.2  |  26 KB  |  program, aarch64  |  5ceb99a7d1ea224a
+opensurge/libs.aarch64/libphysfs.so.1  |  171 KB  |  program, aarch64  |  5be625daca689aa7
+opensurge/opensurge.aarch64  |  1.9 MB  |  program, aarch64  |  df17ddf8f186347d
+opensurge/patches/glibc-compat.h  |  255 bytes  |  h  |  f9861a067735229c

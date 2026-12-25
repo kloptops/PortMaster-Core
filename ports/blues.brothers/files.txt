@@ -1,0 +1,29 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+bluesbrothers/blues  |  367 KB  |  program, aarch64  |  611ffd0932a0b703
+bluesbrothers/gamedata/AVTMAG.SQV  |  3 KB  |  sqv  |  c58322fb78b9b158
+bluesbrothers/gamedata/CHOIX.SQZ  |  12 KB  |  sqz  |  3e5bb89dc179b021
+bluesbrothers/gamedata/DEMO.BAT  |  16 bytes  |  script  |  82dd53dff6f149c1
+bluesbrothers/gamedata/DEMO1.BIN  |  1 KB  |  bin  |  99e5ea79546293d6
+bluesbrothers/gamedata/DEMOMAG.CK1  |  12 KB  |  ck1  |  81211d28c9a4c999
+bluesbrothers/gamedata/DEMOMAG.CK2  |  13 KB  |  ck2  |  00b9476c09a31dde
+bluesbrothers/gamedata/DEMOMAG.SQL  |  7 KB  |  sql  |  0a1da905694cca2d
+bluesbrothers/gamedata/DEMOVGA.SQZ  |  60 KB  |  sqz  |  f327e8bca8674c71
+bluesbrothers/gamedata/ENEMI1.SQV  |  14 KB  |  sqv  |  29ac326a89e6975e
+bluesbrothers/gamedata/INTER.SQZ  |  22 KB  |  sqz  |  2560ea27e0d47d47
+bluesbrothers/gamedata/MAGASIN.BIN  |  2 KB  |  bin  |  72158766739aa324
+bluesbrothers/gamedata/MAQ1.SQZ  |  16 KB  |  sqz  |  1b0cd0156e1df02c
+bluesbrothers/gamedata/MAQ2.SQZ  |  14 KB  |  sqz  |  e3a4f883fdf1167d
+bluesbrothers/gamedata/MAQ3.SQZ  |  16 KB  |  sqz  |  ff8412340baaff4e
+bluesbrothers/gamedata/MAQ4.SQZ  |  13 KB  |  sqz  |  d59632b5279e5232
+bluesbrothers/gamedata/MAQ5.SQZ  |  10 KB  |  sqz  |  c75221a4ab76aaf3
+bluesbrothers/gamedata/PRES.SQZ  |  20 KB  |  sqz  |  911bc83077f7006d
+bluesbrothers/gamedata/RUN.COM  |  1 KB  |  com  |  04e43ab78eb9def5
+bluesbrothers/gamedata/SPRITE.SQV  |  37 KB  |  sqv  |  8f6222115f2675d4
+bluesbrothers/gamedata/TEXT1.SQZ  |  15 KB  |  sqz  |  4382e572a180a4c4
+bluesbrothers/gamedata/file_id.diz  |  200 bytes  |  diz  |  ca2ba315c11fcc3e
+bluesbrothers/gamedata/mod.almost  |  70 KB  |  almost  |  6c98dcfbfeff2bb9
+bluesbrothers/gamedata/mod.bluesgunnbest  |  55 KB  |  bluesgunnbest  |  1ba08b2257469293
+bluesbrothers/gamedata/mod.every  |  65 KB  |  every  |  2162361d08833642
+bluesbrothers/gamedata/mod.shot  |  75 KB  |  shot  |  7202b93f3ef47664
+bluesbrothers/libs/libmodplug.so.1  |  250 KB  |  program, aarch64  |  026b2287c9d68f92
+bluesbrothers/oga_controls  |  46 KB  |  program, aarch64  |  06da5859c77be098

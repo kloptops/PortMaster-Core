@@ -1,0 +1,3 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+tombraider1/OpenLara  |  1.1 MB  |  program, aarch64  |  0741a1a54cf062f0
+tombraider1/oga_controls  |  46 KB  |  program, aarch64  |  06da5859c77be098

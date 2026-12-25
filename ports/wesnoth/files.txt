@@ -1,0 +1,90 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+wesnoth/gamedata.tar.gz  |  830.5 MB  |  archive of 22352 files  |  40b86f60625debe5
+wesnoth/gamedata.tar.gz > gamedata/data/tools/wmlxgettext  |  12 KB  |  script  |  7e95490718a630f0
+wesnoth/gamedata.tar.gz > gamedata/data/tools/extractbindings  |  2 KB  |  script  |  e045873f7fcd6a01
+wesnoth/gamedata.tar.gz > gamedata/data/tools/wmlscope  |  27 KB  |  script  |  d4d865517759d0b9
+wesnoth/gamedata.tar.gz > gamedata/data/tools/TeamColorizer  |  3 KB  |  script  |  b58df4c88c496ccd
+wesnoth/gamedata.tar.gz > gamedata/data/tools/hexometer.py  |  5 KB  |  script  |  3c16f720e66b543f
+wesnoth/gamedata.tar.gz > gamedata/data/tools/steam-changelog  |  5 KB  |  script  |  27db20cf34b9f7bb
+wesnoth/gamedata.tar.gz > gamedata/data/tools/wmllint-1.4  |  100 KB  |  script  |  8f51fbb6b5fb9776
+wesnoth/gamedata.tar.gz > gamedata/data/tools/expand-terrain-macros.py  |  5 KB  |  script  |  0a6f3c93544687dc
+wesnoth/gamedata.tar.gz > gamedata/data/tools/GUI.pyw  |  96 KB  |  script  |  4332299a71cd54e0
+wesnoth/gamedata.tar.gz > gamedata/data/tools/wmlindent  |  16 KB  |  script  |  231155b23c1c4515
+wesnoth/gamedata.tar.gz > gamedata/data/tools/wesnoth_addon_manager  |  19 KB  |  script  |  fb986a5956fd515d
+wesnoth/gamedata.tar.gz > gamedata/data/tools/terrain2wiki.py  |  3 KB  |  script  |  1230b25240d05bb6
+wesnoth/gamedata.tar.gz > gamedata/data/tools/wmllint  |  199 KB  |  script  |  71ea4bba8173cfd8
+wesnoth/gamedata.tar.gz > gamedata/data/tools/imgcheck  |  2 KB  |  script  |  67bdf490b9e44a29
+wesnoth/gamedata.tar.gz > gamedata/data/tools/about_cfg_to_wiki  |  4 KB  |  script  |  891329790534c04b
+wesnoth/gamedata.tar.gz > gamedata/data/tools/trackviewer.pyw  |  8 KB  |  script  |  63145a06d7bb353b
+wesnoth/gamedata.tar.gz > gamedata/data/tools/wmlunits  |  24 KB  |  script  |  865c87ed4648308c
+wesnoth/gamedata.tar.gz > gamedata/data/tools/wmlflip  |  11 KB  |  script  |  771322a2b114142f
+wesnoth/gamedata.tar.gz > gamedata/data/tools/check_mixed_indent  |  2 KB  |  script  |  f44ec9f3a92fd5a3
+wesnoth/gamedata.tar.gz > gamedata/data/tools/tmx_trackplacer  |  3 KB  |  script  |  ca21664605fc18d9
+wesnoth/gamedata.tar.gz > gamedata/data/tools/pywmlx/__init__.py  |  376 bytes  |  script  |  26c5c7ebc745ab4d
+wesnoth/gamedata.tar.gz > gamedata/data/tools/pywmlx/wmlerr.py  |  5 KB  |  script  |  cf069df534cc9849
+wesnoth/gamedata.tar.gz > gamedata/data/tools/pywmlx/nodemanip.py  |  5 KB  |  script  |  e34054f0e9c6458f
+wesnoth/gamedata.tar.gz > gamedata/data/tools/pywmlx/postring.py  |  14 KB  |  script  |  3bf7b520ed3f15ac
+wesnoth/gamedata.tar.gz > gamedata/data/tools/pywmlx/autof.py  |  937 bytes  |  script  |  46d0d0dc5bf2c051
+wesnoth/gamedata.tar.gz > gamedata/data/tools/pywmlx/state/lua_states.py  |  25 KB  |  script  |  f63fc4722f993229
+wesnoth/gamedata.tar.gz > gamedata/data/tools/pywmlx/state/wml_states.py  |  12 KB  |  script  |  b8c3ba88c59176d0
+wesnoth/gamedata.tar.gz > gamedata/data/tools/pywmlx/state/__init__.py  |  76 bytes  |  script  |  49fdc657f29a87d3
+wesnoth/gamedata.tar.gz > gamedata/data/tools/pywmlx/state/machine.py  |  18 KB  |  script  |  520953c9efdc821e
+wesnoth/gamedata.tar.gz > gamedata/data/tools/pywmlx/state/state.py  |  136 bytes  |  script  |  ef9669936be18a6a
+wesnoth/gamedata.tar.gz > gamedata/data/tools/addon_manager/html.py  |  14 KB  |  script  |  e72b6c8d6066fa65
+wesnoth/gamedata.tar.gz > gamedata/data/tools/addon_manager/__init__.py  |  79 bytes  |  script  |  c35d7e6d82f9a337
+wesnoth/gamedata.tar.gz > gamedata/data/tools/wesnoth/campaignserver_client.py  |  18 KB  |  script  |  410ac65205247f5b
+wesnoth/gamedata.tar.gz > gamedata/data/tools/wesnoth/version.py  |  414 bytes  |  script  |  87acd0e9aacbe1f8
+wesnoth/gamedata.tar.gz > gamedata/data/tools/wesnoth/base64url.py  |  738 bytes  |  script  |  e95ee745a1f8d66f
+wesnoth/gamedata.tar.gz > gamedata/data/tools/wesnoth/wmltools3.py  |  57 KB  |  script  |  33eb4c2a322cefb9
+wesnoth/gamedata.tar.gz > gamedata/data/tools/wesnoth/wmlparser3.py  |  27 KB  |  script  |  0ce7c01b0c2cb73a
+wesnoth/gamedata.tar.gz > gamedata/data/tools/wesnoth/wescamp.py  |  23 KB  |  script  |  c504b28b478eebcd
+wesnoth/gamedata.tar.gz > gamedata/data/tools/wesnoth/__init__.py  |  201 bytes  |  script  |  5f2f62d5d6782476
+wesnoth/gamedata.tar.gz > gamedata/data/tools/wesnoth/libgithub.py  |  24 KB  |  script  |  a0c929491bb94d6f
+wesnoth/gamedata.tar.gz > gamedata/data/tools/wesnoth/wmlparser.py  |  34 KB  |  script  |  574fd8b6dd4471f4
+wesnoth/gamedata.tar.gz > gamedata/data/tools/wesnoth/wmldata.py  |  20 KB  |  script  |  be0c5ba0b4f69740
+wesnoth/gamedata.tar.gz > gamedata/data/tools/wesnoth/wmliterator3.py  |  20 KB  |  script  |  006f1da5620cc2bf
+wesnoth/gamedata.tar.gz > gamedata/data/tools/wesnoth/trackplacer3/__init__.py  |  538 bytes  |  script  |  3db07f7bce9df5a4
+wesnoth/gamedata.tar.gz > gamedata/data/tools/wesnoth/trackplacer3/tmxfileformat.py  |  10 KB  |  script  |  caf25e651507b865
+wesnoth/gamedata.tar.gz > gamedata/data/tools/wesnoth/trackplacer3/datatypes.py  |  5 KB  |  script  |  63c478e7d309961d
+wesnoth/gamedata.tar.gz > gamedata/data/tools/wesnoth/trackplacer3/cfgfileformat.py  |  8 KB  |  script  |  b3596f6b4398cd66
+wesnoth/gamedata.tar.gz > gamedata/data/tools/unit_tree/animations.py  |  4 KB  |  script  |  ffa494a007887e27
+wesnoth/gamedata.tar.gz > gamedata/data/tools/unit_tree/html_output.py  |  58 KB  |  script  |  4a1be31406c3face
+wesnoth/gamedata.tar.gz > gamedata/data/tools/unit_tree/update-wmlunits  |  2 KB  |  script  |  4ac46c169e52eefe
+wesnoth/gamedata.tar.gz > gamedata/data/tools/unit_tree/__init__.py  |  225 bytes  |  script  |  7866a50697b8fde3
+wesnoth/gamedata.tar.gz > gamedata/data/tools/unit_tree/overview.py  |  6 KB  |  script  |  415e2c6810b72079
+wesnoth/gamedata.tar.gz > gamedata/data/tools/unit_tree/wiki_output.py  |  6 KB  |  script  |  0a58b7c1b9847523
+wesnoth/gamedata.tar.gz > gamedata/data/tools/unit_tree/helpers.py  |  18 KB  |  script  |  db45bd0e268ca9d4
+wesnoth/gamedata.tar.gz > gamedata/data/tools/unit_tree/team_colorizer.py  |  9 KB  |  script  |  10b3a58a27224243
+wesnoth/libs.aarch64/libboost_context.so.1.67.0  |  14 KB  |  program, aarch64  |  4da2d52f78d9c3e4
+wesnoth/libs.aarch64/libboost_coroutine.so.1.67.0  |  66 KB  |  program, aarch64  |  a4f91a2acf6f259d
+wesnoth/libs.aarch64/libboost_filesystem.so.1.67.0  |  102 KB  |  program, aarch64  |  f606fe792dfb8c59
+wesnoth/libs.aarch64/libboost_iostreams.so.1.67.0  |  106 KB  |  program, aarch64  |  ec88b6ef206de5ae
+wesnoth/libs.aarch64/libboost_locale.so.1.67.0  |  970 KB  |  program, aarch64  |  092a67575be6cefc
+wesnoth/libs.aarch64/libboost_program_options.so.1.67.0  |  518 KB  |  program, aarch64  |  00a5d1004c969d74
+wesnoth/libs.aarch64/libboost_random.so.1.67.0  |  30 KB  |  program, aarch64  |  7e1d16f893293133
+wesnoth/libs.aarch64/libboost_regex.so.1.67.0  |  1.1 MB  |  program, aarch64  |  520ddd4de8ab4884
+wesnoth/libs.aarch64/libboost_system.so.1.67.0  |  18 KB  |  program, aarch64  |  2c8d73a0a645fed9
+wesnoth/libs.aarch64/libboost_thread.so.1.67.0  |  178 KB  |  program, aarch64  |  2024b0a4bb86c750
+wesnoth/libs.aarch64/libcairo.so.2  |  4.3 MB  |  program, aarch64  |  6f9d465a80e374d1
+wesnoth/libs.aarch64/libcrypto.so.1.1  |  3.0 MB  |  program, aarch64  |  23f66e84c7fb48a4
+wesnoth/libs.aarch64/libdatrie.so.1  |  30 KB  |  program, aarch64  |  959615bce6f4354c
+wesnoth/libs.aarch64/libfribidi.so.0  |  106 KB  |  program, aarch64  |  8c829d7202214c30
+wesnoth/libs.aarch64/libgraphite2.so.3  |  134 KB  |  program, aarch64  |  bf5a580926c9d29f
+wesnoth/libs.aarch64/libharfbuzz.so.0  |  953 KB  |  program, aarch64  |  4fa4dd23562ea23a
+wesnoth/libs.aarch64/libhistory.so.8  |  38 KB  |  program, aarch64  |  51db9b4b83341f4f
+wesnoth/libs.aarch64/libicudata.so.66  |  26.7 MB  |  program, aarch64  |  2678dca08d30cabf
+wesnoth/libs.aarch64/libicui18n.so.66  |  2.9 MB  |  program, aarch64  |  24d75bbe59d4c8f0
+wesnoth/libs.aarch64/libicuuc.so.66  |  1.9 MB  |  program, aarch64  |  712d28f7e05d429b
+wesnoth/libs.aarch64/libpango-1.0.so.0  |  302 KB  |  program, aarch64  |  f280ad48d35f2fe0
+wesnoth/libs.aarch64/libpangocairo-1.0.so.0  |  54 KB  |  program, aarch64  |  a91304e1a2f04fde
+wesnoth/libs.aarch64/libpangoft2-1.0.so.0  |  82 KB  |  program, aarch64  |  e5cce6294ad30e14
+wesnoth/libs.aarch64/libpixman-1.so.0  |  4.5 MB  |  program, aarch64  |  1b095c1d2cb8c180
+wesnoth/libs.aarch64/libssl.so.1.1  |  658 KB  |  program, aarch64  |  28ab8af2e6375eb1
+wesnoth/libs.aarch64/libthai.so.0  |  36 KB  |  program, aarch64  |  f6ae431d3c211555
+wesnoth/sim-cursor/wesnoth  |  27.5 MB  |  program, aarch64  |  8a8b0974c9b6e6aa
+wesnoth/src/wesnoth.cache.patch.disabled  |  12 KB  |  disabled  |  c5ae202a5855e920
+wesnoth/vanilla/wesnoth  |  27.5 MB  |  program, aarch64  |  a8ba8d7b6ef465ea
+wesnoth/wesnoth.ini.0  |  730 bytes  |  0  |  abf05ceb9c4a159c
+wesnoth/wesnoth.ini.1  |  802 bytes  |  1  |  c7304b09c979be8b
+wesnoth/wesnoth.ini.2  |  949 bytes  |  2  |  1cc76837d4e31a7f
+wesnoth/wesnothd  |  2.9 MB  |  program, aarch64  |  0416b92d8c87e219

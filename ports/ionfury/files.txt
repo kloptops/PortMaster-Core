@@ -1,0 +1,8 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+ionfury/Ion Fury Switch Controls.png  |  36 KB  |  png  |  ded5d2e00f60aa37
+ionfury/SEHELP.HLP  |  897 bytes  |  hlp  |  6d3985c5f70b8acd
+ionfury/STHELP.HLP  |  631 bytes  |  hlp  |  b8696f74fb94f6f9
+ionfury/eduke32.aarch64  |  2.1 MB  |  program, aarch64  |  154110eda829c2c7
+ionfury/libs.aarch64/libFLAC.so.8  |  202 KB  |  program, aarch64  |  fb84a504580e16a6
+ionfury/libs.aarch64/libogg.so.0  |  30 KB  |  program, aarch64  |  44490dd63c36d867
+ionfury/licenses/EULA.GOG.txt  |  37 KB  |  txt  |  ffe7a27bcbd46696

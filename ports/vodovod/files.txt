@@ -1,0 +1,25 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+vodovod/abicon.bmp  |  3 KB  |  bmp  |  7366885919b88441
+vodovod/block.png  |  8 KB  |  png  |  944a4e53d16aa878
+vodovod/bubbles.wav  |  41 KB  |  wav  |  dc02d9ea8564f9d2
+vodovod/drop.wav  |  14 KB  |  wav  |  6ffa2290cb934e9a
+vodovod/flow.xm  |  120 KB  |  xm  |  f50f55dc73bf5e8d
+vodovod/font-white.bmp  |  19 KB  |  bmp  |  83217ee2ca0cf2b3
+vodovod/font-yellow.bmp  |  39 KB  |  bmp  |  0a1610a03eccec96
+vodovod/house.png  |  2 KB  |  png  |  4cf7253294f45c5b
+vodovod/libs.aarch64/libSDL-1.2.so.0  |  191 KB  |  program, aarch64  |  988845fe3aae88aa
+vodovod/libs.aarch64/libSDL_image-1.2.so.0  |  270 KB  |  program, aarch64  |  8399de48b24b1d19
+vodovod/libs.aarch64/libSDL_mixer-1.2.so.0  |  327 KB  |  program, aarch64  |  233883bb46576f03
+vodovod/mapend.wav  |  75 KB  |  wav  |  1cc04cda7b27b504
+vodovod/metal.wav  |  3 KB  |  wav  |  2ee2bd639e0dc19e
+vodovod/next.png  |  3 KB  |  png  |  fbbb0098078ee7d3
+vodovod/queue.png  |  5 KB  |  png  |  1aff5a4fab667d60
+vodovod/replace.wav  |  104 KB  |  wav  |  f66111db7c0cd010
+vodovod/slate.png  |  7 KB  |  png  |  4e9c577af13df086
+vodovod/tank.png  |  1 KB  |  png  |  d88845a1b84454e5
+vodovod/tree1.png  |  4 KB  |  png  |  58a69c3975355a30
+vodovod/vodovod  |  3.3 MB  |  program, aarch64  |  3664ee7cb4e31cfd
+vodovod/vodovod.png  |  28 KB  |  png  |  1f97869d6c2a9346
+vodovod/vodovod.xm  |  16 KB  |  xm  |  1d8ff76151f2e195
+vodovod/walk.png  |  1 KB  |  png  |  ebf3b4d61a7077b5
+vodovod/walk.xm  |  13 KB  |  xm  |  a2e247a86c252605

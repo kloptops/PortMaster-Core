@@ -1,0 +1,79 @@
+# Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
+njam/data/50pts.wav  |  34 KB  |  wav  |  ef2334a132638e54
+njam/data/bonus.wav  |  56 KB  |  wav  |  7155acd7ab565e5e
+njam/data/dali.xm  |  29 KB  |  xm  |  4d2d66edf5a20028
+njam/data/dead.wav  |  36 KB  |  wav  |  86d806f8ef103375
+njam/data/dead2.wav  |  8 KB  |  wav  |  7dbf73da8d756680
+njam/data/dead3.wav  |  34 KB  |  wav  |  8fba7290617be985
+njam/data/enter-ip.jpg  |  45 KB  |  jpg  |  d59b472488cd7a8b
+njam/data/font-blue.bmp  |  12 KB  |  bmp  |  52cd999db4e44e64
+njam/data/font-yellow.bmp  |  55 KB  |  bmp  |  51d0d64746b85bc7
+njam/data/freeze.wav  |  55 KB  |  wav  |  c22c26e2c1bcdabc
+njam/data/gameover.jpg  |  29 KB  |  jpg  |  ac4e0922ad5f1697
+njam/data/hiscore.jpg  |  23 KB  |  jpg  |  af3c3c08a7677aa1
+njam/data/invisible.wav  |  36 KB  |  wav  |  32242d72912a9250
+njam/data/juice.wav  |  39 KB  |  wav  |  4d1112ff52be2964
+njam/data/kill.wav  |  5 KB  |  wav  |  b28b2f1afc1db913
+njam/data/kill2.wav  |  3 KB  |  wav  |  4bb99d0098fe7729
+njam/data/kill3.wav  |  8 KB  |  wav  |  d0055c2fbd79f701
+njam/data/killply.wav  |  12 KB  |  wav  |  6e0e77c5866947bd
+njam/data/levelset.jpg  |  9 KB  |  jpg  |  564c5daab47dae72
+njam/data/mainmenu.jpg  |  134 KB  |  jpg  |  dd8fb811e125bc6d
+njam/data/mapend.wav  |  31 KB  |  wav  |  19f56a2c8527c7b7
+njam/data/mapend2.wav  |  9 KB  |  wav  |  ec68f91b01d2173d
+njam/data/netsend.jpg  |  40 KB  |  jpg  |  043952178bd544c3
+njam/data/network.bmp  |  1.4 MB  |  bmp  |  5b2992fc52c68553
+njam/data/njamicon.bmp  |  3 KB  |  bmp  |  3a5050416e329c89
+njam/data/options.jpg  |  27 KB  |  jpg  |  b9d742eb84c02a2c
+njam/data/ritam.s3m  |  44 KB  |  s3m  |  ff91a9db667d80fb
+njam/data/satisfy.xm  |  155 KB  |  xm  |  de64a236b50e0902
+njam/data/sprites.bmp  |  309 KB  |  bmp  |  72bf5f513d072ce1
+njam/data/stats.jpg  |  250 KB  |  jpg  |  2e56f8b975957ca6
+njam/data/teleport.wav  |  5 KB  |  wav  |  ff09e4c3d006a6c3
+njam/data/trapdoor.wav  |  18 KB  |  wav  |  fa34510d1faf2dd4
+njam/data/tripleding.wav  |  65 KB  |  wav  |  926d34d220568e71
+njam/data/win1.jpg  |  14 KB  |  jpg  |  e2ab26fcc4c6966e
+njam/data/win2.jpg  |  24 KB  |  jpg  |  9e4fbb3ca7455566
+njam/data/win3.jpg  |  24 KB  |  jpg  |  eab43909dd4f48d2
+njam/data/win4.jpg  |  11 KB  |  jpg  |  c54f12593b7b3284
+njam/data/winall.jpg  |  27 KB  |  jpg  |  80b9a6d61d1d00d2
+njam/levels/ALIS.COOP  |  13 KB  |  coop  |  7ec7c510a07d886c
+njam/levels/ALISPLUS.COOP  |  13 KB  |  coop  |  b0115ab151b62df2
+njam/levels/ALLSFAIR.DUEL  |  13 KB  |  duel  |  9c0fed7695e654a1
+njam/levels/BEAMTEAM.DUEL  |  13 KB  |  duel  |  41182b407b4c0244
+njam/levels/BEAS.DUEL  |  13 KB  |  duel  |  6d1eac088594ec18
+njam/levels/BUCHI.COOP  |  13 KB  |  coop  |  9c5ede8bf95e441e
+njam/levels/BUCHI.DUEL  |  13 KB  |  duel  |  9c5ede8bf95e441e
+njam/levels/DEADLYSPIRIT.DUEL  |  13 KB  |  duel  |  98e6db2b868c6a7c
+njam/levels/DRAGON.COOP  |  13 KB  |  coop  |  acfb91e86b10b34b
+njam/levels/DULIO.DUEL  |  13 KB  |  duel  |  213a14363072e7f8
+njam/levels/DUNGEON.COOP  |  13 KB  |  coop  |  183a3359fc8f4ab7
+njam/levels/EASY.COOP  |  13 KB  |  coop  |  5d77c2dab49df2dc
+njam/levels/EIKE.COOP  |  13 KB  |  coop  |  3ff30d88a0f9b854
+njam/levels/EIKE.DUEL  |  13 KB  |  duel  |  3ff30d88a0f9b854
+njam/levels/GAUNTLET.COOP  |  13 KB  |  coop  |  1010cf99366cda55
+njam/levels/HUNT.DUEL  |  13 KB  |  duel  |  a125bf969f869821
+njam/levels/INSANIAC.COOP  |  13 KB  |  coop  |  f0aebff6256862d6
+njam/levels/KILLER.COOP  |  13 KB  |  coop  |  eb90c7efe7fb4f9e
+njam/levels/KILLER.DUEL  |  13 KB  |  duel  |  eb90c7efe7fb4f9e
+njam/levels/LABYRINTHE.COOP  |  13 KB  |  coop  |  8b423515030f1df8
+njam/levels/LABYRINTHE.DUEL  |  13 KB  |  duel  |  42de42635126f47b
+njam/levels/LA_GINECAL.COOP  |  13 KB  |  coop  |  f6efc8ec00e52136
+njam/levels/ONE4ALL.COOP  |  13 KB  |  coop  |  0dd754e263b95f02
+njam/levels/ORIGINAL.COOP  |  13 KB  |  coop  |  254e0e0f48e062e5
+njam/levels/ORIGINAL.DUEL  |  13 KB  |  duel  |  2424742ef7ccd221
+njam/levels/RAVENS CURSE.COOP  |  13 KB  |  coop  |  8ce4585054191306
+njam/levels/SPIRITWORLD.COOP  |  13 KB  |  coop  |  98e6db2b868c6a7c
+njam/levels/STEPHANE.DUEL  |  13 KB  |  duel  |  2ccc5759cbe8777c
+njam/levels/WOLF.COOP  |  13 KB  |  coop  |  ea448aa1fa699a3c
+njam/levels/readme.txt  |  2 KB  |  txt  |  3da99ce12e9e0889
+njam/libs.aarch64/libSDL-1.2.so.0  |  191 KB  |  program, aarch64  |  988845fe3aae88aa
+njam/libs.aarch64/libSDL_image-1.2.so.0  |  270 KB  |  program, aarch64  |  8399de48b24b1d19
+njam/libs.aarch64/libSDL_mixer-1.2.so.0  |  327 KB  |  program, aarch64  |  233883bb46576f03
+njam/libs.aarch64/libSDL_net-1.2.so.0  |  67 KB  |  program, aarch64  |  6fb2a37be07cbd32
+njam/njam  |  398 KB  |  program, aarch64  |  4b69292fa943eff4
+njam/njam-hiscore.dat  |  142 bytes  |  dat  |  c70d11710a5d51b4
+njam/skins/Back000.bmp  |  22 KB  |  bmp  |  432471ede74e1567
+njam/skins/Back001.bmp  |  22 KB  |  bmp  |  d945162b1977a5b5
+njam/skins/Back002.bmp  |  22 KB  |  bmp  |  3fcf0233f21b03b6
+njam/skins/Back003.bmp  |  22 KB  |  bmp  |  4115ac76422580c6
