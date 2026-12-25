@@ -33,11 +33,13 @@ def sha256(data):
     return hashlib.sha256(data).hexdigest()
 
 
-def file_hash(path, kind="sha256"):
+def file_hash(*paths, kind="sha256"):
+    """Of a file, or of several as if they were one"""
     h = hashlib.new(kind)
-    with open(path, "rb") as f:
-        for block in iter(lambda: f.read(1 << 20), b""):
-            h.update(block)
+    for path in paths:
+        with open(path, "rb") as f:
+            for block in iter(lambda: f.read(1 << 20), b""):
+                h.update(block)
     return h.hexdigest()
 
 
@@ -71,7 +73,9 @@ class Unit:
     def files(self):
         """Everything in it. Dotfiles beside the port's folder are git's; inside it they're the port's, like a .gitkeep that keeps a folder."""
         junk = lambda p: p.name == ".DS_Store" or p.name.startswith("._") or p.relative_to(self.path).parts[0].startswith(".")
-        return sorted(p for p in self.path.rglob("*") if (p.is_file() or p.is_symlink()) and not junk(p))
+        found = [p for p in self.path.rglob("*") if (p.is_file() or p.is_symlink()) and not junk(p)]
+        split = {str(p)[:-9] for p in found if p.name.endswith(".part.001")}  # their parts are what git has: see build.big_files
+        return sorted(p for p in found if str(p) not in split)
 
     def toml(self, name):
         f = self.path / name
@@ -374,7 +378,7 @@ def everything_wrong(u, core, entry, names=None):
         elif p.stat().st_size < 1024 and p.read_bytes().startswith(b"version https://git-lfs"):
             bad(u.rel(p), "is stored with Git LFS, so only a note about it is in the repo", "Attach the file to a release and list it under [files] in build.toml.")
         elif not entry and p.stat().st_size > 95 * 1024 * 1024 and not re.search(r"\.part\.\d{3}$", p.name):
-            bad(u.rel(p), f"is {p.stat().st_size / 1048576:.0f} MB, and GitHub refuses files over 100 MB", "Attach it to a release and list it under [files] in build.toml.")
+            bad(u.rel(p), f"is {p.stat().st_size / 1048576:.0f} MB, and GitHub refuses files over 100 MB", "./port share splits it into parts. Without ./port: attach it to a release and list it under [files] in build.toml.")
     for n, why in awkward(u.rel(p) for p in files):
         bad(n, why, "Rename it.")
     if entry:

@@ -25,7 +25,7 @@ def groups(records, ports):
 
 def add(records, name, path, release, base_url, today, **more):
     """Records a file of this release. Returns True if it's new or changed."""
-    md5 = file_hash(path, "md5")
+    md5 = file_hash(path, kind="md5")
     old = records.get(name, {})
     if old.get("md5") == md5:
         old.update(more, sha256=file_hash(path))

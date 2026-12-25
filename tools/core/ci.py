@@ -576,7 +576,7 @@ def take_build(folder, u):
     if set(about["files"]) != want:
         raise Problem(f"the build of {u.id} has {sorted(about['files'])}, not {sorted(want)}")
     for n in want:
-        about["files"][n] = {"size": (folder / n).stat().st_size, "md5": file_hash(folder / n, "md5"), "sha256": file_hash(folder / n)}
+        about["files"][n] = {"size": (folder / n).stat().st_size, "md5": file_hash(folder / n, kind="md5"), "sha256": file_hash(folder / n)}
     about.update(kind=u.kind, name=u.name, build_hash=u.build_hash())
     (folder / f"{u.name}.build.json").write_text(json.dumps(about, indent=2) + "\n")
     return about

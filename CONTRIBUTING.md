@@ -87,7 +87,10 @@ to = "widelands/data.tar.gz"                         # .tar.gz and .zip pack it;
 **Files in a zip.** That's fine, and quicker to install when there are thousands. Use an ordinary zip or tar.gz without a password: the bot lists the programs in it, and
 reviewers will ask about one nobody can open.
 
-**Really big files.** GitHub refuses files over 100 MB. Attach them to a release and list them in `build.toml`:
+**Really big files.** GitHub refuses files over 100 MB. `./port share` takes care of that: it splits them into parts (`data.pak.part.001`, `.002`...), and tells git to
+leave the whole file alone with a `.gitignore`. Keep working on the whole file. The parts are joined again before the zip is made, so players never see them.
+
+In the browser GitHub takes files up to 25 MB. For bigger ones use `./port share`, or attach them to a release of your repo and list them in `build.toml`:
 
 ```toml
 [files]

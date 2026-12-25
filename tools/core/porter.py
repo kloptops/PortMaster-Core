@@ -135,8 +135,26 @@ Add screenshot.jpg and cover.jpg (640x480, under 100 KB): https://portmaster.gam
 Then: ./port check {a.name}""")
 
 
+def big_files(units):
+    """Splits what GitHub would refuse, and says so"""
+    file = MINE / ".work/big-files.json"
+    try:
+        seen = json.loads(file.read_text("utf-8"))
+    except (OSError, ValueError):
+        seen = {}
+    try:
+        for u in units:
+            for line in builder.big_files(u, seen):
+                print(f"{u.id}/{line}")
+    finally:
+        if seen:
+            file.parent.mkdir(parents=True, exist_ok=True)
+            file.write_text(json.dumps(seen, indent=1), "utf-8")
+
+
 def cmd_check(a):
     names = [mine(a.name)] if a.name else list(every(MINE))
+    big_files(names)
     if not names:
         raise Problem('there are no ports here yet. Start one: ./port new mygame "My Game"')
     bad = [u for u in names if show(u, checker.check(u, CORE)[0])]
@@ -148,6 +166,7 @@ def cmd_check(a):
 
 def cmd_build(a):
     u = mine(a.name)
+    big_files([u])
     about = builder.build(u, MINE / "out")
     print("\n" + "\n".join(f"out/{n}  {f['size'] / 1048576:.1f} MB" for n, f in about["files"].items()))
     print("Put it in PortMaster's autoinstall folder on your device and open PortMaster.\nNext: ./port share")
@@ -155,11 +174,12 @@ def cmd_build(a):
 
 def cmd_share(a):
     repo = my_repo()
+    big_files(every(MINE))
     bad = [u for u in every(MINE) if any(p[0] == "ERROR" for p in checker.problems(u, CORE))]
     changed = [l[3:] for l in git("status", "--porcelain", "-uall").splitlines()]
     big = [f for f in changed if (MINE / f.strip('"')).is_file() and (MINE / f.strip('"')).stat().st_size > 95 * 1024 * 1024]
     if big:
-        raise Problem(f"{big[0]} is over 95 MB, and GitHub refuses files over 100 MB. See 'Really big files' in README.md.")
+        raise Problem(f"{big[0]} is over 95 MB, and GitHub refuses files over 100 MB. Only files of a port are split into parts, and this isn't one.")
     for u in bad:
         show(u, checker.check(u, CORE)[0])
     if changed:
@@ -260,6 +280,8 @@ def cmd_pull(a):
     theirs = find(a.name)
     subprocess.run(["git", "-C", str(CORE), "sparse-checkout", "add", f"/{theirs.id}/"], capture_output=True)
     u = type(theirs)(theirs.name, MINE)
+    if u.exists:
+        big_files([u])  # git doesn't see a change to a split file until its parts change
     if u.exists and git("status", "--porcelain", "--", u.id):
         raise Problem("you have changes to it that aren't saved: ./port share first, so nothing gets lost")
     new = not u.exists
@@ -273,6 +295,7 @@ def cmd_pull(a):
             if p.name not in ("source.toml", "files.txt"):
                 (u.path / theirs.rel(p)).parent.mkdir(parents=True, exist_ok=True)
                 shutil.copyfile(p, u.path / theirs.rel(p))
+    big_files([u])
     changed = git("status", "--porcelain", "-uall", "--", u.id).splitlines()
     print(f"{u.id} is " + ("here now." if new else f"up to date with PortMaster: {len(changed)} files changed." if changed else "already the same."))
     if changed:
