@@ -1,0 +1,38 @@
+From c742dbaf9831a5199f7ba95d1d0621924f590847 Mon Sep 17 00:00:00 2001
+From: Jacob <kloptops@gmail.com>
+Date: Tue, 22 Dec 2026 16:53:53 +0800
+Subject: [PATCH 4/6] TextContainer: only take text input when editable
+
+Clicking a selectable option (eg. in the character import list) started
+text input and let you type into the option.
+---
+ gemrb/core/GUI/TextSystem/TextContainer.cpp | 6 ++++++
+ 1 file changed, 6 insertions(+)
+
+diff --git a/gemrb/core/GUI/TextSystem/TextContainer.cpp b/gemrb/core/GUI/TextSystem/TextContainer.cpp
+index 877d8ac6f..8f070e278 100644
+--- a/gemrb/core/GUI/TextSystem/TextContainer.cpp
++++ b/gemrb/core/GUI/TextSystem/TextContainer.cpp
+@@ -860,6 +860,9 @@ void TextContainer::MoveCursorToPoint(const Point& p)
+ 
+ void TextContainer::DidFocus()
+ {
++	if (Editable() == false)
++		return;
++
+ 	VideoDriver->SetTextInputRegion(ConvertRegionToScreen(Region(Point(), Dimensions())));
+ 	VideoDriver->StartTextInput();
+ }
+@@ -965,6 +968,9 @@ bool TextContainer::OnKeyPress(const KeyboardEvent& key, unsigned short /*Mod*/)
+ 
+ void TextContainer::OnTextInput(const TextEvent& te)
+ {
++	if (Editable() == false)
++		return;
++
+ 	InsertText(te.text);
+ 	VideoDriver->SetTextInputRegion(ConvertRegionToScreen(Region(Point(), Dimensions())));
+ 	VideoDriver->StartTextInput();
+-- 
+2.47.3
+
