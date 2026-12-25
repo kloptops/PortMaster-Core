@@ -17,7 +17,7 @@ import time
 
 from urllib.parse import quote
 
-from . import build as builder, check as checker, data, layout, listing, send
+from . import build as builder, check as checker, data, intro, layout, listing, send
 from .gh import REPO, SERVER, api, gh, hidden, hide, output, pages, plain, summary
 from .unit import KINDS, LISTING, SHA1, Problem, every, file_hash, names_taken, problems, unit
 
@@ -109,6 +109,7 @@ def cmd_check(a):
             info["title"] = u.info()["attr"]["title"] if u.kind == "ports" else u.info()["name"]
             info["runtimes"] = (u.info()["attr"]["runtime"] or []) if u.kind == "ports" else []
             info.update(review(old, u, HERE))
+            info["intro"] = intro.facts(u)
             info["was_compiled"] = old.exists and old.compiled
             if not info["zip"] and old.exists:  # only texts and pictures change, so only those have to be right
                 for f in found:
@@ -481,6 +482,12 @@ def cmd_report(a):
     state = {"sha": report["sha"], "units": report["units"], "other": report["other"], "asked": pr["asked"], "builds": before.get("builds", {}), "sender": before.get("sender") or hidden(pr["body"], "sent").get("by"),
              "errors": sum(f["level"] == "ERROR" for u in report["units"] for f in u["findings"])}
     inline(pr, report["units"])
+    facts = {u["id"]: (u.pop("intro", None), u.get("whole")) for u in state["units"]}
+    mine = hidden(pr["body"], "sent").get("unit")
+    if pr["author"] == "github-actions[bot]" and facts.get(mine, (None,))[0]:  # the form opened it, so its text is ours
+        body = intro.put(pr["body"], intro.text(mine, facts[mine][0], report["sha"], facts[mine][1]))
+        if body != pr["body"] and len(body) < 65000:
+            api(f"repos/{REPO}/pulls/{pr['number']}", "PATCH", body=body)
     for u in state["units"]:
         for f in u["findings"]:
             f.pop("listing", None)
@@ -945,7 +952,8 @@ def cmd_open(a):
     else:
         said = re.search(r"### What's new, and what did you test it on\?\s+(.*?)(?=\n### |\Z)", os.environ.get("BODY", "").replace("\r", ""), re.S)
         said = plain(said[1].strip(), lines=True)[:8000] if said and said[1].strip() != "_No response_" else ""
-        body = (f"Sent by @{by}" + (f" in #{a.issue}" if a.issue else "") + ".\n\n" + (said + "\n\n" if said else "") + hide({"by": by, "repo": sent["repo"], "unit": u.id}, "sent"))
+        said = "**What's new, and what it was tested on**\n\n" + (said or f"@{by} didn't say. Please add it in a comment.")
+        body = (f"{said}\n\nSent by @{by}" + (f" in #{a.issue}" if a.issue else "") + ".\n\n" + hide({"by": by, "repo": sent["repo"], "unit": u.id}, "sent"))
         number = api(f"repos/{REPO}/pulls", "POST", title=message, head=branch, base="main", body=body, maintainer_can_modify=True)["number"]
         if not sent["repo"]:
             api(f"repos/{REPO}/issues/{number}/labels", "POST", labels=["from a zip"])

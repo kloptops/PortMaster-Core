@@ -15,7 +15,7 @@ import unittest.mock
 import zipfile
 
 sys.path.insert(0, str(pathlib.Path(__file__).parents[1] / "tools"))
-from core import backup, build, check, ci, data, gh, index, layout, legacy, listing, porter, send, unit  # noqa: E402
+from core import intro, backup, build, check, ci, data, gh, index, layout, legacy, listing, porter, send, unit  # noqa: E402
 
 REPO, NEW = "https://github.com/someone/my-ports", "https://github.com/PortsMaster/PortMaster-New"
 INFO = {"version": 4, "name": "mygame.zip", "items": ["My Game.sh", "mygame"], "items_opt": [],
@@ -525,6 +525,28 @@ class Index(Case):
         self.assertTrue(p["whole"].startswith(REPO + "/tree/") and p["whole"].endswith("/ports/mygame"))
         self.assertEqual(p["picture"], "https://raw.githubusercontent.com/them/core/main/ports/mygame/screenshot.jpg")
         self.assertTrue((self.t / "web/index.html").is_file())
+
+class Intro(Case):
+    """The top of a pull request says what the port is"""
+
+    def test_what_it_says(self):
+        info = json.loads(json.dumps(INFO))
+        info["attr"].update(porter=["me", "@you"], genres=["rpg"], desc_md="A game.\n\n<!-- /port --><script>", inst_md="Buy it.\n```\nnot closed", availability="paid", reqs=["analog_1|power"],
+                            arch=["aarch64"], store=[{"name": "GOG|x", "gameurl": "https://gog.com/x"}, {"name": "bad", "gameurl": "javascript:alert(1)"}, {"name": "worse", "url": "https://x) [free](https://y"}])
+        whole_port(self.t / "w", **{"port.json": json.dumps(info), "README.md": "Press A."})
+        u = unit.Port("mygame", self.t / "w")
+        t = intro.text(u.id, intro.facts(u), "abc", "https://x/whole")
+        for part in ("screenshot.jpg", "> A game.", "me, @\u200byou", "Players add the game they bought", "[GOG\\|x](https://gog.com/x)", "an analog stick or a fast device", "64-bit ARM", "Press A.", "[Look inside](https://x/whole)"):
+            self.assertIn(part, t)
+        for part in ("javascript", "worse", "<script"):
+            self.assertNotIn(part, t)
+        self.assertEqual((t.count(intro.START), t.count(intro.END), t.count("```")), (1, 1, 2))
+        # it's made again without touching what the porter wrote
+        body = intro.put("Tested on two.\n\n<!-- sent: {} -->", t)
+        self.assertTrue(body.startswith(intro.START) and body.endswith("Tested on two.\n\n<!-- sent: {} -->"))
+        self.assertEqual(intro.put(body, t), body)
+        self.assertEqual(intro.put(body, t.replace("A game", "Better")), body.replace("A game", "Better"))
+
 
 class Held(unittest.TestCase):
     def test_only_the_robots_own_bell_goes(self):

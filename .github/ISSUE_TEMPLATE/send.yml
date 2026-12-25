@@ -15,6 +15,7 @@ body:
     attributes:
       label: What's new, and what did you test it on?
       placeholder: "First version. Played for an hour on an RG35XX (muOS) and an RG353V (dArkOS)."
+    validations: {required: true}
   - type: checkboxes
     id: rules
     attributes:
