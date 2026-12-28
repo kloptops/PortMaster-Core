@@ -12,7 +12,7 @@ export function ago(t) {
 
 const read = i => {
   const m = i.user.login === BOT && !i.pull_request && (i.body || "").match(/<!-- thread: ([\s\S]*?) -->/);
-  try { const s = m && JSON.parse(m[1]); return s && s.build ? { ...s, number: i.number, open: i.state === "open", talk: i.talk } : null } catch { return null }
+  try { const s = m && JSON.parse(m[1]); return s && s.build ? { ...s, about: (s.about || "").replace(/\[([^\]]*)\]\([^)]*\)/g, "$1").replace(/[*_`]{1,3}(?=\S)|(?<=\S)[*_`]{1,3}/g, ""), number: i.number, open: i.state === "open", talk: i.talk } : null } catch { return null }
 };
 
 // {cat, threads, sample: true if they're made up, why: what to say about that}

@@ -3,6 +3,7 @@
 A report counts when the porter has confirmed it, for the build it was about. A new build with the same files keeps them; a changed one starts
 again, and the old reports stay to look at."""
 import datetime
+import re
 
 from .gh import plain
 from .tested import CATALOG, FIRMWARES, SCREENS
@@ -57,7 +58,8 @@ class Thread:
         if old.get("link") == link:
             return False
         same = old.get("files") == files_hash
-        self.s["builds"] += 1
+        theirs = re.search(r"-build-(\d{1,6})$", more.get("tag") or "")  # the number on the porter's own page, if it goes on from ours
+        self.s["builds"] = max(self.s["builds"] + 1, int(theirs[1]) if theirs else 0)
         self.s["build"] = {"n": self.s["builds"], "link": link, "files": files_hash, "at": self.now, **more}
         for r in self.s["reports"]:
             if same and r["build"] == old["n"]:

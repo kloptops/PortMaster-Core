@@ -738,6 +738,8 @@ class Testing(unittest.TestCase):
         self.assertIn("@tester, can you?", self.g.comments[-2]["body"])
         _, said = self.report("tester", more="build: 2")
         self.assertIn("there's a newer build by now: 3", said)
+        self.ask("porter", f"/test {self.build(12)}")  # the numbers are the porter's own
+        self.assertEqual(self.s["build"]["n"], 12)
 
     def test_what_breaks_shows(self):
         self.up()

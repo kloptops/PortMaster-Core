@@ -80,7 +80,8 @@ def from_build(repo, rel):
         for r in (x.removesuffix(".squashfs") for x in about["runtimes"]):
             there = next((x for x in mine if hidden(x["body"], "build").get("unit") == f"runtimes/{r}"), None)
             if there:
-                needs.append({"name": r, "url": there["html_url"]})
+                file = next((x["browser_download_url"] for x in there["assets"] if x["name"] == f"{r}.squashfs"), there["html_url"])  # the one for handhelds
+                needs.append({"name": r, "url": file})
     with tempfile.TemporaryDirectory() as t:
         u = texts(repo, facts["commit"], facts["unit"], t)
         title, f = named(u), intro.facts(u)
