@@ -50,7 +50,7 @@ const make = (tag, props = {}, ...kids) => { const e = Object.assign(document.cr
   if (!r.ok) throw r.status;
   const prs = await r.json(), at = { fix: [], read: [], test: [], ready: [] };
   for (const p of prs) {
-    const has = l => p.labels.some(x => x.name === l), who = (p.body || "").match(/^Sent by @([\w-]+)/)?.[1] || p.user.login;
+    const has = l => p.labels.some(x => x.name === l), who = (p.body || "").match(/<!-- sent: \{"by": "([\w-]+)"/)?.[1] || p.user.login;
     at[has("needs fixes") ? "fix" : has("tested") || has("listing only") ? "ready" : has("build") ? "test" : "read"].push(make("li", {}, make("a", { href: p.html_url }, p.title), make("span", {}, `${who}, ${ago(p.updated_at)}`)));
   }
   document.querySelector("#say").textContent = prs.length ? `${prs.length} on the way.` : "Nothing is on the way right now.";

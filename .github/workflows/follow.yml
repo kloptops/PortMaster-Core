@@ -24,6 +24,7 @@ jobs:
       - env: {SAID: "${{ steps.follow.outputs.said }}"}
         run: |
           git add -A ports runtimes tools/legacy-records.json tools/following.json
+          git diff --cached --quiet && { echo "the same as last time"; exit 0; }
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "$SAID"
           for try in 1 2 3; do git push -q && break; git pull -q --rebase; done
           git fetch -q && git status -sb | head -1 | grep -qv ahead   # or it didn't get there
