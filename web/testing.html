@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test ports</title>
+<meta name="description" content="New ports for PortMaster that need somebody to try them.">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="testing.css">
+<header class="bar"><nav aria-label="Pages">
+  <a href="./">PortMaster ports</a>
+  <a href="./">Find</a>
+  <a href="start.html">Start</a>
+  <a href="testing.html" aria-current="page">Test</a>
+  <a href="works.html">In the works</a>
+  <a href="guide.html">Guide</a>
+</nav></header>
+<main class="page wide" id="page"><p role="status">Asking GitHub</p></main>
+<script type="module">
+import { make, $, SAYS, SIGN, ago, load, talk, ask, notice, keep, screenFor, mine } from "./testing.js";
+const page = $("#page"), d = await load().catch(() => null);
+const SHORT = { "ROCKNIX (Libmali)": "Libmali", "ROCKNIX (Panfrost)": "Panfrost", "ROCKNIX (Adreno)": "Adreno", "Bigger, like 1280x720": "Bigger" };
+const state = (t, n) => t.cells[n] || "none";
+let onlyMine = false;
+
+// What your devices could add to a port: firmwares and screens that nobody has tried
+const helps = (t, n) => state(t, n) === "none" && mine.list.some(m => m.firmware === n || screenFor(d.cat, m.screen) === n);
+const canHelp = t => [...d.cat.firmwares, ...d.cat.screens].some(c => helps(t, c.name));
+
+function mark(t, n, small) {
+  const s = state(t, n), help = helps(t, n), text = `${n}: ${help ? "not tested, and you have one" : SAYS[s].toLowerCase()}`;
+  return make("span", { className: `mark ${help ? "help" : s}${small ? " small" : ""}`, title: text }, make("span", { ariaHidden: "true" }, help ? "+" : SIGN[s]), make("span", { className: "sr" }, text));
+}
+
+const status = t => t.ready ? make("span", { className: "tag ready" }, "Ready for PortMaster") : t.wip ? make("span", { className: "tag" }, "Work in progress") : make("span", { className: "todo" }, t.missing.map(m => m[0].toUpperCase() + m.slice(1)).join(". "));
+
+function overview() {
+  document.title = "Test ports";
+  const cols = [...d.cat.firmwares, null, ...d.cat.screens], shown = d.threads.filter(t => !onlyMine || canHelp(t)).sort((a, b) => a.ready - b.ready || a.wip - b.wip || (a.active < b.active ? 1 : -1));
+  const head = make("tr", {}, make("th", { scope: "col" }, "Port"), ...cols.map(c => c ? make("th", { scope: "col", className: "col" + (c.optional ? " optional" : ""), title: c.name }, make("span", {}, SHORT[c.name] || c.name)) : make("th", { className: "gap" })), make("th", { scope: "col" }, "What's missing"));
+  const group = make("tr", { className: "groups" }, make("th"), make("th", { colSpan: 4 }), make("th", { colSpan: 3 }, "ROCKNIX"), make("th"), make("th", { colSpan: 4 }, "Screens"), make("th"));
+  const row = t => make("tr", {}, make("th", { scope: "row" }, make("a", { className: "port", href: "#" + t.number }, t.picture && make("img", { src: t.picture, alt: "", loading: "lazy" }), make("span", {}, make("b", {}, t.title), make("small", {}, `${t.by}, build ${t.build.n}, ${ago(t.build.at)}`)))),
+    ...cols.map(c => c ? make("td", {}, mark(t, c.name)) : make("td", { className: "gap" })), make("td", { className: "say" }, status(t)));
+  const card = t => make("li", {}, make("a", { className: "port", href: "#" + t.number }, t.picture && make("img", { src: t.picture, alt: "", loading: "lazy" }), make("span", {}, make("b", {}, t.title), make("small", {}, `${t.by}, build ${t.build.n}, ${ago(t.build.at)}`))),
+    make("div", { className: "marks" }, ...cols.map(c => c ? make("div", {}, mark(t, c.name), make("small", {}, SHORT[c.name] || c.name)) : null)), make("p", {}, status(t)));
+  page.replaceChildren(...[
+    make("h1", {}, "Test ports"),
+    make("p", {}, "These want to go to PortMaster, and need people to try them first. Pick one, install it, and say how it ran."),
+    notice(d), devices(),
+    mine.list.length ? make("label", { className: "only" }, Object.assign(make("input", { type: "checkbox", checked: onlyMine }), { onchange: e => { onlyMine = e.target.checked; overview() } }), " Only where my devices help") : null,
+    shown.length ? make("div", { className: "scroll" }, make("table", { className: "matrix" }, make("caption", { className: "sr" }, "Which port was tried on what"), make("thead", {}, group, head), make("tbody", {}, ...shown.map(row)))) : make("p", {}, d.threads.length ? "Your devices have done all they can. Thank you!" : "Nothing needs testing right now."),
+    shown.length ? make("ul", { className: "cards" }, ...shown.map(card)) : null,
+    make("p", { className: "legend" }, ...["works", "issues", "broken", "waiting", "none", "unsupported"].map(s => make("span", {}, make("span", { className: "mark small " + s, ariaHidden: "true" }, SIGN[s]), " " + SAYS[s])), mine.list.length ? make("span", {}, make("span", { className: "mark small help", ariaHidden: "true" }, "+"), " Not tested, and you have one") : null),
+    make("p", { className: "foot" }, make("a", { className: "do", href: "#put-up" }, "Put a port up for testing"), " ", make("a", { href: "discord.html" + keep(d) }, "How this would look in Discord"))].filter(Boolean));
+}
+
+function pickers(first = {}) {
+  const dev = make("input", { className: "in", value: first.device || "", placeholder: "Anbernic RG35XX H", required: true, autocomplete: "off" }), names = make("datalist", { id: "names" }, ...d.cat.devices.map(x => make("option", { value: x[0] })));
+  dev.setAttribute("list", "names");
+  const fw = make("select", { className: "in", required: true }), size = make("input", { className: "in", value: first.screen || "", placeholder: "640x480", required: true, pattern: "\\d{3,4} ?[xX×] ?\\d{3,4}", title: "Like 640x480" });
+  const fill = () => {
+    const known = d.cat.devices.find(x => x[0] === dev.value), was = fw.value || first.firmware || "", all = d.cat.firmwares.map(f => f.name), here = known ? all.filter(f => known[2].includes(f)) : [];
+    const opts = l => l.map(f => make("option", { value: f }, f));
+    fw.replaceChildren(make("option", { value: "" }, "Choose"), ...(here.length ? [make("optgroup", { label: "On this device" }, ...opts(here)), make("optgroup", { label: "Others" }, ...opts(all.filter(f => !here.includes(f))))] : opts(all)));
+    fw.value = all.includes(was) ? was : here.length === 1 ? here[0] : "";
+    if (known) size.value = known[1];
+  };
+  dev.oninput = fill; fill();
+  const field = (t, e) => make("label", { className: "field" }, make("span", {}, t), e);
+  return { fields: [field("Device", dev), names, field("Firmware", fw), field("Screen size", size)], get value() { return { device: dev.value.trim(), firmware: fw.value, screen: size.value.trim() } } };
+}
+
+function devices() {
+  const list = mine.list, box = make("section", { className: "mydevices" });
+  const show = () => {
+    box.replaceChildren(make("h2", {}, "My devices"), list.length ? make("ul", {}, ...list.map((m, i) => make("li", {}, `${m.device}, ${m.firmware}`, make("button", { type: "button", ariaLabel: `Remove ${m.device}`, title: "Remove", onclick: () => { list.splice(i, 1); mine.list = list; overview() } }, "✕")))) : make("p", {}, "Say what you have, and you see at once which ports you can help with. It's only kept in this browser."),
+      make("button", { type: "button", className: "plainbutton", onclick: add }, list.length ? "Add another" : "Add a device"));
+  };
+  const add = () => {
+    const p = pickers(), f = make("form", { onsubmit: e => { e.preventDefault(); list.push(p.value); mine.list = list; overview() } }, ...p.fields, make("button", { className: "do" }, "Add it"));
+    box.lastElementChild.replaceWith(f); f.querySelector("input").focus();
+  };
+  show();
+  return box;
+}
+
+function port(t) {
+  document.title = `Test ${t.title}`;
+  const file = t.build.zip.split("/").pop(), now = t.reports.filter(r => r.build === t.build.n), old = t.reports.filter(r => r.build !== t.build.n), waiting = now.filter(r => !r.ok), thread = `https://github.com/${d.cat.repo}/issues/${t.number}`;
+  const where = `port: #${t.number}`, steps = [];
+  const gone = d.sample ? e => { e.preventDefault(); alert("This is an example, so there's no file to get.") } : null;
+  steps.push(make("li", {}, make("h2", {}, "Get it"), make("p", {}, make("a", { className: "do", href: t.build.zip, onclick: gone }, `Download ${file}`), make("small", {}, ` Build ${t.build.n}, ${(t.build.size / 1048576).toFixed(1)} MB`)), t.build.needs?.length ? make("p", {}, "It also needs the runtime ", ...t.build.needs.map(n => make("a", { href: n.url, onclick: gone }, n.name)), ".") : null));
+  steps.push(make("li", {}, make("h2", {}, "Install it"), make("p", {}, "Put ", t.build.needs?.length ? "both files" : "the file", " in PortMaster's ", make("code", {}, "autoinstall"), " folder on your device, and open PortMaster.")));
+  const first = mine.list.find(m => helps(t, m.firmware)) || mine.list[0], p = pickers(first), notes = make("textarea", { className: "in", rows: 3, placeholder: "How far did you play? Sound, controls, saving? If it broke, what did you see?" });
+  const results = make("div", { className: "results", role: "radiogroup", ariaLabel: "How did it run?" }, ...["works", "issues", "broken"].map(r => make("label", { className: r }, make("input", { type: "radio", name: "result", value: r, required: true }), make("span", {}, make("span", { className: "mark small " + r, ariaHidden: "true" }, SIGN[r]), SAYS[r]))));
+  const quick = mine.list.length > 1 ? make("p", { className: "quick" }, ...mine.list.map(m => make("button", { type: "button", className: "plainbutton", onclick: () => { const q = pickers(m); form.querySelectorAll(".picks > *").forEach(e => e.remove()); form.querySelector(".picks").append(...q.fields); form.picks = q } }, m.device))) : null;
+  const form = make("form", { onsubmit: e => {
+    e.preventDefault();
+    const v = form.picks.value, r = form.elements.result.value;
+    if (!mine.list.some(m => m.device === v.device && m.firmware === v.firmware)) mine.list = [...mine.list, v];
+    ask(d, `${SAYS[r]}: ${t.title} on ${v.device}`, "/" + r, where, `device: ${v.device}`, `firmware: ${v.firmware}`, `screen: ${v.screen}`, `build: ${t.build.n}`, "", notes.value.trim());
+  } }, quick, make("div", { className: "picks" }, ...p.fields), results, make("label", { className: "field" }, make("span", {}, "What happened?"), notes), make("button", { className: "do" }, "Send report"), make("p", { className: "hint" }, "Opens GitHub with all this filled in. Press the green button there. You need a GitHub account, which is free."));
+  form.picks = p;
+  steps.push(make("li", {}, make("h2", {}, "Say how it ran"), form));
+
+  const line = c => make("li", {}, mark(t, c.name), make("span", {}, c.name, t.crew[c.name] ? make("small", {}, ` ${t.crew[c.name].why} (${t.crew[c.name].by})`) : ""), make("small", {}, SAYS[state(t, c.name)]));
+  const report = r => make("li", { className: r.build === t.build.n ? "" : "old" }, make("span", { className: "mark small " + r.result, title: SAYS[r.result] }, SIGN[r.result]), make("div", {}, make("b", {}, r.by), ` on ${r.device}, ${r.firmware}, ${r.screen}`, r.notes ? make("p", {}, r.notes) : null, make("small", {}, ago(r.at) + (r.build === t.build.n ? "" : `, about build ${r.build}`) + (r.ok ? "" : ", waiting for the porter")),
+    r.ok || r.build !== t.build.n ? null : make("span", { className: "tools" }, make("button", { type: "button", className: "plainbutton", onclick: () => ask(d, `Confirm report ${r.id}: ${t.title}`, `/confirm ${r.id}`, where) }, "That's right"), make("button", { type: "button", className: "plainbutton", onclick: () => { const why = prompt("What's not right about it?"); if (why) ask(d, `Drop report ${r.id}: ${t.title}`, `/drop ${r.id} ${why}`, where) } }, "That's not right"))));
+  const act = (label, title, command) => make("button", { type: "button", className: "plainbutton", onclick: () => ask(d, `${title}: ${t.title}`, command, where) }, label);
+  const core = "https://github.com/kloptops/PortMaster-Core/issues/new?" + new URLSearchParams({ template: "send.yml", title: "Send " + t.unit.split("/")[1], link: t.build.link, notes: `Tested in ${thread}` });
+  page.replaceChildren(...[
+    make("p", { className: "back" }, make("a", { href: "#" }, "All ports in testing")), notice(d),
+    make("div", { className: "top" }, t.picture && make("img", { src: t.picture, alt: "" }), make("div", {}, make("h1", {}, t.title), make("p", { className: "by" }, `By ${t.by}. `, status(t)), make("p", {}, t.about))),
+    t.ready ? make("p", { className: "readybar" }, make("b", {}, "Tested enough. "), `${t.by} can send it to PortMaster now. `, make("a", { className: "do", href: core, target: "_blank", rel: "noopener", onclick: d.sample ? e => { e.preventDefault(); alert("With a real port this opens PortMaster's form, filled in. It finds these tests by itself.") } : null }, "Send it to PortMaster")) : null,
+    make("div", { className: "two" }, make("ol", { className: "steps3" }, ...steps),
+      make("aside", {}, make("h2", {}, "Tried on"), make("ul", { className: "lines" }, ...d.cat.firmwares.map(line)), make("ul", { className: "lines" }, ...d.cat.screens.map(line)),
+        t.build.findings?.length ? make("div", { className: "notice" }, make("b", {}, "The checks found:"), make("ul", {}, ...t.build.findings.map(f => make("li", {}, f)))) : null)),
+    make("section", {}, make("h2", {}, now.length ? `Reports about build ${t.build.n}` : "No reports about this build yet"), make("ul", { className: "reports" }, ...[...now].reverse().map(report)), old.length ? make("details", {}, make("summary", {}, `${old.length} about older builds`), make("ul", { className: "reports" }, ...[...old].reverse().map(report))) : null),
+    make("section", { id: "talk" }),
+    make("details", { className: "porter" }, make("summary", {}, `For ${t.by}, and the crew`), make("p", {}, "Everybody can press these, but the robot only listens to the right people."),
+      make("p", { className: "tools" }, waiting.length ? act(`Confirm ${waiting.length === 1 ? "the report" : `all ${waiting.length} reports`}`, "Confirm reports", "/confirm all") : null, t.wip ? act("I'm done working on it", "Done", "/done") : act("I'm still working on it", "Work in progress", "/wip"), act("Stop testing", "Close", "/close"),
+        make("a", { className: "plainbutton", href: "#put-up" }, "There's a newer build")), make("p", { className: "hint" }, "A newer build is also found by itself, within half an hour.")),
+    make("p", { className: "foot" }, make("a", { href: thread, onclick: d.sample ? e => { e.preventDefault(); alert("With a real port this opens its page on GitHub, where people talk.") } : null }, "Talk about it on GitHub"), " ", make("a", { href: `discord.html${keep(d)}#${t.number}` }, "How this would look in Discord"))].filter(Boolean));
+  talk(d, t).then(list => { if (list.length) $("#talk")?.append(make("h2", {}, "What people say"), make("ul", { className: "reports" }, ...list.filter(c => !c.body.startsWith("/")).map(c => make("li", {}, make("div", {}, make("b", {}, c.user.login), make("p", { className: "words" }, c.body), make("small", {}, ago(c.created_at))))))) }).catch(() => {});
+}
+
+function putUp() {
+  document.title = "Put a port up for testing";
+  const link = make("input", { className: "in", type: "url", required: true, placeholder: "https://github.com/you/my-ports/releases/tag/mygame-build-7", pattern: "https://github\\.com/.+/releases/(tag|download)/.+", title: "The page of a test build on GitHub" });
+  page.replaceChildren(...[make("p", { className: "back" }, make("a", { href: "#" }, "All ports in testing")), make("h1", {}, "Put a port up for testing"), notice(d),
+    make("p", {}, "Paste the link to your test build. You find it in your ports repo, under Releases, and in the robot's message when a build is ready. A newer build of a port that's here already goes in the same thread."),
+    make("form", { onsubmit: e => { e.preventDefault(); ask(d, "Test " + link.value.split("/").pop(), "/test " + link.value.trim()) } }, make("label", { className: "field" }, make("span", {}, "Link to the test build"), link), make("button", { className: "do" }, "Put it up")),
+    make("p", { className: "hint" }, "No ports repo? A zip on any GitHub release works too. "), make("p", {}, make("a", { href: "start.html" }, "Start a port"))].filter(Boolean));
+}
+
+function go() {
+  const h = decodeURIComponent(location.hash.slice(1)), t = d.threads.find(t => String(t.number) === h);
+  h === "put-up" ? putUp() : t ? port(t) : overview();
+  if (h) scrollTo(0, 0);
+}
+if (d) { addEventListener("hashchange", go); go() } else page.replaceChildren(make("p", {}, "This page couldn't load. Try again in a few minutes."));
+</script>
+</html>

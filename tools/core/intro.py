@@ -28,8 +28,8 @@ def facts(u):
             "readme": readme.read_text("utf-8", "replace")[:6000] if readme else ""}
 
 
-def text(unit_id, f, sha, link):
-    """f: from facts(). link: where the whole port can be read"""
+def text(unit_id, f, sha, link, repo=None):
+    """f: from facts(). link: where the whole port can be read. repo: where the pictures are, if that isn't here"""
     def said(s):
         s = plain(s.replace("\r", "").strip(), lines=True)
         for fence in ("```", "~~~"):  # one that isn't closed would swallow everything after it
@@ -39,7 +39,7 @@ def text(unit_id, f, sha, link):
     cell = lambda s: plain(s).replace("|", "\\|")
     out = []
     if f.get("pictures"):
-        at = f"{SERVER}/{REPO}/raw/{sha}/{quote(unit_id)}/"
+        at = f"{SERVER}/{repo or REPO}/raw/{sha}/{quote(unit_id)}/"
         out += [" ".join(f'<img src="{at}{quote(n)}" width="{49 if len(f["pictures"]) > 1 else 70}%" alt="{n.split(".")[0].lower()}">' for n in f["pictures"]), ""]
     if f.get("about"):
         out += ["\n".join(f"> {l}".rstrip() for l in said(f["about"]).split("\n")), ""]

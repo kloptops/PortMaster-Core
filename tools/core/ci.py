@@ -17,7 +17,7 @@ import time
 
 from urllib.parse import quote
 
-from . import build as builder, check as checker, data, intro, layout, listing, send, tested
+from . import build as builder, check as checker, data, intro, layout, listing, portal, send, tested
 from .gh import REPO, SERVER, api, gh, hidden, hide, output, pages, plain, summary
 from .unit import KINDS, LISTING, SHA1, Problem, every, file_hash, names_taken, problems, unit
 
@@ -377,6 +377,8 @@ def comment_text(pr, state, status):
                     out.append(f"  - 🧩 includes {', '.join(plain(n) for n in b['includes'])}, built by PortMaster")
                 if b.get("supplied"):
                     out.append(f"  - ⚠️ not built by us: {', '.join(f'`{plain(n)}`' for n in b['supplied'][:6])}{' and more' if len(b['supplied']) > 6 else ''}")
+                if b.get("thread"):
+                    out.append(f"  - 🧪 {b['people']} {'person' if b['people'] == 1 else 'people'} tried exactly this file: [who, and on what]({b['thread']})")
                 if b.get("same_as"):
                     out.append(f"  - 🟰 the same files as the porter's own [test build]({b['same_as']}), so tests of that one count")
             out.append("")
@@ -663,13 +665,22 @@ def cmd_publish_pr(a):
                  **({"recipe": about["recipe"], "made": about["made"]} if about.get("recipe") and len(about.get("made", [])) < 500 else {})}
         notes = f"Test build for #{pr['number']}. Not released yet.\n\n{hide(facts, 'build')}"
         gh("release", "create", tag, "-R", REPO, "--prerelease", "--title", f"Test: {u.name} (#{pr['number']})", "--notes", notes, "--latest=false", *[folder / n for n in about["files"]], folder / f"{u.name}.build.json")
-        state["builds"][u.id] = {"tag": tag, "asked": state.get("asked"), "build_hash": about["build_hash"], "files": sorted(about["files"]), "supplied": about.get("supplied", []), "includes": about.get("includes", []), "same_as": same, "needs": needs}
+        state["builds"][u.id] = {"tag": tag, "asked": state.get("asked"), "build_hash": about["build_hash"], "files": sorted(about["files"]), "supplied": about.get("supplied", []), "includes": about.get("includes", []), "same_as": same, "needs": needs, **trial(u, about)}
         for f in about.get("findings", []):  # what only shows in the finished zip
             for info in state["units"]:
                 if info["id"] == u.id and not any(x["message"] == f["message"] for x in info["findings"]):
                     info["findings"].insert(0, {**f, "rule": "built"})
     state["errors"] = sum(f["level"] == "ERROR" for i in state["units"] for f in i["findings"])
+    if all(state["builds"].get(i["id"], {}).get("ready") for i in state["units"] if i.get("zip")):
+        set_labels(pr, [TESTED], [])  # people have tried exactly these files, and it was enough
     put_comment(pr, cid, state)
+
+
+def trial(u, about):
+    """What the testing repo knows about the file that was just built. By GitHub's checksum: what a build's page says about itself proves nothing"""
+    main = about["files"].get(u.outputs()[0])
+    seen = portal.results(u.id, sha256=main["sha256"]) if main and u.kind != "includes" else None
+    return {"thread": seen["url"], "ready": seen["ready"], "people": seen["people"]} if seen else {}
 
 
 def runtime_builds():
@@ -745,7 +756,7 @@ def cmd_publish_ports(a):
                 lines += ["", f"It needs the runtime **{r}**, also on this repo's releases page: put that in `autoinstall` too."]
         if checks:
             lines += ["", f"**Checks:** {checker.words([{'level': 'ERROR'}] * checks['ERROR'] + [{'level': 'WARN'}] * checks['WARN'])}", *finding_lines(about.get("findings", []), "the port")]
-        lines += ["", f"**Tested and happy with it?** [Send it to PortMaster]({send_link(a.core, u, tag)})", "", hide(facts, "build")]
+        lines += ["", f"**Want others to try it?** [Put it up for testing]({portal.button('Test ' + u.name, f'/test {SERVER}/{REPO}/releases/tag/{tag}')})", "", f"**Tested and happy with it?** [Send it to PortMaster]({send_link(a.core, u, tag)})", "", hide(facts, "build")]
         gh("release", "create", tag, "-R", REPO, "--prerelease", "--latest=false", "--target", a.sha, "--title", f"{u.name}, build {a.run}", "--notes", "\n".join(lines), *[folder / n for n in about["files"]], folder / f"{u.name}.build.json")
         summary(f"### 📦 {u.name}\n[Test build {a.run}]({SERVER}/{REPO}/releases/tag/{tag})")
 
@@ -814,7 +825,7 @@ def cmd_tell(a):
             files = " and ".join(f"[{x['name']}]({x['browser_download_url']})" for x in ready["assets"] if not x["name"].endswith(".json"))
             body = [f"### {title}: your test zip is ready", "", f"📦 {files}, from [this page]({ready['html_url']})", "",
                     "1. **Try it.** Put the file in PortMaster's `autoinstall` folder and open PortMaster.",
-                    f"2. **Let others try it.** Give them the link. PortMaster takes it when it ran on at least {tested.ENOUGH[0]} firmwares. Every change you make gets a new zip and a new link, so everybody knows which one they tested.",
+                    f"2. **Let others try it.** [Put it up for testing]({portal.button('Test ' + title, '/test ' + ready['html_url'])}), and people see it on the [Test page]({portal.SITE}/testing.html). PortMaster takes it when it ran on at least {tested.ENOUGH[0]} firmwares. Every change you make gets a new zip and a new link, so everybody knows which one they tested.",
                     f"3. **Happy with it?** [Send it to PortMaster]({send_link(a.core, u, ready['tag_name'])}). The crew takes it from there."]
         else:
             state = "making"
@@ -844,7 +855,7 @@ def resolve(link):
             raise Problem(f"there's no release {r[1]} in {repo}, or it isn't public")
         facts = hidden(rel["body"], "build")
         if facts.get("commit") and facts.get("unit"):
-            return {"repo": f"https://github.com/{repo}", "commit": facts["commit"], "unit": facts["unit"]}
+            return {"repo": f"https://github.com/{repo}", "commit": facts["commit"], "unit": facts["unit"], "files": facts.get("files_hash")}
         zips = [x for x in rel["assets"] if x["name"].endswith(".zip") and (not r[2] or x["name"] == r[2])]
         if len(zips) != 1:
             raise Problem(f"link to the zip itself: that release has {len(zips)} zips")
@@ -900,13 +911,15 @@ def cmd_send(a):
         kind, name = unit(str(want["unit"]), base).id.split("/")
         u, clash, notes = send.bring_in(base, {"repo": want["repo"], "commit": want["commit"]}, kind, name, owners=[a.by])
     form = os.environ.get("BODY", "")
-    if "### Link to your port" in form and u.kind != "includes" and listing.needs_zip(u, records()[0]) and (why := tested.not_enough(form)):
+    seen = portal.results(u.id, want["files"]) if want.get("files") and u.kind != "includes" else None
+    ticked = tested.both(tested.ticks(form), seen["ticks"] if seen else [[], []])
+    if "### Link to your port" in form and u.kind != "includes" and listing.needs_zip(u, records()[0]) and (why := tested.not_enough(ticked)):
         raise Problem(why)  # an /update comes here without a form: that pull request waits for the `tested` label anyway
     out = pathlib.Path(a.out)
     shutil.rmtree(out, ignore_errors=True)
     shutil.copytree(u.path, out / "unit")
     title = u.info()["attr"]["title"] if u.kind == "ports" else u.info()["name"]
-    (out / "sent.json").write_text(json.dumps({"unit": u.id, "title": title, "clash": clash, "notes": notes, "by": a.by, "repo": want.get("repo", "").replace("https://github.com/", ""), "new": not unit(u.id, HERE).exists}))
+    (out / "sent.json").write_text(json.dumps({"unit": u.id, "title": title, "clash": clash, "notes": notes, "by": a.by, "repo": want.get("repo", "").replace("https://github.com/", ""), "new": not unit(u.id, HERE).exists, "ticked": ticked, "thread": seen["url"] if seen else ""}))
     print("brought in", u.id, "clashes:", clash)
 
 
@@ -952,15 +965,16 @@ def cmd_open(a):
     builder.run("git", "-C", HERE, "-c", "user.name=github-actions[bot]", "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com", "commit", "-qm", message, f"--author={user['login']} <{who}>", quiet=True)
     git("push", "-q", "--force", "origin", f"HEAD:refs/heads/{branch}")
     form = os.environ.get("BODY", "")
-    ticked = tested.ticks(form) if u.kind != "includes" else [[], []]
+    ticked = sent["ticked"] if u.kind != "includes" else [[], []]
     if open_pr:
         number = open_pr[0]["number"]
-        if any(ticked):  # sent again, with a form: what they ticked is about this version
+        if any(ticked):  # what they ticked, or what people reported, is about this version
             api(f"repos/{REPO}/pulls/{number}", "PATCH", body=tested.put(open_pr[0]["body"] or "", u.build_hash(), ticked))
     else:
         said = re.search(r"### What's new, and how did testing go\?\s+(.*?)(?=\n### |\Z)", form.replace("\r", ""), re.S)
         said = plain(said[1].strip(), lines=True)[:8000] if said and said[1].strip() != "_No response_" else ""
         said = "**What's new, and how testing went**\n\n" + (said or f"@{by} didn't say. Please add it in a comment.")
+        said += f"\n\n🧪 [Who tried it on what]({sent['thread']})" if sent["thread"] else ""
         body = f"{said}\n\nSent by @{by}" + (f" in #{a.issue}" if a.issue else "") + ".\n\n" + hide({"by": by, "repo": sent["repo"], "unit": u.id}, "sent")
         body = tested.put(body, u.build_hash(), ticked) if any(ticked) else body  # the first check adds the boxes if they're needed
         number = api(f"repos/{REPO}/pulls", "POST", title=message, head=branch, base="main", body=body, maintainer_can_modify=True)["number"]

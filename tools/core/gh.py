@@ -47,7 +47,7 @@ def hidden(text, key="core"):
 
 
 def hide(facts, key="core"):
-    return f"<!-- {key}: {json.dumps(facts).replace('--', '-\\u002d')} -->"
+    return f"<!-- {key}: {json.dumps(facts).replace('--', '-\\u002d').replace('@', '\\u0040')} -->"  # nobody gets a message because of what's hidden
 
 
 def output(**values):

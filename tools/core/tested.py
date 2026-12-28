@@ -1,13 +1,16 @@
 """What a port was tested on, as ticks: in the "send a port" form by whoever sends it, then in the pull request, where the crew ticks what
-testers report. The form (.github/ISSUE_TEMPLATE/send.yml) has the same lists: a test makes sure of that."""
+testers report. The lists are in testing.json. The form
+(.github/ISSUE_TEMPLATE/send.yml) has them too: a test makes sure of that."""
+import json
+import pathlib
 import re
 
 from .gh import hidden, hide
 
-FIRMWARES = ("AmberELEC", "dArkOS", "Knulli", "muOS", "ROCKNIX (Libmali)", "ROCKNIX (Panfrost)", "ROCKNIX (Adreno)")
-SCREENS = ("480x320", "640x480", "720x720", "Bigger, like 1280x720")
+CATALOG = json.loads((pathlib.Path(__file__).parent / "testing.json").read_text("utf-8"))
+FIRMWARES, SCREENS = ([x["name"] for x in CATALOG[k]] for k in ("firmwares", "screens"))
 FIRMWARE, SCREEN = "Which firmwares does it run on?", "On which screens?"  # the questions in the form
-ENOUGH = (2, 1)  # how many firmwares and screens before it can be sent
+ENOUGH = (CATALOG["enough"]["firmwares"], CATALOG["enough"]["screens"])  # before it can be sent
 KEY, END = "tests", "<!-- /tests -->"
 
 
@@ -21,16 +24,21 @@ def ticks(form):
     return out
 
 
-def not_enough(form):
-    """What to say if it hasn't been tested enough to be sent, else None"""
-    firmwares, screens = ticks(form)
+def not_enough(ticked):
+    """What to say if it hasn't been tested enough to be sent, else None. ticked: [firmwares, screens]"""
+    firmwares, screens = ticked
     if len(firmwares) >= ENOUGH[0] and len(screens) >= ENOUGH[1]:
         return None
     count = lambda n, what: f"{n} {what}{'' if n == 1 else 's'}"
     return (f"it has to be tested before it's sent: on at least {count(ENOUGH[0], 'firmware')} and {count(ENOUGH[1], 'screen size')}. "
             f"Ticked so far: {', '.join(firmwares + screens) or 'nothing'}.\n\n"
-            "Don't have the devices? Give people the link to your test zip, for example on PortMaster's Discord, and tick what they report. "
+            "Don't have the devices? [Put your test build up for testing](https://kloptops.github.io/PortMaster-Core/testing.html#put-up): what people report there counts by itself. "
             "Changes to texts and pictures don't need any of this.")
+
+
+def both(a, b):
+    """Ticks from two places, in the order of the lists"""
+    return [[k for k in known if k in x or k in y] for known, x, y in zip((FIRMWARES, SCREENS), a, b)]
 
 
 def matrix(ticked, of):

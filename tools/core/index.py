@@ -4,6 +4,7 @@ import pathlib
 import shutil
 import sys
 
+from . import sample
 from .gh import REPO, SERVER
 from .unit import ROOT, Problem, every
 
@@ -34,6 +35,8 @@ def make(root, out, records, repo=REPO, template="kloptops/PortMaster-Port", nam
             print(f"left out {u.id}: {e}", file=sys.stderr)
     rows.sort(key=lambda e: e["title"].casefold())
     (out / "index.json").write_text(json.dumps({"name": name, "core": f"{SERVER}/{repo}", "template": f"{SERVER}/{template}", "ports": rows}, ensure_ascii=False, separators=(",", ":")), "utf-8")
+    shutil.copyfile(ROOT / "tools/core/testing.json", out / "testing.json")  # firmwares, screens and devices, for the testing pages
+    (out / "testing-sample.json").write_text(json.dumps(sample.threads()), "utf-8")
     return len(rows)
 
 

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Testing in Discord: a preview</title>
+<meta name="description" content="What a bot would post in Discord about the ports in testing. Nothing is sent.">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="testing.css">
+<style>
+.chat { --c0: #1b1c20; --c1: #26282d; --c2: #303238; --c3: #3b3e46; --t: #dfe1e5; --t2: #9fa4ad; --l: #7fb4ff; color-scheme: dark; display: grid; grid-template-columns: 19rem minmax(0, 1fr); height: min(46rem, 82vh); background: var(--c1); color: var(--t); border-radius: 8px; overflow: hidden; margin: 1.2rem 0; font-size: 1rem }
+.chat a { color: var(--l) }
+.chat small { color: var(--t2) }
+.chat ::-webkit-scrollbar { width: 10px } .chat ::-webkit-scrollbar-thumb { background: var(--c3); border-radius: 5px }
+.posts { background: var(--c0); overflow-y: auto; padding: 0 .6rem .8rem }
+.posts h2, .thread h2 { font: 600 1.15rem/1 "Barlow Semi Condensed", sans-serif; padding: 1rem .5rem; margin: 0; position: sticky; top: 0; background: inherit; z-index: 1 }
+.posts a { display: block; background: var(--c1); border-radius: 6px; padding: .7rem .8rem; margin-bottom: .5rem; color: var(--t); text-decoration: none; border: 2px solid transparent }
+.posts a:hover { background: var(--c2) }
+.posts a[aria-current] { border-color: var(--l) }
+.posts b { display: block; margin: .3rem 0 .1rem }
+.tags { display: flex; flex-wrap: wrap; gap: .3rem }
+.tags span { background: var(--c3); border-radius: 10px; padding: .05rem .6rem; font-size: .85rem; font-weight: 600 }
+.thread { display: flex; flex-direction: column; min-width: 0; min-height: 0; background: var(--c1) }
+.thread h2 { border-bottom: 1px solid var(--c0); display: flex; gap: .6rem; align-items: center }
+.log { overflow-y: auto; flex: 1; padding: 1rem 1rem .4rem; margin: 0; list-style: none }
+.log li { max-width: none; display: grid; grid-template-columns: 2.6rem minmax(0, 1fr); gap: 0 .8rem; margin-bottom: 1.1rem }
+.face { width: 2.6rem; height: 2.6rem; border-radius: 50%; display: grid; place-items: center; font-weight: 600; color: #fff; background: var(--hue) }
+.face.bot { background: var(--orange); color: var(--onorange) }
+.who b { margin-right: .5rem } .who i { font-style: normal; font-size: .72rem; font-weight: 600; background: #4a63d8; color: #fff; border-radius: 3px; padding: .05rem .3rem; margin-right: .5rem }
+.log p { margin: .15rem 0; max-width: none; overflow-wrap: anywhere; white-space: pre-line }
+.embed { background: var(--c2); border-left: 4px solid var(--side, var(--orange)); border-radius: 4px; padding: .7rem .9rem; margin: .4rem 0; max-width: 34rem }
+.embed img { width: 100%; max-width: 22rem; border-radius: 4px; display: block; margin-top: .6rem }
+.embed b { display: block }
+.pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); gap: .5rem 1rem; margin-top: .6rem }
+.log .quiet { display: block; color: var(--t2); padding-left: 3.4rem; font-size: .95rem }
+.press { display: inline-block; background: var(--c3); color: var(--t) !important; border: 0; border-radius: 4px; padding: .4rem .9rem; margin: .3rem .5rem 0 0; font-weight: 600; text-decoration: none; cursor: pointer }
+.press:hover { filter: brightness(1.2) }
+.write { padding: .4rem 1rem 1rem } .write input { width: 100%; background: var(--c3); color: var(--t); border: 0; border-radius: 8px; padding: .75rem 1rem }
+.write small { display: block; padding: .3rem 0 0 }
+@media (max-width: 52rem) { .chat { grid-template-columns: 1fr; height: auto } .posts { max-height: 17rem } .thread { height: 80vh } }
+</style>
+<header class="bar"><nav aria-label="Pages">
+  <a href="./">PortMaster ports</a>
+  <a href="./">Find</a>
+  <a href="start.html">Start</a>
+  <a href="testing.html" aria-current="page">Test</a>
+  <a href="works.html">In the works</a>
+  <a href="guide.html">Guide</a>
+</nav></header>
+<main class="page wide">
+  <h1>How testing would look in Discord</h1>
+  <p>This is a drawing, not Discord: <b>nothing here is posted anywhere.</b> It shows what a bot would write in a testing forum, from the same threads as the <a id="back" href="testing.html">Test page</a>. Every port would be a post, reports would come in by themselves, and what people say in Discord and on GitHub would be one conversation.</p>
+  <div id="note"></div>
+  <div class="chat"><div class="posts" id="posts"><h2># testing</h2></div><div class="thread" id="thread"></div></div>
+  <h2>What it would take</h2>
+  <ul>
+    <li>A bot that's always on, on a server, with permission to make posts, set tags and close them. Everything else is there already: it would read the same threads.</li>
+    <li>People could then report from Discord without a GitHub account: the bot would pass it on, with their Discord name.</li>
+  </ul>
+</main>
+<script type="module">
+import { make, $, SAYS, ago, load, talk, notice, keep } from "./testing.js";
+const d = await load(), said = {};
+$("#back").href = "testing.html" + keep(d); $("#note").append(notice(d) || "");
+const side = { works: "#3fa36c", issues: "#d99a1c", broken: "#d4483f" }, sign = { works: "✅", issues: "⚠️", broken: "❌", clear: "↩️", unsupported: "➖" };
+const hue = n => `hsl(${[...n].reduce((a, c) => a * 31 + c.charCodeAt(0) & 0xffff, 7) % 360} 45% 42%)`;
+const tags = t => make("div", { className: "tags" }, make("span", {}, t.ready ? "Ready for PortMaster" : t.wip ? "Work in progress" : "Needs testing"), t.build.needs?.length ? make("span", {}, "Needs a runtime") : null);
+const link = t => `testing.html${keep(d)}#${t.number}`, count = t => `${Object.entries(t.cells).filter(([n, v]) => d.cat.firmwares.some(f => f.name === n) && (v === "works" || v === "issues")).length} of ${d.cat.firmwares.length} firmwares`;
+const message = (who, at, ...body) => { const bot = who === "PortMaster", face = make("span", { className: "face" + (bot ? " bot" : ""), ariaHidden: "true" }, who[0].toUpperCase()); face.style.setProperty("--hue", hue(who)); return make("li", {}, face, make("div", {}, make("div", { className: "who" }, make("b", {}, who), bot ? make("i", {}, "BOT") : null, make("small", {}, ago(at))), ...body)) };
+const embed = (color, ...kids) => { const e = make("div", { className: "embed" }, ...kids); if (color) e.style.setProperty("--side", color); return e };
+const quiet = text => make("li", { className: "quiet" }, text);
+const press = (text, href) => make("a", { className: "press", href }, text);
+
+function entry(t, l) {
+  const bot = (...body) => message("PortMaster", l.at, ...body);
+  switch (l.what) {
+    case "new": return bot(make("p", {}, `${l.who} has a port to test!`), embed("", make("b", {}, t.title), make("p", {}, t.about), make("div", { className: "pair" }, ...[["Porter", t.by], ["Tried on", count(t)], ["File", t.build.zip.split("/").pop()]].map(([k, v]) => make("div", {}, make("small", {}, k), make("div", {}, v)))), t.picture && make("img", { src: t.picture, alt: "" })), press("Get it and test it", link(t)));
+    case "build": return bot(make("p", {}, l.same ? `📦 Build ${l.n} is up. It has the same files, so the reports still count.` : `📦 Build ${l.n} is up. The game or its script changed, so it has to be tried again.`), press("Get the new build", link(t)));
+    case "report": return bot(embed(side[l.result], make("b", {}, `${sign[l.result]} ${l.who}: ${SAYS[l.result].toLowerCase()}`), make("p", {}, `${l.device}, ${l.firmware}, ${l.screen}`), l.notes ? make("p", {}, `“${l.notes}”`) : null), l.who === t.by ? null : make("p", {}, make("small", {}, `@${t.by}, is that right?`)));
+    case "confirm": return quiet(`${l.who} confirmed ${l.tester}'s report about ${l.firmware}`);
+    case "drop": return quiet(`${l.who} took back ${l.tester === l.who ? "their" : l.tester + "'s"} report${l.why ? ": " + l.why : ""}`);
+    case "set": return bot(make("p", {}, `${sign[l.result] || ""} The crew decided about ${l.column}: ${(SAYS[l.result] || "back to the reports").toLowerCase()}. ${l.why}`));
+    case "wip": return quiet(`${l.who} is still working on it`);
+    case "unwip": return quiet(`${l.who} is done working on it`);
+    case "ready": return bot(make("p", {}, `🎉 ${t.title} is tested enough! @${t.by}, you can send it to PortMaster.`), press("Send it to PortMaster", link(t)));
+    case "close": return quiet(`This port isn't being tested any more${l.why ? ": " + l.why : ""}`);
+    case "reopen": return quiet(`${l.who} started testing again`);
+  }
+}
+
+async function show() {
+  const t = d.threads.find(t => String(t.number) === location.hash.slice(1)) || d.threads[0];
+  $("#posts").replaceChildren(make("h2", {}, "# testing"), ...d.threads.map(x => make("a", { href: "#" + x.number, ariaCurrent: x === t ? "true" : null }, tags(x), make("b", {}, x.title), make("small", {}, `${x.by}, ${ago(x.active)}`))));
+  if (!t) return $("#thread").replaceChildren(make("h2", {}, "Nothing in testing"));
+  const log = make("ol", { className: "log", tabIndex: 0, ariaLabel: `Messages about ${t.title}` }), input = make("input", { placeholder: `Message ${t.title}`, ariaLabel: "Write a message" });
+  const people = await talk(d, t).catch(() => []);
+  const all = [...t.log.map(l => ({ at: l.at, e: () => entry(t, l) })), ...people.filter(c => !c.body.startsWith("/")).map(c => ({ at: c.created_at, e: () => message(c.user.login, c.created_at, make("p", {}, c.body)) })), ...(said[t.number] || [])].sort((a, b) => a.at < b.at ? -1 : a.at > b.at ? 1 : 0);
+  log.append(...all.map(m => m.e()).filter(Boolean));
+  const add = m => { (said[t.number] ||= []).push(m); log.append(m.e()); log.scrollTop = log.scrollHeight };
+  $("#thread").replaceChildren(make("h2", {}, t.title), log, make("form", { className: "write", onsubmit: e => {
+    e.preventDefault();
+    const text = input.value.trim(), at = new Date().toISOString(); if (!text) return;
+    input.value = ""; add({ at, e: () => message("you", at, make("p", {}, text)) });
+    if (/^\/(works|issues|broken)\b/.test(text)) setTimeout(() => add({ at, e: () => message("PortMaster", at, make("p", {}, "Which device and firmware was it?"), press("Fill in the report", link(t))) }), 600);
+  } }, input, make("small", {}, "Try it: write something, or /works. It stays on this page.")));
+  log.scrollTop = matchMedia("(max-width: 52rem)").matches ? 0 : log.scrollHeight;
+}
+addEventListener("hashchange", show); show();
+</script>
+</html>

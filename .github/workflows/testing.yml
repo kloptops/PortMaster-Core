@@ -1,0 +1,18 @@
+# The robot of the repo with ports in testing (tools/core/testing.json says which): it calls this one. See tools/core/portal.py for what it does.
+# It never runs anything from a port. A zip that wasn't made in a ports repo is unpacked and packed again, to know what's in it.
+name: Ports in testing
+on:
+  workflow_call:
+    inputs:
+      sweep: {type: boolean, default: false}   # also look for newer builds, and for threads where nothing happens
+permissions: {issues: write, contents: read}
+jobs:
+  robot:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions: {issues: write, contents: read}
+    steps:
+      - uses: actions/checkout@v7
+        with: {repository: kloptops/PortMaster-Core, ref: main, persist-credentials: false, filter: "blob:none", sparse-checkout: tools}
+      - env: {GH_TOKEN: "${{ github.token }}", PYTHONPATH: tools, PYTHONUNBUFFERED: "1", SWEEP: "${{ inputs.sweep }}"}
+        run: python3 -m core.portal $([ "$SWEEP" = true ] && echo sweep || echo run)

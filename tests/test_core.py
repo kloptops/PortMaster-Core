@@ -15,7 +15,7 @@ import unittest.mock
 import zipfile
 
 sys.path.insert(0, str(pathlib.Path(__file__).parents[1] / "tools"))
-from core import intro, backup, build, check, ci, data, gh, index, layout, legacy, listing, porter, send, tested, unit  # noqa: E402
+from core import intro, backup, build, check, ci, data, gh, index, layout, legacy, listing, portal, porter, send, tested, unit  # noqa: E402
 
 REPO, NEW = "https://github.com/someone/my-ports", "https://github.com/PortsMaster/PortMaster-New"
 INFO = {"version": 4, "name": "mygame.zip", "items": ["My Game.sh", "mygame"], "items_opt": [],
@@ -563,10 +563,10 @@ class Tested(unittest.TestCase):
         self.assertEqual(tested.ticks(self.form(*tested.FIRMWARES, *tested.SCREENS)), [list(tested.FIRMWARES), list(tested.SCREENS)])
 
     def test_enough(self):
-        self.assertIsNone(tested.not_enough(self.form("Knulli", "ROCKNIX (Panfrost)", "640x480")))
+        self.assertIsNone(tested.not_enough(tested.ticks(self.form("Knulli", "ROCKNIX (Panfrost)", "640x480"))))
         for on in ((), ("Knulli", "640x480"), ("Knulli", "dArkOS")):  # and a tick in the free text doesn't count
-            self.assertIn("at least 2 firmwares and 1 screen size", tested.not_enough(self.form(*on)))
-        self.assertIn("Ticked so far: Knulli, 640x480", tested.not_enough(self.form("Knulli", "640x480")))
+            self.assertIn("at least 2 firmwares and 1 screen size", tested.not_enough(tested.ticks(self.form(*on))))
+        self.assertIn("Ticked so far: Knulli, 640x480", tested.not_enough(tested.ticks(self.form("Knulli", "640x480"))))
 
     def test_one_comment_however_many_boxes(self):
         said = []
@@ -583,6 +583,9 @@ class Tested(unittest.TestCase):
         self.assertEqual(len(said), 1)
         self.assertTrue(said[0]["body"].startswith("**Not sent yet:** test it more\n\nThen edit"))
 
+    def test_ticks_from_two_places(self):
+        self.assertEqual(tested.both([["muOS"], []], [["AmberELEC", "muOS"], ["640x480"]]), [["AmberELEC", "muOS"], ["640x480"]])
+
     def test_ticks_are_about_one_version(self):
         body = tested.put("What the porter said", "v1", [["muOS"], ["640x480"]])
         self.assertEqual((body.count("- [x]"), body.count("- [ ]")), (2, 9))
@@ -592,6 +595,195 @@ class Tested(unittest.TestCase):
         self.assertEqual((new.count("- [x]"), new.count("- [ ]"), new.endswith("What the porter said")), (0, 11, True))
         self.assertEqual(tested.put(new, "v2", [["dArkOS"], []]).count("- [x]"), 1)
         self.assertEqual(tested.put(new, None), "What the porter said")  # only texts changed after all
+
+
+class FakeGitHub:
+    """Issues, comments and releases, as far as the portal uses them"""
+
+    def __init__(self):
+        self.issues, self.comments, self.releases, self.day = [], [], {}, 1
+
+    def stamp(self):
+        return f"2027-01-{self.day:02d}T10:00:00Z" if self.day < 32 else f"2027-{self.day // 30 + 1:02d}-01T10:00:00Z"
+
+    def open(self, who, body, role="NONE", title="x"):
+        self.issues.append({"number": len(self.issues) + 1, "title": title, "body": body, "user": {"login": who}, "author_association": role, "state": "open", "labels": []})
+        return self.issues[-1]
+
+    def comment(self, n, who, body, role="NONE"):
+        self.comments.append({"id": len(self.comments) + 1, "issue_url": f"https://x/issues/{n}", "body": body, "user": {"login": who}, "author_association": role, "reactions": {}})
+
+    def api(self, path, method="GET", ok404=False, **f):
+        tail = path.split("/issues", 1)[-1] if "/issues" in path else None
+        if path.startswith("users/"):
+            return {"type": "User"}
+        if tail is None:
+            return self.releases.get(path)
+        if m := re.fullmatch(r"/comments/(\d+)/reactions", tail):
+            self.comments[int(m[1]) - 1]["reactions"]["rocket"] = 1
+        elif m := re.fullmatch(r"/(\d+)/comments", tail):
+            self.comment(int(m[1]), portal.BOT, f["body"])
+        elif m := re.fullmatch(r"/(\d+)/labels", tail):
+            self.issues[int(m[1]) - 1]["labels"] += [{"name": l} for l in f["labels"]]
+        elif m := re.fullmatch(r"/(\d+)", tail):
+            i = self.issues[int(m[1]) - 1]
+            i.update({k: v for k, v in f.items() if k in ("title", "body", "state")})
+            if "labels" in f:
+                i["labels"] = [{"name": l} for l in f["labels"]]
+            return i
+        elif method == "POST":
+            return self.open(portal.BOT, f["body"], title=f["title"])
+        else:
+            return self.pages(path)
+
+    def pages(self, path):
+        if "/issues/comments" in path:
+            return list(self.comments)
+        return [i for i in self.issues if "state=all" in path or i["state"] == "open"]
+
+
+class Testing(unittest.TestCase):
+    """Ports in testing: who tried what, and when that's enough"""
+
+    def setUp(self):
+        self.g, self.builds = FakeGitHub(), {}
+        for name, value in (("api", self.g.api), ("pages", self.g.pages), ("look", lambda link: self.builds[link]), ("now", self.g.stamp)):
+            p = unittest.mock.patch.object(portal, name, value); p.start(); self.addCleanup(p.stop)
+        self.build(1)
+
+    def build(self, n, files="aaa", **more):
+        link = f"https://github.com/porter/my-ports/releases/tag/mygame-build-{n}"
+        self.builds[link] = {"unit": "ports/mygame", "title": "My Game", "repo": "porter/my-ports", "commit": "c" * 40, "tag": f"mygame-build-{n}", "link": link, "files": files, "sha256": f"sum of {files}", "zip": f"https://github.com/porter/my-ports/releases/download/mygame-build-{n}/mygame.zip",
+                             "size": 1 << 20, "needs": [], "errors": 0, "findings": [], "facts": {"about": "A game.", "pictures": ["screenshot.jpg"], "by": ["porter"]}, **more}
+        return link
+
+    def run_it(self, *what):
+        with contextlib.redirect_stdout(io.StringIO()):
+            p = portal.Portal(); p.run()
+            if what:
+                p.sweep()
+
+    def ask(self, who, body, role="NONE"):
+        """What a button on the page does. Returns the robot's answer"""
+        i = self.g.open(who, body + "\n\n---\nPress the green button.", role); self.run_it()
+        return i, [c["body"] for c in self.g.comments if c["issue_url"].endswith(f"/{i['number']}")][-1]
+
+    def up(self):
+        self.ask("porter", f"/test {self.build(1)}")
+        self.n = next(i["number"] for i in self.g.issues if i["user"]["login"] == portal.BOT)
+
+    def report(self, who, firmware="muOS", screen="640x480", result="works", more=""):
+        return self.ask(who, f"/{result}\nport: #{self.n}\ndevice: Thing\nfirmware: {firmware}\nscreen: {screen}\n{more}\nIt ran.")
+
+    @property
+    def s(self):
+        return gh.hidden(self.g.issues[self.n - 1]["body"], portal.KEY)
+
+    def test_from_a_link_to_ready(self):
+        i, said = self.ask("porter", f"/test {self.build(1)}")
+        self.n = 2
+        self.assertEqual((i["state"], self.g.issues[1]["title"], [l["name"] for l in self.g.issues[1]["labels"]]), ("closed", "My Game", ["testing"]))
+        self.assertIn("testing.html#2", said)
+        self.report("tester-one")
+        self.assertEqual((self.s["cells"], self.s["ready"]), ({"muOS": "waiting", "640x480": "waiting"}, False))
+        self.assertIn("@porter, is that right? Write `/confirm 1`", self.g.comments[-2]["body"])
+        self.g.comment(self.n, "porter", "/confirm 1"); self.run_it()
+        self.assertEqual(self.s["cells"]["muOS"], "works")
+        self.assertEqual(self.s["missing"], ["it has to run on 1 more firmware"])
+        self.report("porter", "rocknix panfrost", "1280x720", "issues")  # their own counts right away
+        self.assertEqual((self.s["ready"], self.s["cells"]["ROCKNIX (Panfrost)"], self.s["cells"]["Bigger, like 1280x720"]), (True, "issues", "issues"))
+        self.assertIn("tested enough", "".join(c["body"] for c in self.g.comments))
+        self.assertIn("ready", [l["name"] for l in self.g.issues[1]["labels"]])
+        self.assertEqual([l["what"] for l in self.s["log"]], ["new", "report", "confirm", "report", "ready"])
+        # and that's what PortMaster-Core asks
+        r = portal.results("ports/mygame", "aaa")
+        self.assertEqual((r["ready"], r["ticks"][0], r["people"]), (True, ["muOS", "ROCKNIX (Panfrost)"], 2))
+        self.assertIsNone(portal.results("ports/mygame", "bbb"))
+        self.assertIsNone(portal.results("ports/mygame"))
+        # after building it itself, only the file that people had counts
+        u, about = unit.Port("mygame", "/nowhere"), lambda sha: {"files": {"mygame.zip": {"sha256": sha}}}
+        self.assertTrue(ci.trial(u, about("sum of aaa"))["ready"])
+        self.assertEqual(ci.trial(u, about("another file")), {})
+
+    def test_the_porter_alone_is_not_enough(self):
+        self.up()
+        for f in ("muOS", "Knulli", "dArkOS"):
+            self.report("porter", f)
+        self.assertEqual(self.s["missing"], ["somebody else than the porter has to try it"])
+
+    def test_who_may_do_what(self):
+        self.up(); self.report("tester")
+        for who, words in (("tester", "/confirm 1"), ("stranger", "/drop 1"), ("porter", "/set muOS works fine"), ("stranger", "/close"), ("stranger", f"/test {self.build(2)}")):
+            i, said = self.ask(who, f"{words}\nport: #{self.n}" if "/test" not in words else words)
+            self.assertIn("didn't work", said, words)
+        self.assertEqual(self.s["cells"]["muOS"], "waiting")
+        self.ask("tester", f"/drop 1\nport: #{self.n}")  # their own report
+        self.assertEqual(self.s["reports"], [])
+        self.ask("boss", f"/set muOS unsupported\nport: #{self.n}\n\nIt needs two sticks.", "MEMBER")
+        self.assertEqual((self.s["cells"]["muOS"], self.s["crew"]["muOS"]["why"]), ("unsupported", "It needs two sticks."))
+
+    def test_a_thread_somebody_made_up(self):
+        """Only what the robot wrote counts"""
+        self.up()
+        fake = self.g.open("porter", self.g.issues[self.n - 1]["body"]); self.run_it()
+        _, said = self.ask("tester", f"/works\nport: #{fake['number']}\ndevice: x\nfirmware: muOS\nscreen: 640x480")
+        self.assertIn("isn't a port in testing", said)
+
+    def test_a_new_build(self):
+        self.up(); self.report("tester"); self.ask("porter", f"/confirm all\nport: #{self.n}")
+        self.ask("porter", f"/test {self.build(2)}")  # another build of the same files
+        self.assertEqual((self.s["build"]["n"], self.s["cells"]["muOS"]), (2, "works"))
+        self.ask("porter", f"/test {self.build(3, 'bbb')}")
+        self.assertEqual((self.s["build"]["n"], self.s["cells"], len(self.s["reports"])), (3, {}, 1))
+        self.assertIn("@tester, can you?", self.g.comments[-2]["body"])
+        _, said = self.report("tester", more="build: 2")
+        self.assertIn("there's a newer build by now: 3", said)
+
+    def test_what_breaks_shows(self):
+        self.up()
+        self.report("porter", "muOS"); self.report("porter", "muOS", result="broken")  # the same device again: the newer one
+        self.assertEqual(self.s["cells"]["muOS"], "broken")
+        self.assertIn("it doesn't work on muOS", self.s["missing"])
+        self.report("porter", "muOS")
+        self.assertEqual((self.s["cells"]["muOS"], len(self.s["reports"])), ("works", 1))
+
+    def test_nothing_is_lost_when_a_lot_happens_at_once(self):
+        self.up()
+        for n in range(5):
+            self.g.open(f"tester-{n}", f"/works\nport: #{self.n}\ndevice: Thing\nfirmware: muOS\nscreen: 640x480")
+        self.g.comment(self.n, "porter", "/confirm all"); self.g.comment(self.n, "porter", "Thanks everybody!")
+        self.run_it(); self.run_it()
+        self.assertEqual((len(self.s["reports"]), self.s["cells"]["muOS"], len(self.s["log"])), (5, "works", 11))
+
+    def test_nasty_words(self):
+        self.up()
+        self.report("tester", more="", result="works") ; self.ask("tester", f"/works\nport: #{self.n}\ndevice: a|b @everybody -->\nfirmware: Knulli\nscreen: 640x480\n\n<!-- thread: {{}} --> --> @porter | x\n### Ready")
+        body = self.g.issues[self.n - 1]["body"]
+        self.assertEqual((len(self.s["reports"]), body.count("<!-- thread:"), body.count("@everybody")), (2, 1, 0))
+        self.assertNotIn("\n### Ready", body)
+
+    def test_a_long_life_fits(self):
+        self.up()
+        for n in range(90):
+            self.g.open(f"tester-{n}", f"/issues\nport: #{self.n}\ndevice: Thing {n}\nfirmware: muOS\nscreen: 640x480\n\n" + "long story " * 50)
+        self.run_it()
+        self.assertLess(len(self.g.issues[self.n - 1]["body"]), 65536)
+        self.assertEqual(self.s["cells"]["muOS"], "waiting")
+
+    def test_quiet_and_closed(self):
+        self.up(); self.g.releases["repos/porter/my-ports/releases?per_page=60"] = []
+        self.g.day = 70; self.run_it("sweep")
+        self.assertIn("quiet", [l["name"] for l in self.g.issues[self.n - 1]["labels"]])
+        self.g.day = 130; self.run_it("sweep")
+        self.assertEqual((self.g.issues[self.n - 1]["state"], self.s["open"]), ("closed", False))
+        self.g.comment(self.n, "porter", "/open"); self.run_it()
+        self.assertEqual((self.g.issues[self.n - 1]["state"], self.s["open"]), ("open", True))
+
+    def test_newer_builds_are_noticed(self):
+        self.up(); link = self.build(2, "bbb")
+        self.g.releases["repos/porter/my-ports/releases?per_page=60"] = [{"body": gh.hide({"unit": "ports/mygame"}, "build"), "html_url": link}]
+        self.run_it("sweep")
+        self.assertEqual((self.s["build"]["n"], self.s["build"]["link"]), (2, link))
 
 
 class Held(unittest.TestCase):

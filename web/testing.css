@@ -1,0 +1,92 @@
+:root { --ok: light-dark(#1f7a4d, #58c08a); --bad: light-dark(#b3261e, #ff8a80); --mid: light-dark(#8a5a00, #f0b429) }
+.wide, .bar:has(~ .wide) nav { max-width: 76rem }
+.page h2 { font: 600 1.5rem/1.15 "Barlow Semi Condensed", sans-serif; margin: 0 0 .5rem }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap }
+small { color: var(--soft); font-size: .92rem }
+.notice { background: var(--sheet); border-left: 6px solid var(--orange); padding: .6rem 1rem; max-width: 66ch }
+.in { width: 100%; padding: .5rem .65rem; font: inherit; color: inherit; background: var(--sheet); border: 2px solid var(--ink); border-radius: 4px }
+.plainbutton { display: inline-block; background: none; color: var(--ink); border: 2px solid var(--ink); border-radius: 4px; padding: .3rem .7rem; font-weight: 600; cursor: pointer; text-decoration: none }
+.plainbutton:hover { background: var(--ink); color: var(--deck) }
+
+.mark { display: inline-grid; place-items: center; width: 1.75rem; height: 1.75rem; border-radius: 3px; font: 600 1.1rem/1 Barlow, sans-serif; border: 2px solid transparent; vertical-align: middle; position: relative }
+.mark.small { width: 1.3rem; height: 1.3rem; font-size: .9rem }
+.mark.works { background: var(--ok); color: var(--deck) }
+.mark.issues { background: var(--deck); color: var(--mid); border-color: var(--mid) }
+.mark.broken { background: var(--bad); color: var(--deck) }
+.mark.waiting { border: 2px dashed var(--soft); color: var(--soft) }
+.mark.none { border-color: var(--line) }
+.mark.unsupported { color: var(--soft) }
+.mark.help { background: var(--orange); color: var(--onorange) }
+
+.mydevices { margin: 1.4rem 0 1rem }
+.mydevices ul { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; margin: 0 0 .7rem }
+.mydevices li { background: var(--sheet); padding: .3rem .3rem .3rem .8rem; border-radius: 4px; display: flex; align-items: center; gap: .3rem }
+.mydevices li button { background: none; border: 0; cursor: pointer; padding: .3rem .5rem; color: var(--soft) }
+.mydevices form { display: flex; flex-wrap: wrap; gap: 0 1rem; align-items: end }
+.mydevices form .field { flex: 1 1 12rem; max-width: 17rem }
+.mydevices form .do { margin-bottom: 1.1rem }
+.only { display: inline-block; margin: 0 0 .8rem; cursor: pointer }
+.only input { width: 1.1rem; height: 1.1rem; accent-color: var(--orange); vertical-align: -.15rem }
+
+.scroll { overflow-x: auto }
+.matrix { border-collapse: collapse; width: 100%; background: var(--sheet) }
+.matrix th, .matrix td { padding: .45rem .3rem; text-align: center; font-weight: 400 }
+.matrix tbody tr { border-top: 2px solid var(--deck) }
+.matrix thead th { vertical-align: bottom; font-weight: 600; font-size: .95rem }
+.matrix thead th:first-child, .matrix thead th:last-child { text-align: left; padding-left: .8rem }
+.matrix .col span { writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap }
+.matrix .col.optional { font-weight: 400; color: var(--soft) }
+.matrix .groups th { padding-bottom: 0; color: var(--soft); font-weight: 400 }
+.matrix .gap { width: 1rem; padding: 0 }
+.matrix tbody th { text-align: left; min-width: 15rem; padding: .5rem .8rem }
+.matrix .say { text-align: left; min-width: 13rem; padding-left: .8rem; line-height: 1.3; font-size: .98rem }
+.port { display: flex; gap: .8rem; align-items: center; text-decoration: none; color: var(--ink) }
+.port img { width: 5.4rem; aspect-ratio: 4/3; object-fit: cover; background: var(--line) }
+.port b { display: block; font: 600 1.25rem/1.15 "Barlow Semi Condensed", sans-serif }
+.port:hover b { text-decoration: underline }
+.cards { display: none; list-style: none; padding: 0; margin: 0 }
+.cards > li { background: var(--sheet); padding: .8rem; margin-bottom: .8rem }
+.marks { display: grid; grid-template-columns: repeat(auto-fill, minmax(4.6rem, 1fr)); gap: .6rem .3rem; margin: .8rem 0 }
+.marks > div { text-align: center }
+.marks small { display: block; font-size: .8rem }
+.cards p { margin: 0 }
+.tag { background: var(--line); padding: .1rem .55rem; border-radius: 3px; font-weight: 600; white-space: nowrap }
+.tag.ready { background: var(--ok); color: var(--deck) }
+.legend { display: flex; flex-wrap: wrap; gap: .5rem 1.3rem; margin: 1rem 0 1.6rem; max-width: none !important; color: var(--soft) }
+.foot { display: flex; flex-wrap: wrap; gap: .8rem 1.6rem; align-items: center; margin-top: 2rem }
+
+.back { margin: 0 0 1rem }
+.top { display: grid; grid-template-columns: minmax(12rem, 20rem) 1fr; gap: 1.6rem; align-items: start; margin: 1rem 0 1.6rem }
+.top img { width: 100%; display: block }
+.top .by { margin: 0 0 .6rem }
+.readybar { background: var(--sheet); border-left: 6px solid var(--ok); padding: .8rem 1rem; max-width: none !important }
+.two { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(16rem, 1fr); gap: 2.5rem; margin: 2rem 0 }
+.steps3 { list-style: none; counter-reset: s; padding: 0; margin: 0 }
+.steps3 > li { counter-increment: s; position: relative; padding: 0 0 1.4rem 3.2rem; max-width: none }
+.steps3 > li::before { content: counter(s); position: absolute; left: 0; top: -.1rem; width: 2.1rem; height: 2.1rem; display: grid; place-items: center; background: var(--ink); color: var(--deck); font: 600 1.2rem/1 "Barlow Semi Condensed", sans-serif }
+.steps3 p { margin: .2rem 0 .6rem }
+.picks { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 0 1rem }
+.quick { display: flex; flex-wrap: wrap; gap: .5rem }
+.results { display: flex; flex-wrap: wrap; gap: .6rem; margin: 0 0 1.1rem }
+.results input { position: absolute; opacity: 0 }
+.results label > span { display: flex; align-items: center; gap: .5rem; padding: .5rem .8rem; border: 2px solid var(--line); border-radius: 4px; background: var(--sheet); cursor: pointer; font-weight: 600 }
+.results input:checked + span { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink) }
+.results input:focus-visible + span { outline: 3px solid var(--orange); outline-offset: 2px }
+.lines { list-style: none; padding: 0; margin: 0 0 1.2rem }
+.lines li { display: grid; grid-template-columns: 2.3rem 1fr auto; align-items: center; padding: .28rem 0; border-bottom: 1px solid var(--line); max-width: none }
+.reports { list-style: none; padding: 0; margin: 0 0 1rem }
+.reports li { display: flex; gap: .8rem; padding: .7rem 0; border-bottom: 1px solid var(--line); max-width: none }
+.reports p { margin: .1rem 0 }
+.reports .old { opacity: .75 }
+.words { white-space: pre-line }
+.tools { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .5rem; align-items: center }
+section { margin: 0 0 2rem }
+summary { cursor: pointer; font-weight: 600; padding: .4rem 0 }
+.sheet { max-width: 36rem; background: var(--deck); color: var(--ink); border: 3px solid var(--ink); border-radius: 4px; padding: 1.4rem }
+.sheet::backdrop { background: rgb(0 0 0 / .55) }
+.sheet pre { background: var(--sheet); padding: .8rem; white-space: pre-wrap; overflow-wrap: anywhere }
+@media (max-width: 58rem) {
+  .scroll { display: none }
+  .cards { display: block }
+  .two, .top { grid-template-columns: 1fr }
+}
