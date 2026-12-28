@@ -69,7 +69,7 @@ include = ["gmloadernext-2026.06.26"]
 
 A version never changes, so your port keeps the one you tested until you change that line. What there is: [includes/](includes).
 
-**A runtime,** shared by several ports, is the same recipe in `runtimes/NAME/`, plus a `runtime.json`. See `runtimes/gemrb_0.9.5`. Send it before the ports that need it.
+**A runtime,** shared by several ports, is the same recipe in `runtimes/NAME/`, plus a `runtime.json`. [GemRB](https://github.com/kloptops/PortMaster-Ports/tree/main/runtimes/gemrb_0.9.6) is an example. Send it before the ports that need it.
 
 **A game that's in a repo already.** Don't copy it into yours. Say where it is, and it's fetched when the zip is made:
 
