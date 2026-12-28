@@ -1,9 +1,9 @@
 # Every other file of the port: size, what it is, and its fingerprint. "a > b" is b inside the archive a. The bot writes this.
-hotlinemiami/hmkit.tar.xz  |  20.1 MB  |  archive of 30 files  |  a467d6615e844c8d
+hotlinemiami/hmkit.tar.xz  |  20.1 MB  |  archive of 30 files  |  2b7fda2d2e0dbb19
 hotlinemiami/hmkit.tar.xz > ./LICENSE.llvm  |  15 KB  |  llvm  |  8d85c1057d742e59
 hotlinemiami/hmkit.tar.xz > ./LICENSE.stb_vorbis  |  3 KB  |  stb_vorbis  |  36df9677aa6a2ae3
 hotlinemiami/hmkit.tar.xz > ./bin/hmlift  |  1.3 MB  |  program, aarch64  |  5968bb87c5eda894
-hotlinemiami/hmkit.tar.xz > ./lib/libhmrt.so  |  373 KB  |  program, aarch64  |  9efae716c8872916
+hotlinemiami/hmkit.tar.xz > ./lib/libhmrt.so  |  373 KB  |  program, aarch64  |  600744d044aa9066
 hotlinemiami/hmkit.tar.xz > ./sysroot/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1  |  142 KB  |  program, aarch64  |  25d7bad1d9c340a9
 hotlinemiami/hmkit.tar.xz > ./sysroot/lib/aarch64-linux-gnu/libc.so.6  |  1.4 MB  |  program, aarch64  |  c7e54b4854eeb27c
 hotlinemiami/hmkit.tar.xz > ./sysroot/lib/aarch64-linux-gnu/libdl.so.2  |  14 KB  |  program, aarch64  |  78ecab2fb2712b9f

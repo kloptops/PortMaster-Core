@@ -1,0 +1,30 @@
+# Every day: brings in what PortMaster-New released, and compares our list of ports with the one devices read. See tools/core/follow.py.
+# When ports are released from here instead, this one goes.
+name: Follow PortMaster-New
+on:
+  schedule: [{cron: "41 23 * * *"}]   # its releases are mostly made around 21:30 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tools/core/follow.py", ".github/workflows/follow.yml"]
+permissions: {}
+concurrency: {group: follow}
+jobs:
+  follow:
+    if: ${{ !github.event.repository.fork }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    permissions: {contents: write, actions: write}
+    env: {GH_TOKEN: "${{ github.token }}", PYTHONPATH: tools, PYTHONUNBUFFERED: "1"}
+    steps:
+      - uses: actions/checkout@v7
+        with: {ref: main}
+      - id: follow
+        run: python3 -m core.follow
+      - env: {SAID: "${{ steps.follow.outputs.said }}"}
+        run: |
+          git add -A ports runtimes tools/legacy-records.json tools/following.json
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "$SAID"
+          for try in 1 2 3; do git push -q && break; git pull -q --rebase; done
+          git fetch -q && git status -sb | head -1 | grep -qv ahead   # or it didn't get there
+      - run: gh workflow run index.yml   # what a robot pushes starts nothing by itself

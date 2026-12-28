@@ -1,3 +1,4 @@
 # Written when the port is sent. The whole port is there, at that commit. This folder has what a person can read of it.
 repo = "https://github.com/PortsMaster/PortMaster-New"
-commit = "5b5463bcd5089e12dd44922de8a2c34b37bf37c5"
+commit = "ecf94a7dd09de62ad397d670efe2717c54dc9cce"
+tree = "305a4d2db40455ec2fd75cc5fd1787368b7a6211"

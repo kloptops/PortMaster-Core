@@ -14,6 +14,8 @@
 .lane li { background: var(--sheet); padding: .6rem .8rem; margin-bottom: .6rem }
 .lane li a { font: 600 1.2rem/1.2 "Barlow Semi Condensed", sans-serif; display: block }
 .lane li span { color: var(--soft) }
+#follow { margin-top: 2.6rem }
+#follow h2 { font: 600 1.4rem/1.1 "Barlow Semi Condensed", sans-serif; margin: 0 0 .4rem }
 </style>
 <header class="bar"><nav aria-label="Pages">
   <a href="./">PortMaster ports</a>
@@ -27,6 +29,7 @@
   <h1>In the works</h1>
   <p id="say" role="status">Asking GitHub</p>
   <div class="lanes" id="lanes"></div>
+  <section id="follow" hidden><h2>Does our list match PortMaster's?</h2><p></p></section>
 </main>
 <script>
 const lanes = [
@@ -37,7 +40,13 @@ const lanes = [
 const ago = t => { const d = Math.floor((Date.now() - new Date(t)) / 864e5); return d < 1 ? "today" : d === 1 ? "yesterday" : `${d} days ago` };
 const make = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e };
 (async () => {
-  const core = (await (await fetch("index.json")).json()).core, r = await fetch(core.replace("https://github.com/", "https://api.github.com/repos/") + "/pulls?state=open&per_page=100");
+  const { core, follow } = await (await fetch("index.json")).json();
+  if (follow) {
+    const f = document.querySelector("#follow"), days = Math.floor((Date.parse(follow.day) - Date.parse(follow.since)) / 864e5) + 1, moved = follow.moved ? ` ${follow.moved === 1 ? "The other one has" : `The other ${follow.moved} have`} moved here.` : "";
+    f.lastElementChild.textContent = `${follow.same.toLocaleString("en")} of ${follow.live.toLocaleString("en")} ports are exactly the same as in the list that devices read.${moved} ` + (follow.wrong ? `${follow.wrong} are wrong, so the count starts again when that's fixed.` : `It has matched for ${days} day${days === 1 ? "" : "s"}. After a month, devices could switch without anybody noticing.`);
+    f.hidden = false;
+  }
+  const r = await fetch(core.replace("https://github.com/", "https://api.github.com/repos/") + "/pulls?state=open&per_page=100");
   if (!r.ok) throw r.status;
   const prs = await r.json(), at = { fix: [], read: [], test: [], ready: [] };
   for (const p of prs) {

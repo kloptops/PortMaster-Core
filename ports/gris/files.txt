@@ -116,8 +116,8 @@ gris/librockchip_mpp.so  |  526 KB  |  program, aarch64  |  b224f0bce38207f5
 gris/licenses/LICENSE.rust-crates.txt  |  103 KB  |  txt  |  9a7c86b9b892df15
 gris/pmhwdec-cedard  |  151 KB  |  program, aarch64  |  5477968125f51bae
 gris/pmpatcher  |  1.6 MB  |  program, aarch64  |  bbc548347900a446
-gris/port.env  |  586 bytes  |  env  |  34dfad4ee3175646
-gris/setup/asmpatch  |  13.0 MB  |  program, aarch64  |  23022505b2329153
+gris/port.env  |  390 bytes  |  env  |  d6ee1d2371619f81
+gris/setup/asmpatch  |  13.0 MB  |  program, aarch64  |  5ad96b7b944776d2
 gris/setup/files/sprite-rects.json  |  169 KB  |  json  |  ede8468a8769a6f1
 gris/setup/mono64/2017.4/classlibs/Mono.Posix.dll  |  222 KB  |  Windows program  |  59a7264a7d3c0b5d
 gris/setup/mono64/2017.4/classlibs/Mono.Security.dll  |  328 KB  |  Windows program  |  fd6b2215f879af75
@@ -131,6 +131,6 @@ gris/setup/mono64/2017.4/etc/mono/4.5/machine.config  |  33 KB  |  config  |  a6
 gris/setup/mono64/2017.4/libMonoPosixHelper.so  |  256 KB  |  program, aarch64  |  dbe5979a645cfa1e
 gris/setup/mono64/2017.4/libil2cpp.so  |  78 KB  |  program, aarch64  |  dd1f53f5bbc9ddc2
 gris/setup/mono64/2017.4/libmonobdwgc-2.0.so  |  3.4 MB  |  program, aarch64  |  01e0633b74705419
-gris/setup/pmu  |  11.9 MB  |  program, aarch64  |  65b02c78e32047ab
-gris/setup/setup.env  |  2 KB  |  env  |  4f3221654c6dbd21
-gris/ua_host  |  3.5 MB  |  program, aarch64  |  8528bae138972b78
+gris/setup/pmu  |  11.9 MB  |  program, aarch64  |  0c3b2001f1590de3
+gris/setup/setup.env  |  2 KB  |  env  |  1737f2fedee21a06
+gris/ua_host  |  3.5 MB  |  program, aarch64  |  e660b458d5d30c19

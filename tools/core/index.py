@@ -24,6 +24,13 @@ def entry(u, records, repo):
     return {k: v for k, v in e.items() if v}
 
 
+def root_follow(root):
+    """How well our list matches the one devices read (follow.py), for the page with what's in the works"""
+    f = pathlib.Path(root) / "tools/following.json"
+    s = json.loads(f.read_text()) if f.is_file() else {}
+    return {"since": s["since"], **{k: s["days"][-1][k] for k in ("day", "release", "live", "same")}, "moved": len(s["days"][-1]["moved"]), "wrong": len(s["days"][-1]["wrong"])} if s.get("days") else None
+
+
 def make(root, out, records, repo=REPO, template="kloptops/PortMaster-Port", name="PortMaster"):
     out = pathlib.Path(out)
     shutil.copytree(ROOT / "web", out, dirs_exist_ok=True, ignore=shutil.ignore_patterns("*.py", "__pycache__"))
@@ -34,7 +41,8 @@ def make(root, out, records, repo=REPO, template="kloptops/PortMaster-Port", nam
         except (Problem, KeyError) as e:
             print(f"left out {u.id}: {e}", file=sys.stderr)
     rows.sort(key=lambda e: e["title"].casefold())
-    (out / "index.json").write_text(json.dumps({"name": name, "core": f"{SERVER}/{repo}", "template": f"{SERVER}/{template}", "ports": rows}, ensure_ascii=False, separators=(",", ":")), "utf-8")
+    follow = root_follow(root)
+    (out / "index.json").write_text(json.dumps({"name": name, **({"follow": follow} if follow else {}), "core": f"{SERVER}/{repo}", "template": f"{SERVER}/{template}", "ports": rows}, ensure_ascii=False, separators=(",", ":")), "utf-8")
     shutil.copyfile(ROOT / "tools/core/testing.json", out / "testing.json")  # firmwares, screens and devices, for the testing pages
     (out / "testing-sample.json").write_text(json.dumps(sample.threads()), "utf-8")
     return len(rows)

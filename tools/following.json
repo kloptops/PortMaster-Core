@@ -1,0 +1,18 @@
+{
+ "release": "2026-12-19_2234",
+ "commit": "ecf94a7dd09de62ad397d670efe2717c54dc9cce",
+ "since": "2026-12-28",
+ "days": [
+  {
+   "day": "2026-12-28",
+   "release": "2026-12-19_2234",
+   "live": 1553,
+   "same": 1552,
+   "moved": [
+    "fallout1"
+   ],
+   "texts": [],
+   "wrong": []
+  }
+ ]
+}

@@ -15,7 +15,7 @@ import unittest.mock
 import zipfile
 
 sys.path.insert(0, str(pathlib.Path(__file__).parents[1] / "tools"))
-from core import intro, backup, build, check, ci, data, gh, index, layout, legacy, listing, portal, porter, send, tested, unit  # noqa: E402
+from core import intro, backup, build, check, ci, data, follow, gh, index, layout, legacy, listing, portal, porter, send, tested, unit  # noqa: E402
 
 REPO, NEW = "https://github.com/someone/my-ports", "https://github.com/PortsMaster/PortMaster-New"
 INFO = {"version": 4, "name": "mygame.zip", "items": ["My Game.sh", "mygame"], "items_opt": [],
@@ -886,6 +886,72 @@ class BigFiles(Case):
         self.assertIn("older version", wrong(_001=9, _002=4, _003=9, _004=2)[0][1])        # the new file is shorter than the old one was
         for name in ("a.pak.part (1).002", "a.pak.part.002 (1)", "a.pak.part-1.002", "a.pak.part.002-1"):
             self.assertIn("another name", wrong(name, _001=9)[0][1], name)
+
+
+class Follow(Case):
+    """Keeping up with PortMaster-New while it still releases ports"""
+
+    def setUp(self):
+        super().setUp()
+        for m in (follow, legacy):
+            p = unittest.mock.patch.object(m, "OLD", REPO); p.start(); self.addCleanup(p.stop)
+        write(self.core, {"tools/legacy-records.json": "{}"})
+        self.first = self.push()
+
+    def listing(self, commit, *names, md5="1"):
+        """What a release says about the ports at a commit"""
+        ports = {}
+        for n in names:
+            with tempfile.TemporaryDirectory() as t:
+                u = build.fetch_pin({"repo": REPO, "commit": commit}, "ports", n, pathlib.Path(t) / "x", pathlib.Path(t) / "c")
+                ports[f"{n}.zip"] = {**u.info(), "source": {"date_added": "2026-01-01", "date_updated": "2026-01-02", "md5": md5, "release_id": "r", "size": 5, "url": f"{REPO}/releases/download/r/{n}.zip"}}
+        return {"ports": ports, "utils": {"rt.squashfs": {"name": "RT", "runtime_name": "rt.squashfs", "runtime_arch": "aarch64", "md5": md5, "size": 7, "url": f"{REPO}/releases/download/r/rt.squashfs"}}}
+
+    def go(self, commit, theirs, before):
+        with contextlib.redirect_stderr(io.StringIO()):
+            done = follow.follow(self.core, "r", commit, theirs, {"rt.squashfs": {"date_added": "2026-01-01", **{k: theirs["utils"]["rt.squashfs"][k] for k in ("md5", "size")}}}, before)
+            return done, follow.compare(self.core, theirs, json.loads((self.core / "tools/legacy-records.json").read_text()))
+
+    def test_day_by_day(self):
+        theirs = self.listing(self.first, "mygame")
+        done, now = self.go(self.first, theirs, self.first)
+        self.assertEqual((done["ports"], done["runtimes"], now["same"], now["wrong"]), (["mygame"], ["rt"], 1, []))
+        done, now = self.go(self.first, theirs, self.first)  # the next day, and nothing happened
+        self.assertEqual((done, now["same"]), ({"ports": [], "runtimes": [], "gone": [], "clash": []}, 1))
+        # the crew fixes a text here, and PortMaster-New gets a new version
+        u = unit.Port("mygame", self.core)
+        write(u.path, {"README.md": "better"})
+        second = self.push(**{"mygame/data.bin": b"\7"})
+        theirs = self.listing(second, "mygame", md5="2")
+        done, now = self.go(second, theirs, self.first)
+        self.assertEqual((done["ports"], now["same"], (u.path / "README.md").read_text(), u.pin()["commit"]), (["mygame"], 1, "better", second))
+        self.assertIsNone(listing.needs_zip(u, json.loads((self.core / "tools/legacy-records.json").read_text())))  # nobody is told to update
+        # a better title here is no mistake, a wrong checksum is
+        info = u.info(); info["attr"]["title"] = "Better"; write(u.path, {"port.json": json.dumps(info)})
+        now = self.go(second, theirs, second)[1]
+        self.assertEqual((now["texts"], now["wrong"]), (["mygame"], []))
+        records = json.loads((self.core / "tools/legacy-records.json").read_text()); records["mygame.zip"]["md5"] = "9"
+        with contextlib.redirect_stderr(io.StringIO()):
+            self.assertEqual(follow.compare(self.core, theirs, records)["wrong"], ["mygame"])
+
+    def test_ports_that_go(self):
+        theirs = self.listing(self.first, "mygame")
+        self.go(self.first, theirs, self.first)
+        theirs["ports"] = {}
+        with unittest.mock.patch.object(follow, "GONE", 0), self.assertRaisesRegex(unit.Problem, "a lot at once"):
+            self.go(self.first, theirs, self.first)
+        self.assertTrue((self.core / "ports/mygame").is_dir())
+        self.assertEqual((self.go(self.first, theirs, self.first)[0]["gone"], (self.core / "ports/mygame").exists()), (["mygame"], False))
+
+    def test_a_port_that_moved_here(self):
+        theirs = self.listing(self.first, "mygame")
+        self.go(self.first, theirs, self.first)
+        f = self.core / "ports/mygame/source.toml"
+        f.write_text(f.read_text().replace(REPO, "https://github.com/somebody/else"))
+        second = self.push(**{"mygame/data.bin": b"\7"})
+        with contextlib.redirect_stderr(io.StringIO()):
+            done, now = self.go(second, self.listing(second, "mygame", md5="2"), self.first)
+        self.assertEqual((done["ports"], now["moved"], now["wrong"]), ([], ["mygame"], []))
 
 
 class DataRepos(Case):
