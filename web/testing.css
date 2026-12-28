@@ -82,6 +82,7 @@ small { color: var(--soft); font-size: .92rem }
 .tools { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .5rem; align-items: center }
 section { margin: 0 0 2rem }
 summary { cursor: pointer; font-weight: 600; padding: .4rem 0 }
+#waiting { position: fixed; left: 50%; bottom: 1rem; transform: translateX(-50%); width: max-content; max-width: calc(100% - 2rem); margin: 0; background: var(--ink); color: var(--deck); padding: .7rem 1.1rem; border-radius: 4px }
 .sheet { max-width: 36rem; background: var(--deck); color: var(--ink); border: 3px solid var(--ink); border-radius: 4px; padding: 1.4rem }
 .sheet::backdrop { background: rgb(0 0 0 / .55) }
 .sheet pre { background: var(--sheet); padding: .8rem; white-space: pre-wrap; overflow-wrap: anywhere }

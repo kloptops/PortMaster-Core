@@ -20,7 +20,7 @@ export async function load() {
   const cat = await (await fetch("testing.json")).json(), api = `https://api.github.com/repos/${cat.repo}/issues`;
   let why = "";
   if (!params.has("sample")) {
-    const r = await fetch(`${api}?labels=testing&state=open&per_page=100`).catch(() => null);
+    const r = await fetch(`${api}?labels=testing&state=open&per_page=100`, { cache: "no-cache" }).catch(() => null);
     if (r?.ok) return { cat, api, sample: false, threads: (await r.json()).map(read).filter(Boolean) };
     why = r?.status === 404 ? "The testing repo isn't there yet." : "GitHub didn't answer. Try again in a few minutes.";
   }
@@ -41,6 +41,7 @@ export function ask(d, title, ...lines) {
     document.body.append(box); box.addEventListener("close", () => box.remove()); box.showModal();
     return;
   }
+  d.asked = true;
   open(`https://github.com/${d.cat.repo}/issues/new?` + new URLSearchParams({ title, body: body + "\n\n---\nPress the green button. The robot does the rest and closes this." }), "_blank", "noopener");
 }
 

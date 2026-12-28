@@ -47,7 +47,7 @@ function overview() {
     make("p", {}, "These want to go to PortMaster, and need people to try them first. Pick one, install it, and say how it ran."),
     notice(d), devices(),
     mine.list.length ? make("label", { className: "only" }, Object.assign(make("input", { type: "checkbox", checked: onlyMine }), { onchange: e => { onlyMine = e.target.checked; overview() } }), " Only where my devices help") : null,
-    shown.length ? make("div", { className: "scroll" }, make("table", { className: "matrix" }, make("caption", { className: "sr" }, "Which port was tried on what"), make("thead", {}, group, head), make("tbody", {}, ...shown.map(row)))) : make("p", {}, d.threads.length ? "Your devices have done all they can. Thank you!" : "Nothing needs testing right now."),
+    shown.length ? make("div", { className: "scroll" }, make("table", { className: "matrix" }, make("caption", { className: "sr" }, "Which port was tried on what"), make("thead", {}, group, head), make("tbody", {}, ...shown.map(row)))) : make("p", {}, d.threads.length ? "Your devices have done all they can. Thank you!" : ["Nothing needs testing right now. ", make("a", { href: "?sample" }, "See it with examples")]),
     shown.length ? make("ul", { className: "cards" }, ...shown.map(card)) : null,
     make("p", { className: "legend" }, ...["works", "issues", "broken", "waiting", "none", "unsupported"].map(s => make("span", {}, make("span", { className: "mark small " + s, ariaHidden: "true" }, SIGN[s]), " " + SAYS[s])), mine.list.length ? make("span", {}, make("span", { className: "mark small help", ariaHidden: "true" }, "+"), " Not tested, and you have one") : null),
     make("p", { className: "foot" }, make("a", { className: "do", href: "#put-up" }, "Put a port up for testing"), " ", make("a", { href: "discord.html" + keep(d) }, "How this would look in Discord"))].filter(Boolean));
@@ -126,9 +126,9 @@ function port(t) {
 function putUp() {
   document.title = "Put a port up for testing";
   const link = make("input", { className: "in", type: "url", required: true, placeholder: "https://github.com/you/my-ports/releases/tag/mygame-build-7", pattern: "https://github\\.com/.+/releases/(tag|download)/.+", title: "The page of a test build on GitHub" });
-  page.replaceChildren(...[make("p", { className: "back" }, make("a", { href: "#" }, "All ports in testing")), make("h1", {}, "Put a port up for testing"), notice(d),
+  page.replaceChildren(...[make("p", { className: "back" }, make("a", { href: "#" }, "All ports in testing")), make("h1", {}, "Put a port up for testing"),
     make("p", {}, "Paste the link to your test build. You find it in your ports repo, under Releases, and in the robot's message when a build is ready. A newer build of a port that's here already goes in the same thread."),
-    make("form", { onsubmit: e => { e.preventDefault(); ask(d, "Test " + link.value.split("/").pop(), "/test " + link.value.trim()) } }, make("label", { className: "field" }, make("span", {}, "Link to the test build"), link), make("button", { className: "do" }, "Put it up")),
+    make("form", { onsubmit: e => { e.preventDefault(); if (d.sample) Object.assign(d, { sample: false, threads: [] }); ask(d, "Test " + link.value.split("/").pop(), "/test " + link.value.trim()) } }, make("label", { className: "field" }, make("span", {}, "Link to the test build"), link), make("button", { className: "do" }, "Put it up")),
     make("p", { className: "hint" }, "No ports repo? A zip on any GitHub release works too. "), make("p", {}, make("a", { href: "start.html" }, "Start a port"))].filter(Boolean));
 }
 
@@ -137,6 +137,21 @@ function go() {
   h === "put-up" ? putUp() : t ? port(t) : overview();
   if (h) scrollTo(0, 0);
 }
+
+// Back from GitHub: the robot needs half a minute, so look until there's news
+const waiting = make("p", { id: "waiting", role: "status", hidden: true }, "Sent it? The robot needs about half a minute. This page shows it by itself.");
+document.body.append(waiting);
+addEventListener("visibilitychange", async () => {
+  if (document.hidden || !d.asked) return;
+  d.asked = false; waiting.hidden = false;
+  const before = JSON.stringify(d.threads);
+  for (let i = 0; i < 9 && !d.asked; i++) {
+    await new Promise(r => setTimeout(r, 12000));
+    const now = await load().catch(() => null);
+    if (now && !now.sample && JSON.stringify(now.threads) !== before) { d.threads = now.threads; location.hash === "#put-up" ? location.hash = "" : go(); break }
+  }
+  waiting.hidden = true;
+});
 if (d) { addEventListener("hashchange", go); go() } else page.replaceChildren(make("p", {}, "This page couldn't load. Try again in a few minutes."));
 </script>
 </html>
