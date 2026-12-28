@@ -950,6 +950,31 @@ class DataRepos(Case):
         data.copy(u, "pr-9", "My Game 2", self.core); data.land(u, self.reachable, self.core)
         self.assertEqual((self.show("ports/mygame/mygame/data.bin"), self.show("ports/mygame/README.md")), (b"\2", b"better still"))
 
+    def test_a_port_that_was_taken_out(self):
+        u, _ = self.send(self.push())
+        data.copy(u, "pr-1", "x", self.core); data.land(u, self.reachable, self.core)
+        pin, asked = u.pin()["commit"], []
+        self.assertEqual(data.kept(self.HOME), ["ports/mygame", "ports/other"])
+
+        def api(path, *_, **__):
+            if "/contents/" in path:
+                asked.append(path.split("/contents/")[1].split("?")[0])
+                return {} if "other" in path else None  # GitHub's main has that one: this checkout is just older
+            return {"status": "identical"}
+        run = lambda: ci.cmd_land(type("A", (), {"before": "0", "after": "x"}))
+        with unittest.mock.patch.object(ci, "HERE", self.core), unittest.mock.patch.object(ci, "api", api), contextlib.redirect_stdout(io.StringIO()) as said:
+            run()
+            self.assertEqual((data.kept(self.HOME), asked), (["ports/mygame", "ports/other"], ["ports/other"]))  # both are somewhere
+            shutil.rmtree(u.path)
+            with unittest.mock.patch.object(ci, "MANY_GONE", 0):
+                run()
+            self.assertIn("ports/mygame", data.kept(self.HOME))
+            run()
+        self.assertEqual(data.kept(self.HOME), ["ports/other"])
+        self.assertIn("removed from", said.getvalue())
+        self.assertEqual(self.show("ports/other/other/x.bin"), b"somebody else's")
+        self.assertTrue(self.show("ports/mygame/port.json", pin))  # what was pinned is still there
+
     def test_only_a_text_from_the_porter_moves_nothing(self):
         u, _ = self.send(self.push())
         data.copy(u, "pr-1", "x", self.core); data.land(u, self.reachable, self.core)

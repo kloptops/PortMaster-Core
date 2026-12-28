@@ -557,6 +557,9 @@ def cmd_hush(a):
             return
 
 
+MANY_GONE = 5  # more than this at once is probably a mistake of ours
+
+
 def cmd_land(a):
     """After a merge: our data repos get the ports as they are here now, and lose the branches of pull requests that are closed"""
     known = data.repos(HERE)
@@ -575,6 +578,13 @@ def cmd_land(a):
             elif pr.get("state") == "closed":
                 done.append(branch)
         data.forget(home, done)
+        # Ports that were taken out here. This checkout can be older than what landed there, so GitHub has the last word
+        gone = [i for i in data.kept(home) if not unit(i, HERE).exists and api(f"repos/{REPO}/contents/{i}?ref=main", ok404=True) is None]
+        if len(gone) > MANY_GONE:
+            print(f"::warning::{len(gone)} ports in {home} aren't here any more. That's a lot at once, so none were removed: {', '.join(gone[:10])}")
+        elif gone:
+            data.remove(home, gone)
+            print("removed from", home + ":", ", ".join(gone))
 
 
 def cmd_compile(a):

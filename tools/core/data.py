@@ -12,7 +12,7 @@ import subprocess
 import tempfile
 
 from . import build, layout, send, tomli
-from .unit import ROOT, Problem, unit
+from .unit import KINDS, ROOT, Problem, unit
 
 FULL, BIG = 8 * 1024 ** 3, 90 * 1024 * 1024  # GitHub refuses files over 100 MB
 HOST = "github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl\n"
@@ -184,6 +184,21 @@ def forget(home, branches):
     if branches:
         with tempfile.TemporaryDirectory(prefix="core-data-") as t:
             Work(pathlib.Path(t) / "git", home).push(*[f":refs/heads/{b}" for b in branches])
+
+
+def kept(home):
+    """The ports, runtimes and includes on a data repo's main"""
+    with tempfile.TemporaryDirectory(prefix="core-data-") as t:
+        work = Work(pathlib.Path(t) / "git", home)
+        return [n for k in KINDS for n in work.git("ls-tree", "-d", "--name-only", work.main, f"{k}/").splitlines()]
+
+
+def remove(home, ids):
+    """Takes ports off a data repo's main that aren't in PortMaster any more. Its history still has them, and so do the commits that were pinned."""
+    with tempfile.TemporaryDirectory(prefix="core-data-") as t:
+        work = Work(pathlib.Path(t) / "git", home)
+        tree = work.index(("read-tree", work.main), ("rm", "-r", "-f", "-q", "--cached", "--sparse", "--ignore-unmatch", "--", *ids))
+        work.push(f"{work.commit(tree, 'Not in PortMaster any more: ' + ', '.join(ids), work.main)}:refs/heads/main")
 
 
 def branches(home):
