@@ -507,6 +507,10 @@ class Newcomers(Case):
         text = self.tell()
         self.assertEqual(len(self.said), 2)  # good news is a new comment, so they get an email
         self.assertIn("your test zip is ready", text)
+        self.assertNotIn("The checks found", text)
+        self.releases[0]["body"] = "**Checks:** 1 error and 3 warnings\n" + self.releases[0]["body"]
+        self.assertIn("**The checks found 1 error.** [What's wrong, and how to fix it](https://x/2)", self.tell())
+        self.releases[0]["body"] = self.releases[0]["body"].split("\n", 1)[1]
         self.assertIn("them/core/issues/new?template=send.yml", text)
         self.tell()
         self.assertEqual(len(self.said), 2)

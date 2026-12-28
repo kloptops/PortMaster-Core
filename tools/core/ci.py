@@ -823,7 +823,9 @@ def cmd_tell(a):
         elif fresh:
             state = "ready"
             files = " and ".join(f"[{x['name']}]({x['browser_download_url']})" for x in ready["assets"] if not x["name"].endswith(".json"))
+            wrong = re.search(r"^\*\*Checks:\*\* (\d+ errors?)\b", ready["body"].replace("\r", ""), re.M)  # what only shows in the finished zip
             body = [f"### {title}: your test zip is ready", "", f"📦 {files}, from [this page]({ready['html_url']})", "",
+                    *([f"⚠️ **The checks found {wrong[1]}.** [What's wrong, and how to fix it]({ready['html_url']}). You can try the zip already, but PortMaster can't take it like this.", ""] if wrong else []),
                     "1. **Try it.** Put the file in PortMaster's `autoinstall` folder and open PortMaster.",
                     f"2. **Let others try it.** [Put it up for testing]({portal.button('Test ' + title, '/test ' + ready['html_url'])}), and people see it on the [Test page]({portal.SITE}/testing.html). PortMaster takes it when it ran on at least {tested.ENOUGH[0]} firmwares. Every change you make gets a new zip and a new link, so everybody knows which one they tested.",
                     f"3. **Happy with it?** [Send it to PortMaster]({send_link(a.core, u, ready['tag_name'])}). The crew takes it from there."]
