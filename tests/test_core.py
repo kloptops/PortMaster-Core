@@ -785,6 +785,16 @@ class Testing(unittest.TestCase):
         self.g.comment(self.n, "porter", "/open"); self.run_it()
         self.assertEqual((self.g.issues[self.n - 1]["state"], self.s["open"]), ("open", True))
 
+    def test_newer_runtimes_are_noticed(self):
+        need = lambda n: {"name": "rt", "url": f"https://x/rt-build-{n}/rt.squashfs"}
+        link = self.build(1, needs=[need(1)]); self.ask("porter", f"/test {link}"); self.n = 2
+        self.report("tester")
+        self.g.releases["repos/porter/my-ports/releases?per_page=60"] = [{"body": gh.hide({"unit": "ports/mygame"}, "build"), "html_url": link}]
+        with unittest.mock.patch.object(portal, "runtimes", lambda repo, names: [need(2)]):
+            self.run_it("sweep"); n = len(self.g.comments); self.run_it("sweep")
+        self.assertEqual((self.s["build"]["needs"], len(self.s["reports"]), len(self.g.comments)), ([need(2)], 1, n))  # said once
+        self.assertIn("rt-build-2", self.g.comments[-1]["body"])
+
     def test_newer_builds_are_noticed(self):
         self.up(); link = self.build(2, "bbb")
         self.g.releases["repos/porter/my-ports/releases?per_page=60"] = [{"body": gh.hide({"unit": "ports/mygame"}, "build"), "html_url": link}]

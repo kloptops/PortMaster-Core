@@ -79,6 +79,7 @@ function entry(t, l) {
     case "confirm": return quiet(`${l.who} confirmed ${l.tester}'s report about ${l.firmware}`);
     case "drop": return quiet(`${l.who} took back ${l.tester === l.who ? "their" : l.tester + "'s"} report${l.why ? ": " + l.why : ""}`);
     case "set": return bot(make("p", {}, `${sign[l.result] || ""} The crew decided about ${l.column}: ${(SAYS[l.result] || "back to the reports").toLowerCase()}. ${l.why}`));
+    case "runtime": return bot(make("p", {}, `🔧 There's a newer build of ${l.names.join(", ")}, which this port needs. Please use that one from now on.`), press("Get it", link(t)));
     case "wip": return quiet(`${l.who} is still working on it`);
     case "unwip": return quiet(`${l.who} is done working on it`);
     case "ready": return bot(make("p", {}, `🎉 ${t.title} is tested enough! @${t.by}, you can send it to PortMaster.`), press("Send it to PortMaster", link(t)));

@@ -118,7 +118,7 @@ function port(t) {
     make("section", { id: "talk" }),
     make("details", { className: "porter" }, make("summary", {}, `For ${t.by}, and the crew`), make("p", {}, "Everybody can press these, but the robot only listens to the right people."),
       make("p", { className: "tools" }, waiting.length ? act(`Confirm ${waiting.length === 1 ? "the report" : `all ${waiting.length} reports`}`, "Confirm reports", "/confirm all") : null, t.wip ? act("I'm done working on it", "Done", "/done") : act("I'm still working on it", "Work in progress", "/wip"), act("Stop testing", "Close", "/close"),
-        make("a", { className: "plainbutton", href: "#put-up" }, "There's a newer build")), make("p", { className: "hint" }, "A newer build is also found by itself, within half an hour.")),
+        make("a", { className: "plainbutton", href: "#put-up" }, "There's a newer build")), make("p", { className: "hint" }, "A newer build is also found by itself, but that can take a few hours.")),
     make("p", { className: "foot" }, make("a", { href: thread, onclick: d.sample ? e => { e.preventDefault(); alert("With a real port this opens its page on GitHub, where people talk.") } : null }, "Talk about it on GitHub"), " ", make("a", { href: `discord.html${keep(d)}#${t.number}` }, "How this would look in Discord"))].filter(Boolean));
   talk(d, t).then(list => { if (list.length) $("#talk")?.append(make("h2", {}, "What people say"), make("ul", { className: "reports" }, ...list.filter(c => !c.body.startsWith("/")).map(c => make("li", {}, make("div", {}, make("b", {}, c.user.login), make("p", { className: "words" }, c.body), make("small", {}, ago(c.created_at))))))) }).catch(() => {});
 }

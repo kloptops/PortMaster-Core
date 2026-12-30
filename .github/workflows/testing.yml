@@ -4,7 +4,7 @@ name: Ports in testing
 on:
   workflow_call:
     inputs:
-      sweep: {type: boolean, default: false}   # also look for newer builds, and for threads where nothing happens
+      sweep: {type: boolean, default: false}   # not used any more: it always looks for newer builds
 permissions: {issues: write, contents: read}
 jobs:
   robot:
@@ -14,5 +14,5 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with: {repository: kloptops/PortMaster-Core, ref: main, persist-credentials: false, filter: "blob:none", sparse-checkout: tools}
-      - env: {GH_TOKEN: "${{ github.token }}", PYTHONPATH: tools, PYTHONUNBUFFERED: "1", SWEEP: "${{ inputs.sweep }}"}
-        run: python3 -m core.portal $([ "$SWEEP" = true ] && echo sweep || echo run)
+      - env: {GH_TOKEN: "${{ github.token }}", PYTHONPATH: tools, PYTHONUNBUFFERED: "1"}
+        run: python3 -m core.portal

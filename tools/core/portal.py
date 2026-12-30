@@ -7,8 +7,8 @@ a button on the web page, which opens a filled in issue there, or write the same
   /wip  /done  /close  /open         for the porter: still working on it, not any more, stop testing, start again
   /set muOS broken|unsupported|clear why     for the crew
 
-python3 -m core.portal run: does everything that was asked. It looks at all that's open and not at one event, so nothing gets lost when a lot
-happens at once. python3 -m core.portal sweep: that, and looks for newer builds and ports where nothing happens any more."""
+python3 -m core.portal does everything that was asked. It looks at all that's open and not at one event, so nothing gets lost when a lot happens at
+once. Then it looks for newer builds, of the ports and of their runtimes, and for ports where nothing happens any more."""
 import datetime
 import json
 import pathlib
@@ -74,14 +74,7 @@ def from_build(repo, rel):
     zipped = asset(f"{name}.zip") or asset(f"{name}.squashfs") or asset(".squashfs")
     if not zipped or facts["unit"].split("/")[0] not in ("ports", "runtimes"):
         raise Problem("there's nothing to install in that build")
-    needs = []
-    if about.get("runtimes"):
-        mine = pages(f"repos/{repo}/releases")
-        for r in (x.removesuffix(".squashfs") for x in about["runtimes"]):
-            there = next((x for x in mine if hidden(x["body"], "build").get("unit") == f"runtimes/{r}"), None)
-            if there:
-                file = next((x["browser_download_url"] for x in there["assets"] if x["name"] == f"{r}.squashfs"), there["html_url"])  # the one for handhelds
-                needs.append({"name": r, "url": file})
+    needs = runtimes(repo, [x.removesuffix(".squashfs") for x in about.get("runtimes") or []])
     with tempfile.TemporaryDirectory() as t:
         u = texts(repo, facts["commit"], facts["unit"], t)
         title, f = named(u), intro.facts(u)
@@ -89,6 +82,17 @@ def from_build(repo, rel):
     wrong = [f"{x['file']}: {x['message']}"[:300] for x in about.get("findings", []) if x["level"] == "ERROR" and not x["message"].startswith("needs the runtime")]
     return {"unit": facts["unit"], "title": title, "repo": repo, "commit": facts["commit"], "tag": rel["tag_name"], "link": rel["html_url"], "files": facts["files_hash"], "facts": f,
             "zip": zipped["browser_download_url"], "size": zipped["size"], "sha256": (zipped.get("digest") or "").removeprefix("sha256:"), "needs": needs, "errors": len(wrong), "findings": wrong[:8]}
+
+
+def runtimes(repo, names):
+    """The newest test builds of runtimes in a ports repo: [{name, url}]. One that isn't there is in PortMaster already."""
+    out, mine = [], pages(f"repos/{repo}/releases") if names else []
+    for r in names:
+        there = next((x for x in mine if hidden(x["body"], "build").get("unit") == f"runtimes/{r}"), None)
+        if there:
+            file = next((x["browser_download_url"] for x in there["assets"] if x["name"] == f"{r}.squashfs"), there["html_url"])  # the one for handhelds
+            out.append({"name": r, "url": file})
+    return out
 
 
 def from_zip(repo, rel, name):
@@ -372,6 +376,13 @@ class Portal:
         latest = next((r for r in api(f"repos/{s['repo']}/releases?per_page=60") or [] if hidden(r["body"], "build").get("unit") == s["unit"]), None)
         if latest and latest["html_url"] != s["build"]["link"]:
             self.newer(t, s["by"], look(latest["html_url"]))
+            return
+        needs = runtimes(s["repo"], [n["name"] for n in s["build"].get("needs", [])])
+        if needs and needs != s["build"]["needs"]:
+            s["build"]["needs"] = needs
+            t.log("runtime", s["by"], names=[n["name"] for n in needs])
+            self.save(t)
+            self.say(s["number"], "🔧 **There's a newer build of the runtime:** " + ", ".join(f"[{plain(n['name'])}]({n['url']})" for n in needs) + ". Please use that one from now on. The port itself is the same.")
 
 
 def results(unit_id, files_hash=None, sha256=None):
@@ -395,8 +406,7 @@ if __name__ == "__main__":
     try:
         portal = Portal()
         portal.run()
-        if sys.argv[1:] == ["sweep"]:
-            portal.sweep()
+        portal.sweep()  # every time: GitHub only starts scheduled runs when it has nothing better to do, often hours late
     except Problem as e:
         print(f"::error::{str(e).splitlines()[0]}")
         sys.exit(str(e))
