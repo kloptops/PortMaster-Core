@@ -18,7 +18,7 @@ import time
 from urllib.parse import quote
 
 from . import build as builder, check as checker, data, intro, layout, listing, portal, send, tested
-from .gh import REPO, SERVER, api, gh, hidden, hide, output, pages, plain, summary
+from .gh import REPO, SERVER, api, gh, hidden, hide, newest, output, pages, plain, summary
 from .unit import KINDS, LISTING, SHA1, Problem, every, file_hash, names_taken, problems, unit
 
 HERE = pathlib.Path(__file__).resolve().parents[2]
@@ -275,7 +275,7 @@ def reusable(ids, root, known):
         if r.get("recipe") == recipe and r.get("made"):
             out[i] = {"recipe": recipe, "url": r["url"], "sha256": r["sha256"], "made": r["made"]}
     if want.keys() - out.keys():
-        for r in pages(f"repos/{REPO}/releases"):
+        for r in newest(pages(f"repos/{REPO}/releases")):
             f = hidden(r["body"], "build")
             i = f.get("unit")
             if r["prerelease"] and r["author"]["login"] == "github-actions[bot]" and i in want and i not in out and f.get("recipe") == want[i] and f.get("made"):
@@ -635,7 +635,7 @@ def porters_build(u, about, head):
     for repo in head:
         if not re.match(r"^[\w.-]+/[\w.-]+$", repo or "") or repo == REPO:
             continue
-        for r in (api(f"repos/{repo}/releases?per_page=60", ok404=True) or []):
+        for r in newest(api(f"repos/{repo}/releases?per_page=60", ok404=True)):
             # what their page says about itself proves nothing: GitHub's own checksum of the file does
             theirs = {x["name"]: x.get("digest") for x in r["assets"]}
             if all(theirs.get(n) == f"sha256:{f['sha256']}" for n, f in about["files"].items()):
@@ -696,7 +696,7 @@ def trial(u, about):
 def runtime_builds():
     """Runtimes that are only test builds so far, so a port that needs one can be tried: {name: {tag}}"""
     out = {}
-    for r in pages(f"repos/{REPO}/releases"):
+    for r in newest(pages(f"repos/{REPO}/releases")):
         facts = hidden(r["body"], "build")
         if r["prerelease"] and facts.get("unit", "").startswith("runtimes/"):
             out.setdefault(facts["unit"].split("/")[1], {"tag": r["tag_name"]})
@@ -716,7 +716,7 @@ def cmd_plan_ports(a):
         elif what == "tree":
             print(f"::error::{path} can't be a port's name: small letters, digits, dots, dashes and underscores only")
     last = {}
-    for r in pages(f"repos/{REPO}/releases"):
+    for r in newest(pages(f"repos/{REPO}/releases")):
         facts = hidden(r["body"], "build")
         if facts.get("unit"):
             last.setdefault(facts["unit"], facts)
@@ -823,7 +823,7 @@ def cmd_tell(a):
         title = plain(u.info()["attr"]["title"] if u.kind == "ports" else u.info()["name"])
         todo = left_to_do(u, a.core)
         if releases is None:
-            releases = pages(f"repos/{REPO}/releases")
+            releases = newest(pages(f"repos/{REPO}/releases"))
         ready = next((r for r in releases if hidden(r["body"], "build").get("unit") == u.id), None)
         fresh = ready and hidden(ready["body"], "build").get("build_hash") == u.build_hash() if not todo else False
         if todo:
@@ -1028,7 +1028,7 @@ def cmd_release(a):
     temp = pathlib.Path(os.environ.get("RUNNER_TEMP", "/tmp")) / "release"
     shutil.rmtree(temp, ignore_errors=True)
     built, used = {}, []
-    for r in pages(f"repos/{REPO}/releases"):
+    for r in newest(pages(f"repos/{REPO}/releases")):
         facts = hidden(r["body"], "build")
         u = waiting.get(facts.get("unit"))
         if not (r["prerelease"] and r["author"]["login"] == "github-actions[bot]" and u and u.id not in built and facts.get("pr") and facts.get("build_hash") == u.build_hash()):
@@ -1058,7 +1058,7 @@ def cmd_release(a):
         summary("\n\n".join(["### This is what would be released", *lines, "Start it again with the box ticked to release it."])); return
     gh("release", "create", tag, "-R", REPO, "--latest", "--title", tag, "--notes", "\n\n".join(lines), *sorted((temp / "out").iterdir()))
     summary("\n\n".join([f"### [Released {tag}]({SERVER}/{REPO}/releases/tag/{tag})", *lines]))
-    for r in pages(f"repos/{REPO}/releases"):  # test builds of pull requests that were closed without merging
+    for r in newest(pages(f"repos/{REPO}/releases")):  # test builds of pull requests that were closed without merging
         facts = hidden(r["body"], "build")
         if r["prerelease"] and facts.get("pr"):
             pr = api(f"repos/{REPO}/pulls/{facts['pr']}")
@@ -1069,7 +1069,7 @@ def cmd_release(a):
     was = {n for n, u in units.items() if u.outputs()[0] in had}
     for _, number, name in used:
         api(f"repos/{REPO}/issues/{number}/comments", "POST", body=f"🚀 {titles[name]} is [{'updated' if name in was else 'released'}]({SERVER}/{REPO}/releases/tag/{tag}) and available on PortMaster.")
-        for r in pages(f"repos/{REPO}/releases"):  # and any earlier tries
+        for r in newest(pages(f"repos/{REPO}/releases")):  # and any earlier tries
             facts = hidden(r["body"], "build")
             if r["prerelease"] and facts.get("pr") == number and facts.get("unit", "").endswith("/" + name):
                 gh("release", "delete", r["tag_name"], "-R", REPO, "--cleanup-tag", "--yes")

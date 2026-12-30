@@ -785,6 +785,12 @@ class Testing(unittest.TestCase):
         self.g.comment(self.n, "porter", "/open"); self.run_it()
         self.assertEqual((self.g.issues[self.n - 1]["state"], self.s["open"]), ("open", True))
 
+    def test_build_11_is_newer_than_build_9(self):
+        """In the order GitHub gives them"""
+        made = lambda n, at: {"tag_name": f"rt-build-{n}", "published_at": f"2026-12-30T{at}Z", "body": gh.hide({"unit": "runtimes/rt"}, "build"), "html_url": "", "assets": [{"name": "rt.squashfs", "browser_download_url": f"build {n}"}]}
+        with unittest.mock.patch.object(portal, "pages", lambda path: [made(9, "11:31:58"), made(11, "14:11:30"), made(10, "12:30:08")]):
+            self.assertEqual(portal.runtimes("x/y", ["rt"]), [{"name": "rt", "url": "build 11"}])
+
     def test_newer_runtimes_are_noticed(self):
         need = lambda n: {"name": "rt", "url": f"https://x/rt-build-{n}/rt.squashfs"}
         link = self.build(1, needs=[need(1)]); self.ask("porter", f"/test {link}"); self.n = 2

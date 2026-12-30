@@ -14,7 +14,7 @@ import urllib.request
 import webbrowser
 
 from . import build as builder, check as checker
-from .gh import hidden
+from .gh import hidden, newest
 from .unit import NAME, Port, Problem, every, unit
 
 CORE = pathlib.Path(__file__).resolve().parents[2]
@@ -207,7 +207,7 @@ def cmd_share(a):
 
 def latest(repo):
     out = {}
-    for r in fetch(f"repos/{repo}/releases?per_page=60") or []:
+    for r in newest(fetch(f"repos/{repo}/releases?per_page=60")):
         facts = hidden(r["body"], "build")
         if facts.get("unit") and facts["unit"] not in out:
             out[facts["unit"]] = (r, facts)

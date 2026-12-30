@@ -18,7 +18,7 @@ import tempfile
 from urllib.parse import quote, urlencode
 
 from . import build as builder, intro
-from .gh import SERVER, api, gh, hidden, hide, pages, plain
+from .gh import SERVER, api, gh, hidden, hide, newest, pages, plain
 from .tested import CATALOG, FIRMWARES, SCREENS
 from .thread import DEVICES, MARKS, RESULTS, SAYS, Thread
 from .unit import KINDS, Problem, unit
@@ -86,7 +86,7 @@ def from_build(repo, rel):
 
 def runtimes(repo, names):
     """The newest test builds of runtimes in a ports repo: [{name, url}]. One that isn't there is in PortMaster already."""
-    out, mine = [], pages(f"repos/{repo}/releases") if names else []
+    out, mine = [], newest(pages(f"repos/{repo}/releases")) if names else []
     for r in names:
         there = next((x for x in mine if hidden(x["body"], "build").get("unit") == f"runtimes/{r}"), None)
         if there:
@@ -382,7 +382,7 @@ class Portal:
         s = t.s
         if not s["build"].get("commit"):
             return
-        latest = next((r for r in api(f"repos/{s['repo']}/releases?per_page=60") or [] if hidden(r["body"], "build").get("unit") == s["unit"]), None)
+        latest = next((r for r in newest(api(f"repos/{s['repo']}/releases?per_page=60")) if hidden(r["body"], "build").get("unit") == s["unit"]), None)
         if latest and latest["html_url"] != s["build"]["link"]:
             self.newer(t, s["by"], look(latest["html_url"]))
             return

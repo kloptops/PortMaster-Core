@@ -30,6 +30,11 @@ def pages(path):
     return [x for page in json.loads(out) for x in page]
 
 
+def newest(releases):
+    """Newest first. GitHub sorts releases by day, and those of one day by name: there build-9 comes before build-11"""
+    return sorted(releases or [], key=lambda r: r.get("published_at") or "", reverse=True)
+
+
 def plain(text, lines=False):
     """Other people's text inside our comments: no pings, no hidden html. Unless `lines`, also nothing that could pass for our own words:
     no headings, no links with another name on them."""
