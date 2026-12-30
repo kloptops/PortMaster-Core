@@ -325,7 +325,17 @@ class Portal:
 
     # --- everything that's asked --------------------------------------------------------------------------------------
 
+    def refresh(self):
+        """Newer builds first: a report can be about one that the thread doesn't know yet"""
+        for i in list(self.issues):
+            if s := self.state(i):
+                try:
+                    self.look_for_newer(self.thread(i["number"]))
+                except Problem as e:  # a repo that's gone doesn't stop the others
+                    print(f"::warning::{s['unit']}: {str(e).splitlines()[0]}")
+
     def run(self):
+        self.refresh()
         for i in sorted(self.issues, key=lambda i: i["number"]):
             if "pull_request" in i or self.state(i) or not ask(i["body"]):
                 continue
@@ -356,9 +366,8 @@ class Portal:
             s = self.state(i)
             if not s:
                 continue
-            t = self.thread(i["number"])
             try:
-                self.look_for_newer(t)
+                t = self.thread(i["number"])
                 days = t.quiet_days()
                 if days >= CATALOG["close"]:
                     t.close("", f"nothing happened for {days} days")
@@ -366,7 +375,7 @@ class Portal:
                     self.say(i["number"], f"Nothing happened here for {days} days, so this is closed. @{t.s['by']}, write `/open` to go on.")
                 elif days >= CATALOG["quiet"] and SILENT not in [l["name"] for l in i["labels"]]:
                     api(f"repos/{HOME}/issues/{i['number']}/labels", "POST", labels=[SILENT])
-            except Problem as e:  # a repo that's gone doesn't stop the others
+            except Problem as e:
                 print(f"::warning::{s['unit']}: {str(e).splitlines()[0]}")
 
     def look_for_newer(self, t):
@@ -406,7 +415,7 @@ if __name__ == "__main__":
     try:
         portal = Portal()
         portal.run()
-        portal.sweep()  # every time: GitHub only starts scheduled runs when it has nothing better to do, often hours late
+        portal.sweep()
     except Problem as e:
         print(f"::error::{str(e).splitlines()[0]}")
         sys.exit(str(e))

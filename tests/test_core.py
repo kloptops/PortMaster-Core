@@ -800,6 +800,10 @@ class Testing(unittest.TestCase):
         self.g.releases["repos/porter/my-ports/releases?per_page=60"] = [{"body": gh.hide({"unit": "ports/mygame"}, "build"), "html_url": link}]
         self.run_it("sweep")
         self.assertEqual((self.s["build"]["n"], self.s["build"]["link"]), (2, link))
+        # a report about the newest build, before the robot knew that there is one
+        link = self.build(3, "ccc"); self.g.releases["repos/porter/my-ports/releases?per_page=60"][0]["html_url"] = link
+        self.report("tester", more="build: 3")
+        self.assertEqual((self.s["build"]["n"], self.s["cells"]["muOS"]), (3, "waiting"))
 
 
 class Held(unittest.TestCase):
