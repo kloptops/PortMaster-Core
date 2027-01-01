@@ -1,0 +1,50 @@
+#!/bin/bash
+# Unpacks the GOG installer in gamedata/ (or finds game files copied there) so that chitin.key is in gamedata/.
+GAMEDIR="$(cd "$(dirname "$0")/.." && pwd)"
+DATADIR="$GAMEDIR/gamedata"
+UNPACK="$DATADIR/unpack"
+INNOEXTRACT="$controlfolder/innoextract.$DEVICE_ARCH"
+
+exec > >(tee "$GAMEDIR/patchlog.txt") 2>&1
+
+# The patcher shows this message instead of its success screen
+fail() {
+  rm -rf "$UNPACK"
+  echo "PATCH_FAIL_MSG:$1"
+  echo "Patching process failed!"
+  exit 1
+}
+
+rm -rf "$UNPACK"
+SETUP="$(find "$DATADIR" "$GAMEDIR" -maxdepth 1 -iname 'setup*.exe' | head -n 1)"
+
+if [ -n "$SETUP" ]; then
+  # Unpacked size is at most about 1.6 times the installer's
+  NEED=$(($(du -ck "${SETUP%.*}"* | tail -n 1 | cut -f 1) * 16 / 10))
+  FREE=$(df -Pk "$DATADIR" | awk 'NR == 2 {print $4}')
+  [ "$FREE" -lt "$NEED" ] && fail "Not enough free space: $((NEED / 1024)) MB needed, $((FREE / 1024)) MB free."
+
+  echo "Unpacking $(basename "$SETUP")"
+  $ESUDO chmod a+x "$INNOEXTRACT"
+  mkdir -p "$UNPACK"
+  "$INNOEXTRACT" --gog --exclude-temp --extract --output-dir "$UNPACK" "$SETUP" || fail "The installer could not be unpacked. Check that every part of it was copied."
+fi
+
+KEY="$(find "$DATADIR" -iname chitin.key | head -n 1)"
+[ -n "$KEY" ] || fail "No Baldur's Gate files found. Put the GOG installer in ports/baldursgate/gamedata."
+
+FOUND="$(dirname "$KEY")"
+if [ "$FOUND" != "$DATADIR" ]; then
+  echo "Moving the game files into place"
+  mv -f "$FOUND"/* "$DATADIR"/ || fail "The game files could not be moved into place."
+  (cd "$DATADIR" && rmdir -p "${FOUND#"$DATADIR"/}" 2>/dev/null)
+fi
+
+# GOG's installer copies these over the game (keymap.ini, quests.ini...)
+[ -d "$DATADIR/__support/app" ] && cp -rf "$DATADIR/__support/app/." "$DATADIR/"
+
+echo "Cleaning up"
+rm -rf "$UNPACK" "$DATADIR/__support"
+[ -n "$SETUP" ] && rm -f "${SETUP%.*}"*.exe "${SETUP%.*}"*.bin
+find "$DATADIR" -maxdepth 1 \( -iname '*.exe' -o -iname '*.dll' -o -iname 'goggame*' -o -iname 'webcache.zip' -o -iname '*.pdf' \) -delete
+echo "Done"

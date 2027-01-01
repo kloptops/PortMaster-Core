@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./Baldur's Gate.sh</path>
+    <name>Baldur's Gate</name>
+    <desc>Your foster father is murdered on the road from Candlekeep, and someone wants you dead too. Gather a party of up to six and find out why the Sword Coast is running out of iron. Includes Tales of the Sword Coast.</desc>
+    <releasedate>19981221T000000</releasedate>
+    <developer>BioWare</developer>
+    <publisher>Interplay</publisher>
+    <genre>RPG</genre>
+    <image>./baldursgate/cover.png</image>
+  </game>
+</gameList>

@@ -1,0 +1,40 @@
+{
+  "version": 4,
+  "name": "baldursgate.zip",
+  "items": [
+    "Baldur's Gate.sh",
+    "baldursgate"
+  ],
+  "items_opt": [],
+  "attr": {
+    "title": "Baldur's Gate",
+    "porter": [
+      "kloptops"
+    ],
+    "desc": "Your foster father is murdered on the road from Candlekeep, and someone wants you dead too. Gather a party of up to six and find out why the Sword Coast is running out of iron. Includes Tales of the Sword Coast.\n\nRuns on GemRB, an open-source reimplementation of the Infinity Engine.",
+    "desc_md": "Your foster father is murdered on the road from Candlekeep, and someone wants you dead too. Gather a party of up to six and find out why the Sword Coast is running out of iron. Includes Tales of the Sword Coast.\n\nRuns on [GemRB](https://gemrb.org), an open-source reimplementation of the Infinity Engine.",
+    "inst": "Buy Baldur's Gate: Enhanced Edition on GOG. It includes the original game, Baldur's Gate: The Original Saga, as a code under Serial keys in your library: redeem it at gog.com/redeem. Download the offline installer for Windows (Baldur's Gate: The Original Saga, setup_baldurs_gate...exe) and copy every part of it to ports/baldursgate/gamedata. It's unpacked on the first start. Files from an installed copy work too: put them there so that chitin.key is in ports/baldursgate/gamedata.",
+    "inst_md": "Buy Baldur's Gate: Enhanced Edition on GOG. It includes the original game, Baldur's Gate: The Original Saga, as a code under Serial keys in your library: redeem it at gog.com/redeem. Download the offline installer for Windows (Baldur's Gate: The Original Saga, setup_baldurs_gate...exe) and copy every part of it to `ports/baldursgate/gamedata`. It's unpacked on the first start. Files from an installed copy work too: put them there so that `chitin.key` is in `ports/baldursgate/gamedata`.",
+    "genres": [
+      "rpg",
+      "strategy"
+    ],
+    "image": null,
+    "rtr": false,
+    "exp": false,
+    "runtime": [
+      "gemrb_0.9.5.squashfs"
+    ],
+    "store": [
+      {
+        "name": "GOG",
+        "gameurl": "https://www.gog.com/en/game/baldurs_gate_enhanced_edition",
+        "developerurl": ""
+      }
+    ],
+    "availability": "paid",
+    "reqs": [],
+    "arch": [],
+    "min_glibc": ""
+  }
+}

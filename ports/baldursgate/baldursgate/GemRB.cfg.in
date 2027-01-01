@@ -1,0 +1,20 @@
+# The launch script writes conf/GemRB.cfg from this file on every start. Change settings here.
+# All of them: https://github.com/gemrb/gemrb/blob/master/gemrb/GemRB.cfg.sample.in
+GameType=auto
+GamePath=@GAMEDATA@
+SavePath=@CONFIG@
+CachePath=@CONFIG@/cache
+GemRBPath=@GEMRB@
+PluginsPath=@GEMRB@/plugins
+CaseSensitive=1
+
+Width=@WIDTH@
+Height=@HEIGHT@
+FullScreen=1
+
+# gptokeyb2 turns the controls into a mouse and keyboard, except the right stick: that scrolls
+GamepadSupport=2
+
+GUIEnhancements=15
+#DrawFPS=1
+#SkipIntroVideos=1
